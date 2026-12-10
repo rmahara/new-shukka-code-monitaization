@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>legacy-shukka 刷新の記録とツール評価(code-modernization)</title>
+<style>
+  :root { --bg:#fafaf7; --fg:#1f2328; --mute:#656d76; --line:#d8dee4; --acc:#b4532a; --card:#fff; --ok:#1a7f37; --warn:#9a6700; --ng:#cf222e; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16181d; --fg:#e6e8eb; --mute:#9aa3ad; --line:#30363d; --acc:#e08a5c; --card:#1e2127; --ok:#3fb950; --warn:#d29922; --ng:#f85149; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.75 system-ui,"Yu Gothic UI","Hiragino Sans",sans-serif; }
+  header { padding:40px 24px 24px; max-width:960px; margin:0 auto; }
+  header h1 { font-size:28px; margin:0 0 8px; }
+  header p { margin:0; color:var(--mute); }
+  nav { position:sticky; top:0; background:var(--bg); border-bottom:1px solid var(--line); z-index:5; }
+  nav ul { list-style:none; margin:0 auto; padding:8px 24px; max-width:960px; display:flex; gap:16px; flex-wrap:wrap; font-size:14px; }
+  nav a { color:var(--fg); text-decoration:none; }
+  nav a:hover { color:var(--acc); }
+  main { max-width:960px; margin:0 auto; padding:0 24px 80px; }
+  section { padding-top:40px; }
+  h2 { font-size:22px; border-left:5px solid var(--acc); padding-left:12px; margin:0 0 16px; }
+  h3 { font-size:17px; margin:24px 0 8px; }
+  table { width:100%; border-collapse:collapse; margin:12px 0; font-size:14.5px; background:var(--card); }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:rgba(128,128,128,.12); }
+  td.n, th.n { text-align:right; font-variant-numeric:tabular-nums; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin:16px 0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:14px 16px; }
+  .card .big { font-size:28px; font-weight:700; color:var(--acc); line-height:1.2; }
+  .card .lbl { color:var(--mute); font-size:13px; }
+  .tag { display:inline-block; font-size:12px; padding:1px 8px; border-radius:10px; border:1px solid var(--line); margin-right:4px; }
+  .ok { color:var(--ok); font-weight:600; } .warn { color:var(--warn); font-weight:600; } .ng { color:var(--ng); font-weight:600; }
+  .note { border-left:4px solid var(--warn); background:var(--card); padding:10px 14px; margin:14px 0; font-size:14.5px; }
+  .flow { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin:12px 0; font-size:14px; }
+  .flow span { background:var(--card); border:1px solid var(--line); border-radius:6px; padding:4px 10px; }
+  .flow i { color:var(--mute); font-style:normal; }
+  .bar { height:14px; background:var(--acc); border-radius:3px; }
+  .barwrap { background:rgba(128,128,128,.15); border-radius:3px; width:100%; }
+  code { background:rgba(128,128,128,.15); padding:1px 5px; border-radius:4px; font-size:.92em; }
+  ul.tight { margin:6px 0; padding-left:22px; }
+  footer { max-width:960px; margin:0 auto; padding:0 24px 40px; color:var(--mute); font-size:13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>legacy-shukka 刷新の記録とツール評価</h1>
+  <p>C# .NET WinForms + SQLite の旧システムを、TypeScript(Node.js)+ SQLite の Web システムへ移した作業のまとめ。2026-12-10 時点。</p>
+</header>
+<nav><ul>
+  <li><a href="#overview">全体像</a></li>
+  <li><a href="#repos">リポジトリ</a></li>
+  <li><a href="#flow">作業の流れ</a></li>
+  <li><a href="#tests">テスト結果</a></li>
+  <li><a href="#dotnet">.NET 実行での比較</a></li>
+  <li><a href="#talk">やりとりの回数</a></li>
+  <li><a href="#eff">効率面</a></li>
+  <li><a href="#merit">優れている点</a></li>
+  <li><a href="#fit">向くプロジェクト</a></li>
+  <li><a href="#open">未解決</a></li>
+</ul></nav>
+<main>
+
+<section id="overview">
+  <h2>全体像</h2>
+  <p>同じ旧システムを、2 通りの進め方で新システムへ移した。1 回目は AI に任せて勢いで進める方法(vibe コーディング)、2 回目は Anthropic の <b>code-modernization プラグイン(v1.2.0)</b> で、手順と証拠を決めて進める方法。</p>
+  <div class="grid">
+    <div class="card"><div class="big">2 回</div><div class="lbl">同じ旧システムを移した回数(vibe / code-modernization)</div></div>
+    <div class="card"><div class="big">23</div><div class="lbl">2 回目で移したドメインモジュール数</div></div>
+    <div class="card"><div class="big">4,880</div><div class="lbl">全体テストの通過件数(5 件は todo)</div></div>
+    <div class="card"><div class="big">14</div><div class="lbl">実ブラウザ(Edge)での E2E 通過件数</div></div>
+  </div>
+  <table>
+    <tr><th></th><th>1回目: vibe コーディング</th><th>2回目: code-modernization</th></tr>
+    <tr><td>やり方</td><td>AI に依頼して、画面を見ながら修正</td><td>プラグインの手順(調査 → 規則抽出 → 計画 → テスト → 実装 → 検証)に沿って進行</td></tr>
+    <tr><td>成果物の規模</td><td>105 ファイル(テストファイル 15)</td><td>747 ファイル(うち analysis 354、modernized 299)</td></tr>
+    <tr><td>人の関わり方</td><td>約 10 往復、ポップアップ確認 1 回</td><td>約 40 往復、ポップアップ確認 50 回</td></tr>
+    <tr><td>証拠</td><td>(1 回目の中身は今回の評価対象外のため記載しない)</td><td>規則 ID 付きのテスト、カナリア、新旧比較、検証パック</td></tr>
+  </table>
+  <div class="note">1 回目は、この作業の制約として中身を読まない方針だったので、品質の優劣は比較していない。上の表は件数などの客観値だけ。</div>
+</section>
+
+<section id="repos">
+  <h2>リポジトリごとの作業</h2>
+  <table>
+    <tr><th>リポジトリ</th><th>公開</th><th>中身</th><th>やったこと</th></tr>
+    <tr><td><code>namacon-new-shukka</code></td><td>private</td><td>作業の本拠地。<code>develop</code> が既定。旧システムは <code>legacy/</code>(読み取り専用の連携)</td>
+      <td>
+        <ul class="tight">
+          <li>フェーズ 1(vibe)とフェーズ 2(code-modernization)を別ブランチで実施</li>
+          <li>PR #1: フェーズ 2 の移行を <code>main</code> に取り込み(<code>develop</code> を追従)</li>
+          <li>PR #2: .NET を実行する新旧比較ハーネスと検証結果</li>
+          <li>PR #3: 数値文字列の読み方を .NET の実測に合わせる修正</li>
+        </ul></td></tr>
+    <tr><td><code>new-shukka-vibe</code></td><td>public</td><td>1 回目の最終状態を 1 コミットで(履歴なし)</td>
+      <td>公開用に切り出し。<code>main</code> と <code>develop</code> を作り、既定は <code>develop</code></td></tr>
+    <tr><td><code>new-shukka-code-monitaization</code></td><td>public</td><td>2 回目の最終状態(履歴は PR #3 反映の 1 コミットを追加)</td>
+      <td>公開用に切り出し。<code>analysis/</code> も含めて公開。PR #3 の修正を <code>develop</code> に反映</td></tr>
+  </table>
+  <p>旧システム本体(<code>legacy/</code>)はどのリポジトリにも含めていない。</p>
+</section>
+
+<section id="flow">
+  <h2>2 回目の作業の流れ(使ったツール)</h2>
+  <div class="flow">
+    <span>preflight</span><i>→</i><span>assess</span><i>→</i><span>map</span><i>→</i><span>extract-rules</span><i>→</i><span>review</span><i>→</i><span>brief</span><i>→</i><span>transform ×23</span><i>→</i><span>verify</span>
+  </div>
+  <table>
+    <tr><th>段階</th><th>何をしたか</th><th>成果物</th></tr>
+    <tr><td>preflight</td><td>環境確認と、人への 5 つの質問(範囲、ビルド、禁止事項など)</td><td>PREFLIGHT.md</td></tr>
+    <tr><td>assess</td><td>規模・複雑さ・技術的負債・セキュリティの棚卸し</td><td>ASSESSMENT.md</td></tr>
+    <tr><td>map</td><td>依存関係・データの流れ・入口を対話型の図に</td><td>topology.json、TOPOLOGY.html</td></tr>
+    <tr><td>extract-rules</td><td>業務ルールをソースから抜き出し、行番号の根拠を別のエージェントが検証(Workflow で並列)</td><td>BUSINESS_RULES.md(RULE-NNN)</td></tr>
+    <tr><td>review</td><td>判断が要る規則(P0)を、人が「正しい / 誤り / 要議論」で決定</td><td>RULE_REVIEWS.json</td></tr>
+    <tr><td>brief</td><td>Phase 1〜5 の計画と完了基準。人が承認</td><td>MODERNIZATION_BRIEF.md</td></tr>
+    <tr><td>transform</td><td>1 モジュールごとに「計画 → 承認 → 特性テスト → 承認 → 実装 → 証明 → カナリア → 批評」</td><td>modernized/ 配下 23 モジュール</td></tr>
+    <tr><td>verify</td><td>テストの再実行、カナリア、新旧出力の比較、新しい入力での比較を、スクリプトが判定</td><td>VERIFICATION.md / .json</td></tr>
+  </table>
+  <p>使わなかったもの: <code>reimagine</code>(作り直し)、<code>uplift</code>(同じ技術の版上げ)、<code>harden</code>(セキュリティ修正)。</p>
+  <h3>最終構成</h3>
+  <ul class="tight">
+    <li>画面 8 ページと納入書プレビュー、API 29 本、PDF 出力(納入書・単位量計量印字記録)</li>
+    <li>技術: Next.js 16、React 19、TypeScript、Node 24、better-sqlite3、decimal.js、pdfkit</li>
+    <li>起動: <code>npm install</code> → <code>npm run build</code> → <code>npm start</code>(Windows は <code>start-shukka.bat</code>)</li>
+  </ul>
+</section>
+
+<section id="tests">
+  <h2>テスト結果</h2>
+  <div class="grid">
+    <div class="card"><div class="big ok">103</div><div class="lbl">テストファイル数</div></div>
+    <div class="card"><div class="big ok">4,880</div><div class="lbl">通過(5 件は todo)</div></div>
+    <div class="card"><div class="big ok">0</div><div class="lbl"><code>tsc --noEmit</code> のエラー</div></div>
+    <div class="card"><div class="big ok">14</div><div class="lbl">E2E 通過(実際の Edge を操作)</div></div>
+  </div>
+  <p>数字は PR #3 のマージ前に実行した最新の結果。</p>
+
+  <h3>テストの種類</h3>
+  <table>
+    <tr><th>種類</th><th>内容</th></tr>
+    <tr><td>特性テスト</td><td>旧ソースの振る舞いを 1 つずつテストにした。名前に RULE-NNN を入れて、規則との対応を追えるようにした</td></tr>
+    <tr><td>カナリア</td><td>わざとコードを壊して、テストが赤になることを確認(1 モジュールあたり 3〜7 種)。「通るだけのテスト」を排除</td></tr>
+    <tr><td>独立した参照実装</td><td>Python で別に書いた計算(36 伝票の累計と比、単位量一覧の描画命令 約 11,000 件)と照合</td></tr>
+    <tr><td>実サーバー確認</td><td>各ページ 200、削除ガード、PDF の出力(<code>%PDF</code>)、入力エラーの 400/404</td></tr>
+    <tr><td>E2E</td><td>Playwright で実際の Edge を操作。登録・更新・削除、確認ダイアログの既定ボタン、PDF 表示など</td></tr>
+  </table>
+
+  <h3>検証パックの判定(スクリプトが出す)</h3>
+  <table>
+    <tr><th>領域</th><th>.NET 実行前</th><th>.NET 実行後(現在)</th></tr>
+    <tr><td>Common</td><td class="warn">PARTLY PROVEN</td><td class="ng">NOT PROVEN</td></tr>
+    <tr><td>Master</td><td class="warn">PARTLY PROVEN</td><td class="ng">NOT PROVEN</td></tr>
+    <tr><td>Report</td><td class="warn">PARTLY PROVEN</td><td class="ng">NOT PROVEN</td></tr>
+    <tr><td>Shukka(画面)</td><td class="warn">PARTLY PROVEN</td><td class="warn">PARTLY PROVEN</td></tr>
+  </table>
+  <div class="note">判定が悪くなったのは、後退ではなく、実測で差が見えるようになったため。実行前の「証明できない」が、実行後は「差がある(または差がない)」と言えるようになった。PROVEN は、人が許容する差異を承認するまで出ない。</div>
+</section>
+
+<section id="dotnet">
+  <h2>.NET を実際に動かした新旧比較</h2>
+  <p>旧ソースを読み取り専用で取り込む .NET の検証ハーネスを作り、同じ入力で新旧を実行して、出力をバイト単位で比べた。</p>
+  <table>
+    <tr><th>領域</th><th class="n">開発用 同じ</th><th class="n">開発用 差あり</th><th class="n">新入力 同じ</th><th class="n">新入力 差あり</th></tr>
+    <tr><td>Common</td><td class="n">6</td><td class="n">4</td><td class="n">3</td><td class="n">13 → 12(修正後)</td></tr>
+    <tr><td>Master</td><td class="n">1</td><td class="n">0</td><td class="n">11</td><td class="n">2</td></tr>
+    <tr><td>Report</td><td class="n">13</td><td class="n">7</td><td class="n">37</td><td class="n">6</td></tr>
+  </table>
+  <ul class="tight">
+    <li><b>画面から入る通常の値では、丸め後の値・印字行・判定は新旧で一致</b>(納入書 36 伝票、単位量一覧 36 伝票を含む)。</li>
+    <li>差は 4 種類に集約: ①decimal の桁(28/29 桁)、②数値文字列の読み方(<code>.5</code>、<code>1,000</code> など)、③負数・範囲外の書式、④旧版 DB の移行。</li>
+    <li>②は PR #3 で新側を .NET の実測に合わせた。残る差は 28 桁超の値と末尾の NUL だけ。</li>
+    <li>④は「旧版 DB は持ち込まない」とユーザーが決定。①③の一部は許容する差異の候補(承認は人が行う)。</li>
+  </ul>
+  <div class="note">机上の読解だけでは分からなかった差(<code>1,5</code> が 15 になる、末尾の符号を読む、など)が、実測で見つかった。</div>
+</section>
+
+<section id="talk">
+  <h2>やりとりの回数</h2>
+  <p>セッション記録から数えた。人が打ち込んだ発言と、ポップアップでの確認を分けている。</p>
+  <table>
+    <tr><th>回</th><th class="n">人の発言</th><th class="n">ポップアップ確認</th><th class="n">AI のツール呼び出し</th><th>期間(暦)</th></tr>
+    <tr><td>1回目(vibe)</td><td class="n">約 10</td><td class="n">1</td><td class="n">約 70</td><td>2026-12-08 約 2.7 時間</td></tr>
+    <tr><td>2回目(code-modernization)<br>+ .NET 比較と修正</td><td class="n">約 40</td><td class="n">50</td><td class="n">約 675(うちサブエージェント起動 61)</td><td>2026-12-08〜12-10</td></tr>
+  </table>
+  <h3>2 回目の確認の内訳(フェーズ 2 完了時点で 48 回)</h3>
+  <table>
+    <tr><th>種類</th><th class="n">回数の目安</th></tr>
+    <tr><td>特性テストの承認</td><td class="n">約 16</td></tr>
+    <tr><td>計画の承認</td><td class="n">約 9</td></tr>
+    <tr><td>brief の未決事項(フレームワーク、Node の版など)</td><td class="n">数回</td></tr>
+    <tr><td>P0 規則の判断</td><td class="n">数回</td></tr>
+    <tr><td>テスト修正の承認(承認済みテストが矛盾したとき)</td><td class="n">3〜4</td></tr>
+    <tr><td>preflight の 5 問、抽出の深さと上限</td><td class="n">数回</td></tr>
+  </table>
+  <div class="note">期間は暦上の経過で、作業時間ではない(待ち時間を含む)。件数は記録の集計による目安。</div>
+</section>
+
+<section id="eff">
+  <h2>何が効率的だったか</h2>
+  <ul class="tight">
+    <li><b>型が決まっている</b>: 「計画 → 承認 → テスト → 承認 → 実装 → カナリア」の順なので、迷わず、承認の機会が自然に入る。</li>
+    <li><b>並列化</b>: 規則抽出や実装でサブエージェントを並行して走らせた(起動 61 回)。担当ファイルを分けて衝突を避けた。</li>
+    <li><b>計画がそのまま進捗管理</b>: brief の Phase と完了基準にチェックを付けていくだけで、残りが見える。</li>
+    <li><b>手戻りの早期発見</b>: カナリアと、承認前のテスト確認で、「テスト側の誤り」を実装前に拾えた(FrmHaigo 10 件、FrmDokaju 7 件など)。</li>
+    <li><b>検証を足していける</b>: .NET を動かす許可が出た後、同じ枠組み(cases.json と compare.py)に比較を追加できた。</li>
+  </ul>
+  <h3>効率が悪かった点</h3>
+  <ul class="tight">
+    <li>1 モジュールごとの手順が重い。23 個では承認が多く、まとめて承認にしないと進まない。</li>
+    <li>verify は「旧システムを動かせる」前提。動かせない条件では、最大でも PARTLY PROVEN。</li>
+    <li>verify の単位が最上位フォルダで、入れ子の構成と合わず、カナリアを全モジュール分は記録していない。</li>
+    <li>計画の前提(Node 22)と後で決めた内容(Node 24)が食い違い、手で直した。</li>
+    <li>Windows 環境の癖(文字コード、シェルの作法)の回避に手間がかかった。</li>
+  </ul>
+</section>
+
+<section id="merit">
+  <h2>このツールの優れているところ</h2>
+  <table>
+    <tr><th>点</th><th>中身</th></tr>
+    <tr><td>人が決める場所が明確</td><td>計画・テスト・差異の承認は人。AI は承認も、チェックも付けない。責任の所在がはっきりする。</td></tr>
+    <tr><td>根拠が行番号まで追える</td><td>規則カードは旧ソースの行番号付き。別のエージェントが引用を検証し、根拠の弱い規則は弾かれる。</td></tr>
+    <tr><td>「通るだけのテスト」を許さない</td><td>カナリアで壊して赤を確認する。件数ゼロの比較は失敗扱い。</td></tr>
+    <tr><td>判定が AI の印象ではない</td><td>PROVEN / PARTLY / NOT の判定はスクリプトが出し、理由を言葉で書く。</td></tr>
+    <tr><td>証拠が残る</td><td>テスト結果、比較出力、計画、承認の記録が、リポジトリに成果物として残る。後から説明できる。</td></tr>
+    <tr><td>安全側の既定</td><td>旧システムは編集しない。本番や外部サービスは呼ばない。秘密情報はマスクする。</td></tr>
+  </table>
+</section>
+
+<section id="fit">
+  <h2>どんなプロジェクトに合うか</h2>
+  <div class="grid">
+    <div class="card"><b class="ok">合う</b>
+      <ul class="tight">
+        <li>業務ルール・計算が中心で、振る舞いの一致が大事なシステム</li>
+        <li>旧ソースが読めて、できれば旧システムを動かせる</li>
+        <li>仕様書が乏しく、ルールがコードに埋まっている</li>
+        <li>数十モジュール規模(数千〜数万行)</li>
+        <li>判断できる担当者がいて、承認に付き合える</li>
+        <li>後から根拠を説明する必要がある(監査・引き継ぎ)</li>
+      </ul></div>
+    <div class="card"><b class="warn">工夫が要る</b>
+      <ul class="tight">
+        <li>旧システムを動かせない(トレースだけの証明になる)</li>
+        <li>画面の見た目・帳票の紙面が重要(自動比較の対象外)</li>
+        <li>大規模(エージェント数とトークンが増える。上限を決めて回す)</li>
+      </ul></div>
+    <div class="card"><b class="ng">向かない</b>
+      <ul class="tight">
+        <li>小さな使い捨てツール(手順の重さが勝る)</li>
+        <li>仕様を決めて作り直したい(<code>reimagine</code> の領域)</li>
+        <li>承認者がおらず、AI だけで完結させたい</li>
+      </ul></div>
+  </div>
+  <p>今回の legacy-shukka は、「計算と帳票が中心で、旧ソースが読め、.NET も動かせる」ので、よく合う部類だった。</p>
+</section>
+
+<section id="open">
+  <h2>未解決・次にやること</h2>
+  <ul class="tight">
+    <li><b>人の承認</b>: 許容する差異(28 桁超など)の承認。承認されるまで判定は NOT PROVEN のまま。</li>
+    <li><b>検証パックの不足</b>: 領域ごとのカナリアの記録、skip / todo の 5 件の理由(U-1 / U-2 は実測値でテスト化できる)。</li>
+    <li><b>Common の dbInit(M_BIN)</b>: 旧側のハーネスで例外が出て比較できていない。原因は未調査。</li>
+    <li><b>直していない差</b>: 負数の書式(ゼロ詰め、<code>-0</code>)。</li>
+    <li><b>本番に向けて</b>: 認証・認可がない、PDF の紙面を人が設計と見比べる、同梱フォント(BIZ UD ゴシック)のライセンス確認、印刷・キーボード操作の確認。</li>
+  </ul>
+</section>
+
+</main>
+<footer>
+  出典: <code>docs/phase2-notes.md</code>、<code>analysis/legacy-shukka/VERIFICATION.md</code>、セッション記録の集計、git の履歴。やりとりの回数は集計の目安で、厳密な値ではない。
+</footer>
+</body>
+</html>
