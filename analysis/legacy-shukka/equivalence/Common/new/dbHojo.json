@@ -1,0 +1,133 @@
+[
+  {
+    "id": "H0001",
+    "result": [
+      "ok",
+      13,
+      true
+    ]
+  },
+  {
+    "id": "H0002",
+    "result": [
+      "ok",
+      6,
+      true
+    ]
+  },
+  {
+    "id": "H0003",
+    "result": [
+      "ok",
+      5,
+      true
+    ]
+  },
+  {
+    "id": "H0004",
+    "result": [
+      "ok",
+      39,
+      true
+    ]
+  },
+  {
+    "id": "H0005",
+    "result": [
+      "ok",
+      15,
+      true
+    ]
+  },
+  {
+    "id": "H0006",
+    "result": [
+      "ok",
+      36,
+      true
+    ]
+  },
+  {
+    "id": "H0007",
+    "result": [
+      "ok",
+      536,
+      true
+    ]
+  },
+  {
+    "id": "H0008",
+    "result": [
+      "ok",
+      9,
+      true
+    ]
+  },
+  {
+    "id": "H0009",
+    "result": [
+      "ok",
+      3,
+      0,
+      true,
+      false
+    ]
+  },
+  {
+    "id": "H0010",
+    "result": [
+      "ok",
+      1,
+      true,
+      0,
+      false,
+      0,
+      0,
+      7,
+      -3,
+      false,
+      {
+        "error": "RangeError"
+      },
+      0,
+      91
+    ]
+  },
+  {
+    "id": "H0011",
+    "result": [
+      {
+        "error": "DbError"
+      },
+      {
+        "error": "DbError"
+      }
+    ]
+  },
+  {
+    "id": "H0012",
+    "result": [
+      "ok",
+      {
+        "error": "DbError"
+      },
+      {
+        "error": "DbError"
+      }
+    ]
+  },
+  {
+    "id": "H0013",
+    "result": [
+      "ok",
+      {
+        "completed": true
+      },
+      0,
+      {
+        "completed": false
+      },
+      6
+    ]
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "MH0001",
+    "result": {
+      "ok": true,
+      "kekka": [
+        {
+          "binNo": 1,
+          "tanniRyo": "5"
+        },
+        {
+          "binNo": 2,
+          "tanniRyo": "5"
+        },
+        {
+          "binNo": 3,
+          "tanniRyo": "20"
+        },
+        {
+          "binNo": 4,
+          "tanniRyo": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "MH0002",
+    "result": {
+      "ok": false,
+      "message": "細骨材の比率の合計が 100 になっていません（合計 20）。比率を直してください。"
+    }
+  },
+  {
+    "id": "MH0003",
+    "result": {
+      "ok": true,
+      "kekka": [
+        {
+          "binNo": 1,
+          "tanniRyo": "10"
+        },
+        {
+          "binNo": 2,
+          "tanniRyo": "20"
+        },
+        {
+          "binNo": 3,
+          "tanniRyo": "0.5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "MH0004",
+    "result": {
+      "ok": true,
+      "kekka": [
+        {
+          "binNo": 1,
+          "tanniRyo": null
+        },
+        {
+          "binNo": 2,
+          "tanniRyo": null
+        },
+        {
+          "binNo": 3,
+          "tanniRyo": "9"
+        }
+      ]
+    }
+  },
+  {
+    "id": "MH0005",
+    "result": {
+      "ok": true,
+      "kekka": [
+        {
+          "binNo": 1,
+          "tanniRyo": null
+        },
+        {
+          "binNo": 2,
+          "tanniRyo": null
+        },
+        {
+          "binNo": 3,
+          "tanniRyo": "9"
+        }
+      ]
+    }
+  },
+  {
+    "id": "MH0006",
+    "result": {
+      "ok": true,
+      "kekka": [
+        {
+          "binNo": 1,
+          "tanniRyo": "5"
+        },
+        {
+          "binNo": 2,
+          "tanniRyo": "6"
+        },
+        {
+          "binNo": 3,
+          "tanniRyo": "4"
+        },
+        {
+          "binNo": 4,
+          "tanniRyo": "3"
+        }
+      ]
+    }
+  },
+  {
+    "id": "MH0007",
+    "result": {
+      "ok": false,
+      "message": "水の比率の合計が 100 になっていません（合計 110）。比率を直してください。"
+    }
+  },
+  {
+    "id": "MH0008",
+    "result": {
+      "ok": false,
+      "message": "混和材の比率の合計が 100 になっていません（合計 110）。比率を直してください。"
+    }
+  },
+  {
+    "id": "MH0009",
+    "result": {
+      "ok": false,
+      "message": "混和剤の比率の合計が 100 になっていません（合計 110）。比率を直してください。"
+    }
+  },
+  {
+    "id": "MH0010",
+    "result": {
+      "ok": false,
+      "message": "の比率の合計が 100 になっていません（合計 110）。比率を直してください。"
+    }
+  },
+  {
+    "id": "MH0011",
+    "result": {
+      "ok": false,
+      "message": "の比率の合計が 100 になっていません（合計 110）。比率を直してください。"
+    }
+  }
+]

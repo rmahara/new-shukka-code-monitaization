@@ -1,0 +1,16 @@
+[
+  {
+    "id": "F14",
+    "sql": [
+      "UPDATE M_BIN SET SHIYO_FLG=0 WHERE BIN_NO=6",
+      "UPDATE M_BIN SET KEIRYO_KETA=1 WHERE BIN_NO IN (4,5)",
+      "DELETE FROM T_DOKAJU WHERE SHUKKA_BI='2026-12-03' AND SHUKKA_NO=1 AND EDABAN=1 AND RUIKEI_DAISU=3 AND BATCH_NO=2 AND BIN_NO IN (1, 8)"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-03",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 3
+    }
+  }
+]

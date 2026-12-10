@@ -1,0 +1,609 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="298" failures="0" errors="0" time="5.73897">
+    <testsuite name="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" timestamp="2026-12-09T05:55:47.188Z" hostname="SD186W102024" tests="38" failures="0" errors="0" skipped="0" time="0.790762">
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getJissekiIchiran: sample 12/07 (the date the screen opens on) &gt; RULE-001 + RULE-135 7 slips in departure-time order with contract names from M_KEIYAKU (spec table, DS:277-283)" time="0.0479279">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getJissekiIchiran: sample 12/07 (the date the screen opens on) &gt; RULE-001 12/07 literal first row: 08:30 / 001-01 / No 1 / 615 / 見本工務店 / 見本橋梁補修工事 / A05301 / 3.00 / count 1" time="0.038173">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getJissekiIchiran: every sample date (hatsu yoteiBangou-No tCount; counts 1..n in the order shown) &gt; RULE-001 sample 2026-12-01" time="0.0325457">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getJissekiIchiran: every sample date (hatsu yoteiBangou-No tCount; counts 1..n in the order shown) &gt; RULE-001 sample 2026-12-02" time="0.0357072">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getJissekiIchiran: every sample date (hatsu yoteiBangou-No tCount; counts 1..n in the order shown) &gt; RULE-001 sample 2026-12-03" time="0.029818">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getJissekiIchiran: every sample date (hatsu yoteiBangou-No tCount; counts 1..n in the order shown) &gt; RULE-001 sample 2026-12-04" time="0.028586">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getJissekiIchiran: every sample date (hatsu yoteiBangou-No tCount; counts 1..n in the order shown) &gt; RULE-001 12/01 contracts and mixes: 001-01 K001/A04163, 001-02 K001/A02418, 002-01 K005/A01808 (copied from the plans)" time="0.0288881">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getJissekiIchiran: every sample date (hatsu yoteiBangou-No tCount; counts 1..n in the order shown) &gt; RULE-001 a date without slips -&gt; empty list; only the asked date is returned" time="0.0338719">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getJissekiIchiran: ordering and formats on custom data (FD:46) &gt; RULE-001 same time -&gt; shukkaNo, then edaban, then slip number ascending (numeric)" time="0.002148">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getJissekiIchiran: ordering and formats on custom data (FD:46) &gt; RULE-001 times sort as text: 09:59 &lt; 10:00; an unset (NULL) time sorts first" time="0.0016369">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getJissekiIchiran: ordering and formats on custom data (FD:46) &gt; RULE-135 a contract missing from M_KEIYAKU -&gt; contract code kept, names empty (LEFT JOIN)" time="0.0012854">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getJissekiIchiran: ordering and formats on custom data (FD:46) &gt; RULE-135 NULL contract / mix / vehicle / time / count -&gt; empty strings (DbAccess.ToStr)" time="0.0027735">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getJissekiIchiran: ordering and formats on custom data (FD:46) &gt; RULE-001 stored volume &apos;3&apos; is shown with 2 decimals as &apos;3.00&apos; (FormatSuchi(value, 2), F:381)" time="0.0015011">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getJissekiIchiran: ordering and formats on custom data (FD:46) &gt; RULE-001 stored volume &apos;1.5&apos; is shown with 2 decimals as &apos;1.50&apos; (FormatSuchi(value, 2), F:381)" time="0.0010194">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getJissekiIchiran: ordering and formats on custom data (FD:46) &gt; RULE-001 stored volume &apos;01.50&apos; is shown with 2 decimals as &apos;1.50&apos; (FormatSuchi(value, 2), F:381)" time="0.0014877">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getJissekiIchiran: ordering and formats on custom data (FD:46) &gt; RULE-001 stored volume &apos;3.75&apos; is shown with 2 decimals as &apos;3.75&apos; (FormatSuchi(value, 2), F:381)" time="0.0009295">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getJissekiIchiran: ordering and formats on custom data (FD:46) &gt; RULE-001 stored volume &apos;0.05&apos; is shown with 2 decimals as &apos;0.05&apos; (FormatSuchi(value, 2), F:381)" time="0.0009669">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getJissekiIchiran: ordering and formats on custom data (FD:46) &gt; RULE-001 stored volume &apos;99.99&apos; is shown with 2 decimals as &apos;99.99&apos; (FormatSuchi(value, 2), F:381)" time="0.0009066">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getJissekiIchiran: ordering and formats on custom data (FD:46) &gt; RULE-135 the contract name follows the master at display time (slip keeps only the code)" time="0.001896">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getJissekiIchiran: ordering and formats on custom data (FD:46) &gt; RULE-001 a contract with NULL names -&gt; empty names" time="0.0023301">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getYoteiList: plan combo of a date (FD:20-30) &gt; RULE-135 sample 12/07 -&gt; 3 plans, text = No-枝番 U+3000 contract &apos; &apos; site U+3000 mix (spec example)" time="0.0357524">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getYoteiList: plan combo of a date (FD:20-30) &gt; RULE-135 sample 12/01 -&gt; 001-01, 001-02 (same contract, different mix), 002-01" time="0.0369683">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getYoteiList: plan combo of a date (FD:20-30) &gt; RULE-135 sample 2026-12-02 plan numbers in order" time="0.0383972">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getYoteiList: plan combo of a date (FD:20-30) &gt; RULE-135 sample 2026-12-03 plan numbers in order" time="0.0398171">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getYoteiList: plan combo of a date (FD:20-30) &gt; RULE-135 sample 2026-12-04 plan numbers in order" time="0.0379603">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getYoteiList: plan combo of a date (FD:20-30) &gt; RULE-060 a date without plans -&gt; empty list (the screen then shows the &apos;no plan&apos; message)" time="0.0348969">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getYoteiList: plan combo of a date (FD:20-30) &gt; RULE-135 ordered by shukkaNo then edaban NUMERICALLY, formatted 3 + 2 digits: 2, 9, 10 -&gt; 002, 009, 010; edaban 2 &lt; 10" time="0.0014971">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getYoteiList: plan combo of a date (FD:20-30) &gt; RULE-135 a contract not in the master -&gt; site name empty: &apos;001-01&apos; U+3000 &apos;X999&apos; &apos; &apos; &apos;&apos; U+3000 &apos;H1&apos;" time="0.0019936">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getYoteiList: plan combo of a date (FD:20-30) &gt; RULE-135 NULL contract and mix -&gt; empty parts, codes empty strings" time="0.001613">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getYoteiList: plan combo of a date (FD:20-30) &gt; RULE-135 a master site name that is NULL -&gt; empty" time="0.0013561">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getSaishinShukkaBi / getShokiShukkaBi: the date shown on open (F:238, FD:51-54) &gt; RULE-163 sample -&gt; latest slip date 2026-12-07" time="0.0359111">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getSaishinShukkaBi / getShokiShukkaBi: the date shown on open (F:238, FD:51-54) &gt; RULE-163 no slip at all -&gt; empty string" time="0.0014735">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getSaishinShukkaBi / getShokiShukkaBi: the date shown on open (F:238, FD:51-54) &gt; RULE-163 on open the date is the latest slip date, whatever &apos;today&apos; is" time="0.1016065">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getSaishinShukkaBi / getShokiShukkaBi: the date shown on open (F:238, FD:51-54) &gt; RULE-163 no slip -&gt; today (the argument)" time="0.0018433">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getSaishinShukkaBi / getShokiShukkaBi: the date shown on open (F:238, FD:51-54) &gt; RULE-163 plans are NOT looked at: a plan on 12/20 does not move the date (answer to the RULE-163 question; spec U-10)" time="0.0519164">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getSaishinShukkaBi / getShokiShukkaBi: the date shown on open (F:238, FD:51-54) &gt; RULE-163 plans only (no slip) -&gt; today" time="0.0015749">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getSaishinShukkaBi / getShokiShukkaBi: the date shown on open (F:238, FD:51-54) &gt; RULE-163 the max is the text max of SHUKKA_BI: a later slip moves the date" time="0.0645456">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts" name="getSaishinShukkaBi / getShokiShukkaBi: the date shown on open (F:238, FD:51-54) &gt; RULE-163 a stored max that is not a real date (&apos;2026-13-45&apos;) -&gt; today (ToHizuke null, GU:243-252)" time="0.0014257">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" timestamp="2026-12-09T05:55:47.220Z" hostname="SD186W102024" tests="50" failures="0" errors="0" skipped="0" time="1.6338533">
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextRuikeiDaisu: per plan MAX(RUIKEI_DAISU) + 1 (FD:63) &gt; RULE-001 sample plan 2026-12-01 1-1 -&gt; next slip number 3" time="0.0443898">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextRuikeiDaisu: per plan MAX(RUIKEI_DAISU) + 1 (FD:63) &gt; RULE-001 sample plan 2026-12-01 1-2 -&gt; next slip number 4" time="0.0383689">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextRuikeiDaisu: per plan MAX(RUIKEI_DAISU) + 1 (FD:63) &gt; RULE-001 sample plan 2026-12-01 2-1 -&gt; next slip number 3" time="0.031593">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextRuikeiDaisu: per plan MAX(RUIKEI_DAISU) + 1 (FD:63) &gt; RULE-001 sample plan 2026-12-02 1-1 -&gt; next slip number 4" time="0.0331148">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextRuikeiDaisu: per plan MAX(RUIKEI_DAISU) + 1 (FD:63) &gt; RULE-001 sample plan 2026-12-02 2-1 -&gt; next slip number 3" time="0.0323848">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextRuikeiDaisu: per plan MAX(RUIKEI_DAISU) + 1 (FD:63) &gt; RULE-001 sample plan 2026-12-02 3-1 -&gt; next slip number 3" time="0.0284446">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextRuikeiDaisu: per plan MAX(RUIKEI_DAISU) + 1 (FD:63) &gt; RULE-001 sample plan 2026-12-03 1-1 -&gt; next slip number 4" time="0.0277681">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextRuikeiDaisu: per plan MAX(RUIKEI_DAISU) + 1 (FD:63) &gt; RULE-001 sample plan 2026-12-03 2-1 -&gt; next slip number 3" time="0.0318151">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextRuikeiDaisu: per plan MAX(RUIKEI_DAISU) + 1 (FD:63) &gt; RULE-001 sample plan 2026-12-03 2-2 -&gt; next slip number 3" time="0.033331">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextRuikeiDaisu: per plan MAX(RUIKEI_DAISU) + 1 (FD:63) &gt; RULE-001 sample plan 2026-12-04 1-1 -&gt; next slip number 4" time="0.035301">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextRuikeiDaisu: per plan MAX(RUIKEI_DAISU) + 1 (FD:63) &gt; RULE-001 sample plan 2026-12-04 2-1 -&gt; next slip number 4" time="0.0355045">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextRuikeiDaisu: per plan MAX(RUIKEI_DAISU) + 1 (FD:63) &gt; RULE-001 sample plan 2026-12-04 3-1 -&gt; next slip number 3" time="0.0429085">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextRuikeiDaisu: per plan MAX(RUIKEI_DAISU) + 1 (FD:63) &gt; RULE-001 sample plan 2026-12-07 1-1 -&gt; next slip number 3" time="0.0399431">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextRuikeiDaisu: per plan MAX(RUIKEI_DAISU) + 1 (FD:63) &gt; RULE-001 sample plan 2026-12-07 2-1 -&gt; next slip number 4" time="0.0366053">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextRuikeiDaisu: per plan MAX(RUIKEI_DAISU) + 1 (FD:63) &gt; RULE-001 sample plan 2026-12-07 3-1 -&gt; next slip number 3" time="0.034584">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextRuikeiDaisu: per plan MAX(RUIKEI_DAISU) + 1 (FD:63) &gt; RULE-001 a plan without any slip starts at 1" time="0.0021051">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextRuikeiDaisu: per plan MAX(RUIKEI_DAISU) + 1 (FD:63) &gt; RULE-001 a plan that does not exist also gives 1 (no existence check in the read)" time="0.0414259">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextRuikeiDaisu: per plan MAX(RUIKEI_DAISU) + 1 (FD:63) &gt; RULE-001 it is MAX + 1, not COUNT + 1: slips 1 and 5 -&gt; 6" time="0.0015837">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextRuikeiDaisu: per plan MAX(RUIKEI_DAISU) + 1 (FD:63) &gt; RULE-001 slips of the same plan number on another date, and of other plans on the same date, do not count" time="0.0028772">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextTojitsuRuikeiDaisu: per date MAX(TOJITSU_RUIKEI_DAISU) + 1 (FD:72) &gt; RULE-001 sample date 2026-12-01 -&gt; next same-day count 8" time="0.037192">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextTojitsuRuikeiDaisu: per date MAX(TOJITSU_RUIKEI_DAISU) + 1 (FD:72) &gt; RULE-001 sample date 2026-12-02 -&gt; next same-day count 8" time="0.0618133">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextTojitsuRuikeiDaisu: per date MAX(TOJITSU_RUIKEI_DAISU) + 1 (FD:72) &gt; RULE-001 sample date 2026-12-03 -&gt; next same-day count 8" time="0.052191">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextTojitsuRuikeiDaisu: per date MAX(TOJITSU_RUIKEI_DAISU) + 1 (FD:72) &gt; RULE-001 sample date 2026-12-04 -&gt; next same-day count 9" time="0.0701728">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextTojitsuRuikeiDaisu: per date MAX(TOJITSU_RUIKEI_DAISU) + 1 (FD:72) &gt; RULE-001 sample date 2026-12-07 -&gt; next same-day count 8" time="0.07417">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextTojitsuRuikeiDaisu: per date MAX(TOJITSU_RUIKEI_DAISU) + 1 (FD:72) &gt; RULE-001 a date with no slip (the count restarts at 1 each date) -&gt; 1" time="0.0709031">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextTojitsuRuikeiDaisu: per date MAX(TOJITSU_RUIKEI_DAISU) + 1 (FD:72) &gt; RULE-001 a date before all slips -&gt; 1" time="0.0763601">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextTojitsuRuikeiDaisu: per date MAX(TOJITSU_RUIKEI_DAISU) + 1 (FD:72) &gt; RULE-001 it is MAX + 1, not COUNT + 1: values 1 and 5 -&gt; 6" time="0.001265">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextTojitsuRuikeiDaisu: per date MAX(TOJITSU_RUIKEI_DAISU) + 1 (FD:72) &gt; RULE-001 the value is the MAX of the value, not the row of the highest slip number: 7 on slip 1, 2 on slip 2 -&gt; 8" time="0.0031571">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextTojitsuRuikeiDaisu: per date MAX(TOJITSU_RUIKEI_DAISU) + 1 (FD:72) &gt; RULE-001 slips whose TOJITSU is NULL (old DB before migration) only -&gt; IFNULL(MAX,0)+1 = 1" time="0.002639">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextTojitsuRuikeiDaisu: per date MAX(TOJITSU_RUIKEI_DAISU) + 1 (FD:72) &gt; RULE-001 NULL values are ignored by MAX: NULL, 3 -&gt; 4" time="0.0010511">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="getNextTojitsuRuikeiDaisu: per date MAX(TOJITSU_RUIKEI_DAISU) + 1 (FD:72) &gt; RULE-001 it runs across plans of the same date (not per plan)" time="0.0010382">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="changeYotei: what the screen shows when a plan is picked for a new slip (F:341-355) &gt; RULE-001 + RULE-135 sample 12/07 plan 001-01 -&gt; contract K002, mix A05301, slip No 3, same-day count 8" time="0.0497536">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="changeYotei: what the screen shows when a plan is picked for a new slip (F:341-355) &gt; RULE-001 + RULE-135 sample 2026-12-01 plan 001-02 -&gt; K001 / A02418, slip No 4, same-day 8" time="0.0351447">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="changeYotei: what the screen shows when a plan is picked for a new slip (F:341-355) &gt; RULE-001 + RULE-135 sample 2026-12-01 plan 002-01 -&gt; K005 / A01808, slip No 3, same-day 8" time="0.0354588">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="changeYotei: what the screen shows when a plan is picked for a new slip (F:341-355) &gt; RULE-001 + RULE-135 sample 2026-12-03 plan 002-02 -&gt; K003 / A01808, slip No 3, same-day 8" time="0.0502634">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="changeYotei: what the screen shows when a plan is picked for a new slip (F:341-355) &gt; RULE-001 + RULE-135 sample 2026-12-04 plan 002-01 -&gt; K004 / A02418, slip No 4, same-day 9" time="0.0509747">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="changeYotei: what the screen shows when a plan is picked for a new slip (F:341-355) &gt; RULE-001 + RULE-135 sample 2026-12-07 plan 002-01 -&gt; K004 / A02418, slip No 4, same-day 8" time="0.0811574">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="changeYotei: what the screen shows when a plan is picked for a new slip (F:341-355) &gt; RULE-001 + RULE-135 sample 2026-12-07 plan 003-01 -&gt; K005 / A01808, slip No 3, same-day 8" time="0.0559872">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="changeYotei: what the screen shows when a plan is picked for a new slip (F:341-355) &gt; RULE-001 + RULE-135 a plan without slips on a date without slips -&gt; slip No 1, same-day count 1" time="0.0027124">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="changeYotei: what the screen shows when a plan is picked for a new slip (F:341-355) &gt; RULE-135 a plan whose contract / mix are NULL -&gt; empty strings (DbAccess.ToStr)" time="0.0020721">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="changeYotei: what the screen shows when a plan is picked for a new slip (F:341-355) &gt; RULE-001 it only reads: nothing is written" time="0.0445579">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="saveJisseki assigns both numbers at registration (FD:115-130) &gt; RULE-001 first slip of an empty plan on an empty date -&gt; slip No 1, same-day count 1" time="0.0068009">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="saveJisseki assigns both numbers at registration (FD:115-130) &gt; RULE-001 slip No counts per plan, same-day count per date across plans, restarts on the next date" time="0.0059222">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="saveJisseki assigns both numbers at registration (FD:115-130) &gt; RULE-001 sample 12/07 plan 001-01 -&gt; slip No 3, same-day count 8; then plan 002-01 -&gt; slip No 4, count 9" time="0.0352247">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="saveJisseki assigns both numbers at registration (FD:115-130) &gt; RULE-001 numbers follow REGISTRATION order, not departure time: a 07:00 slip registered last gets count 8 and is listed first" time="0.0317885">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="saveJisseki assigns both numbers at registration (FD:115-130) &gt; RULE-001 editing the departure time later never renumbers (update keeps TOJITSU and slip No)" time="0.0285164">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="saveJisseki assigns both numbers at registration (FD:115-130) &gt; RULE-001 numbers are read again inside the registration: a preview of 3 / 8 is stale after another PC added a slip -&gt; 4 / 9" time="0.0367806">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="saveJisseki assigns both numbers at registration (FD:115-130) &gt; RULE-001 the numbers of a different plan on the same date are re-read too: only the same-day count moves" time="0.0445577">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="saveJisseki assigns both numbers at registration (FD:115-130) &gt; RULE-001 a deleted highest number is handed out again (gap rule, FD:155-156): delete slip 3 -&gt; the next registration is 3 / 3" time="0.0026001">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/numbering.test.ts" name="saveJisseki assigns both numbers at registration (FD:115-130) &gt; RULE-001 + RULE-135 the stored row of a new slip carries the plan&apos;s contract and mix" time="0.0023536">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" timestamp="2026-12-09T05:55:47.236Z" hostname="SD186W102024" tests="60" failures="0" errors="0" skipped="0" time="1.8097966">
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data preconditions (hand count above, cross-checked against the DB) &gt; RULE-101 the table has 36 slips: 7 + 7 + 7 + 8 + 7 per date, total 66 batches" time="0.0077654">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data preconditions (hand count above, cross-checked against the DB) &gt; RULE-101 the sample DB has exactly those slips and those distinct batch counts in T_DOKAJU" time="0.058995">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (FD:136-151) &gt; RULE-101 no dynamic load -&gt; null" time="0.002402">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (FD:136-151) &gt; RULE-101 one batch with 5 bins -&gt; &apos;（1 バッチ）&apos; (distinct batches, not rows)" time="0.0019569">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (FD:136-151) &gt; RULE-101 three batches with 2-3 bins each -&gt; &apos;（3 バッチ）&apos;" time="0.0016531">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (FD:136-151) &gt; RULE-101 literal text with n = 2 (two lines joined by LF, full-width brackets, one space before バッチ)" time="0.0013853">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (FD:136-151) &gt; RULE-101 batches of ANOTHER slip (other slip number, other plan, other date) do not block this slip" time="0.0012807">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="checkSakujoJisseki (F:196-207, 208) &gt; RULE-058 new-entry state -&gt; &apos;select from the list&apos;, focus the list, even if the key exists" time="0.0013231">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="checkSakujoJisseki (F:196-207, 208) &gt; RULE-058 no slip shown (key null) -&gt; &apos;select from the list&apos;" time="0.0011737">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="checkSakujoJisseki (F:196-207, 208) &gt; RULE-058 the shown slip is no longer in the DB (deleted elsewhere) -&gt; &apos;select from the list&apos;" time="0.0012618">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="checkSakujoJisseki (F:196-207, 208) &gt; RULE-058 the existence test comes before the batch guard: batches of a slip that does not exist -&gt; &apos;select from the list&apos;" time="0.0011607">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="checkSakujoJisseki (F:196-207, 208) &gt; RULE-101 batches exist -&gt; guard text, no focus change (field &apos;none&apos;; F:205 passes null)" time="0.0015271">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="checkSakujoJisseki (F:196-207, 208) &gt; RULE-058 deletable -&gt; confirm text &apos;出荷No 001-01 の伝票No 2 を削除します。よろしいですか？&apos; (screen default button: No)" time="0.0016257">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="checkSakujoJisseki (F:196-207, 208) &gt; RULE-058 it does not write anything" time="0.001714">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="deleteJisseki (FD:158-169) &gt; RULE-058 deletes exactly one row; plan and other slips stay, nothing is renumbered (middle slip 2 of 1..3)" time="0.0031156">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="deleteJisseki (FD:158-169) &gt; RULE-001 after deleting a MIDDLE slip the next numbers are max + 1 (4 / 4): the gap stays" time="0.0017317">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="deleteJisseki (FD:158-169) &gt; RULE-001 after deleting the HIGHEST slip the next registration reuses its numbers (3 / 3)" time="0.0037689">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="deleteJisseki (FD:158-169) &gt; RULE-058 no cascade: batches of OTHER slips and the plan stay" time="0.0014544">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="deleteJisseki (FD:158-169) &gt; RULE-058 deleting a key that is not stored -&gt; no error, nothing changes (the count of deleted rows is not checked)" time="0.001788">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="deleteJisseki (FD:158-169) &gt; RULE-101 second guard inside the delete: the screen check passed, then another PC added a batch -&gt; exception with the guard text, row stays" time="0.0020694">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="deleteJisseki (FD:158-169) &gt; RULE-101 delete is refused for a slip with batches even when called directly (no screen check)" time="0.0015312">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-01 001-01 No 1: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0315058">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-01 001-01 No 2: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0358312">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-01 001-02 No 1: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0301587">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-01 001-02 No 2: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0289458">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-01 002-01 No 1: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0292549">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-01 001-02 No 3: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0311978">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-01 002-01 No 2: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0338957">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-02 001-01 No 1: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0385355">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-02 001-01 No 2: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0366279">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-02 002-01 No 1: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0414668">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-02 001-01 No 3: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0362431">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-02 002-01 No 2: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0389767">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-02 003-01 No 1: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0354903">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-02 003-01 No 2: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0458308">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-03 001-01 No 1: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0399597">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-03 002-01 No 1: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0646601">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-03 001-01 No 2: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0457396">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-03 002-01 No 2: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0710686">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-03 001-01 No 3: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0801624">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-03 002-02 No 1: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0766477">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-03 002-02 No 2: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0569431">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-04 001-01 No 1: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0417961">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-04 001-01 No 2: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0407705">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-04 001-01 No 3: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0372269">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-04 002-01 No 1: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0510708">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-04 002-01 No 2: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0844776">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-04 002-01 No 3: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0579813">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-04 003-01 No 1: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0478866">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-04 003-01 No 2: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0419583">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-07 001-01 No 1: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0395484">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-07 002-01 No 1: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0314689">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-07 001-01 No 2: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0292262">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-07 002-01 No 2: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0327311">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-07 003-01 No 1: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0419025">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-07 002-01 No 3: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.0410481">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 2026-12-07 003-01 No 2: guard text with its hand-counted batches, screen check refuses, delete throws, row stays" time="0.035655">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 literal: sample 12/01 slip 001-01 No 1 has 2 batches; 12/01 001-02 No 3 has 1 batch" time="0.03411">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-101 after the slip&apos;s batches are removed in the dynamic-load screen it becomes deletable: 12/07 003-01 No 2 (highest number, highest same-day count 7)" time="0.0590461">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/sakujo.test.ts" name="sample data: all 36 slips have dynamic-load batches, so none can be deleted (RULE-101) &gt; RULE-001 deleting the FIRST slip of a plan renumbers nothing: 12/07 001-01 No 1 removed -&gt; No 2 stays 2 with count 3; next numbers unchanged 3 / 8" time="0.0288251">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" timestamp="2026-12-09T05:55:47.257Z" hostname="SD186W102024" tests="43" failures="0" errors="0" skipped="0" time="1.1785827">
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="kakuninTorokuJisseki: confirm text (F:173-175) &gt; RULE-114 new + plan 001-01 -&gt; &apos;予定 001-01 の伝票を追加します。よろしいですか？&apos;" time="0.0598781">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="kakuninTorokuJisseki: confirm text (F:173-175) &gt; RULE-114 new + plan 003-01 -&gt; the plan number of the selection is in the text" time="0.0309901">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="kakuninTorokuJisseki: confirm text (F:173-175) &gt; RULE-114 update slip 001-01 No 2 -&gt; &apos;出荷No 001-01 の伝票No 2 を更新します。よろしいですか？&apos;" time="0.0322648">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="kakuninTorokuJisseki: confirm text (F:173-175) &gt; RULE-114 update text pads the plan number: shukkaNo 12 edaban 3 slip 10 -&gt; &apos;出荷No 012-03 の伝票No 10&apos;" time="0.0013471">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="kakuninTorokuJisseki: confirm text (F:173-175) &gt; RULE-114 update + slip NOT in the DB -&gt; still the confirm text (existence is only tested when saving)" time="0.033553">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="kakuninTorokuJisseki: confirm text (F:173-175) &gt; RULE-114 new + selected plan not in the DB (stale combo) -&gt; still the confirm text (the plan is tested when saving)" time="0.0320978">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="kakuninTorokuJisseki: confirm text (F:173-175) &gt; RULE-114 check errors are returned instead of a confirm text" time="0.0288411">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="kakuninTorokuJisseki: confirm text (F:173-175) &gt; RULE-114 it does not write anything" time="0.0344977">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-135 + RULE-114 sample 12/07 plan 001-01 -&gt; row copies K002 / A05301 from the plan, values trimmed, one row added" time="0.0305294">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-135 the plan&apos;s contract / mix are copied, NOT any value of the input; another plan gives another contract" time="0.0368397">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-135 a plan with NULL contract / mix gives NULL columns (not empty strings)" time="0.0027098">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-135 a contract that is not in M_KEIYAKU is copied as is (no master check)" time="0.0016848">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-135 a later change of the plan does not reach the slip; a NEW slip copies the changed plan" time="0.002383">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-114 the plan&apos;s quantity and start time are not read: no column of the slip equals them" time="0.0022497">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-114 new state inserts even when the same slip number was typed elsewhere: the number is assigned, never taken from input" time="0.0366762">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-114 values with inner spaces are kept as typed; only both ends are trimmed (GetInputData F:435-437)" time="0.0025783">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-114 volume typed &apos;1.5&apos; is stored as the TEXT &apos;1.5&apos; (scale kept)" time="0.0018496">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-114 volume typed &apos;01.50&apos; is stored as the TEXT &apos;1.50&apos; (scale kept)" time="0.0021348">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-114 volume typed &apos;3&apos; is stored as the TEXT &apos;3&apos; (scale kept)" time="0.0015442">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-114 volume typed &apos;3.00&apos; is stored as the TEXT &apos;3.00&apos; (scale kept)" time="0.0022962">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-114 volume typed &apos;07&apos; is stored as the TEXT &apos;7&apos; (scale kept)" time="0.0018517">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-114 volume typed &apos;0.5&apos; is stored as the TEXT &apos;0.5&apos; (scale kept)" time="0.0014122">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-114 volume typed &apos;00.10&apos; is stored as the TEXT &apos;0.10&apos; (scale kept)" time="0.0048994">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-114 volume typed &apos;0.01&apos; is stored as the TEXT &apos;0.01&apos; (scale kept)" time="0.0017557">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-114 volume typed &apos;10&apos; is stored as the TEXT &apos;10&apos; (scale kept)" time="0.0018363">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-114 volume typed &apos;1.0&apos; is stored as the TEXT &apos;1.0&apos; (scale kept)" time="0.0017057">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-114 volume typed &apos;99.99&apos; is stored as the TEXT &apos;99.99&apos; (scale kept)" time="0.0027453">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-114 volume typed &apos; 2.25 &apos; is stored as the TEXT &apos;2.25&apos; (scale kept)" time="0.0026823">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-060 new + the date has no plan -&gt; error result (not an exception), nothing written" time="0.0439422">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-060 new + plan not selected -&gt; error result, nothing written" time="0.0461398">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-059 invalid input -&gt; error result and nothing written (the checks are re-run before writing)" time="0.0474852">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-114 the plan selected disappeared before registering -&gt; exception &apos;出荷日 … の予定 … がありません。&apos;, nothing written (FD:117-120)" time="0.0451333">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-114 a plan of ANOTHER date with the same number is not the plan: 12/07 has no 001-02 -&gt; exception" time="0.0372626">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: new slip (INSERT ... SELECT FROM T_YOTEI, FD:115-130) &gt; RULE-114 does not change the input object" time="0.060601">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: update (UPDATE, FD:95-105) &gt; RULE-129 sample slip 12/07 001-01 No 1 -&gt; only SHA_BAN / SEIZO_RYO / HATSU_JIKOKU change; key, contract, mix and same-day count stay" time="0.0614491">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: update (UPDATE, FD:95-105) &gt; RULE-129 every other slip, every plan and every dynamic-load row is untouched" time="0.0814627">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: update (UPDATE, FD:95-105) &gt; RULE-129 update keeps the slip&apos;s own contract even if the plan changed since (no refresh from the plan)" time="0.0727324">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: update (UPDATE, FD:95-105) &gt; RULE-129 update needs no plan: the plan was deleted (no foreign key) and the slip can still be edited" time="0.0022028">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: update (UPDATE, FD:95-105) &gt; RULE-129 a value typed equal to the stored one still succeeds (UPDATE counts matched rows)" time="0.0738598">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: update (UPDATE, FD:95-105) &gt; RULE-129 update + slip not in the DB -&gt; exception &apos;{Hyoji}（出荷日 {yyyy-MM-dd}）の伝票がありません。&apos;, nothing written (FD:100-103)" time="0.0827066">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: update (UPDATE, FD:95-105) &gt; RULE-129 the date is part of the key: slip 001-01 No 1 exists on 12/07 and 12/01 separately; editing 12/01 leaves 12/07 alone" time="0.0404047">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: update (UPDATE, FD:95-105) &gt; RULE-059 update with invalid input -&gt; error result, nothing written" time="0.041198">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/save.test.ts" name="saveJisseki: update (UPDATE, FD:95-105) &gt; RULE-114 the returned key of an update is the key that was passed (no renumbering)" time="0.0412179">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" timestamp="2026-12-09T05:55:47.275Z" hostname="SD186W102024" tests="107" failures="0" errors="0" skipped="0" time="0.3259754">
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="constants the screen reads (F:30-34, FG:257,277,319) &gt; RULE-059 MaxLength of the three editable boxes" time="0.0033135">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="constants the screen reads (F:30-34, FG:257,277,319) &gt; RULE-061 production volume digits: integer 2, decimal 2" time="0.0004695">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="constants the screen reads (F:30-34, FG:257,277,319) &gt; RULE-059 labels used in the messages" time="0.0004957">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: valid input &gt; RULE-059 a fully valid input -&gt; null" time="0.0010873">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: shaBan (CheckMojiretsu required, 10 chars, GU:62-73) &gt; RULE-059 blank (empty) -&gt; required message, focus shaBan" time="0.000392">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: shaBan (CheckMojiretsu required, 10 chars, GU:62-73) &gt; RULE-059 blank (spaces) -&gt; required message, focus shaBan" time="0.000397">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: shaBan (CheckMojiretsu required, 10 chars, GU:62-73) &gt; RULE-059 blank (U+3000 only) -&gt; required message, focus shaBan" time="0.0004315">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: shaBan (CheckMojiretsu required, 10 chars, GU:62-73) &gt; RULE-059 blank (tab / CR / LF only) -&gt; required message, focus shaBan" time="0.0003286">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: shaBan (CheckMojiretsu required, 10 chars, GU:62-73) &gt; RULE-059 length ok (exactly 10 ASCII) -&gt; null" time="0.0004824">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: shaBan (CheckMojiretsu required, 10 chars, GU:62-73) &gt; RULE-059 length ok (10 with outer spaces (Trim before counting)) -&gt; null" time="0.0003418">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: shaBan (CheckMojiretsu required, 10 chars, GU:62-73) &gt; RULE-059 length ok (10 with outer U+3000) -&gt; null" time="0.0004004">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: shaBan (CheckMojiretsu required, 10 chars, GU:62-73) &gt; RULE-059 length ok (10 full-width kana) -&gt; null" time="0.0002014">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: shaBan (CheckMojiretsu required, 10 chars, GU:62-73) &gt; RULE-059 length ok (5 surrogate-pair characters = 10 UTF-16 units) -&gt; null" time="0.000122">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: shaBan (CheckMojiretsu required, 10 chars, GU:62-73) &gt; RULE-059 length ok (any characters are allowed (no charset rule)) -&gt; null" time="0.0001504">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: shaBan (CheckMojiretsu required, 10 chars, GU:62-73) &gt; RULE-059 length ok (single char) -&gt; null" time="0.0001083">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: shaBan (CheckMojiretsu required, 10 chars, GU:62-73) &gt; RULE-059 too long (11 ASCII) -&gt; length message" time="0.0002069">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: shaBan (CheckMojiretsu required, 10 chars, GU:62-73) &gt; RULE-059 too long (11 after Trim, outer space does not help) -&gt; length message" time="0.0001327">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: shaBan (CheckMojiretsu required, 10 chars, GU:62-73) &gt; RULE-059 too long (11 full-width kana) -&gt; length message" time="0.000135">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: shaBan (CheckMojiretsu required, 10 chars, GU:62-73) &gt; RULE-059 too long (inner spaces count: 5 + space + 5) -&gt; length message" time="0.0001557">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: shaBan (CheckMojiretsu required, 10 chars, GU:62-73) &gt; RULE-059 too long (6 surrogate-pair characters = 12 UTF-16 units) -&gt; length message" time="0.0001086">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 blank (empty) -&gt; required message, focus seizoRyo" time="0.0002351">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 blank (spaces) -&gt; required message, focus seizoRyo" time="0.0002311">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 blank (U+3000) -&gt; required message, focus seizoRyo" time="0.0006405">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 format error (3 integer digits: &apos;100&apos;) -&gt; format message" time="0.0018869">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 format error (3 integer digits with decimals: &apos;100.5&apos;) -&gt; format message" time="0.000212">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 format error (3 decimal digits: &apos;1.234&apos;) -&gt; format message" time="0.0004636">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 format error (0.000 is a format error, not the zero error: &apos;0.000&apos;) -&gt; format message" time="0.0002401">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 format error (letters: &apos;abc&apos;) -&gt; format message" time="0.0002136">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 format error (unit suffix: &apos;3.5m&apos;) -&gt; format message" time="0.000138">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 format error (negative: &apos;-1&apos;) -&gt; format message" time="0.0001602">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 format error (plus sign: &apos;+1&apos;) -&gt; format message" time="0.0001427">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 format error (trailing dot: &apos;1.&apos;) -&gt; format message" time="0.0003672">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 format error (leading dot: &apos;.5&apos;) -&gt; format message" time="0.0001531">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 format error (comma decimal: &apos;1,5&apos;) -&gt; format message" time="0.0001924">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 format error (exponent: &apos;1e1&apos;) -&gt; format message" time="0.0001479">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 format error (hex: &apos;0x1&apos;) -&gt; format message" time="0.0002064">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 format error (inner space: &apos;1 5&apos;) -&gt; format message" time="0.0002103">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 format error (full-width digits: &apos;１２&apos;) -&gt; format message" time="0.0002391">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 format error (full-width digits with ASCII dot: &apos;１.５&apos;) -&gt; format message" time="0.0004005">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 format error (full-width dot: &apos;1．5&apos;) -&gt; format message" time="0.0001247">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 format error (3 digits with leading zero: &apos;007&apos;) -&gt; format message" time="0.0002945">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 format error (two dots: &apos;1.2.3&apos;) -&gt; format message" time="0.0001964">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-061 zero (0: &apos;0&apos;) -&gt; &apos;greater than 0&apos; message" time="0.0002964">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-061 zero (0.0: &apos;0.0&apos;) -&gt; &apos;greater than 0&apos; message" time="0.0001653">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-061 zero (0.00: &apos;0.00&apos;) -&gt; &apos;greater than 0&apos; message" time="0.0001172">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-061 zero (00: &apos;00&apos;) -&gt; &apos;greater than 0&apos; message" time="0.0001491">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-061 zero (00.00: &apos;00.00&apos;) -&gt; &apos;greater than 0&apos; message" time="0.000115">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-061 zero ( 0 (Trim): &apos; 0 &apos;) -&gt; &apos;greater than 0&apos; message" time="0.0001462">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 / RULE-061 accepted (smallest positive: &apos;0.01&apos;) -&gt; null" time="0.0001504">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 / RULE-061 accepted (0.1: &apos;0.1&apos;) -&gt; null" time="0.0002075">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 / RULE-061 accepted (1: &apos;1&apos;) -&gt; null" time="0.0001174">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 / RULE-061 accepted (9: &apos;9&apos;) -&gt; null" time="0.0001349">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 / RULE-061 accepted (10: &apos;10&apos;) -&gt; null" time="0.0001073">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 / RULE-061 accepted (99: &apos;99&apos;) -&gt; null" time="0.0001401">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 / RULE-061 accepted (99.99 (max): &apos;99.99&apos;) -&gt; null" time="0.0001015">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 / RULE-061 accepted (1.5: &apos;1.5&apos;) -&gt; null" time="0.0001329">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 / RULE-061 accepted (leading zero within 2 digits: &apos;07&apos;) -&gt; null" time="0.0001148">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 / RULE-061 accepted (01.50: &apos;01.50&apos;) -&gt; null" time="0.0001431">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 / RULE-061 accepted (00.50: &apos;00.50&apos;) -&gt; null" time="0.0001023">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 / RULE-061 accepted (3.75: &apos;3.75&apos;) -&gt; null" time="0.0001351">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 / RULE-061 accepted (Trim outer spaces: &apos; 3.5 &apos;) -&gt; null" time="0.0001293">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: seizoRyo (CheckSuchi 2.2 digits, then &gt; 0; F:412-424) &gt; RULE-059 / RULE-061 accepted (Trim outer U+3000: &apos;　3.5　&apos;) -&gt; null" time="0.0001047">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 blank (empty) -&gt; required message, focus hatsuJikoku" time="0.0002404">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 blank (spaces) -&gt; required message, focus hatsuJikoku" time="0.0001217">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 blank (U+3000) -&gt; required message, focus hatsuJikoku" time="0.0001675">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 format error (single-digit hour: &apos;8:30&apos;) -&gt; format message" time="0.0002658">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 format error (no colon: &apos;0830&apos;) -&gt; format message" time="0.0001601">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 format error (one-digit minute: &apos;08:3&apos;) -&gt; format message" time="0.0001135">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 format error (three-digit minute: &apos;08:300&apos;) -&gt; format message" time="0.0001302">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 format error (24:00: &apos;24:00&apos;) -&gt; format message" time="0.0001516">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 format error (25:00: &apos;25:00&apos;) -&gt; format message" time="0.0001143">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 format error (minute 60: &apos;23:60&apos;) -&gt; format message" time="0.0001622">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 format error (dot separator: &apos;08.30&apos;) -&gt; format message" time="0.0001421">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 format error (full-width colon: &apos;08：30&apos;) -&gt; format message" time="0.0002296">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 format error (full-width digits: &apos;２３:５９&apos;) -&gt; format message" time="0.0001535">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 format error (letters: &apos;ab:cd&apos;) -&gt; format message" time="0.0001453">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 format error (with seconds: &apos;08:30:00&apos;) -&gt; format message" time="0.0001054">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 format error (negative: &apos;-1:00&apos;) -&gt; format message" time="0.0001113">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 format error (inner space: &apos;08: 30&apos;) -&gt; format message" time="0.0001351">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 format error (hour 30: &apos;30:00&apos;) -&gt; format message" time="0.0001106">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 accepted (00:00: &apos;00:00&apos;) -&gt; null" time="0.0001743">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 accepted (08:30: &apos;08:30&apos;) -&gt; null" time="0.0001303">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 accepted (09:59: &apos;09:59&apos;) -&gt; null" time="0.0001801">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 accepted (12:00: &apos;12:00&apos;) -&gt; null" time="0.0001084">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 accepted (19:59: &apos;19:59&apos;) -&gt; null" time="0.0002116">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 accepted (20:00: &apos;20:00&apos;) -&gt; null" time="0.0001061">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 accepted (23:59 (max): &apos;23:59&apos;) -&gt; null" time="0.0008503">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 accepted (Trim outer spaces: &apos; 08:30 &apos;) -&gt; null" time="0.0002055">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: hatsuJikoku (CheckTime HH:mm, GU:119-130, NC:19,68-71) &gt; RULE-059 accepted (Trim outer U+3000: &apos;　08:30　&apos;) -&gt; null" time="0.0002074">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: order shaBan -&gt; seizoRyo -&gt; hatsuJikoku (F:391-394, first error stops) &gt; RULE-059 all three invalid -&gt; shaBan error" time="0.0004217">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: order shaBan -&gt; seizoRyo -&gt; hatsuJikoku (F:391-394, first error stops) &gt; RULE-059 seizoRyo and hatsuJikoku invalid -&gt; seizoRyo error" time="0.0002044">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: order shaBan -&gt; seizoRyo -&gt; hatsuJikoku (F:391-394, first error stops) &gt; RULE-059 only hatsuJikoku invalid -&gt; hatsuJikoku error" time="0.0009178">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: order shaBan -&gt; seizoRyo -&gt; hatsuJikoku (F:391-394, first error stops) &gt; RULE-061 zero volume is reported before a bad time" time="0.0002241">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="validateJissekiInput: order shaBan -&gt; seizoRyo -&gt; hatsuJikoku (F:391-394, first error stops) &gt; RULE-059 does not change the input object" time="0.0003847">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="checkYotei (F:397-410): only a NEW slip needs a plan &gt; RULE-060 new + the date has no plan at all -&gt; &apos;no plan&apos; message, focus the date picker (shukkaBi)" time="0.0419771">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="checkYotei (F:397-410): only a NEW slip needs a plan &gt; RULE-060 new + empty DB -&gt; &apos;no plan&apos; message" time="0.0017305">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="checkYotei (F:397-410): only a NEW slip needs a plan &gt; RULE-060 &apos;no plan&apos; wins even when a plan value is supplied (the combo would be empty)" time="0.0321602">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="checkYotei (F:397-410): only a NEW slip needs a plan &gt; RULE-060 new + plans exist + nothing selected (null) -&gt; &apos;select a plan&apos;, focus yoteiBangou" time="0.034791">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="checkYotei (F:397-410): only a NEW slip needs a plan &gt; RULE-060 new + plans exist + empty selected value -&gt; &apos;select a plan&apos; (GU:135 ToStr == &quot;&quot;)" time="0.0314563">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="checkYotei (F:397-410): only a NEW slip needs a plan &gt; RULE-060 new + plan selected -&gt; null" time="0.0275896">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="checkYotei (F:397-410): only a NEW slip needs a plan &gt; RULE-060 plans of OTHER dates do not count: only 12/07 plans exist, checking 12/08 -&gt; &apos;no plan&apos;" time="0.0014379">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="checkYotei (F:397-410): only a NEW slip needs a plan &gt; RULE-060 update state -&gt; null even when the date has no plan and nothing is selected (F:400-403)" time="0.0010211">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="kakuninTorokuJisseki: order of all checks (F:167, 389-395) &gt; RULE-060 + RULE-059 new + no plan on the date + every field invalid -&gt; the &apos;no plan&apos; error comes first" time="0.0284003">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="kakuninTorokuJisseki: order of all checks (F:167, 389-395) &gt; RULE-060 + RULE-059 new + plans exist + nothing selected + invalid shaBan -&gt; &apos;select a plan&apos; first" time="0.0296261">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="kakuninTorokuJisseki: order of all checks (F:167, 389-395) &gt; RULE-059 new + plan selected + invalid shaBan -&gt; shaBan error" time="0.030008">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="kakuninTorokuJisseki: order of all checks (F:167, 389-395) &gt; RULE-059 update + empty DB + invalid shaBan -&gt; shaBan error (no plan check in update)" time="0.0010482">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmJisseki/src/test/validateJisseki.test.ts" name="kakuninTorokuJisseki: order of all checks (F:167, 389-395) &gt; RULE-061 update + zero volume -&gt; zero message" time="0.0335896">
+        </testcase>
+    </testsuite>
+</testsuites>

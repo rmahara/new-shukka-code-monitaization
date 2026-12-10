@@ -1,0 +1,65 @@
+{
+  "system": "legacy-shukka",
+  "legacy": {
+    "label": "C# .NET 10 (harness/Tanniryo)"
+  },
+  "new": {
+    "label": "TypeScript (modernized/legacy-shukka/Report)"
+  },
+  "cases": [
+    {
+      "id": "tanniryo-sakusei",
+      "title": "tanniryo-sakusei",
+      "legacy": "legacy/tanniryo-sakusei.json",
+      "new": "new/tanniryo-sakusei.json"
+    },
+    {
+      "id": "tanniryo-sakusei-raw",
+      "title": "tanniryo-sakusei-raw",
+      "legacy": "legacy/tanniryo-sakusei-raw.json",
+      "new": "new/tanniryo-sakusei-raw.json"
+    },
+    {
+      "id": "tanniryo-sakusei-sql",
+      "title": "tanniryo-sakusei-sql",
+      "legacy": "legacy/tanniryo-sakusei-sql.json",
+      "new": "new/tanniryo-sakusei-sql.json"
+    },
+    {
+      "id": "tanniryo-sakusei-sql-raw",
+      "title": "tanniryo-sakusei-sql-raw",
+      "legacy": "legacy/tanniryo-sakusei-sql-raw.json",
+      "new": "new/tanniryo-sakusei-sql-raw.json"
+    },
+    {
+      "id": "tanniryo-keisan",
+      "title": "tanniryo-keisan",
+      "legacy": "legacy/tanniryo-keisan.json",
+      "new": "new/tanniryo-keisan.json"
+    },
+    {
+      "id": "tanniryo-keisan-raw",
+      "title": "tanniryo-keisan-raw",
+      "legacy": "legacy/tanniryo-keisan-raw.json",
+      "new": "new/tanniryo-keisan-raw.json"
+    },
+    {
+      "id": "tanniryo-format",
+      "title": "tanniryo-format",
+      "legacy": "legacy/tanniryo-format.json",
+      "new": "new/tanniryo-format.json"
+    },
+    {
+      "id": "tanniryo-list",
+      "title": "tanniryo-list",
+      "legacy": "legacy/tanniryo-list.json",
+      "new": "new/tanniryo-list.json"
+    },
+    {
+      "id": "tanniryo-binretsu",
+      "title": "tanniryo-binretsu",
+      "legacy": "legacy/tanniryo-binretsu.json",
+      "new": "new/tanniryo-binretsu.json"
+    }
+  ]
+}

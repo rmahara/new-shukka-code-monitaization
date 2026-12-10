@@ -1,0 +1,666 @@
+[
+  {
+    "id": "spec-165-300-30",
+    "result": {
+      "denpyoNo": "1",
+      "nonyuBi": "2026年12月2日",
+      "atesaki": "見本工務店 殿",
+      "kaishaMei": "架空生コンクリート株式会社",
+      "kojoMei": "架空工場",
+      "nonyuBasho": "見本橋梁補修工事",
+      "shaBan": "615",
+      "hatsuJikoku": "09:10",
+      "chakuJikoku": "",
+      "nonyuYoseki": "3.00",
+      "ruikei": "3.00",
+      "yobikataKigo": "普通",
+      "yobiKyodo": "30",
+      "slump": "15",
+      "saidaiSunpo": "20",
+      "cementKigo": "N",
+      "haigoRetsu": [
+        {
+          "midashi": "セメント",
+          "atai": "300"
+        },
+        {
+          "midashi": "混和材①",
+          "atai": "30"
+        },
+        {
+          "midashi": "混和材②",
+          "atai": ""
+        },
+        {
+          "midashi": "水",
+          "atai": "165.0"
+        },
+        {
+          "midashi": "細骨材①",
+          "atai": "504"
+        },
+        {
+          "midashi": "細骨材②",
+          "atai": "336"
+        },
+        {
+          "midashi": "細骨材③",
+          "atai": ""
+        },
+        {
+          "midashi": "粗骨材①",
+          "atai": "940"
+        },
+        {
+          "midashi": "粗骨材②",
+          "atai": ""
+        },
+        {
+          "midashi": "粗骨材③",
+          "atai": ""
+        },
+        {
+          "midashi": "混和剤①",
+          "atai": "3.24"
+        },
+        {
+          "midashi": "混和剤②",
+          "atai": "2.16"
+        },
+        {
+          "midashi": "混和剤③",
+          "atai": ""
+        }
+      ],
+      "mizuCementHi": "55.0",
+      "mizuKetsugozaiHi": "50.0",
+      "saikotsuzaiRitsu": "44.5",
+      "sludgeKokeibunRitsu": "",
+      "biko": [
+        "配合の種別: 標準配合",
+        ""
+      ]
+    }
+  },
+  {
+    "id": "two-admixtures",
+    "result": {
+      "denpyoNo": "1",
+      "nonyuBi": "2026年12月2日",
+      "atesaki": "見本工務店 殿",
+      "kaishaMei": "架空生コンクリート株式会社",
+      "kojoMei": "架空工場",
+      "nonyuBasho": "見本橋梁補修工事",
+      "shaBan": "615",
+      "hatsuJikoku": "09:10",
+      "chakuJikoku": "",
+      "nonyuYoseki": "3.00",
+      "ruikei": "3.00",
+      "yobikataKigo": "普通",
+      "yobiKyodo": "30",
+      "slump": "15",
+      "saidaiSunpo": "20",
+      "cementKigo": "N",
+      "haigoRetsu": [
+        {
+          "midashi": "セメント",
+          "atai": "300"
+        },
+        {
+          "midashi": "混和材①",
+          "atai": "30"
+        },
+        {
+          "midashi": "混和材②",
+          "atai": "40"
+        },
+        {
+          "midashi": "水",
+          "atai": "165.0"
+        },
+        {
+          "midashi": "細骨材①",
+          "atai": "504"
+        },
+        {
+          "midashi": "細骨材②",
+          "atai": "336"
+        },
+        {
+          "midashi": "細骨材③",
+          "atai": ""
+        },
+        {
+          "midashi": "粗骨材①",
+          "atai": "940"
+        },
+        {
+          "midashi": "粗骨材②",
+          "atai": ""
+        },
+        {
+          "midashi": "粗骨材③",
+          "atai": ""
+        },
+        {
+          "midashi": "混和剤①",
+          "atai": "3.24"
+        },
+        {
+          "midashi": "混和剤②",
+          "atai": "2.16"
+        },
+        {
+          "midashi": "混和剤③",
+          "atai": ""
+        }
+      ],
+      "mizuCementHi": "55.0",
+      "mizuKetsugozaiHi": "44.6",
+      "saikotsuzaiRitsu": "44.5",
+      "sludgeKokeibunRitsu": "",
+      "biko": [
+        "配合の種別: 標準配合",
+        ""
+      ]
+    }
+  },
+  {
+    "id": "admixture-null-cement-exists",
+    "result": {
+      "denpyoNo": "1",
+      "nonyuBi": "2026年12月2日",
+      "atesaki": "見本工務店 殿",
+      "kaishaMei": "架空生コンクリート株式会社",
+      "kojoMei": "架空工場",
+      "nonyuBasho": "見本橋梁補修工事",
+      "shaBan": "615",
+      "hatsuJikoku": "09:10",
+      "chakuJikoku": "",
+      "nonyuYoseki": "3.00",
+      "ruikei": "3.00",
+      "yobikataKigo": "普通",
+      "yobiKyodo": "30",
+      "slump": "15",
+      "saidaiSunpo": "20",
+      "cementKigo": "N",
+      "haigoRetsu": [
+        {
+          "midashi": "セメント",
+          "atai": "300"
+        },
+        {
+          "midashi": "混和材①",
+          "atai": ""
+        },
+        {
+          "midashi": "混和材②",
+          "atai": ""
+        },
+        {
+          "midashi": "水",
+          "atai": "165.0"
+        },
+        {
+          "midashi": "細骨材①",
+          "atai": "504"
+        },
+        {
+          "midashi": "細骨材②",
+          "atai": "336"
+        },
+        {
+          "midashi": "細骨材③",
+          "atai": ""
+        },
+        {
+          "midashi": "粗骨材①",
+          "atai": "940"
+        },
+        {
+          "midashi": "粗骨材②",
+          "atai": ""
+        },
+        {
+          "midashi": "粗骨材③",
+          "atai": ""
+        },
+        {
+          "midashi": "混和剤①",
+          "atai": "3.24"
+        },
+        {
+          "midashi": "混和剤②",
+          "atai": "2.16"
+        },
+        {
+          "midashi": "混和剤③",
+          "atai": ""
+        }
+      ],
+      "mizuCementHi": "55.0",
+      "mizuKetsugozaiHi": "",
+      "saikotsuzaiRitsu": "44.5",
+      "sludgeKokeibunRitsu": "",
+      "biko": [
+        "配合の種別: 標準配合",
+        ""
+      ]
+    }
+  },
+  {
+    "id": "admixture-zero",
+    "result": {
+      "denpyoNo": "1",
+      "nonyuBi": "2026年12月2日",
+      "atesaki": "見本工務店 殿",
+      "kaishaMei": "架空生コンクリート株式会社",
+      "kojoMei": "架空工場",
+      "nonyuBasho": "見本橋梁補修工事",
+      "shaBan": "615",
+      "hatsuJikoku": "09:10",
+      "chakuJikoku": "",
+      "nonyuYoseki": "3.00",
+      "ruikei": "3.00",
+      "yobikataKigo": "普通",
+      "yobiKyodo": "30",
+      "slump": "15",
+      "saidaiSunpo": "20",
+      "cementKigo": "N",
+      "haigoRetsu": [
+        {
+          "midashi": "セメント",
+          "atai": "300"
+        },
+        {
+          "midashi": "混和材①",
+          "atai": "0"
+        },
+        {
+          "midashi": "混和材②",
+          "atai": ""
+        },
+        {
+          "midashi": "水",
+          "atai": "165.0"
+        },
+        {
+          "midashi": "細骨材①",
+          "atai": "504"
+        },
+        {
+          "midashi": "細骨材②",
+          "atai": "336"
+        },
+        {
+          "midashi": "細骨材③",
+          "atai": ""
+        },
+        {
+          "midashi": "粗骨材①",
+          "atai": "940"
+        },
+        {
+          "midashi": "粗骨材②",
+          "atai": ""
+        },
+        {
+          "midashi": "粗骨材③",
+          "atai": ""
+        },
+        {
+          "midashi": "混和剤①",
+          "atai": "3.24"
+        },
+        {
+          "midashi": "混和剤②",
+          "atai": "2.16"
+        },
+        {
+          "midashi": "混和剤③",
+          "atai": ""
+        }
+      ],
+      "mizuCementHi": "55.0",
+      "mizuKetsugozaiHi": "",
+      "saikotsuzaiRitsu": "44.5",
+      "sludgeKokeibunRitsu": "",
+      "biko": [
+        "配合の種別: 標準配合",
+        ""
+      ]
+    }
+  },
+  {
+    "id": "cement-null-admixture-only",
+    "result": {
+      "denpyoNo": "1",
+      "nonyuBi": "2026年12月2日",
+      "atesaki": "見本工務店 殿",
+      "kaishaMei": "架空生コンクリート株式会社",
+      "kojoMei": "架空工場",
+      "nonyuBasho": "見本橋梁補修工事",
+      "shaBan": "615",
+      "hatsuJikoku": "09:10",
+      "chakuJikoku": "",
+      "nonyuYoseki": "3.00",
+      "ruikei": "3.00",
+      "yobikataKigo": "普通",
+      "yobiKyodo": "30",
+      "slump": "15",
+      "saidaiSunpo": "20",
+      "cementKigo": "N",
+      "haigoRetsu": [
+        {
+          "midashi": "セメント",
+          "atai": ""
+        },
+        {
+          "midashi": "混和材①",
+          "atai": "55"
+        },
+        {
+          "midashi": "混和材②",
+          "atai": ""
+        },
+        {
+          "midashi": "水",
+          "atai": "165.0"
+        },
+        {
+          "midashi": "細骨材①",
+          "atai": "504"
+        },
+        {
+          "midashi": "細骨材②",
+          "atai": "336"
+        },
+        {
+          "midashi": "細骨材③",
+          "atai": ""
+        },
+        {
+          "midashi": "粗骨材①",
+          "atai": "940"
+        },
+        {
+          "midashi": "粗骨材②",
+          "atai": ""
+        },
+        {
+          "midashi": "粗骨材③",
+          "atai": ""
+        },
+        {
+          "midashi": "混和剤①",
+          "atai": "3.24"
+        },
+        {
+          "midashi": "混和剤②",
+          "atai": "2.16"
+        },
+        {
+          "midashi": "混和剤③",
+          "atai": ""
+        }
+      ],
+      "mizuCementHi": "",
+      "mizuKetsugozaiHi": "300.0",
+      "saikotsuzaiRitsu": "44.5",
+      "sludgeKokeibunRitsu": "",
+      "biko": [
+        "配合の種別: 標準配合",
+        ""
+      ]
+    }
+  },
+  {
+    "id": "water-null",
+    "result": {
+      "denpyoNo": "1",
+      "nonyuBi": "2026年12月2日",
+      "atesaki": "見本工務店 殿",
+      "kaishaMei": "架空生コンクリート株式会社",
+      "kojoMei": "架空工場",
+      "nonyuBasho": "見本橋梁補修工事",
+      "shaBan": "615",
+      "hatsuJikoku": "09:10",
+      "chakuJikoku": "",
+      "nonyuYoseki": "3.00",
+      "ruikei": "3.00",
+      "yobikataKigo": "普通",
+      "yobiKyodo": "30",
+      "slump": "15",
+      "saidaiSunpo": "20",
+      "cementKigo": "N",
+      "haigoRetsu": [
+        {
+          "midashi": "セメント",
+          "atai": "360"
+        },
+        {
+          "midashi": "混和材①",
+          "atai": "30"
+        },
+        {
+          "midashi": "混和材②",
+          "atai": ""
+        },
+        {
+          "midashi": "水",
+          "atai": ""
+        },
+        {
+          "midashi": "細骨材①",
+          "atai": "504"
+        },
+        {
+          "midashi": "細骨材②",
+          "atai": "336"
+        },
+        {
+          "midashi": "細骨材③",
+          "atai": ""
+        },
+        {
+          "midashi": "粗骨材①",
+          "atai": "940"
+        },
+        {
+          "midashi": "粗骨材②",
+          "atai": ""
+        },
+        {
+          "midashi": "粗骨材③",
+          "atai": ""
+        },
+        {
+          "midashi": "混和剤①",
+          "atai": "3.24"
+        },
+        {
+          "midashi": "混和剤②",
+          "atai": "2.16"
+        },
+        {
+          "midashi": "混和剤③",
+          "atai": ""
+        }
+      ],
+      "mizuCementHi": "",
+      "mizuKetsugozaiHi": "",
+      "saikotsuzaiRitsu": "44.5",
+      "sludgeKokeibunRitsu": "",
+      "biko": [
+        "配合の種別: 標準配合",
+        ""
+      ]
+    }
+  },
+  {
+    "id": "divisor-zero",
+    "result": {
+      "denpyoNo": "1",
+      "nonyuBi": "2026年12月2日",
+      "atesaki": "見本工務店 殿",
+      "kaishaMei": "架空生コンクリート株式会社",
+      "kojoMei": "架空工場",
+      "nonyuBasho": "見本橋梁補修工事",
+      "shaBan": "615",
+      "hatsuJikoku": "09:10",
+      "chakuJikoku": "",
+      "nonyuYoseki": "3.00",
+      "ruikei": "3.00",
+      "yobikataKigo": "普通",
+      "yobiKyodo": "30",
+      "slump": "15",
+      "saidaiSunpo": "20",
+      "cementKigo": "N",
+      "haigoRetsu": [
+        {
+          "midashi": "セメント",
+          "atai": "-30"
+        },
+        {
+          "midashi": "混和材①",
+          "atai": "30"
+        },
+        {
+          "midashi": "混和材②",
+          "atai": "0"
+        },
+        {
+          "midashi": "水",
+          "atai": "171.5"
+        },
+        {
+          "midashi": "細骨材①",
+          "atai": "504"
+        },
+        {
+          "midashi": "細骨材②",
+          "atai": "336"
+        },
+        {
+          "midashi": "細骨材③",
+          "atai": ""
+        },
+        {
+          "midashi": "粗骨材①",
+          "atai": "940"
+        },
+        {
+          "midashi": "粗骨材②",
+          "atai": ""
+        },
+        {
+          "midashi": "粗骨材③",
+          "atai": ""
+        },
+        {
+          "midashi": "混和剤①",
+          "atai": "3.24"
+        },
+        {
+          "midashi": "混和剤②",
+          "atai": "2.16"
+        },
+        {
+          "midashi": "混和剤③",
+          "atai": ""
+        }
+      ],
+      "mizuCementHi": "-571.7",
+      "mizuKetsugozaiHi": "",
+      "saikotsuzaiRitsu": "44.5",
+      "sludgeKokeibunRitsu": "",
+      "biko": [
+        "配合の種別: 標準配合",
+        ""
+      ]
+    }
+  },
+  {
+    "id": "rounding-half",
+    "result": {
+      "denpyoNo": "1",
+      "nonyuBi": "2026年12月2日",
+      "atesaki": "見本工務店 殿",
+      "kaishaMei": "架空生コンクリート株式会社",
+      "kojoMei": "架空工場",
+      "nonyuBasho": "見本橋梁補修工事",
+      "shaBan": "615",
+      "hatsuJikoku": "09:10",
+      "chakuJikoku": "",
+      "nonyuYoseki": "3.00",
+      "ruikei": "3.00",
+      "yobikataKigo": "普通",
+      "yobiKyodo": "30",
+      "slump": "15",
+      "saidaiSunpo": "20",
+      "cementKigo": "N",
+      "haigoRetsu": [
+        {
+          "midashi": "セメント",
+          "atai": "1100"
+        },
+        {
+          "midashi": "混和材①",
+          "atai": "400"
+        },
+        {
+          "midashi": "混和材②",
+          "atai": ""
+        },
+        {
+          "midashi": "水",
+          "atai": "661.7"
+        },
+        {
+          "midashi": "細骨材①",
+          "atai": "504"
+        },
+        {
+          "midashi": "細骨材②",
+          "atai": "336"
+        },
+        {
+          "midashi": "細骨材③",
+          "atai": ""
+        },
+        {
+          "midashi": "粗骨材①",
+          "atai": "940"
+        },
+        {
+          "midashi": "粗骨材②",
+          "atai": ""
+        },
+        {
+          "midashi": "粗骨材③",
+          "atai": ""
+        },
+        {
+          "midashi": "混和剤①",
+          "atai": "3.24"
+        },
+        {
+          "midashi": "混和剤②",
+          "atai": "2.16"
+        },
+        {
+          "midashi": "混和剤③",
+          "atai": ""
+        }
+      ],
+      "mizuCementHi": "60.2",
+      "mizuKetsugozaiHi": "44.1",
+      "saikotsuzaiRitsu": "44.5",
+      "sludgeKokeibunRitsu": "",
+      "biko": [
+        "配合の種別: 標準配合",
+        ""
+      ]
+    }
+  }
+]

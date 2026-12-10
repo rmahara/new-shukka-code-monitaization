@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="246" failures="0" errors="0" time="5.6812044">
+    <testsuite name="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" timestamp="2026-12-09T05:55:09.397Z" hostname="SD186W102024" tests="83" failures="0" errors="0" skipped="0" time="3.125693">
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-004/005/006/023/024/178 hand-calculated example 1: 2026-12-01 001-01 slip 2 (spec 6, Smp:194,248-249,153-155) &gt; all 22 items" time="0.0649897">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-004/005/006 hand-calculated example 2: 2026-12-02 003-01 slip 2 (spec 6, Smp:199,260-261,163-165) &gt; all 22 items" time="0.1235901">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-004/005/006 hand-calculated example 2: 2026-12-02 003-01 slip 2 (spec 6, Smp:199,260-261,163-165) &gt; RULE-005 boundary example: 2026-12-01 002-01 slip 1 (A01808, water 165.0 / cement 270) = 61.1 and no binder ratio (spec 6 note)" time="0.0691116">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-090 slip must exist (ND:143-146); RULE-124 text is added by the preview service &gt; {&quot;shukkaBi&quot;:&quot;2026-12-01&quot;,&quot;shukkaNo&quot;:1,&quot;edaban&quot;:1,&quot;ruikeiDaisu&quot;:9} -&gt; throws with the original message" time="0.0619288">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-090 slip must exist (ND:143-146); RULE-124 text is added by the preview service &gt; {&quot;shukkaBi&quot;:&quot;2026-12-09&quot;,&quot;shukkaNo&quot;:12,&quot;edaban&quot;:3,&quot;ruikeiDaisu&quot;:15} -&gt; throws with the original message" time="0.0549987">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-090 slip must exist (ND:143-146); RULE-124 text is added by the preview service &gt; {&quot;shukkaBi&quot;:&quot;&quot;,&quot;shukkaNo&quot;:0,&quot;edaban&quot;:0,&quot;ruikeiDaisu&quot;:0} -&gt; throws with the original message" time="0.0413959">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-090 slip must exist (ND:143-146); RULE-124 text is added by the preview service &gt; the plan exists but the slip number does not: still not found (the key includes RUIKEI_DAISU)" time="0.0382226">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="read only: the DB is never changed (ND:132-229 has no write) &gt; snapshot of all 9 tables is identical before and after" time="0.0450417">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-004 cumulative volume: order, ties, nulls (KeisanRuikei ND:235-248) &gt; sorted by departure time then slip number: slip 1 -&gt; 7.00" time="0.0330144">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-004 cumulative volume: order, ties, nulls (KeisanRuikei ND:235-248) &gt; sorted by departure time then slip number: slip 2 -&gt; 2.00" time="0.0315496">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-004 cumulative volume: order, ties, nulls (KeisanRuikei ND:235-248) &gt; sorted by departure time then slip number: slip 3 -&gt; 6.00" time="0.0327785">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-004 cumulative volume: order, ties, nulls (KeisanRuikei ND:235-248) &gt; a NULL departure time is &apos;&apos; and sorts first" time="0.0735859">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-004 cumulative volume: order, ties, nulls (KeisanRuikei ND:235-248) &gt; the departure time is compared as ordinal TEXT: &apos;10:15&apos; sorts before &apos;9:30&apos; (legacy quirk, pinned as is)" time="0.0670281">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-004 cumulative volume: order, ties, nulls (KeisanRuikei ND:235-248) &gt; a NULL quantity counts as 0 but the slip is still a step; its own volume prints &apos;&apos;" time="0.0735621">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-004 cumulative volume: order, ties, nulls (KeisanRuikei ND:235-248) &gt; only slips of the same date + shipment No + branch are summed" time="0.0350497">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-004 cumulative volume: order, ties, nulls (KeisanRuikei ND:235-248) &gt; the slips after this one are not counted (slip 1 of a plan with 3 slips, in time order)" time="0.0329345">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-004/178 volume text: FormatSuchi(value, 2) = round half away from zero, fixed 2 decimals (TC.Inji:75-82) &gt; SEIZO_RYO &quot;3.5&quot; -&gt; &quot;3.50&quot;" time="0.0386914">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-004/178 volume text: FormatSuchi(value, 2) = round half away from zero, fixed 2 decimals (TC.Inji:75-82) &gt; SEIZO_RYO &quot;3.555&quot; -&gt; &quot;3.56&quot;" time="0.0336539">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-004/178 volume text: FormatSuchi(value, 2) = round half away from zero, fixed 2 decimals (TC.Inji:75-82) &gt; SEIZO_RYO &quot;3.554&quot; -&gt; &quot;3.55&quot;" time="0.0315817">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-004/178 volume text: FormatSuchi(value, 2) = round half away from zero, fixed 2 decimals (TC.Inji:75-82) &gt; SEIZO_RYO &quot;0&quot; -&gt; &quot;0.00&quot;" time="0.0310161">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-004/178 volume text: FormatSuchi(value, 2) = round half away from zero, fixed 2 decimals (TC.Inji:75-82) &gt; SEIZO_RYO &quot;-0.004&quot; -&gt; &quot;0.00&quot;" time="0.0338926">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-004/178 volume text: FormatSuchi(value, 2) = round half away from zero, fixed 2 decimals (TC.Inji:75-82) &gt; SEIZO_RYO &quot; 3.5 &quot; -&gt; &quot;3.50&quot;" time="0.030907">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-004/178 volume text: FormatSuchi(value, 2) = round half away from zero, fixed 2 decimals (TC.Inji:75-82) &gt; SEIZO_RYO &quot;&quot; -&gt; &quot;&quot;" time="0.0309234">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-004/178 volume text: FormatSuchi(value, 2) = round half away from zero, fixed 2 decimals (TC.Inji:75-82) &gt; SEIZO_RYO null -&gt; &quot;&quot;" time="0.0277895">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-005 water/cement ratio (KeisanMizuCementHi ND:253-260): raw TANNI_RYO, x100, round half away to 1 decimal &gt; tie 41.25 rounds UP to 41.3 (165 / 400 * 100; bankers rounding would give 41.2)" time="0.0365003">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-005 water/cement ratio (KeisanMizuCementHi ND:253-260): raw TANNI_RYO, x100, round half away to 1 decimal &gt; the ratio uses the raw value, not the printed one: water 172.098 prints 172.1 but 172.098 / 200 * 100 = 86.049 -&gt; 86.0" time="0.0325509">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-005 water/cement ratio (KeisanMizuCementHi ND:253-260): raw TANNI_RYO, x100, round half away to 1 decimal &gt; water 0 -&gt; &apos;0.0&apos;" time="0.032253">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-005 water/cement ratio (KeisanMizuCementHi ND:253-260): raw TANNI_RYO, x100, round half away to 1 decimal &gt; cement 0 -&gt; &apos;&apos; (no division by zero); the cement cell still prints 0" time="0.0328045">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-005 water/cement ratio (KeisanMizuCementHi ND:253-260): raw TANNI_RYO, x100, round half away to 1 decimal &gt; cement NULL (no value) -&gt; &apos;&apos;" time="0.0321444">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-005 water/cement ratio (KeisanMizuCementHi ND:253-260): raw TANNI_RYO, x100, round half away to 1 decimal &gt; water NULL -&gt; &apos;&apos; for both ratios" time="0.0310801">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-005 water/cement ratio (KeisanMizuCementHi ND:253-260): raw TANNI_RYO, x100, round half away to 1 decimal &gt; a negative cement is calculated, not guarded: 175.0 / -350 * 100 = -50.0" time="0.0290276">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-005 water/cement ratio (KeisanMizuCementHi ND:253-260): raw TANNI_RYO, x100, round half away to 1 decimal &gt; another sample mix (A05301: 171.5 / 360 * 100 = 47.6388 -&gt; 47.6)" time="0.0417751">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-006 water/binder ratio (KeisanMizuKetsugozaiHi ND:266-280) &gt; tie 41.25 rounds up: water 165, cement 370 + admixture 30 -&gt; 165 / 400 * 100 = 41.3" time="0.0402567">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-006 water/binder ratio (KeisanMizuKetsugozaiHi ND:266-280) &gt; admixture total 0 (bin 9 = 0) -&gt; &apos;&apos; even though cement exists; the water-cement ratio is unaffected" time="0.0363956">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-006 water/binder ratio (KeisanMizuKetsugozaiHi ND:266-280) &gt; admixtures 30 + (-30) = 0 -&gt; &apos;&apos;" time="0.0305451">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-006 water/binder ratio (KeisanMizuKetsugozaiHi ND:266-280) &gt; admixture 1 and 2 are both summed: 30 + 20 -&gt; 175.0 / (380 + 50) * 100 = 40.6976 -&gt; 40.7" time="0.0326528">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-006 water/binder ratio (KeisanMizuKetsugozaiHi ND:266-280) &gt; a negative admixture total that is not 0 is calculated: -10 -&gt; 175.0 / 370 * 100 = 47.2973 -&gt; 47.3" time="0.0276597">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-006 water/binder ratio (KeisanMizuKetsugozaiHi ND:266-280) &gt; cement NULL counts as 0 in the divisor: 175.0 / 30 * 100 = 583.333 -&gt; 583.3 (water-cement ratio blank)" time="0.0269912">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-006 water/binder ratio (KeisanMizuKetsugozaiHi ND:266-280) &gt; cement 0 is the same: divisor 30 -&gt; 583.3" time="0.0264856">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-006 water/binder ratio (KeisanMizuKetsugozaiHi ND:266-280) &gt; divisor 0 (cement -30 + admixture 30) -&gt; &apos;&apos; ; the water-cement ratio is calculated: 175.0 / -30 * 100 = -583.3" time="0.0327718">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-006 water/binder ratio (KeisanMizuKetsugozaiHi ND:266-280) &gt; negative cement with admixture: 175.0 / (-350 + 30) * 100 = -54.6875 -&gt; -54.7" time="0.0262177">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-006 water/binder ratio (KeisanMizuKetsugozaiHi ND:266-280) &gt; water NULL with admixture present -&gt; &apos;&apos;" time="0.0285618">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-006 water/binder ratio (KeisanMizuKetsugozaiHi ND:266-280) &gt; admixtures of admixture type (混和剤, bins 11-13) are not binder: A04163 with only AE agents -&gt; &apos;&apos;" time="0.0283889">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-024 mix table: column assignment and display digits (MakeHaigoRetsu ND:311-324, GetBinRetsu TC:122-149) &gt; a bin with no value (NULL) is not placed, so later bins of the same kind move up: S2 NULL -&gt; S3 becomes 細骨材②" time="0.0307947">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-024 mix table: column assignment and display digits (MakeHaigoRetsu ND:311-324, GetBinRetsu TC:122-149) &gt; blank text is the same as NULL" time="0.0333137">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-024 mix table: column assignment and display digits (MakeHaigoRetsu ND:311-324, GetBinRetsu TC:122-149) &gt; a bin switched off (SHIYO_FLG = 0) is not placed" time="0.03767">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-024 mix table: column assignment and display digits (MakeHaigoRetsu ND:311-324, GetBinRetsu TC:122-149) &gt; the cement bin switched off: cement cell &apos;&apos; and both ratios &apos;&apos;" time="0.0661334">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-024 mix table: column assignment and display digits (MakeHaigoRetsu ND:311-324, GetBinRetsu TC:122-149) &gt; the third coarse bin fills 粗骨材③; a 4th coarse bin overflows and is dropped without any error or message" time="0.0280747">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-024 mix table: column assignment and display digits (MakeHaigoRetsu ND:311-324, GetBinRetsu TC:122-149) &gt; bins missing from M_BIN, and bins of an invalid kind (kind 9), are ignored" time="0.0603071">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-024 mix table: column assignment and display digits (MakeHaigoRetsu ND:311-324, GetBinRetsu TC:122-149) &gt; the printed digits follow the bin&apos;s KEIRYO_KETA: cement bin 1 digit -&gt; 302.0; water bin 0 digits -&gt; 172 (ratio still from the raw 172.0)" time="0.0308687">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-024 mix table: column assignment and display digits (MakeHaigoRetsu ND:311-324, GetBinRetsu TC:122-149) &gt; values are rounded half away from zero at the bin&apos;s digits: AE bin (2 digits) 3.025 -&gt; 3.03" time="0.0293157">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-024 mix table: column assignment and display digits (MakeHaigoRetsu ND:311-324, GetBinRetsu TC:122-149) &gt; the headings are always the 13 column names, also for a mix with no values at all (HAIGO_NO NULL)" time="0.0278641">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-024 mix table: column assignment and display digits (MakeHaigoRetsu ND:311-324, GetBinRetsu TC:122-149) &gt; the mix values come from M_HAIGO_TANNI even when M_HAIGO has no row for the mix" time="0.0273508">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-023 symbols from the mix designation (Kumitate ND:200,215,219; separators ND:73) &gt; YOBIKATA &quot;普通 21-15-20 N&quot; -&gt; [&quot;普通&quot;,&quot;N&quot;]" time="0.0346485">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-023 symbols from the mix designation (Kumitate ND:200,215,219; separators ND:73) &gt; YOBIKATA &quot;普通  21-15-20　N&quot; -&gt; [&quot;普通&quot;,&quot;N&quot;]" time="0.0260497">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-023 symbols from the mix designation (Kumitate ND:200,215,219; separators ND:73) &gt; YOBIKATA &quot;普通\t21-15-20\tN&quot; -&gt; [&quot;普通&quot;,&quot;N&quot;]" time="0.0280295">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-023 symbols from the mix designation (Kumitate ND:200,215,219; separators ND:73) &gt; YOBIKATA &quot;  普通 21-15-20 N  &quot; -&gt; [&quot;普通&quot;,&quot;N&quot;]" time="0.0294652">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-023 symbols from the mix designation (Kumitate ND:200,215,219; separators ND:73) &gt; YOBIKATA &quot;A B C D&quot; -&gt; [&quot;A&quot;,&quot;D&quot;]" time="0.0300516">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-023 symbols from the mix designation (Kumitate ND:200,215,219; separators ND:73) &gt; YOBIKATA &quot;普通 N&quot; -&gt; [&quot;普通&quot;,&quot;&quot;]" time="0.0275683">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-023 symbols from the mix designation (Kumitate ND:200,215,219; separators ND:73) &gt; YOBIKATA &quot;普通&quot; -&gt; [&quot;普通&quot;,&quot;&quot;]" time="0.0280113">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-023 symbols from the mix designation (Kumitate ND:200,215,219; separators ND:73) &gt; YOBIKATA &quot;&quot; -&gt; [&quot;&quot;,&quot;&quot;]" time="0.0288397">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-023 symbols from the mix designation (Kumitate ND:200,215,219; separators ND:73) &gt; YOBIKATA &quot;   &quot; -&gt; [&quot;&quot;,&quot;&quot;]" time="0.0351619">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-023 symbols from the mix designation (Kumitate ND:200,215,219; separators ND:73) &gt; YOBIKATA null -&gt; [&quot;&quot;,&quot;&quot;]" time="0.0283837">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-178 header, remarks and blank fields (Kumitate ND:196-229) &gt; integer items print as plain digits; NULL -&gt; &apos;&apos;; 0 -&gt; &apos;0&apos;" time="0.0274508">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-178 header, remarks and blank fields (Kumitate ND:196-229) &gt; RULE-178 細骨材率 SAIKOTSUZAI_RITSU &quot;46.55&quot; -&gt; &quot;46.6&quot; (1 decimal, half away from zero)" time="0.0288603">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-178 header, remarks and blank fields (Kumitate ND:196-229) &gt; RULE-178 細骨材率 SAIKOTSUZAI_RITSU &quot;46.54&quot; -&gt; &quot;46.5&quot; (1 decimal, half away from zero)" time="0.0262154">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-178 header, remarks and blank fields (Kumitate ND:196-229) &gt; RULE-178 細骨材率 SAIKOTSUZAI_RITSU &quot;47&quot; -&gt; &quot;47.0&quot; (1 decimal, half away from zero)" time="0.0255554">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-178 header, remarks and blank fields (Kumitate ND:196-229) &gt; RULE-178 細骨材率 SAIKOTSUZAI_RITSU &quot;-0.04&quot; -&gt; &quot;0.0&quot; (1 decimal, half away from zero)" time="0.0264319">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-178 header, remarks and blank fields (Kumitate ND:196-229) &gt; RULE-178 細骨材率 SAIKOTSUZAI_RITSU &quot;&quot; -&gt; &quot;&quot; (1 decimal, half away from zero)" time="0.0252346">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-178 header, remarks and blank fields (Kumitate ND:196-229) &gt; RULE-178 細骨材率 SAIKOTSUZAI_RITSU null -&gt; &quot;&quot; (1 decimal, half away from zero)" time="0.025597">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-178 header, remarks and blank fields (Kumitate ND:196-229) &gt; remarks: biko[0] is the fixed text, biko[1] is M_HAIGO.BIKO (NULL -&gt; &apos;&apos;); always 2 elements" time="0.0582838">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-178 header, remarks and blank fields (Kumitate ND:196-229) &gt; no contract master row: addressee is &apos; 殿&apos; (leading space kept, spec U-9) and the place is &apos;&apos;" time="0.0565473">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-178 header, remarks and blank fields (Kumitate ND:196-229) &gt; no mix master row (HAIGO_NO NULL): yobikata items, symbols, remarks 2 and the ratio of bins are all &apos;&apos;" time="0.0291636">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-178 header, remarks and blank fields (Kumitate ND:196-229) &gt; NULL car number and NULL departure time -&gt; &apos;&apos;" time="0.0272774">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-178 header, remarks and blank fields (Kumitate ND:196-229) &gt; RULE-025 inputs: company / plant come from M_SETTEI KAISHA_MEI / KOJO_MEI; missing keys -&gt; &apos;&apos;" time="0.0867104">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-178 header, remarks and blank fields (Kumitate ND:196-229) &gt; RULE-178 納入年月日 SHUKKA_BI &quot;2026-12-01&quot; -&gt; &quot;2026年12月1日&quot;" time="0.0378012">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-178 header, remarks and blank fields (Kumitate ND:196-229) &gt; RULE-178 納入年月日 SHUKKA_BI &quot;2026-10-09&quot; -&gt; &quot;2026年10月9日&quot;" time="0.0349774">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-178 header, remarks and blank fields (Kumitate ND:196-229) &gt; RULE-178 納入年月日 SHUKKA_BI &quot;2026-12-31&quot; -&gt; &quot;2026年12月31日&quot;" time="0.0330724">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-178 header, remarks and blank fields (Kumitate ND:196-229) &gt; RULE-178 納入年月日 SHUKKA_BI &quot;2024-02-29&quot; -&gt; &quot;2024年2月29日&quot;" time="0.0303236">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-178 header, remarks and blank fields (Kumitate ND:196-229) &gt; RULE-178 納入年月日 SHUKKA_BI &quot;2026-02-30&quot; -&gt; &quot;2026-02-30&quot;" time="0.0334694">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-178 header, remarks and blank fields (Kumitate ND:196-229) &gt; RULE-178 納入年月日 SHUKKA_BI &quot;2026-1-5&quot; -&gt; &quot;2026-1-5&quot;" time="0.0330655">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-178 header, remarks and blank fields (Kumitate ND:196-229) &gt; RULE-178 納入年月日 SHUKKA_BI &quot;2026/12/01&quot; -&gt; &quot;2026/12/01&quot;" time="0.0309428">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts" name="RULE-178 header, remarks and blank fields (Kumitate ND:196-229) &gt; the slip number prints without zero padding: &apos;No.&apos; = &apos;2&apos;, 12 -&gt; &apos;12&apos;" time="0.0343661">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" timestamp="2026-12-09T05:55:09.451Z" hostname="SD186W102024" tests="105" failures="0" errors="0" skipped="0" time="0.1218225">
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/181 the whole page for example 1 (spec 4.2, 4.3) &gt; 75 cells in the spec table; 71 are framed" time="0.0051255">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/181 the whole page for example 1 (spec 4.2, 4.3) &gt; the op list equals the expected list op for op, in draw order" time="0.0126867">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/181 the whole page for example 1 (spec 4.2, 4.3) &gt; op counts for example 1: 73 rects (71 cell frames + 2 thick), 64 texts, 1 line = 138" time="0.0007848">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/181 the whole page for example 1 (spec 4.2, 4.3) &gt; the last three ops: thick table frame, thick top-right frame, thin underline of the addressee (NP:323-326)" time="0.0038727">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/181 the whole page for example 1 (spec 4.2, 4.3) &gt; every cell frame is thin 0.7; the first op is the title text (unframed), the second the frame of &apos;No.&apos;" time="0.0060673">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/181 the whole page for example 1 (spec 4.2, 4.3) &gt; all text uses font &apos;MS Gothic&apos; and sizes 14 / 12 / 8 / 7 / 9 pt (no shrink needed for example 1)" time="0.000848">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; T1" time="0.0004268">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; U1k" time="0.0003301">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; U1a" time="0.0004282">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; U2k" time="0.0025788">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; U2a" time="0.0003044">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; A1" time="0.000166">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; R1k" time="0.000236">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; R1a" time="0.0002201">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; R2k" time="0.0002134">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; R2a" time="0.0002079">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; R3k1" time="0.0001824">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; R3a1" time="0.0001898">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; R3k2" time="0.0002182">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; R3k3" time="0.0001604">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; R3a2" time="0.0001614">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; R3k4" time="0.0001888">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; R3a3" time="0.0002062">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; R4k1" time="0.0002356">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; R4a1" time="0.0024036">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; R4k2" time="0.0002423">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; R4a2" time="0.0002006">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Yk" time="0.0002321">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ym1" time="0.0002004">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ya1" time="0.0002263">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ym2" time="0.0002342">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ya2" time="0.0002219">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ym3" time="0.0026526">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ya3" time="0.0002562">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ym4" time="0.000188">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ya4" time="0.0002257">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ym5" time="0.0002351">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ya5" time="0.000335">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Hk" time="0.0002614">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Hm0" time="0.0004345">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ha0" time="0.0002203">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Hm1" time="0.0023767">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ha1" time="0.0001882">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Hm2" time="0.0005457">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ha2" time="0.0002038">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Hm3" time="0.0002807">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ha3" time="0.0001663">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Hm4" time="0.0001581">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ha4" time="0.0001781">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Hm5" time="0.0001727">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ha5" time="0.0002064">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Hm6" time="0.0001874">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ha6" time="0.0001811">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Hm7" time="0.0001762">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ha7" time="0.0001644">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Hm8" time="0.0024469">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ha8" time="0.0002477">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Hm9" time="0.0002538">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ha9" time="0.0002603">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Hm10" time="0.0003221">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ha10" time="0.0002399">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Hm11" time="0.0041849">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ha11" time="0.0007481">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Hm12" time="0.000325">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Ha12" time="0.0003667">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Hik1" time="0.0003008">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Hia1" time="0.0004435">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Hik2" time="0.0002909">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Hia2" time="0.0002587">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Hik3" time="0.0004622">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Hia3" time="0.0006001">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Hik4" time="0.004734">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Hia4" time="0.0003114">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Bk" time="0.0016813">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; Bw" time="0.0002355">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; B1" time="0.000109">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; B2" time="0.0000811">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; In1k" time="0.0002645">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; In1a" time="0.00022">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; In2k" time="0.0002127">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; In2a" time="0.0002359">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; RULE-040 yobikata columns split 637 in the ratio 150:100:100:137:150 = 1:1 (x = 155, 305, 405, 505, 642; last column ends at 792)" time="0.0008613">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; RULE-027 the 13 mix columns are 49 wide from x = 155 (last ends at 792); headings y=284 h=22, values y=306 h=28" time="0.0011034">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; RULE-151 four ratio pairs of 189.25: names 120 wide at x = 35, 224.25, 413.5, 602.75; values 69.25 wide" time="0.0055534">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-150/151/040/027 each cell: rectangle, text rectangle (-3 left and right), alignment, font size &gt; RULE-150 the stamp frames at the bottom right: 荷受職員認印 x=572, 出荷係 x=682 (110 wide), header 18 high at y=412, stamp area 50 high at y=430" time="0.0005802">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-025/026 maker name and units (JoinKaisha NL:378, TsukeruTanni NL:384) &gt; company/plant {&quot;kaishaMei&quot;:&quot;架空生コンクリート株式会社&quot;,&quot;kojoMei&quot;:&quot;架空工場&quot;} -&gt; &quot;架空生コンクリート株式会社　架空工場&quot;" time="0.001251">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-025/026 maker name and units (JoinKaisha NL:378, TsukeruTanni NL:384) &gt; company/plant {&quot;kaishaMei&quot;:&quot;架空生コンクリート株式会社&quot;,&quot;kojoMei&quot;:&quot;&quot;} -&gt; &quot;架空生コンクリート株式会社&quot;" time="0.0004117">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-025/026 maker name and units (JoinKaisha NL:378, TsukeruTanni NL:384) &gt; company/plant {&quot;kaishaMei&quot;:&quot;&quot;,&quot;kojoMei&quot;:&quot;架空工場&quot;} -&gt; &quot;架空工場&quot;" time="0.000461">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-025/026 maker name and units (JoinKaisha NL:378, TsukeruTanni NL:384) &gt; company/plant {&quot;kaishaMei&quot;:&quot;&quot;,&quot;kojoMei&quot;:&quot;&quot;} -&gt; undefined" time="0.0003887">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-025/026 maker name and units (JoinKaisha NL:378, TsukeruTanni NL:384) &gt; volumes get &apos; m³&apos; (a half-width space and U+00B3); an empty volume stays empty (no &apos; m³&apos;)" time="0.0007061">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-025/026 maker name and units (JoinKaisha NL:378, TsukeruTanni NL:384) &gt; the addressee text is printed as given (the &apos; 殿&apos; is added by getNonyushoData)" time="0.0003529">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-147 shrink to fit (ChohyoHojo.DrawMoji CH:14-32): size = max(5, size * rectWidth / textWidth), only when the text is wider &gt; 16 full-width chars = 144 = the rect width -&gt; NOT shrunk (boundary: width &lt;= rect)" time="0.0003297">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-147 shrink to fit (ChohyoHojo.DrawMoji CH:14-32): size = max(5, size * rectWidth / textWidth), only when the text is wider &gt; 17 full-width chars = 153 &gt; 144 -&gt; 9 * 144 / 153 = 8.4706; the text itself is unchanged and not wrapped" time="0.0049828">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-147 shrink to fit (ChohyoHojo.DrawMoji CH:14-32): size = max(5, size * rectWidth / textWidth), only when the text is wider &gt; half-width counts half: 32 half-width chars = 144 -&gt; not shrunk; 33 -&gt; 9 * 144 / 148.5 = 8.7273" time="0.0006999">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-147 shrink to fit (ChohyoHojo.DrawMoji CH:14-32): size = max(5, size * rectWidth / textWidth), only when the text is wider &gt; the place (rect width 631): 80 full-width chars = 720 -&gt; 9 * 631 / 720 = 7.8875" time="0.0003436">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-147 shrink to fit (ChohyoHojo.DrawMoji CH:14-32): size = max(5, size * rectWidth / textWidth), only when the text is wider &gt; the floor: 200 full-width chars would give 3.155 pt -&gt; 5 pt, still one text op with the whole text (no wrap, no ellipsis)" time="0.0006533">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-147 shrink to fit (ChohyoHojo.DrawMoji CH:14-32): size = max(5, size * rectWidth / textWidth), only when the text is wider &gt; a mix value cell (rect width 49 - 6 = 43): &apos;1234567&apos; (31.5) fits; &apos;12345678901&apos; (49.5) -&gt; 9 * 43 / 49.5 = 7.8182; alignment stays right" time="0.000633">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-147 shrink to fit (ChohyoHojo.DrawMoji CH:14-32): size = max(5, size * rectWidth / textWidth), only when the text is wider &gt; the shrink starts from the cell&apos;s own base size: a heading (7 pt) of 26 half-width chars = 91 &gt; 43 -&gt; 3.307 -&gt; floor 5" time="0.001183">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-147 shrink to fit (ChohyoHojo.DrawMoji CH:14-32): size = max(5, size * rectWidth / textWidth), only when the text is wider &gt; the addressee (12 pt, rect 471): 40 full-width chars = 480 -&gt; 12 * 471 / 480 = 11.775" time="0.0003979">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-147 shrink to fit (ChohyoHojo.DrawMoji CH:14-32): size = max(5, size * rectWidth / textWidth), only when the text is wider &gt; the measure is asked with the font name &apos;MS Gothic&apos; and the base size, never for an empty text" time="0.0006145">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-147 shrink to fit (ChohyoHojo.DrawMoji CH:14-32): size = max(5, size * rectWidth / textWidth), only when the text is wider &gt; the measure decides: a measure that returns 0 never shrinks; one that returns 10000 shrinks everything to the 5 pt floor" time="0.0038849">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-027 variable counts handled by the layout formulas (not reachable from getNonyushoData, which always gives 13 columns / 2 remark lines) &gt; remarks: 2 lines = 20 high each; the frame cell Bw (362, 40 high) has no text; B1 / B2 are text only (no frame)" time="0.0091553">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-027 variable counts handled by the layout formulas (not reachable from getNonyushoData, which always gives 13 columns / 2 remark lines) &gt; remarks: 1 line -&gt; 40 high; 4 lines -&gt; 10 high at y = 362, 372, 382, 392; 0 lines -&gt; frames only" time="0.0069896">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-027 variable counts handled by the layout formulas (not reachable from getNonyushoData, which always gives 13 columns / 2 remark lines) &gt; 2 mix columns: each 318.5 wide (x = 155 and 473.5, the last ends at 792)" time="0.0007381">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoLayout.test.ts" name="RULE-027 variable counts handled by the layout formulas (not reachable from getNonyushoData, which always gives 13 columns / 2 remark lines) &gt; 0 mix columns: only the 120-wide &apos;配合表(kg/m³)&apos; cell is made, no heading/value cells" time="0.0005468">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoPdf.test.ts" timestamp="2026-12-09T05:55:09.480Z" hostname="SD186W102024" tests="8" failures="0" errors="0" skipped="0" time="0.4735799">
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoPdf.test.ts" name="RULE-181 renderNonyushoPdf: the file &gt; a real slip (138 ops) -&gt; starts with %PDF, ends with %%EOF, 1 page" time="0.2195302">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoPdf.test.ts" name="RULE-181 renderNonyushoPdf: the file &gt; A5 landscape: 595.28 x 419.53 pt (or the 827 x 583 conversion 595.44 x 419.76); width &gt; height; tolerance 0.5 pt" time="0.0757067">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoPdf.test.ts" name="RULE-181 renderNonyushoPdf: the file &gt; no ops at all -&gt; still a 1-page PDF" time="0.0208442">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoPdf.test.ts" name="RULE-181 renderNonyushoPdf: the file &gt; a slip whose texts are all empty (frames only) does not throw" time="0.0585082">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoPdf.test.ts" name="RULE-181 renderNonyushoPdf: the file &gt; a text op whose text is &apos;&apos; does not throw (rect and text op kinds mixed)" time="0.0187435">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoPdf.test.ts" name="RULE-181 renderNonyushoPdf: the file &gt; many slips rendered one after another give independent 1-page PDFs" time="0.0766546">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoPdf.test.ts" name="a missing font is a clear error (never a blank or garbled PDF) &gt; options.fontPath that does not exist -&gt; rejects; the message names SHUKKA_FONT_PATH and the path" time="0.0005574">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoPdf.test.ts" name="a missing font is a clear error (never a blank or garbled PDF) &gt; env SHUKKA_FONT_PATH that does not exist -&gt; rejects the same way (no fallback to another font)" time="0.0003812">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoPreview.test.ts" timestamp="2026-12-09T05:55:09.484Z" hostname="SD186W102024" tests="10" failures="0" errors="0" skipped="0" time="0.4689427">
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoPreview.test.ts" name="RULE-124 build succeeded: data + default PDF file name &gt; {&quot;shukkaBi&quot;:&quot;2026-12-01&quot;,&quot;shukkaNo&quot;:1,&quot;edaban&quot;:1,&quot;ruikeiDaisu&quot;:2}" time="0.1368474">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoPreview.test.ts" name="RULE-124 build succeeded: data + default PDF file name &gt; {&quot;shukkaBi&quot;:&quot;2026-12-02&quot;,&quot;shukkaNo&quot;:3,&quot;edaban&quot;:1,&quot;ruikeiDaisu&quot;:2}" time="0.1045718">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoPreview.test.ts" name="RULE-124 build succeeded: data + default PDF file name &gt; the service only reads: the DB is identical afterwards" time="0.0843643">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoPreview.test.ts" name="RULE-124/090 build failed: the message is the original text, the call does not throw &gt; slip not found" time="0.0545075">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoPreview.test.ts" name="RULE-124/090 build failed: the message is the original text, the call does not throw &gt; the designer&apos;s empty key (FP:31-45) is a not-found too" time="0.0394142">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoPreview.test.ts" name="RULE-124/090 build failed: the message is the original text, the call does not throw &gt; any other error (a DB error) is shown the same way: prefix + the error text (the text itself is the DB driver&apos;s, only the prefix and the table name are pinned)" time="0.0411874">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoPreview.test.ts" name="RULE-182 default PDF file name: 納入書_{出荷日}_{出荷No 3桁-枝番 2桁}_{伝票No}.pdf (NP:71-75) &gt; {&quot;shukkaBi&quot;:&quot;2026-12-01&quot;,&quot;shukkaNo&quot;:1,&quot;edaban&quot;:1,&quot;ruikeiDaisu&quot;:2} -&gt; 納入書_2026-12-01_001-01_2.pdf" time="0.0008845">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoPreview.test.ts" name="RULE-182 default PDF file name: 納入書_{出荷日}_{出荷No 3桁-枝番 2桁}_{伝票No}.pdf (NP:71-75) &gt; {&quot;shukkaBi&quot;:&quot;2026-12-10&quot;,&quot;shukkaNo&quot;:999,&quot;edaban&quot;:99,&quot;ruikeiDaisu&quot;:15} -&gt; 納入書_2026-12-10_999-99_15.pdf" time="0.0002356">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoPreview.test.ts" name="RULE-182 default PDF file name: 納入書_{出荷日}_{出荷No 3桁-枝番 2桁}_{伝票No}.pdf (NP:71-75) &gt; {&quot;shukkaBi&quot;:&quot;2026-12-03&quot;,&quot;shukkaNo&quot;:2,&quot;edaban&quot;:2,&quot;ruikeiDaisu&quot;:1} -&gt; 納入書_2026-12-03_002-02_1.pdf" time="0.0002318">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoPreview.test.ts" name="RULE-182 default PDF file name: 納入書_{出荷日}_{出荷No 3桁-枝番 2桁}_{伝票No}.pdf (NP:71-75) &gt; {&quot;shukkaBi&quot;:&quot;&quot;,&quot;shukkaNo&quot;:0,&quot;edaban&quot;:0,&quot;ruikeiDaisu&quot;:0} -&gt; 納入書__000-00_0.pdf" time="0.0002515">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" timestamp="2026-12-09T05:55:09.486Z" hostname="SD186W102024" tests="40" failures="0" errors="0" skipped="0" time="1.4911663">
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; the reference table has the 36 slips of the sample, each key once" time="0.0043756">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-01 001-01 No.1" time="0.0630231">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-01 001-01 No.2" time="0.1215859">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-01 001-02 No.1" time="0.0794385">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-01 001-02 No.2" time="0.066434">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-01 002-01 No.1" time="0.055332">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-01 001-02 No.3" time="0.0400617">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-01 002-01 No.2" time="0.0374201">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-02 001-01 No.1" time="0.0358318">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-02 001-01 No.2" time="0.0357132">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-02 002-01 No.1" time="0.0317313">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-02 001-01 No.3" time="0.0322867">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-02 002-01 No.2" time="0.0393816">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-02 003-01 No.1" time="0.0348974">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-02 003-01 No.2" time="0.0316895">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-03 001-01 No.1" time="0.0350748">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-03 002-01 No.1" time="0.039555">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-03 001-01 No.2" time="0.0360047">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-03 002-01 No.2" time="0.0334107">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-03 001-01 No.3" time="0.031293">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-03 002-02 No.1" time="0.0331908">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-03 002-02 No.2" time="0.0339168">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-04 001-01 No.1" time="0.0328553">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-04 001-01 No.2" time="0.0328165">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-04 001-01 No.3" time="0.0376485">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-04 002-01 No.1" time="0.0292196">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-04 002-01 No.2" time="0.0305503">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-04 002-01 No.3" time="0.0289621">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-04 003-01 No.1" time="0.0307852">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-04 003-01 No.2" time="0.0314514">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-07 001-01 No.1" time="0.0324074">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-07 002-01 No.1" time="0.0350315">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-07 001-01 No.2" time="0.0388251">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-07 002-01 No.2" time="0.030465">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-07 003-01 No.1" time="0.0298829">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-07 002-01 No.3" time="0.0375317">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; 2026-12-07 003-01 No.2" time="0.0395873">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; RULE-004 the last slip of each plan carries the planned total of its slips (12/04 002-01: 4.00 + 3.75 + 2.00 -&gt; 9.75)" time="0.0372222">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; RULE-006 sample facts: slips with a binder ratio are exactly the B02418 plans (12/02 003-01, 12/03 002-01)" time="0.0003426">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoSample.test.ts" name="sample slips: every item equals the independent reference (RULE-004/005/006/023/024/178) &gt; equivalence cases executed: 36" time="0.0011397">
+            <system-out>
+equivalence cases executed: 36
+
+            </system-out>
+        </testcase>
+    </testsuite>
+</testsuites>

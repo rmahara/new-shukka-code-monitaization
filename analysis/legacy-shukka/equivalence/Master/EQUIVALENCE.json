@@ -1,0 +1,48 @@
+{
+  "system": "legacy-shukka",
+  "generated": "2026-12-09T09:04:49Z",
+  "legacy": {
+    "label": "C# .NET 10 (WinForms), Microsoft.Data.Sqlite",
+    "command": "dotnet run --project harness/Common/Common.csproj -- Master/inputs Master/legacy"
+  },
+  "new": {
+    "label": "TypeScript, vitest, better-sqlite3",
+    "command": "npx vitest run --config vitest.equiv.config.ts analysis/legacy-shukka/equivalence/runners/common.equiv.test.ts"
+  },
+  "selfCheck": {
+    "passed": true,
+    "detail": "each legacy output was compared with a copy changed by one byte and reported as different"
+  },
+  "totals": {
+    "cases": 1,
+    "executed": 1,
+    "same": 1,
+    "differs": 0,
+    "differsApproved": 0,
+    "missing": 0
+  },
+  "cases": [
+    {
+      "id": "haigoHanei",
+      "title": "HaigoHanei \u914d\u5408\u8868\u5358\u4f4d\u91cf\u3078\u306e\u53cd\u6620\u3068\u78ba\u8a8d\u884c",
+      "verdict": "same",
+      "reason": "Identical, 122752 bytes.",
+      "legacyPath": "legacy/haigoHanei.json",
+      "newPath": "new/haigoHanei.json",
+      "legacySha256": "2636825df2c742e39b0e7984c72e012ab548101ab3156ba97fdcf6b1c292bd7c",
+      "newSha256": "2636825df2c742e39b0e7984c72e012ab548101ab3156ba97fdcf6b1c292bd7c",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 122752,
+        "new": 122752
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    }
+  ]
+}

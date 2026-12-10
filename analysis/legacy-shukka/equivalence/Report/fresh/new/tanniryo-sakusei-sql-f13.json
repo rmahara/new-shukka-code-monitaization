@@ -1,0 +1,1303 @@
+[
+  {
+    "id": "F13",
+    "result": {
+      "header": {
+        "shukkaBi": "2026-12-04",
+        "shukkaNo": "003-01",
+        "sekoshaMei": "試験設備工業株式会社",
+        "genbaMei": "試験市浄水場機械基礎工事",
+        "haigoNo": "A05301",
+        "yobikata": "普通 30-15-20 N",
+        "shaBan": "702",
+        "seizoRyo": "3",
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "13:25",
+        "yosekiWarimashi": "1.015",
+        "denpyoNo": "2"
+      },
+      "retsu": [
+        {
+          "index": 0,
+          "binNo": 8,
+          "zairyoKbn": 1,
+          "midashi": "セメント",
+          "isKei": false,
+          "shiyo": true,
+          "keiryoKeta": 0,
+          "binKigo": "C1"
+        },
+        {
+          "index": 1,
+          "binNo": null,
+          "zairyoKbn": 0,
+          "midashi": "混和材①",
+          "isKei": false,
+          "shiyo": false,
+          "keiryoKeta": 0,
+          "binKigo": ""
+        },
+        {
+          "index": 2,
+          "binNo": null,
+          "zairyoKbn": 0,
+          "midashi": "混和材②",
+          "isKei": false,
+          "shiyo": false,
+          "keiryoKeta": 0,
+          "binKigo": ""
+        },
+        {
+          "index": 3,
+          "binNo": 7,
+          "zairyoKbn": 3,
+          "midashi": "水",
+          "isKei": false,
+          "shiyo": true,
+          "keiryoKeta": 1,
+          "binKigo": "W1"
+        },
+        {
+          "index": 4,
+          "binNo": 4,
+          "zairyoKbn": 4,
+          "midashi": "細骨材①",
+          "isKei": false,
+          "shiyo": true,
+          "keiryoKeta": 0,
+          "binKigo": "S1"
+        },
+        {
+          "index": 5,
+          "binNo": 6,
+          "zairyoKbn": 4,
+          "midashi": "細骨材②",
+          "isKei": false,
+          "shiyo": true,
+          "keiryoKeta": 0,
+          "binKigo": "S3"
+        },
+        {
+          "index": 6,
+          "binNo": null,
+          "zairyoKbn": 0,
+          "midashi": "細骨材③",
+          "isKei": false,
+          "shiyo": false,
+          "keiryoKeta": 0,
+          "binKigo": ""
+        },
+        {
+          "index": 7,
+          "binNo": null,
+          "zairyoKbn": 4,
+          "midashi": "細骨材計",
+          "isKei": true,
+          "shiyo": true,
+          "keiryoKeta": 0,
+          "binKigo": ""
+        },
+        {
+          "index": 8,
+          "binNo": 1,
+          "zairyoKbn": 5,
+          "midashi": "粗骨材①",
+          "isKei": false,
+          "shiyo": true,
+          "keiryoKeta": 0,
+          "binKigo": "G1"
+        },
+        {
+          "index": 9,
+          "binNo": null,
+          "zairyoKbn": 0,
+          "midashi": "粗骨材②",
+          "isKei": false,
+          "shiyo": false,
+          "keiryoKeta": 0,
+          "binKigo": ""
+        },
+        {
+          "index": 10,
+          "binNo": null,
+          "zairyoKbn": 0,
+          "midashi": "粗骨材③",
+          "isKei": false,
+          "shiyo": false,
+          "keiryoKeta": 0,
+          "binKigo": ""
+        },
+        {
+          "index": 11,
+          "binNo": null,
+          "zairyoKbn": 5,
+          "midashi": "粗骨材計",
+          "isKei": true,
+          "shiyo": true,
+          "keiryoKeta": 0,
+          "binKigo": ""
+        },
+        {
+          "index": 12,
+          "binNo": 11,
+          "zairyoKbn": 6,
+          "midashi": "混和剤①",
+          "isKei": false,
+          "shiyo": true,
+          "keiryoKeta": 2,
+          "binKigo": "AE1"
+        },
+        {
+          "index": 13,
+          "binNo": 12,
+          "zairyoKbn": 6,
+          "midashi": "混和剤②",
+          "isKei": false,
+          "shiyo": true,
+          "keiryoKeta": 2,
+          "binKigo": "AE2"
+        },
+        {
+          "index": 14,
+          "binNo": null,
+          "zairyoKbn": 0,
+          "midashi": "混和剤③",
+          "isKei": false,
+          "shiyo": false,
+          "keiryoKeta": 0,
+          "binKigo": ""
+        }
+      ],
+      "hyojiRetsu": [
+        0,
+        3,
+        4,
+        5,
+        8,
+        12,
+        13
+      ],
+      "batchJikoku": [
+        "13:16",
+        "13:20"
+      ],
+      "haigoKeikakuChi": [
+        "360",
+        null,
+        null,
+        "171.5",
+        "504",
+        "336",
+        null,
+        null,
+        "940",
+        null,
+        null,
+        null,
+        "3.24",
+        "2.16",
+        null
+      ],
+      "shukkaShijiChi": [
+        "355.5",
+        null,
+        null,
+        "172.25",
+        "504",
+        "336",
+        null,
+        null,
+        "940",
+        null,
+        null,
+        null,
+        "3.24",
+        "2.16",
+        null
+      ],
+      "junsanMarume": [
+        "361",
+        null,
+        null,
+        "174.8",
+        "512",
+        "341",
+        null,
+        null,
+        "954",
+        null,
+        null,
+        null,
+        "3.29",
+        "2.19",
+        null
+      ],
+      "hyomensuiRitsu": [
+        {
+          "batchNo": 1,
+          "neriRyo": "1.5",
+          "atai": [
+            null,
+            null,
+            null,
+            null,
+            "2.6",
+            "5",
+            null,
+            null,
+            "0.6",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "batchNo": 2,
+          "neriRyo": "1.5",
+          "atai": [
+            null,
+            null,
+            null,
+            null,
+            "2.8",
+            "4.5",
+            null,
+            null,
+            "0.8",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "junsanSetteiChi": [
+        {
+          "batchNo": 1,
+          "neriRyo": "1.5",
+          "atai": [
+            "542",
+            null,
+            null,
+            "208.1",
+            "788",
+            "537",
+            null,
+            null,
+            "1440",
+            null,
+            null,
+            null,
+            "4.94",
+            "3.29",
+            null
+          ]
+        },
+        {
+          "batchNo": 2,
+          "neriRyo": "1.5",
+          "atai": [
+            "542",
+            null,
+            null,
+            "206.2",
+            "790",
+            "535",
+            null,
+            null,
+            "1442",
+            null,
+            null,
+            null,
+            "4.94",
+            "3.29",
+            null
+          ]
+        }
+      ],
+      "setteiChi": [
+        {
+          "batchNo": 1,
+          "neriRyo": "1.5",
+          "atai": [
+            "548",
+            null,
+            null,
+            "207",
+            "788",
+            "537",
+            null,
+            null,
+            "1440",
+            null,
+            null,
+            null,
+            "4.94",
+            "3.29",
+            null
+          ]
+        },
+        {
+          "batchNo": 2,
+          "neriRyo": "1.5",
+          "atai": [
+            "548",
+            null,
+            null,
+            "205.2",
+            "790",
+            "535",
+            null,
+            null,
+            "1442",
+            null,
+            null,
+            null,
+            "4.94",
+            "3.29",
+            null
+          ]
+        }
+      ],
+      "tanniA": [
+        "359.9",
+        null,
+        null,
+        "135.37",
+        "518.2",
+        "352.1",
+        null,
+        "870.3",
+        "946.5",
+        null,
+        null,
+        "946.5",
+        "3.245",
+        "2.161",
+        null
+      ],
+      "keiryoChi": [
+        {
+          "batchNo": 1,
+          "neriRyo": "1.5",
+          "atai": [
+            "549",
+            null,
+            null,
+            "206.8",
+            "792",
+            "534",
+            null,
+            null,
+            "1446",
+            null,
+            null,
+            null,
+            "4.91",
+            "3.29",
+            null
+          ]
+        },
+        {
+          "batchNo": 2,
+          "neriRyo": "1.5",
+          "atai": [
+            "546",
+            null,
+            null,
+            "205.2",
+            "797",
+            "534",
+            null,
+            null,
+            "1455",
+            null,
+            null,
+            null,
+            "4.92",
+            "3.3",
+            null
+          ]
+        }
+      ],
+      "keiryoKei": [
+        "1095",
+        null,
+        null,
+        "412",
+        "1589",
+        "1068",
+        null,
+        null,
+        "2901",
+        null,
+        null,
+        null,
+        "9.83",
+        "6.59",
+        null
+      ],
+      "tanniB": [
+        "359.6",
+        null,
+        null,
+        "135.3",
+        "521.8",
+        "350.7",
+        null,
+        "872.5",
+        "952.7",
+        null,
+        null,
+        "952.7",
+        "3.228",
+        "2.164",
+        null
+      ],
+      "sa": [
+        "-0.08",
+        null,
+        null,
+        "-0.05",
+        null,
+        null,
+        null,
+        "0.25",
+        null,
+        null,
+        null,
+        "0.66",
+        "-0.52",
+        "0.14",
+        null
+      ],
+      "hanteiKijun": [
+        "0.05",
+        null,
+        null,
+        "1",
+        null,
+        null,
+        null,
+        "3",
+        null,
+        null,
+        null,
+        "3",
+        "3",
+        "3",
+        null
+      ],
+      "gohi": [
+        false,
+        null,
+        null,
+        true,
+        null,
+        null,
+        null,
+        true,
+        null,
+        null,
+        null,
+        true,
+        true,
+        true,
+        null
+      ],
+      "gyakuMarume": [
+        {
+          "batchNo": 1,
+          "neriRyo": "1.5",
+          "atai": [
+            "366",
+            null,
+            null,
+            "173.9",
+            "515",
+            "339",
+            null,
+            null,
+            "958",
+            null,
+            null,
+            null,
+            "3.27",
+            "2.19",
+            null
+          ]
+        },
+        {
+          "batchNo": 2,
+          "neriRyo": "1.5",
+          "atai": [
+            "364",
+            null,
+            null,
+            "174.3",
+            "517",
+            "341",
+            null,
+            null,
+            "962",
+            null,
+            null,
+            null,
+            "3.28",
+            "2.2",
+            null
+          ]
+        }
+      ],
+      "gyakuMarume2": [
+        {
+          "batchNo": 1,
+          "neriRyo": "1.5",
+          "atai": [
+            "361",
+            null,
+            null,
+            "171.3",
+            "507",
+            "334",
+            null,
+            null,
+            "944",
+            null,
+            null,
+            null,
+            "3.22",
+            "2.16",
+            null
+          ]
+        },
+        {
+          "batchNo": 2,
+          "neriRyo": "1.5",
+          "atai": [
+            "359",
+            null,
+            null,
+            "171.7",
+            "509",
+            "336",
+            null,
+            null,
+            "948",
+            null,
+            null,
+            null,
+            "3.23",
+            "2.17",
+            null
+          ]
+        }
+      ],
+      "gyakusanHaigoChi": [
+        "360",
+        null,
+        null,
+        "171.5",
+        "508",
+        "335",
+        null,
+        null,
+        "946",
+        null,
+        null,
+        null,
+        "3.23",
+        "2.17",
+        null
+      ],
+      "gosaInjiKeta": 2,
+      "keikoku": [],
+      "ketsugoHani": [
+        {
+          "kaishi": 2,
+          "su": 2,
+          "keiRetsu": 7
+        },
+        {
+          "kaishi": 4,
+          "su": 1,
+          "keiRetsu": 11
+        }
+      ],
+      "inji": [
+        {
+          "shubetsu": "HaigoKeikakuChi",
+          "daimidashi": "c 配合計画値〔単位量〕",
+          "shomidashi": "",
+          "batchNo": null,
+          "atai": [
+            "360",
+            "171.5",
+            "504",
+            "336",
+            "940",
+            "3.24",
+            "2.16"
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "ShukkaShijiChi",
+          "daimidashi": "d 出荷指示配合値",
+          "shomidashi": "",
+          "batchNo": null,
+          "atai": [
+            "356",
+            "172.3",
+            "504",
+            "336",
+            "940",
+            "3.24",
+            "2.16"
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "YosekiHosho",
+          "daimidashi": "e 容積保証（1.015）",
+          "shomidashi": "",
+          "batchNo": 1,
+          "atai": [
+            "360.8325",
+            "174.8338",
+            "511.5600",
+            "341.0400",
+            "954.1000",
+            "3.2886",
+            "2.1924"
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "YosekiHosho",
+          "daimidashi": "e 容積保証（1.015）",
+          "shomidashi": "",
+          "batchNo": 2,
+          "atai": [
+            "360.8325",
+            "174.8338",
+            "511.5600",
+            "341.0400",
+            "954.1000",
+            "3.2886",
+            "2.1924"
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "Marume",
+          "daimidashi": "f 丸め",
+          "shomidashi": "",
+          "batchNo": 1,
+          "atai": [
+            "361",
+            "174.8",
+            "512",
+            "341",
+            "954",
+            "3.29",
+            "2.19"
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "Marume",
+          "daimidashi": "f 丸め",
+          "shomidashi": "",
+          "batchNo": 2,
+          "atai": [
+            "361",
+            "174.8",
+            "512",
+            "341",
+            "954",
+            "3.29",
+            "2.19"
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "HyomensuiRitsu",
+          "daimidashi": "g 表面水補正（%）",
+          "shomidashi": "",
+          "batchNo": 1,
+          "atai": [
+            null,
+            null,
+            "2.6",
+            "5.0",
+            "0.6",
+            null,
+            null
+          ],
+          "tanni": "%",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "HyomensuiRitsu",
+          "daimidashi": "g 表面水補正（%）",
+          "shomidashi": "",
+          "batchNo": 2,
+          "atai": [
+            null,
+            null,
+            "2.8",
+            "4.5",
+            "0.8",
+            null,
+            null
+          ],
+          "tanni": "%",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "HyomensuiHoseiChi",
+          "daimidashi": "h 表面水補正値",
+          "shomidashi": "",
+          "batchNo": 1,
+          "atai": [
+            null,
+            "-36.0860",
+            "13.3120",
+            "17.0500",
+            "5.7240",
+            null,
+            null
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "HyomensuiHoseiChi",
+          "daimidashi": "h 表面水補正値",
+          "shomidashi": "",
+          "batchNo": 2,
+          "atai": [
+            null,
+            "-37.3130",
+            "14.3360",
+            "15.3450",
+            "7.6320",
+            null,
+            null
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "HyomensuiHosei",
+          "daimidashi": "i 表面水補正",
+          "shomidashi": "",
+          "batchNo": 1,
+          "atai": [
+            null,
+            "138.7140",
+            "525.3120",
+            "358.0500",
+            "959.7240",
+            null,
+            null
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "HyomensuiHosei",
+          "daimidashi": "i 表面水補正",
+          "shomidashi": "",
+          "batchNo": 2,
+          "atai": [
+            null,
+            "137.4870",
+            "526.3360",
+            "356.3450",
+            "961.6320",
+            null,
+            null
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "YoryoHenko",
+          "daimidashi": "j 容量変更",
+          "shomidashi": "(1.50m3)",
+          "batchNo": 1,
+          "atai": [
+            "541.5000",
+            "208.0710",
+            "787.9680",
+            "537.0750",
+            "1439.5860",
+            "4.9350",
+            "3.2850"
+          ],
+          "tanni": "kg",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "YoryoHenko",
+          "daimidashi": "j 容量変更",
+          "shomidashi": "(1.50m3)",
+          "batchNo": 2,
+          "atai": [
+            "541.5000",
+            "206.2305",
+            "789.5040",
+            "534.5175",
+            "1442.4480",
+            "4.9350",
+            "3.2850"
+          ],
+          "tanni": "kg",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "SetteiChi",
+          "daimidashi": "k 設定値",
+          "shomidashi": "",
+          "batchNo": 1,
+          "atai": [
+            "542",
+            "208.1",
+            "788",
+            "537",
+            "1440",
+            "4.94",
+            "3.29"
+          ],
+          "tanni": "kg",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "SetteiChi",
+          "daimidashi": "k 設定値",
+          "shomidashi": "",
+          "batchNo": 2,
+          "atai": [
+            "542",
+            "206.2",
+            "790",
+            "535",
+            "1442",
+            "4.94",
+            "3.29"
+          ],
+          "tanni": "kg",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "SetteiTanni",
+          "daimidashi": "m 設定値単位量",
+          "shomidashi": "",
+          "batchNo": 1,
+          "atai": [
+            "356.0",
+            "136.68",
+            "517.6",
+            "352.7",
+            "945.8",
+            "3.245",
+            "2.161"
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "SetteiTanni",
+          "daimidashi": "m 設定値単位量",
+          "shomidashi": "",
+          "batchNo": 2,
+          "atai": [
+            "356.0",
+            "135.44",
+            "518.9",
+            "351.4",
+            "947.1",
+            "3.245",
+            "2.161"
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "TanniA",
+          "daimidashi": "設定値の単位量〔A〕",
+          "shomidashi": "",
+          "batchNo": null,
+          "atai": [
+            "359.9",
+            "135.37",
+            "870.3",
+            null,
+            "946.5",
+            "3.245",
+            "2.161"
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": true
+        },
+        {
+          "shubetsu": "KeiryoChi",
+          "daimidashi": "n 計量値",
+          "shomidashi": "",
+          "batchNo": 1,
+          "atai": [
+            "549",
+            "206.8",
+            "792",
+            "534",
+            "1446",
+            "4.91",
+            "3.29"
+          ],
+          "tanni": "kg",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "KeiryoChi",
+          "daimidashi": "n 計量値",
+          "shomidashi": "",
+          "batchNo": 2,
+          "atai": [
+            "546",
+            "205.2",
+            "797",
+            "534",
+            "1455",
+            "4.92",
+            "3.30"
+          ],
+          "tanni": "kg",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "KeiryoKei",
+          "daimidashi": "p 運搬車1台分計量値計",
+          "shomidashi": "",
+          "batchNo": null,
+          "atai": [
+            "1095",
+            "412.0",
+            "1589",
+            "1068",
+            "2901",
+            "9.83",
+            "6.59"
+          ],
+          "tanni": "kg",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "TanniB",
+          "daimidashi": "運搬車1台平均単位量〔B〕",
+          "shomidashi": "",
+          "batchNo": null,
+          "atai": [
+            "359.6",
+            "135.30",
+            "872.5",
+            null,
+            "952.7",
+            "3.228",
+            "2.164"
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": true
+        },
+        {
+          "shubetsu": "Sa",
+          "daimidashi": "差（B－A）÷A×100",
+          "shomidashi": "",
+          "batchNo": null,
+          "atai": [
+            "-0.08%",
+            "-0.05%",
+            "+0.25%",
+            null,
+            "+0.66%",
+            "-0.52%",
+            "+0.14%"
+          ],
+          "tanni": "",
+          "isKetsugo": true
+        },
+        {
+          "shubetsu": "HanteiKijun",
+          "daimidashi": "合否判定基準",
+          "shomidashi": "",
+          "batchNo": null,
+          "atai": [
+            "±0.05%",
+            "±1%",
+            "±3%",
+            null,
+            "±3%",
+            "±3%",
+            "±3%"
+          ],
+          "tanni": "",
+          "isKetsugo": true
+        },
+        {
+          "shubetsu": "Hantei",
+          "daimidashi": "合否判定",
+          "shomidashi": "",
+          "batchNo": null,
+          "atai": [
+            "不合格",
+            "合格",
+            "合格",
+            null,
+            "合格",
+            "合格",
+            "合格"
+          ],
+          "tanni": "",
+          "isKetsugo": true
+        },
+        {
+          "shubetsu": "GyakuYoryoHenko",
+          "daimidashi": "q 容量変更",
+          "shomidashi": "(1.50m3)",
+          "batchNo": 1,
+          "atai": [
+            "366.0000",
+            "137.8667",
+            "528.0000",
+            "356.0000",
+            "964.0000",
+            "3.2733",
+            "2.1933"
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "GyakuYoryoHenko",
+          "daimidashi": "q 容量変更",
+          "shomidashi": "(1.50m3)",
+          "batchNo": 2,
+          "atai": [
+            "364.0000",
+            "136.8000",
+            "531.3333",
+            "356.0000",
+            "970.0000",
+            "3.2800",
+            "2.2000"
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "GyakuHyomensuiHoseiChi",
+          "daimidashi": "r 表面水補正値",
+          "shomidashi": "",
+          "batchNo": 1,
+          "atai": [
+            null,
+            "36.0820",
+            "-13.3801",
+            "-16.9524",
+            "-5.7495",
+            null,
+            null
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "GyakuHyomensuiHoseiChi",
+          "daimidashi": "r 表面水補正値",
+          "shomidashi": "",
+          "batchNo": 2,
+          "atai": [
+            null,
+            "37.5007",
+            "-14.4721",
+            "-15.3301",
+            "-7.6984",
+            null,
+            null
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "GyakuHyomensuiHosei",
+          "daimidashi": "s 表面水補正",
+          "shomidashi": "",
+          "batchNo": 1,
+          "atai": [
+            null,
+            "173.9487",
+            "514.6199",
+            "339.0476",
+            "958.2505",
+            null,
+            null
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "GyakuHyomensuiHosei",
+          "daimidashi": "s 表面水補正",
+          "shomidashi": "",
+          "batchNo": 2,
+          "atai": [
+            null,
+            "174.3007",
+            "516.8612",
+            "340.6699",
+            "962.3016",
+            null,
+            null
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "GyakuMarume",
+          "daimidashi": "t 丸め",
+          "shomidashi": "",
+          "batchNo": 1,
+          "atai": [
+            "366",
+            "173.9",
+            "515",
+            "339",
+            "958",
+            "3.27",
+            "2.19"
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "GyakuMarume",
+          "daimidashi": "t 丸め",
+          "shomidashi": "",
+          "batchNo": 2,
+          "atai": [
+            "364",
+            "174.3",
+            "517",
+            "341",
+            "962",
+            "3.28",
+            "2.20"
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "GyakuYosekiHosho",
+          "daimidashi": "u 容積保証（1.015）",
+          "shomidashi": "",
+          "batchNo": 1,
+          "atai": [
+            "360.5911",
+            "171.3300",
+            "507.3892",
+            "333.9901",
+            "943.8424",
+            "3.2217",
+            "2.1576"
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "GyakuYosekiHosho",
+          "daimidashi": "u 容積保証（1.015）",
+          "shomidashi": "",
+          "batchNo": 2,
+          "atai": [
+            "358.6207",
+            "171.7241",
+            "509.3596",
+            "335.9606",
+            "947.7833",
+            "3.2315",
+            "2.1675"
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "GyakuMarume2",
+          "daimidashi": "v 丸め",
+          "shomidashi": "",
+          "batchNo": 1,
+          "atai": [
+            "361",
+            "171.3",
+            "507",
+            "334",
+            "944",
+            "3.22",
+            "2.16"
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "GyakuMarume2",
+          "daimidashi": "v 丸め",
+          "shomidashi": "",
+          "batchNo": 2,
+          "atai": [
+            "359",
+            "171.7",
+            "509",
+            "336",
+            "948",
+            "3.23",
+            "2.17"
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        },
+        {
+          "shubetsu": "GyakusanHaigoChi",
+          "daimidashi": "w 逆算した配合値〔単位量〕",
+          "shomidashi": "",
+          "batchNo": null,
+          "atai": [
+            "360",
+            "171.5",
+            "508",
+            "335",
+            "946",
+            "3.23",
+            "2.17"
+          ],
+          "tanni": "kg/m3",
+          "isKetsugo": false
+        }
+      ],
+      "injiGyoSu": {
+        "kijunOn": 39,
+        "kijunOff": 38
+      }
+    }
+  }
+]

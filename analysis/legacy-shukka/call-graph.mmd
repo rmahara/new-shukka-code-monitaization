@@ -1,0 +1,40 @@
+graph TD
+  start["D1 起動・メニュー"]
+  tanniryo["D10 帳票:単位量一覧"]
+  db["D2 DBアクセス基盤"]
+  schema["D3 スキーマ初期化・移行"]
+  ui["D4 画面共通部品"]
+  rules["D5 キー・区分・丸め・設定"]
+  master["D6 マスタ保守"]
+  shukka["D7 出荷業務"]
+  rpt_common["D8 帳票共通"]
+  nonyusho["D9 帳票:納入書"]
+  master -->|8| db
+  master -->|6| rules
+  master -->|1| schema
+  master -->|3| tanniryo
+  master -->|8| ui
+  nonyusho -->|1| db
+  nonyusho -->|1| rpt_common
+  nonyusho -->|5| rules
+  nonyusho -->|3| tanniryo
+  nonyusho -->|1| ui
+  rules -->|2| db
+  schema -->|4| db
+  schema -->|6| rules
+  shukka -->|8| db
+  shukka -->|1| nonyusho
+  shukka -->|6| rules
+  shukka -->|13| ui
+  start -->|1| db
+  start -->|3| master
+  start -->|1| schema
+  start -->|3| shukka
+  start -->|1| tanniryo
+  start -->|1| ui
+  tanniryo -->|2| db
+  tanniryo -->|1| rpt_common
+  tanniryo -->|13| rules
+  tanniryo -->|3| ui
+  ui -->|3| db
+  style start fill:#cc785c,color:#fff

@@ -1,0 +1,88 @@
+[
+  {
+    "id": "F03",
+    "header": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": "001-01",
+      "sekoshaMei": "架空開発株式会社",
+      "genbaMei": "架空中央倉庫新築工事",
+      "haigoNo": "A04163",
+      "yobikata": "普通 21-15-20 N",
+      "shaBan": "101",
+      "seizoRyo": "3.0",
+      "ruikeiDaisu": 1,
+      "hatsuJikoku": "08:10",
+      "yosekiWarimashi": "1.000"
+    },
+    "bins": [
+      {
+        "binNo": 8,
+        "zairyoKbn": 1,
+        "zairyoMei": "セメント",
+        "keiryoKeta": 0,
+        "shiyo": true,
+        "binKigo": "C1"
+      },
+      {
+        "binNo": 7,
+        "zairyoKbn": 3,
+        "zairyoMei": "水",
+        "keiryoKeta": 1,
+        "shiyo": true,
+        "binKigo": "W1"
+      },
+      {
+        "binNo": 4,
+        "zairyoKbn": 4,
+        "zairyoMei": "細骨材",
+        "keiryoKeta": 0,
+        "shiyo": true,
+        "binKigo": "S1"
+      },
+      {
+        "binNo": 1,
+        "zairyoKbn": 5,
+        "zairyoMei": "粗骨材",
+        "keiryoKeta": 0,
+        "shiyo": true,
+        "binKigo": "G1"
+      }
+    ],
+    "haigoTanni": [
+      {
+        "binNo": 4,
+        "tanniRyo": "788",
+        "shijiRyo": null
+      }
+    ],
+    "dokaju": [
+      {
+        "batchNo": 1,
+        "binNo": 4,
+        "neriRyo": "2.0",
+        "setteiChi": "1576",
+        "keiryoChi": "1576",
+        "hyomensuiRitsu": "0.0",
+        "keiryoJikoku": ""
+      },
+      {
+        "batchNo": 2,
+        "binNo": 4,
+        "neriRyo": "1.0",
+        "setteiChi": "790",
+        "keiryoChi": "790",
+        "hyomensuiRitsu": "0.0",
+        "keiryoJikoku": ""
+      }
+    ],
+    "hanteiKijun": {
+      "1": "1",
+      "2": "1",
+      "3": "1",
+      "4": "1",
+      "5": "1",
+      "6": "1"
+    },
+    "gosaInjiKeta": 0
+  }
+]

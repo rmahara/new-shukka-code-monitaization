@@ -1,0 +1,100 @@
+[
+  {
+    "id": "spec-165-330",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '330' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '165' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "half-up-166.5-330",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '330' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '166.5' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "below-half",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '1600' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '661.99' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "exact-half-1600",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '1600' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '662' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "cement-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = NULL WHERE HAIGO_NO = 'A05301' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '165' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "cement-zero",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '0' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '165' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "water-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '330' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = NULL WHERE HAIGO_NO = 'A05301' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  }
+]

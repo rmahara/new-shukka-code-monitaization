@@ -1,0 +1,2490 @@
+[
+  {
+    "id": "F0001",
+    "result": null
+  },
+  {
+    "id": "F0002",
+    "result": null
+  },
+  {
+    "id": "F0003",
+    "result": null
+  },
+  {
+    "id": "F0004",
+    "result": null
+  },
+  {
+    "id": "F0005",
+    "result": null
+  },
+  {
+    "id": "F0006",
+    "result": null
+  },
+  {
+    "id": "F0007",
+    "result": null
+  },
+  {
+    "id": "F0008",
+    "result": null
+  },
+  {
+    "id": "F0009",
+    "result": null
+  },
+  {
+    "id": "F0010",
+    "result": null
+  },
+  {
+    "id": "F0011",
+    "result": null
+  },
+  {
+    "id": "F0012",
+    "result": null
+  },
+  {
+    "id": "F0013",
+    "result": null
+  },
+  {
+    "id": "F0014",
+    "result": null
+  },
+  {
+    "id": "F0015",
+    "result": null
+  },
+  {
+    "id": "F0016",
+    "result": null
+  },
+  {
+    "id": "F0017",
+    "result": null
+  },
+  {
+    "id": "F0018",
+    "result": null
+  },
+  {
+    "id": "F0019",
+    "result": "0"
+  },
+  {
+    "id": "F0020",
+    "result": "0%"
+  },
+  {
+    "id": "F0021",
+    "result": "0.0"
+  },
+  {
+    "id": "F0022",
+    "result": "0.0%"
+  },
+  {
+    "id": "F0023",
+    "result": "0.00"
+  },
+  {
+    "id": "F0024",
+    "result": "0.00%"
+  },
+  {
+    "id": "F0025",
+    "result": "0.000"
+  },
+  {
+    "id": "F0026",
+    "result": "0.000%"
+  },
+  {
+    "id": "F0027",
+    "result": "0.0000"
+  },
+  {
+    "id": "F0028",
+    "result": "0.0000%"
+  },
+  {
+    "id": "F0029",
+    "result": "0.000000000000"
+  },
+  {
+    "id": "F0030",
+    "result": "0.0000000000000000000000000000"
+  },
+  {
+    "id": "F0031",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0032",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0033",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0034",
+    "result": "0"
+  },
+  {
+    "id": "F0035",
+    "result": "0%"
+  },
+  {
+    "id": "F0036",
+    "result": "0.0"
+  },
+  {
+    "id": "F0037",
+    "result": "0.0%"
+  },
+  {
+    "id": "F0038",
+    "result": "0.00"
+  },
+  {
+    "id": "F0039",
+    "result": "0.00%"
+  },
+  {
+    "id": "F0040",
+    "result": "0.000"
+  },
+  {
+    "id": "F0041",
+    "result": "0.000%"
+  },
+  {
+    "id": "F0042",
+    "result": "0.0000"
+  },
+  {
+    "id": "F0043",
+    "result": "0.0000%"
+  },
+  {
+    "id": "F0044",
+    "result": "0.000000000000"
+  },
+  {
+    "id": "F0045",
+    "result": "0.0000000000000000000000000000"
+  },
+  {
+    "id": "F0046",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0047",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0048",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0049",
+    "result": "0"
+  },
+  {
+    "id": "F0050",
+    "result": "0%"
+  },
+  {
+    "id": "F0051",
+    "result": "0.0"
+  },
+  {
+    "id": "F0052",
+    "result": "0.0%"
+  },
+  {
+    "id": "F0053",
+    "result": "0.00"
+  },
+  {
+    "id": "F0054",
+    "result": "0.00%"
+  },
+  {
+    "id": "F0055",
+    "result": "0.000"
+  },
+  {
+    "id": "F0056",
+    "result": "0.000%"
+  },
+  {
+    "id": "F0057",
+    "result": "0.0000"
+  },
+  {
+    "id": "F0058",
+    "result": "0.0000%"
+  },
+  {
+    "id": "F0059",
+    "result": "0.000000000000"
+  },
+  {
+    "id": "F0060",
+    "result": "0.0000000000000000000000000000"
+  },
+  {
+    "id": "F0061",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0062",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0063",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0064",
+    "result": "0"
+  },
+  {
+    "id": "F0065",
+    "result": "0%"
+  },
+  {
+    "id": "F0066",
+    "result": "0.0"
+  },
+  {
+    "id": "F0067",
+    "result": "0.0%"
+  },
+  {
+    "id": "F0068",
+    "result": "0.00"
+  },
+  {
+    "id": "F0069",
+    "result": "0.00%"
+  },
+  {
+    "id": "F0070",
+    "result": "0.000"
+  },
+  {
+    "id": "F0071",
+    "result": "0.000%"
+  },
+  {
+    "id": "F0072",
+    "result": "0.0000"
+  },
+  {
+    "id": "F0073",
+    "result": "0.0000%"
+  },
+  {
+    "id": "F0074",
+    "result": "0.000000000000"
+  },
+  {
+    "id": "F0075",
+    "result": "0.0000000000000000000000000000"
+  },
+  {
+    "id": "F0076",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0077",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0078",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0079",
+    "result": "1"
+  },
+  {
+    "id": "F0080",
+    "result": "+1%"
+  },
+  {
+    "id": "F0081",
+    "result": "0.5"
+  },
+  {
+    "id": "F0082",
+    "result": "+0.5%"
+  },
+  {
+    "id": "F0083",
+    "result": "0.50"
+  },
+  {
+    "id": "F0084",
+    "result": "+0.50%"
+  },
+  {
+    "id": "F0085",
+    "result": "0.500"
+  },
+  {
+    "id": "F0086",
+    "result": "+0.500%"
+  },
+  {
+    "id": "F0087",
+    "result": "0.5000"
+  },
+  {
+    "id": "F0088",
+    "result": "+0.5000%"
+  },
+  {
+    "id": "F0089",
+    "result": "0.500000000000"
+  },
+  {
+    "id": "F0090",
+    "result": "0.5000000000000000000000000000"
+  },
+  {
+    "id": "F0091",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0092",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0093",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0094",
+    "result": "2"
+  },
+  {
+    "id": "F0095",
+    "result": "+2%"
+  },
+  {
+    "id": "F0096",
+    "result": "1.5"
+  },
+  {
+    "id": "F0097",
+    "result": "+1.5%"
+  },
+  {
+    "id": "F0098",
+    "result": "1.50"
+  },
+  {
+    "id": "F0099",
+    "result": "+1.50%"
+  },
+  {
+    "id": "F0100",
+    "result": "1.500"
+  },
+  {
+    "id": "F0101",
+    "result": "+1.500%"
+  },
+  {
+    "id": "F0102",
+    "result": "1.5000"
+  },
+  {
+    "id": "F0103",
+    "result": "+1.5000%"
+  },
+  {
+    "id": "F0104",
+    "result": "1.500000000000"
+  },
+  {
+    "id": "F0105",
+    "result": "+1.500000000000%"
+  },
+  {
+    "id": "F0106",
+    "result": "1.5000000000000000000000000000"
+  },
+  {
+    "id": "F0107",
+    "result": "+1.5000000000000000000000000000%"
+  },
+  {
+    "id": "F0108",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0109",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0110",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0111",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0112",
+    "result": "3"
+  },
+  {
+    "id": "F0113",
+    "result": "+3%"
+  },
+  {
+    "id": "F0114",
+    "result": "2.5"
+  },
+  {
+    "id": "F0115",
+    "result": "+2.5%"
+  },
+  {
+    "id": "F0116",
+    "result": "2.50"
+  },
+  {
+    "id": "F0117",
+    "result": "+2.50%"
+  },
+  {
+    "id": "F0118",
+    "result": "2.500"
+  },
+  {
+    "id": "F0119",
+    "result": "+2.500%"
+  },
+  {
+    "id": "F0120",
+    "result": "2.5000"
+  },
+  {
+    "id": "F0121",
+    "result": "+2.5000%"
+  },
+  {
+    "id": "F0122",
+    "result": "2.500000000000"
+  },
+  {
+    "id": "F0123",
+    "result": "2.5000000000000000000000000000"
+  },
+  {
+    "id": "F0124",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0125",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0126",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0127",
+    "result": "-1"
+  },
+  {
+    "id": "F0128",
+    "result": "-1%"
+  },
+  {
+    "id": "F0129",
+    "result": "-0.5"
+  },
+  {
+    "id": "F0130",
+    "result": "-0.5%"
+  },
+  {
+    "id": "F0131",
+    "result": "-0.50"
+  },
+  {
+    "id": "F0132",
+    "result": "-0.50%"
+  },
+  {
+    "id": "F0133",
+    "result": "-0.500"
+  },
+  {
+    "id": "F0134",
+    "result": "-0.500%"
+  },
+  {
+    "id": "F0135",
+    "result": "-0.5000"
+  },
+  {
+    "id": "F0136",
+    "result": "-0.5000%"
+  },
+  {
+    "id": "F0137",
+    "result": "-0.500000000000"
+  },
+  {
+    "id": "F0138",
+    "result": "-0.5000000000000000000000000000"
+  },
+  {
+    "id": "F0139",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0140",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0141",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0142",
+    "result": "-2"
+  },
+  {
+    "id": "F0143",
+    "result": "-2%"
+  },
+  {
+    "id": "F0144",
+    "result": "-1.5"
+  },
+  {
+    "id": "F0145",
+    "result": "-1.5%"
+  },
+  {
+    "id": "F0146",
+    "result": "-1.50"
+  },
+  {
+    "id": "F0147",
+    "result": "-1.50%"
+  },
+  {
+    "id": "F0148",
+    "result": "-1.500"
+  },
+  {
+    "id": "F0149",
+    "result": "-1.500%"
+  },
+  {
+    "id": "F0150",
+    "result": "-1.5000"
+  },
+  {
+    "id": "F0151",
+    "result": "-1.5000%"
+  },
+  {
+    "id": "F0152",
+    "result": "-1.500000000000"
+  },
+  {
+    "id": "F0153",
+    "result": "-1.5000000000000000000000000000"
+  },
+  {
+    "id": "F0154",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0155",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0156",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0157",
+    "result": "-3"
+  },
+  {
+    "id": "F0158",
+    "result": "-3%"
+  },
+  {
+    "id": "F0159",
+    "result": "-2.5"
+  },
+  {
+    "id": "F0160",
+    "result": "-2.5%"
+  },
+  {
+    "id": "F0161",
+    "result": "-2.50"
+  },
+  {
+    "id": "F0162",
+    "result": "-2.50%"
+  },
+  {
+    "id": "F0163",
+    "result": "-2.500"
+  },
+  {
+    "id": "F0164",
+    "result": "-2.500%"
+  },
+  {
+    "id": "F0165",
+    "result": "-2.5000"
+  },
+  {
+    "id": "F0166",
+    "result": "-2.5000%"
+  },
+  {
+    "id": "F0167",
+    "result": "-2.500000000000"
+  },
+  {
+    "id": "F0168",
+    "result": "-2.5000000000000000000000000000"
+  },
+  {
+    "id": "F0169",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0170",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0171",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0172",
+    "result": "0"
+  },
+  {
+    "id": "F0173",
+    "result": "+0%"
+  },
+  {
+    "id": "F0174",
+    "result": "0.1"
+  },
+  {
+    "id": "F0175",
+    "result": "+0.1%"
+  },
+  {
+    "id": "F0176",
+    "result": "0.05"
+  },
+  {
+    "id": "F0177",
+    "result": "+0.05%"
+  },
+  {
+    "id": "F0178",
+    "result": "0.050"
+  },
+  {
+    "id": "F0179",
+    "result": "+0.050%"
+  },
+  {
+    "id": "F0180",
+    "result": "0.0500"
+  },
+  {
+    "id": "F0181",
+    "result": "+0.0500%"
+  },
+  {
+    "id": "F0182",
+    "result": "0.050000000000"
+  },
+  {
+    "id": "F0183",
+    "result": "0.0500000000000000000000000000"
+  },
+  {
+    "id": "F0184",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0185",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0186",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0187",
+    "result": "0"
+  },
+  {
+    "id": "F0188",
+    "result": "+0%"
+  },
+  {
+    "id": "F0189",
+    "result": "0.0"
+  },
+  {
+    "id": "F0190",
+    "result": "+0.0%"
+  },
+  {
+    "id": "F0191",
+    "result": "0.01"
+  },
+  {
+    "id": "F0192",
+    "result": "+0.01%"
+  },
+  {
+    "id": "F0193",
+    "result": "0.005"
+  },
+  {
+    "id": "F0194",
+    "result": "+0.005%"
+  },
+  {
+    "id": "F0195",
+    "result": "0.0050"
+  },
+  {
+    "id": "F0196",
+    "result": "+0.0050%"
+  },
+  {
+    "id": "F0197",
+    "result": "0.005000000000"
+  },
+  {
+    "id": "F0198",
+    "result": "0.0050000000000000000000000000"
+  },
+  {
+    "id": "F0199",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0200",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0201",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0202",
+    "result": "0"
+  },
+  {
+    "id": "F0203",
+    "result": "+0%"
+  },
+  {
+    "id": "F0204",
+    "result": "0.0"
+  },
+  {
+    "id": "F0205",
+    "result": "+0.0%"
+  },
+  {
+    "id": "F0206",
+    "result": "0.00"
+  },
+  {
+    "id": "F0207",
+    "result": "+0.00%"
+  },
+  {
+    "id": "F0208",
+    "result": "0.001"
+  },
+  {
+    "id": "F0209",
+    "result": "+0.001%"
+  },
+  {
+    "id": "F0210",
+    "result": "0.0005"
+  },
+  {
+    "id": "F0211",
+    "result": "+0.0005%"
+  },
+  {
+    "id": "F0212",
+    "result": "0.000500000000"
+  },
+  {
+    "id": "F0213",
+    "result": "0.0005000000000000000000000000"
+  },
+  {
+    "id": "F0214",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0215",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0216",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0217",
+    "result": "1"
+  },
+  {
+    "id": "F0218",
+    "result": "+1%"
+  },
+  {
+    "id": "F0219",
+    "result": "1.0"
+  },
+  {
+    "id": "F0220",
+    "result": "+1.0%"
+  },
+  {
+    "id": "F0221",
+    "result": "1.01"
+  },
+  {
+    "id": "F0222",
+    "result": "+1.01%"
+  },
+  {
+    "id": "F0223",
+    "result": "1.005"
+  },
+  {
+    "id": "F0224",
+    "result": "+1.005%"
+  },
+  {
+    "id": "F0225",
+    "result": "1.0050"
+  },
+  {
+    "id": "F0226",
+    "result": "+1.0050%"
+  },
+  {
+    "id": "F0227",
+    "result": "1.005000000000"
+  },
+  {
+    "id": "F0228",
+    "result": "1.0050000000000000000000000000"
+  },
+  {
+    "id": "F0229",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0230",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0231",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0232",
+    "result": "-1"
+  },
+  {
+    "id": "F0233",
+    "result": "-1%"
+  },
+  {
+    "id": "F0234",
+    "result": "-1.0"
+  },
+  {
+    "id": "F0235",
+    "result": "-1.0%"
+  },
+  {
+    "id": "F0236",
+    "result": "-1.01"
+  },
+  {
+    "id": "F0237",
+    "result": "-1.01%"
+  },
+  {
+    "id": "F0238",
+    "result": "-1.005"
+  },
+  {
+    "id": "F0239",
+    "result": "-1.005%"
+  },
+  {
+    "id": "F0240",
+    "result": "-1.0050"
+  },
+  {
+    "id": "F0241",
+    "result": "-1.0050%"
+  },
+  {
+    "id": "F0242",
+    "result": "-1.005000000000"
+  },
+  {
+    "id": "F0243",
+    "result": "-1.0050000000000000000000000000"
+  },
+  {
+    "id": "F0244",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0245",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0246",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0247",
+    "result": "1"
+  },
+  {
+    "id": "F0248",
+    "result": "+1%"
+  },
+  {
+    "id": "F0249",
+    "result": "1.0"
+  },
+  {
+    "id": "F0250",
+    "result": "+1.0%"
+  },
+  {
+    "id": "F0251",
+    "result": "1.00"
+  },
+  {
+    "id": "F0252",
+    "result": "+1.00%"
+  },
+  {
+    "id": "F0253",
+    "result": "1.005"
+  },
+  {
+    "id": "F0254",
+    "result": "+1.005%"
+  },
+  {
+    "id": "F0255",
+    "result": "1.0050"
+  },
+  {
+    "id": "F0256",
+    "result": "+1.0050%"
+  },
+  {
+    "id": "F0257",
+    "result": "1.004999900000"
+  },
+  {
+    "id": "F0258",
+    "result": "1.0049999000000000000000000000"
+  },
+  {
+    "id": "F0259",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0260",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0261",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0262",
+    "result": "0"
+  },
+  {
+    "id": "F0263",
+    "result": "+0%"
+  },
+  {
+    "id": "F0264",
+    "result": "0.0"
+  },
+  {
+    "id": "F0265",
+    "result": "+0.0%"
+  },
+  {
+    "id": "F0266",
+    "result": "0.00"
+  },
+  {
+    "id": "F0267",
+    "result": "+0.00%"
+  },
+  {
+    "id": "F0268",
+    "result": "0.000"
+  },
+  {
+    "id": "F0269",
+    "result": "+0.000%"
+  },
+  {
+    "id": "F0270",
+    "result": "0.0004"
+  },
+  {
+    "id": "F0271",
+    "result": "+0.0004%"
+  },
+  {
+    "id": "F0272",
+    "result": "0.000400000000"
+  },
+  {
+    "id": "F0273",
+    "result": "0.0004000000000000000000000000"
+  },
+  {
+    "id": "F0274",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0275",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0276",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0277",
+    "result": "0"
+  },
+  {
+    "id": "F0278",
+    "result": "0%"
+  },
+  {
+    "id": "F0279",
+    "result": "0.0"
+  },
+  {
+    "id": "F0280",
+    "result": "0.0%"
+  },
+  {
+    "id": "F0281",
+    "result": "0.00"
+  },
+  {
+    "id": "F0282",
+    "result": "0.00%"
+  },
+  {
+    "id": "F0283",
+    "result": "0.000"
+  },
+  {
+    "id": "F0284",
+    "result": "0.000%"
+  },
+  {
+    "id": "F0285",
+    "result": "-0.0004"
+  },
+  {
+    "id": "F0286",
+    "result": "-0.0004%"
+  },
+  {
+    "id": "F0287",
+    "result": "-0.000400000000"
+  },
+  {
+    "id": "F0288",
+    "result": "-0.000400000000%"
+  },
+  {
+    "id": "F0289",
+    "result": "-0.0004000000000000000000000000"
+  },
+  {
+    "id": "F0290",
+    "result": "-0.0004000000000000000000000000%"
+  },
+  {
+    "id": "F0291",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0292",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0293",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0294",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0295",
+    "result": "0"
+  },
+  {
+    "id": "F0296",
+    "result": "0%"
+  },
+  {
+    "id": "F0297",
+    "result": "0.0"
+  },
+  {
+    "id": "F0298",
+    "result": "0.0%"
+  },
+  {
+    "id": "F0299",
+    "result": "0.00"
+  },
+  {
+    "id": "F0300",
+    "result": "0.00%"
+  },
+  {
+    "id": "F0301",
+    "result": "0.000"
+  },
+  {
+    "id": "F0302",
+    "result": "0.000%"
+  },
+  {
+    "id": "F0303",
+    "result": "-0.0005"
+  },
+  {
+    "id": "F0304",
+    "result": "-0.0005%"
+  },
+  {
+    "id": "F0305",
+    "result": "-0.000490000000"
+  },
+  {
+    "id": "F0306",
+    "result": "-0.0004900000000000000000000000"
+  },
+  {
+    "id": "F0307",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0308",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0309",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0310",
+    "result": "0"
+  },
+  {
+    "id": "F0311",
+    "result": "0%"
+  },
+  {
+    "id": "F0312",
+    "result": "0.0"
+  },
+  {
+    "id": "F0313",
+    "result": "0.0%"
+  },
+  {
+    "id": "F0314",
+    "result": "0.00"
+  },
+  {
+    "id": "F0315",
+    "result": "0.00%"
+  },
+  {
+    "id": "F0316",
+    "result": "-0.001"
+  },
+  {
+    "id": "F0317",
+    "result": "-0.001%"
+  },
+  {
+    "id": "F0318",
+    "result": "-0.0005"
+  },
+  {
+    "id": "F0319",
+    "result": "-0.0005%"
+  },
+  {
+    "id": "F0320",
+    "result": "-0.000500000000"
+  },
+  {
+    "id": "F0321",
+    "result": "-0.0005000000000000000000000000"
+  },
+  {
+    "id": "F0322",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0323",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0324",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0325",
+    "result": "0"
+  },
+  {
+    "id": "F0326",
+    "result": "+0%"
+  },
+  {
+    "id": "F0327",
+    "result": "0.0"
+  },
+  {
+    "id": "F0328",
+    "result": "+0.0%"
+  },
+  {
+    "id": "F0329",
+    "result": "0.00"
+  },
+  {
+    "id": "F0330",
+    "result": "+0.00%"
+  },
+  {
+    "id": "F0331",
+    "result": "0.000"
+  },
+  {
+    "id": "F0332",
+    "result": "+0.000%"
+  },
+  {
+    "id": "F0333",
+    "result": "0.0005"
+  },
+  {
+    "id": "F0334",
+    "result": "+0.0005%"
+  },
+  {
+    "id": "F0335",
+    "result": "0.000499990000"
+  },
+  {
+    "id": "F0336",
+    "result": "0.0004999900000000000000000000"
+  },
+  {
+    "id": "F0337",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0338",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0339",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0340",
+    "result": "123457"
+  },
+  {
+    "id": "F0341",
+    "result": "+123457%"
+  },
+  {
+    "id": "F0342",
+    "result": "123456.8"
+  },
+  {
+    "id": "F0343",
+    "result": "+123456.8%"
+  },
+  {
+    "id": "F0344",
+    "result": "123456.79"
+  },
+  {
+    "id": "F0345",
+    "result": "+123456.79%"
+  },
+  {
+    "id": "F0346",
+    "result": "123456.789"
+  },
+  {
+    "id": "F0347",
+    "result": "+123456.789%"
+  },
+  {
+    "id": "F0348",
+    "result": "123456.7890"
+  },
+  {
+    "id": "F0349",
+    "result": "+123456.7890%"
+  },
+  {
+    "id": "F0350",
+    "result": "123456.789000000000"
+  },
+  {
+    "id": "F0351",
+    "result": "123456.7890000000000000000000000000"
+  },
+  {
+    "id": "F0352",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0353",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0354",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0355",
+    "result": "100"
+  },
+  {
+    "id": "F0356",
+    "result": "+100%"
+  },
+  {
+    "id": "F0357",
+    "result": "100.0"
+  },
+  {
+    "id": "F0358",
+    "result": "+100.0%"
+  },
+  {
+    "id": "F0359",
+    "result": "100.00"
+  },
+  {
+    "id": "F0360",
+    "result": "+100.00%"
+  },
+  {
+    "id": "F0361",
+    "result": "99.995"
+  },
+  {
+    "id": "F0362",
+    "result": "+99.995%"
+  },
+  {
+    "id": "F0363",
+    "result": "99.9950"
+  },
+  {
+    "id": "F0364",
+    "result": "+99.9950%"
+  },
+  {
+    "id": "F0365",
+    "result": "99.995000000000"
+  },
+  {
+    "id": "F0366",
+    "result": "99.9950000000000000000000000000"
+  },
+  {
+    "id": "F0367",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0368",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0369",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0370",
+    "result": "-100"
+  },
+  {
+    "id": "F0371",
+    "result": "-100%"
+  },
+  {
+    "id": "F0372",
+    "result": "-100.0"
+  },
+  {
+    "id": "F0373",
+    "result": "-100.0%"
+  },
+  {
+    "id": "F0374",
+    "result": "-100.00"
+  },
+  {
+    "id": "F0375",
+    "result": "-100.00%"
+  },
+  {
+    "id": "F0376",
+    "result": "-99.995"
+  },
+  {
+    "id": "F0377",
+    "result": "-99.995%"
+  },
+  {
+    "id": "F0378",
+    "result": "-99.9950"
+  },
+  {
+    "id": "F0379",
+    "result": "-99.9950%"
+  },
+  {
+    "id": "F0380",
+    "result": "-99.995000000000"
+  },
+  {
+    "id": "F0381",
+    "result": "-99.9950000000000000000000000000"
+  },
+  {
+    "id": "F0382",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0383",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0384",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0385",
+    "result": "10"
+  },
+  {
+    "id": "F0386",
+    "result": "+10%"
+  },
+  {
+    "id": "F0387",
+    "result": "10.0"
+  },
+  {
+    "id": "F0388",
+    "result": "+10.0%"
+  },
+  {
+    "id": "F0389",
+    "result": "10.00"
+  },
+  {
+    "id": "F0390",
+    "result": "+10.00%"
+  },
+  {
+    "id": "F0391",
+    "result": "10.000"
+  },
+  {
+    "id": "F0392",
+    "result": "+10.000%"
+  },
+  {
+    "id": "F0393",
+    "result": "9.9999"
+  },
+  {
+    "id": "F0394",
+    "result": "+9.9999%"
+  },
+  {
+    "id": "F0395",
+    "result": "9.999900000000"
+  },
+  {
+    "id": "F0396",
+    "result": "9.9999000000000000000000000000"
+  },
+  {
+    "id": "F0397",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0398",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0399",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0400",
+    "result": "1"
+  },
+  {
+    "id": "F0401",
+    "result": "+1%"
+  },
+  {
+    "id": "F0402",
+    "result": "1.0"
+  },
+  {
+    "id": "F0403",
+    "result": "+1.0%"
+  },
+  {
+    "id": "F0404",
+    "result": "1.00"
+  },
+  {
+    "id": "F0405",
+    "result": "+1.00%"
+  },
+  {
+    "id": "F0406",
+    "result": "1.000"
+  },
+  {
+    "id": "F0407",
+    "result": "+1.000%"
+  },
+  {
+    "id": "F0408",
+    "result": "1.0000"
+  },
+  {
+    "id": "F0409",
+    "result": "+1.0000%"
+  },
+  {
+    "id": "F0410",
+    "result": "0.999999900000"
+  },
+  {
+    "id": "F0411",
+    "result": "0.9999999000000000000000000000"
+  },
+  {
+    "id": "F0412",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0413",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0414",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0415",
+    "result": "0"
+  },
+  {
+    "id": "F0416",
+    "result": "+0%"
+  },
+  {
+    "id": "F0417",
+    "result": "0.0"
+  },
+  {
+    "id": "F0418",
+    "result": "+0.0%"
+  },
+  {
+    "id": "F0419",
+    "result": "0.00"
+  },
+  {
+    "id": "F0420",
+    "result": "+0.00%"
+  },
+  {
+    "id": "F0421",
+    "result": "0.000"
+  },
+  {
+    "id": "F0422",
+    "result": "+0.000%"
+  },
+  {
+    "id": "F0423",
+    "result": "0.0000"
+  },
+  {
+    "id": "F0424",
+    "result": "+0.0000%"
+  },
+  {
+    "id": "F0425",
+    "result": "0.000000000100"
+  },
+  {
+    "id": "F0426",
+    "result": "0.0000000001000000000000000000"
+  },
+  {
+    "id": "F0427",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0428",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0429",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0430",
+    "result": "0"
+  },
+  {
+    "id": "F0431",
+    "result": "0%"
+  },
+  {
+    "id": "F0432",
+    "result": "0.0"
+  },
+  {
+    "id": "F0433",
+    "result": "0.0%"
+  },
+  {
+    "id": "F0434",
+    "result": "0.00"
+  },
+  {
+    "id": "F0435",
+    "result": "0.00%"
+  },
+  {
+    "id": "F0436",
+    "result": "0.000"
+  },
+  {
+    "id": "F0437",
+    "result": "0.000%"
+  },
+  {
+    "id": "F0438",
+    "result": "0.0000"
+  },
+  {
+    "id": "F0439",
+    "result": "0.0000%"
+  },
+  {
+    "id": "F0440",
+    "result": "-0.000000000100"
+  },
+  {
+    "id": "F0441",
+    "result": "-0.0000000001000000000000000000"
+  },
+  {
+    "id": "F0442",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0443",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0444",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0445",
+    "result": "0"
+  },
+  {
+    "id": "F0446",
+    "result": "+0%"
+  },
+  {
+    "id": "F0447",
+    "result": "0.0"
+  },
+  {
+    "id": "F0448",
+    "result": "+0.0%"
+  },
+  {
+    "id": "F0449",
+    "result": "0.00"
+  },
+  {
+    "id": "F0450",
+    "result": "+0.00%"
+  },
+  {
+    "id": "F0451",
+    "result": "0.000"
+  },
+  {
+    "id": "F0452",
+    "result": "+0.000%"
+  },
+  {
+    "id": "F0453",
+    "result": "0.0000"
+  },
+  {
+    "id": "F0454",
+    "result": "+0.0000%"
+  },
+  {
+    "id": "F0455",
+    "result": "0.000000000000"
+  },
+  {
+    "id": "F0456",
+    "result": "0.0000000000000000000000000001"
+  },
+  {
+    "id": "F0457",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0458",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0459",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0460",
+    "result": "0"
+  },
+  {
+    "id": "F0461",
+    "result": "0%"
+  },
+  {
+    "id": "F0462",
+    "result": "0.0"
+  },
+  {
+    "id": "F0463",
+    "result": "0.0%"
+  },
+  {
+    "id": "F0464",
+    "result": "0.00"
+  },
+  {
+    "id": "F0465",
+    "result": "0.00%"
+  },
+  {
+    "id": "F0466",
+    "result": "0.000"
+  },
+  {
+    "id": "F0467",
+    "result": "0.000%"
+  },
+  {
+    "id": "F0468",
+    "result": "0.0000"
+  },
+  {
+    "id": "F0469",
+    "result": "0.0000%"
+  },
+  {
+    "id": "F0470",
+    "result": "0.000000000000"
+  },
+  {
+    "id": "F0471",
+    "result": "-0.0000000000000000000000000001"
+  },
+  {
+    "id": "F0472",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0473",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0474",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0475",
+    "result": "79228162514264337593543950335"
+  },
+  {
+    "id": "F0476",
+    "result": "+79228162514264337593543950335%"
+  },
+  {
+    "id": "F0477",
+    "result": "79228162514264337593543950335.0"
+  },
+  {
+    "id": "F0478",
+    "result": "+79228162514264337593543950335.0%"
+  },
+  {
+    "id": "F0479",
+    "result": "79228162514264337593543950335.00"
+  },
+  {
+    "id": "F0480",
+    "result": "+79228162514264337593543950335.00%"
+  },
+  {
+    "id": "F0481",
+    "result": "79228162514264337593543950335.000"
+  },
+  {
+    "id": "F0482",
+    "result": "+79228162514264337593543950335.000%"
+  },
+  {
+    "id": "F0483",
+    "result": "79228162514264337593543950335.0000"
+  },
+  {
+    "id": "F0484",
+    "result": "+79228162514264337593543950335.0000%"
+  },
+  {
+    "id": "F0485",
+    "result": "79228162514264337593543950335.000000000000"
+  },
+  {
+    "id": "F0486",
+    "result": "+79228162514264337593543950335.000000000000%"
+  },
+  {
+    "id": "F0487",
+    "result": "79228162514264337593543950335.0000000000000000000000000000"
+  },
+  {
+    "id": "F0488",
+    "result": "+79228162514264337593543950335.0000000000000000000000000000%"
+  },
+  {
+    "id": "F0489",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0490",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0491",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0492",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0493",
+    "result": "-79228162514264337593543950335"
+  },
+  {
+    "id": "F0494",
+    "result": "-79228162514264337593543950335%"
+  },
+  {
+    "id": "F0495",
+    "result": "-79228162514264337593543950335.0"
+  },
+  {
+    "id": "F0496",
+    "result": "-79228162514264337593543950335.0%"
+  },
+  {
+    "id": "F0497",
+    "result": "-79228162514264337593543950335.00"
+  },
+  {
+    "id": "F0498",
+    "result": "-79228162514264337593543950335.00%"
+  },
+  {
+    "id": "F0499",
+    "result": "-79228162514264337593543950335.000"
+  },
+  {
+    "id": "F0500",
+    "result": "-79228162514264337593543950335.000%"
+  },
+  {
+    "id": "F0501",
+    "result": "-79228162514264337593543950335.0000"
+  },
+  {
+    "id": "F0502",
+    "result": "-79228162514264337593543950335.0000%"
+  },
+  {
+    "id": "F0503",
+    "result": "-79228162514264337593543950335.000000000000"
+  },
+  {
+    "id": "F0504",
+    "result": "-79228162514264337593543950335.0000000000000000000000000000"
+  },
+  {
+    "id": "F0505",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0506",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0507",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0508",
+    "result": "12345678901234567890"
+  },
+  {
+    "id": "F0509",
+    "result": "+12345678901234567890%"
+  },
+  {
+    "id": "F0510",
+    "result": "12345678901234567890.1"
+  },
+  {
+    "id": "F0511",
+    "result": "+12345678901234567890.1%"
+  },
+  {
+    "id": "F0512",
+    "result": "12345678901234567890.12"
+  },
+  {
+    "id": "F0513",
+    "result": "+12345678901234567890.12%"
+  },
+  {
+    "id": "F0514",
+    "result": "12345678901234567890.123"
+  },
+  {
+    "id": "F0515",
+    "result": "+12345678901234567890.123%"
+  },
+  {
+    "id": "F0516",
+    "result": "12345678901234567890.1235"
+  },
+  {
+    "id": "F0517",
+    "result": "+12345678901234567890.1235%"
+  },
+  {
+    "id": "F0518",
+    "result": "12345678901234567890.123456780000"
+  },
+  {
+    "id": "F0519",
+    "result": "12345678901234567890.1234567800000000000000000000"
+  },
+  {
+    "id": "F0520",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0521",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0522",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0523",
+    "result": "7"
+  },
+  {
+    "id": "F0524",
+    "result": "+7%"
+  },
+  {
+    "id": "F0525",
+    "result": "7.3"
+  },
+  {
+    "id": "F0526",
+    "result": "+7.3%"
+  },
+  {
+    "id": "F0527",
+    "result": "7.25"
+  },
+  {
+    "id": "F0528",
+    "result": "+7.25%"
+  },
+  {
+    "id": "F0529",
+    "result": "7.250"
+  },
+  {
+    "id": "F0530",
+    "result": "+7.250%"
+  },
+  {
+    "id": "F0531",
+    "result": "7.2500"
+  },
+  {
+    "id": "F0532",
+    "result": "+7.2500%"
+  },
+  {
+    "id": "F0533",
+    "result": "7.250000000000"
+  },
+  {
+    "id": "F0534",
+    "result": "7.2500000000000000000000000000"
+  },
+  {
+    "id": "F0535",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0536",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0537",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0538",
+    "result": "100"
+  },
+  {
+    "id": "F0539",
+    "result": "+100%"
+  },
+  {
+    "id": "F0540",
+    "result": "100.0"
+  },
+  {
+    "id": "F0541",
+    "result": "+100.0%"
+  },
+  {
+    "id": "F0542",
+    "result": "100.00"
+  },
+  {
+    "id": "F0543",
+    "result": "+100.00%"
+  },
+  {
+    "id": "F0544",
+    "result": "100.000"
+  },
+  {
+    "id": "F0545",
+    "result": "+100.000%"
+  },
+  {
+    "id": "F0546",
+    "result": "100.0000"
+  },
+  {
+    "id": "F0547",
+    "result": "+100.0000%"
+  },
+  {
+    "id": "F0548",
+    "result": "100.000000000000"
+  },
+  {
+    "id": "F0549",
+    "result": "100.0000000000000000000000000000"
+  },
+  {
+    "id": "F0550",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0551",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0552",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0553",
+    "result": "100000"
+  },
+  {
+    "id": "F0554",
+    "result": "+100000%"
+  },
+  {
+    "id": "F0555",
+    "result": "100000.0"
+  },
+  {
+    "id": "F0556",
+    "result": "+100000.0%"
+  },
+  {
+    "id": "F0557",
+    "result": "100000.00"
+  },
+  {
+    "id": "F0558",
+    "result": "+100000.00%"
+  },
+  {
+    "id": "F0559",
+    "result": "100000.000"
+  },
+  {
+    "id": "F0560",
+    "result": "+100000.000%"
+  },
+  {
+    "id": "F0561",
+    "result": "100000.0000"
+  },
+  {
+    "id": "F0562",
+    "result": "+100000.0000%"
+  },
+  {
+    "id": "F0563",
+    "result": "100000.000000000000"
+  },
+  {
+    "id": "F0564",
+    "result": "100000.0000000000000000000000000000"
+  },
+  {
+    "id": "F0565",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0566",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0567",
+    "error": "ArgumentOutOfRangeException"
+  },
+  {
+    "id": "F0568",
+    "result": null
+  },
+  {
+    "id": "F0569",
+    "result": "±0%"
+  },
+  {
+    "id": "F0570",
+    "result": "±0%"
+  },
+  {
+    "id": "F0571",
+    "result": "±0%"
+  },
+  {
+    "id": "F0572",
+    "result": "±0%"
+  },
+  {
+    "id": "F0573",
+    "result": "±0.5%"
+  },
+  {
+    "id": "F0574",
+    "result": "±1.5%"
+  },
+  {
+    "id": "F0575",
+    "result": "±2.5%"
+  },
+  {
+    "id": "F0576",
+    "result": "±-0.5%"
+  },
+  {
+    "id": "F0577",
+    "result": "±-1.5%"
+  },
+  {
+    "id": "F0578",
+    "result": "±-2.5%"
+  },
+  {
+    "id": "F0579",
+    "result": "±0.05%"
+  },
+  {
+    "id": "F0580",
+    "result": "±0.005%"
+  },
+  {
+    "id": "F0581",
+    "result": "±0.0005%"
+  },
+  {
+    "id": "F0582",
+    "result": "±1.005%"
+  },
+  {
+    "id": "F0583",
+    "result": "±-1.005%"
+  },
+  {
+    "id": "F0584",
+    "result": "±1.0049999%"
+  },
+  {
+    "id": "F0585",
+    "result": "±0.0004%"
+  },
+  {
+    "id": "F0586",
+    "result": "±-0.0004%"
+  },
+  {
+    "id": "F0587",
+    "result": "±-0.00049%"
+  },
+  {
+    "id": "F0588",
+    "result": "±-0.0005%"
+  },
+  {
+    "id": "F0589",
+    "result": "±0.00049999%"
+  },
+  {
+    "id": "F0590",
+    "result": "±123456.789%"
+  },
+  {
+    "id": "F0591",
+    "result": "±99.995%"
+  },
+  {
+    "id": "F0592",
+    "result": "±-99.995%"
+  },
+  {
+    "id": "F0593",
+    "result": "±9.9999%"
+  },
+  {
+    "id": "F0594",
+    "result": "±0.9999999%"
+  },
+  {
+    "id": "F0595",
+    "result": "±0.0000000001%"
+  },
+  {
+    "id": "F0596",
+    "result": "±-0.0000000001%"
+  },
+  {
+    "id": "F0597",
+    "result": "±0%"
+  },
+  {
+    "id": "F0598",
+    "result": "±0%"
+  },
+  {
+    "id": "F0599",
+    "result": "±79228162514264337593543950335%"
+  },
+  {
+    "id": "F0600",
+    "result": "±-79228162514264337593543950335%"
+  },
+  {
+    "id": "F0601",
+    "result": "±12345678901234567890.12345678%"
+  },
+  {
+    "id": "F0602",
+    "result": "±7.25%"
+  },
+  {
+    "id": "F0603",
+    "result": "±100%"
+  },
+  {
+    "id": "F0604",
+    "result": "±100000%"
+  },
+  {
+    "id": "F0605",
+    "result": "±35%"
+  },
+  {
+    "id": "F0606",
+    "result": "±2.5%"
+  },
+  {
+    "id": "F0607",
+    "result": "±1.000000000001%"
+  },
+  {
+    "id": "F0608",
+    "result": "±1%"
+  },
+  {
+    "id": "F0609",
+    "result": "±0.123456789013%"
+  },
+  {
+    "id": "F0610",
+    "result": "±0.123456789012%"
+  },
+  {
+    "id": "F0611",
+    "result": "±-1.000000000001%"
+  },
+  {
+    "id": "F0612",
+    "result": "±0.000000000001%"
+  },
+  {
+    "id": "F0613",
+    "result": "±0%"
+  },
+  {
+    "id": "F0614",
+    "result": "±123456789012.345678901234%"
+  },
+  {
+    "id": "F0615",
+    "result": "±1.5%"
+  },
+  {
+    "id": "F0616",
+    "result": "±10%"
+  },
+  {
+    "id": "F0617",
+    "result": "±0.1%"
+  },
+  {
+    "id": "F0618",
+    "result": "±0.000000000001%"
+  },
+  {
+    "id": "F0619",
+    "result": "±0%"
+  },
+  {
+    "id": "F0620",
+    "result": "合格"
+  },
+  {
+    "id": "F0621",
+    "result": "不合格"
+  },
+  {
+    "id": "F0622",
+    "result": null
+  }
+]

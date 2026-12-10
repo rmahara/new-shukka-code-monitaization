@@ -1,0 +1,502 @@
+[
+  {
+    "id": "r0",
+    "type": "mizu-ketsugo",
+    "mizu": "183.4",
+    "cement": "0",
+    "konwazai": [
+      null,
+      "35"
+    ]
+  },
+  {
+    "id": "r1",
+    "type": "mizu-ketsugo",
+    "mizu": "222.2",
+    "cement": "0",
+    "konwazai": [
+      "60.5",
+      "35"
+    ]
+  },
+  {
+    "id": "r2",
+    "type": "mizu-ketsugo",
+    "mizu": "143.2",
+    "cement": "285",
+    "konwazai": [
+      "0",
+      "35"
+    ]
+  },
+  {
+    "id": "r3",
+    "type": "mizu-ketsugo",
+    "mizu": "133.0",
+    "cement": "285",
+    "konwazai": [
+      "0",
+      "0"
+    ]
+  },
+  {
+    "id": "r4",
+    "type": "mizu-ketsugo",
+    "mizu": null,
+    "cement": "0",
+    "konwazai": [
+      null,
+      "35"
+    ]
+  },
+  {
+    "id": "r5",
+    "type": "mizu-ketsugo",
+    "mizu": null,
+    "cement": "0",
+    "konwazai": [
+      null,
+      "12.25"
+    ]
+  },
+  {
+    "id": "r6",
+    "type": "mizu-ketsugo",
+    "mizu": "140.5",
+    "cement": null,
+    "konwazai": [
+      null,
+      "12.25"
+    ]
+  },
+  {
+    "id": "r7",
+    "type": "mizu-ketsugo",
+    "mizu": null,
+    "cement": "315",
+    "konwazai": [
+      null,
+      "0"
+    ]
+  },
+  {
+    "id": "r8",
+    "type": "mizu-ketsugo",
+    "mizu": "140.7",
+    "cement": "0",
+    "konwazai": [
+      "0",
+      null
+    ]
+  },
+  {
+    "id": "r9",
+    "type": "mizu-ketsugo",
+    "mizu": "120.6",
+    "cement": "0",
+    "konwazai": [
+      "25",
+      "12.25"
+    ]
+  },
+  {
+    "id": "r10",
+    "type": "mizu-ketsugo",
+    "mizu": null,
+    "cement": "0",
+    "konwazai": [
+      "-25",
+      "35"
+    ]
+  },
+  {
+    "id": "r11",
+    "type": "mizu-ketsugo",
+    "mizu": null,
+    "cement": "315",
+    "konwazai": [
+      "60.5",
+      "35"
+    ]
+  },
+  {
+    "id": "r12",
+    "type": "mizu-ketsugo",
+    "mizu": "189.5",
+    "cement": "315",
+    "konwazai": [
+      "60.5",
+      "12.25"
+    ]
+  },
+  {
+    "id": "r13",
+    "type": "mizu-ketsugo",
+    "mizu": "160.1",
+    "cement": "-40",
+    "konwazai": [
+      "0",
+      "12.25"
+    ]
+  },
+  {
+    "id": "r14",
+    "type": "mizu-ketsugo",
+    "mizu": null,
+    "cement": null,
+    "konwazai": [
+      null,
+      "35"
+    ]
+  },
+  {
+    "id": "r15",
+    "type": "mizu-ketsugo",
+    "mizu": "167.1",
+    "cement": "315",
+    "konwazai": [
+      null,
+      "0"
+    ]
+  },
+  {
+    "id": "r16",
+    "type": "mizu-ketsugo",
+    "mizu": null,
+    "cement": "315",
+    "konwazai": [
+      "60.5",
+      "0"
+    ]
+  },
+  {
+    "id": "r17",
+    "type": "mizu-ketsugo",
+    "mizu": null,
+    "cement": "285",
+    "konwazai": [
+      "25",
+      "12.25"
+    ]
+  },
+  {
+    "id": "r18",
+    "type": "mizu-ketsugo",
+    "mizu": "187.9",
+    "cement": "0",
+    "konwazai": [
+      null,
+      "0"
+    ]
+  },
+  {
+    "id": "r19",
+    "type": "mizu-ketsugo",
+    "mizu": "150.9",
+    "cement": "285",
+    "konwazai": [
+      "60.5",
+      "0"
+    ]
+  },
+  {
+    "id": "r20",
+    "type": "mizu-ketsugo",
+    "mizu": null,
+    "cement": "0",
+    "konwazai": [
+      "-25",
+      "12.25"
+    ]
+  },
+  {
+    "id": "r21",
+    "type": "mizu-ketsugo",
+    "mizu": "164.9",
+    "cement": null,
+    "konwazai": [
+      "60.5",
+      "0"
+    ]
+  },
+  {
+    "id": "r22",
+    "type": "mizu-ketsugo",
+    "mizu": null,
+    "cement": null,
+    "konwazai": [
+      "25",
+      null
+    ]
+  },
+  {
+    "id": "r23",
+    "type": "mizu-ketsugo",
+    "mizu": "186.2",
+    "cement": "-40",
+    "konwazai": [
+      "25",
+      null
+    ]
+  },
+  {
+    "id": "r24",
+    "type": "mizu-ketsugo",
+    "mizu": null,
+    "cement": "315",
+    "konwazai": [
+      null,
+      "12.25"
+    ]
+  },
+  {
+    "id": "r25",
+    "type": "mizu-ketsugo",
+    "mizu": null,
+    "cement": null,
+    "konwazai": [
+      "25",
+      "0"
+    ]
+  },
+  {
+    "id": "r26",
+    "type": "mizu-ketsugo",
+    "mizu": null,
+    "cement": "315",
+    "konwazai": [
+      null,
+      null
+    ]
+  },
+  {
+    "id": "r27",
+    "type": "mizu-ketsugo",
+    "mizu": null,
+    "cement": "-40",
+    "konwazai": [
+      "60.5",
+      "0"
+    ]
+  },
+  {
+    "id": "r28",
+    "type": "mizu-ketsugo",
+    "mizu": "158.2",
+    "cement": "285",
+    "konwazai": [
+      "-25",
+      "0"
+    ]
+  },
+  {
+    "id": "r29",
+    "type": "mizu-ketsugo",
+    "mizu": "224.7",
+    "cement": null,
+    "konwazai": [
+      null,
+      null
+    ]
+  },
+  {
+    "id": "r30",
+    "type": "mizu-ketsugo",
+    "mizu": "226.6",
+    "cement": "0",
+    "konwazai": [
+      null,
+      null
+    ]
+  },
+  {
+    "id": "r31",
+    "type": "mizu-ketsugo",
+    "mizu": "229.1",
+    "cement": "0",
+    "konwazai": [
+      "25",
+      "0"
+    ]
+  },
+  {
+    "id": "r32",
+    "type": "mizu-ketsugo",
+    "mizu": "191.1",
+    "cement": "285",
+    "konwazai": [
+      "0",
+      "35"
+    ]
+  },
+  {
+    "id": "r33",
+    "type": "mizu-ketsugo",
+    "mizu": null,
+    "cement": "-40",
+    "konwazai": [
+      "25",
+      "35"
+    ]
+  },
+  {
+    "id": "r34",
+    "type": "mizu-ketsugo",
+    "mizu": null,
+    "cement": "0",
+    "konwazai": [
+      "60.5",
+      "12.25"
+    ]
+  },
+  {
+    "id": "r35",
+    "type": "mizu-ketsugo",
+    "mizu": null,
+    "cement": "0",
+    "konwazai": [
+      "60.5",
+      "35"
+    ]
+  },
+  {
+    "id": "r36",
+    "type": "mizu-ketsugo",
+    "mizu": null,
+    "cement": "285",
+    "konwazai": [
+      "0",
+      "0"
+    ]
+  },
+  {
+    "id": "r37",
+    "type": "mizu-ketsugo",
+    "mizu": null,
+    "cement": "-40",
+    "konwazai": [
+      "25",
+      "0"
+    ]
+  },
+  {
+    "id": "r38",
+    "type": "mizu-ketsugo",
+    "mizu": null,
+    "cement": "-40",
+    "konwazai": [
+      "-25",
+      "0"
+    ]
+  },
+  {
+    "id": "r39",
+    "type": "mizu-ketsugo",
+    "mizu": null,
+    "cement": "-40",
+    "konwazai": [
+      null,
+      null
+    ]
+  },
+  {
+    "id": "b0",
+    "type": "mizu-ketsugo",
+    "mizu": "721",
+    "cement": "1000",
+    "konwazai": [
+      "400",
+      "200"
+    ]
+  },
+  {
+    "id": "b1",
+    "type": "mizu-ketsugo",
+    "mizu": "729",
+    "cement": "1000",
+    "konwazai": [
+      "400",
+      "200"
+    ]
+  },
+  {
+    "id": "b2",
+    "type": "mizu-ketsugo",
+    "mizu": "737",
+    "cement": "1000",
+    "konwazai": [
+      "400",
+      "200"
+    ]
+  },
+  {
+    "id": "b3",
+    "type": "mizu-ketsugo",
+    "mizu": "745",
+    "cement": "1000",
+    "konwazai": [
+      "400",
+      "200"
+    ]
+  },
+  {
+    "id": "b4",
+    "type": "mizu-ketsugo",
+    "mizu": "753",
+    "cement": "1000",
+    "konwazai": [
+      "400",
+      "200"
+    ]
+  },
+  {
+    "id": "b5",
+    "type": "mizu-ketsugo",
+    "mizu": "761",
+    "cement": "1000",
+    "konwazai": [
+      "400",
+      "200"
+    ]
+  },
+  {
+    "id": "b6",
+    "type": "mizu-ketsugo",
+    "mizu": "769",
+    "cement": "1000",
+    "konwazai": [
+      "400",
+      "200"
+    ]
+  },
+  {
+    "id": "b7",
+    "type": "mizu-ketsugo",
+    "mizu": "777",
+    "cement": "1000",
+    "konwazai": [
+      "400",
+      "200"
+    ]
+  },
+  {
+    "id": "b8",
+    "type": "mizu-ketsugo",
+    "mizu": "785",
+    "cement": "1000",
+    "konwazai": [
+      "400",
+      "200"
+    ]
+  },
+  {
+    "id": "b9",
+    "type": "mizu-ketsugo",
+    "mizu": "793",
+    "cement": "1000",
+    "konwazai": [
+      "400",
+      "200"
+    ]
+  }
+]

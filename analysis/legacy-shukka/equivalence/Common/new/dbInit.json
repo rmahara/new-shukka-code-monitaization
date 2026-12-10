@@ -1,0 +1,442 @@
+[
+  {
+    "id": "I0001",
+    "result": [
+      "ok",
+      [
+        "M_BIN",
+        "M_HAIGO",
+        "M_HAIGO_TANNI",
+        "M_KEIYAKU",
+        "M_SETTEI",
+        "T_DOKAJU",
+        "T_JISSEKI",
+        "T_YOTEI",
+        "T_YOTEI_SHIJI"
+      ]
+    ]
+  },
+  {
+    "id": "I0002",
+    "result": [
+      "ok",
+      {
+        "columns": [
+          "cid",
+          "name",
+          "type",
+          "nn",
+          "dflt_value",
+          "pk"
+        ],
+        "rows": [
+          "[\"0\",\"SETTEI_KEY\",\"TEXT\",\"1\",null,\"1\"]",
+          "[\"1\",\"SETTEI_CHI\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"2\",\"BIKO\",\"TEXT\",\"0\",null,\"0\"]"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I0003",
+    "result": [
+      "ok",
+      {
+        "columns": [
+          "cid",
+          "name",
+          "type",
+          "nn",
+          "dflt_value",
+          "pk"
+        ],
+        "rows": [
+          "[\"0\",\"BIN_NO\",\"INTEGER\",\"1\",null,\"1\"]",
+          "[\"1\",\"ZAIRYO_KBN\",\"INTEGER\",\"1\",null,\"0\"]",
+          "[\"2\",\"ZAIRYO_MEI\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"3\",\"KEIRYO_KETA\",\"INTEGER\",\"1\",\"0\",\"0\"]",
+          "[\"4\",\"SHIYO_FLG\",\"INTEGER\",\"1\",\"1\",\"0\"]",
+          "[\"5\",\"BIN_KIGO\",\"TEXT\",\"0\",null,\"0\"]"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I0004",
+    "result": [
+      "ok",
+      {
+        "columns": [
+          "cid",
+          "name",
+          "type",
+          "nn",
+          "dflt_value",
+          "pk"
+        ],
+        "rows": [
+          "[\"0\",\"KEIYAKU_CD\",\"TEXT\",\"1\",null,\"1\"]",
+          "[\"1\",\"SEKOSHA_MEI\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"2\",\"GENBA_MEI\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"3\",\"GENBA_JUSHO\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"4\",\"TEL\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"5\",\"BIKO\",\"TEXT\",\"0\",null,\"0\"]"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I0005",
+    "result": [
+      "ok",
+      {
+        "columns": [
+          "cid",
+          "name",
+          "type",
+          "nn",
+          "dflt_value",
+          "pk"
+        ],
+        "rows": [
+          "[\"0\",\"HAIGO_NO\",\"TEXT\",\"1\",null,\"1\"]",
+          "[\"1\",\"YOBIKATA\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"2\",\"YOBI_KYODO\",\"INTEGER\",\"0\",null,\"0\"]",
+          "[\"3\",\"SLUMP\",\"INTEGER\",\"0\",null,\"0\"]",
+          "[\"4\",\"SAIDAI_SUNPO\",\"INTEGER\",\"0\",null,\"0\"]",
+          "[\"5\",\"CEMENT_SHURUI\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"6\",\"YOSEKI_WARIMASHI\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"7\",\"BIKO\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"8\",\"SAIKOTSUZAI_RITSU\",\"TEXT\",\"0\",null,\"0\"]"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I0006",
+    "result": [
+      "ok",
+      {
+        "columns": [
+          "cid",
+          "name",
+          "type",
+          "nn",
+          "dflt_value",
+          "pk"
+        ],
+        "rows": [
+          "[\"0\",\"HAIGO_NO\",\"TEXT\",\"1\",null,\"1\"]",
+          "[\"1\",\"BIN_NO\",\"INTEGER\",\"1\",null,\"2\"]",
+          "[\"2\",\"HAIGO_RYO\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"3\",\"TANNI_RYO\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"4\",\"KONGO_HIRITSU\",\"TEXT\",\"0\",null,\"0\"]"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I0007",
+    "result": [
+      "ok",
+      {
+        "columns": [
+          "cid",
+          "name",
+          "type",
+          "nn",
+          "dflt_value",
+          "pk"
+        ],
+        "rows": [
+          "[\"0\",\"SHUKKA_BI\",\"TEXT\",\"1\",null,\"1\"]",
+          "[\"1\",\"SHUKKA_NO\",\"INTEGER\",\"1\",null,\"2\"]",
+          "[\"2\",\"EDABAN\",\"INTEGER\",\"1\",null,\"3\"]",
+          "[\"3\",\"KEIYAKU_CD\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"4\",\"HAIGO_NO\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"5\",\"YOTEI_SURYO\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"6\",\"KAISHI_JIKOKU\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"7\",\"BIKO\",\"TEXT\",\"0\",null,\"0\"]"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I0008",
+    "result": [
+      "ok",
+      {
+        "columns": [
+          "cid",
+          "name",
+          "type",
+          "nn",
+          "dflt_value",
+          "pk"
+        ],
+        "rows": [
+          "[\"0\",\"SHUKKA_BI\",\"TEXT\",\"1\",null,\"1\"]",
+          "[\"1\",\"SHUKKA_NO\",\"INTEGER\",\"1\",null,\"2\"]",
+          "[\"2\",\"EDABAN\",\"INTEGER\",\"1\",null,\"3\"]",
+          "[\"3\",\"BIN_NO\",\"INTEGER\",\"1\",null,\"4\"]",
+          "[\"4\",\"SHIJI_RYO\",\"TEXT\",\"0\",null,\"0\"]"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I0009",
+    "result": [
+      "ok",
+      {
+        "columns": [
+          "cid",
+          "name",
+          "type",
+          "nn",
+          "dflt_value",
+          "pk"
+        ],
+        "rows": [
+          "[\"0\",\"SHUKKA_BI\",\"TEXT\",\"1\",null,\"1\"]",
+          "[\"1\",\"SHUKKA_NO\",\"INTEGER\",\"1\",null,\"2\"]",
+          "[\"2\",\"EDABAN\",\"INTEGER\",\"1\",null,\"3\"]",
+          "[\"3\",\"RUIKEI_DAISU\",\"INTEGER\",\"1\",null,\"4\"]",
+          "[\"4\",\"KEIYAKU_CD\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"5\",\"HAIGO_NO\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"6\",\"SHA_BAN\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"7\",\"SEIZO_RYO\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"8\",\"HATSU_JIKOKU\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"9\",\"TOJITSU_RUIKEI_DAISU\",\"INTEGER\",\"0\",null,\"0\"]"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I0010",
+    "result": [
+      "ok",
+      {
+        "columns": [
+          "cid",
+          "name",
+          "type",
+          "nn",
+          "dflt_value",
+          "pk"
+        ],
+        "rows": [
+          "[\"0\",\"SHUKKA_BI\",\"TEXT\",\"1\",null,\"1\"]",
+          "[\"1\",\"SHUKKA_NO\",\"INTEGER\",\"1\",null,\"2\"]",
+          "[\"10\",\"KEIRYO_CHI\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"11\",\"HYOMENSUI_RITSU\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"2\",\"EDABAN\",\"INTEGER\",\"1\",null,\"3\"]",
+          "[\"3\",\"RUIKEI_DAISU\",\"INTEGER\",\"1\",null,\"4\"]",
+          "[\"4\",\"BATCH_NO\",\"INTEGER\",\"1\",null,\"5\"]",
+          "[\"5\",\"BIN_NO\",\"INTEGER\",\"1\",null,\"6\"]",
+          "[\"6\",\"RUIKEI_BATCH_NO\",\"INTEGER\",\"0\",null,\"0\"]",
+          "[\"7\",\"KEIRYO_JIKOKU\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"8\",\"NERI_RYO\",\"TEXT\",\"0\",null,\"0\"]",
+          "[\"9\",\"SETTEI_CHI\",\"TEXT\",\"0\",null,\"0\"]"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I0011",
+    "result": [
+      "ok",
+      9
+    ]
+  },
+  {
+    "id": "I0012",
+    "result": [
+      "ok",
+      13
+    ]
+  },
+  {
+    "id": "I0013",
+    "result": [
+      "ok",
+      6
+    ]
+  },
+  {
+    "id": "I0014",
+    "result": [
+      "ok",
+      5
+    ]
+  },
+  {
+    "id": "I0015",
+    "result": [
+      "ok",
+      39
+    ]
+  },
+  {
+    "id": "I0016",
+    "result": [
+      "ok",
+      15
+    ]
+  },
+  {
+    "id": "I0017",
+    "result": [
+      "ok",
+      2
+    ]
+  },
+  {
+    "id": "I0018",
+    "result": [
+      "ok",
+      36
+    ]
+  },
+  {
+    "id": "I0019",
+    "result": [
+      "ok",
+      536
+    ]
+  },
+  {
+    "id": "I0020",
+    "result": [
+      "ok",
+      "ok",
+      [
+        "M_BIN",
+        "M_HAIGO",
+        "M_HAIGO_TANNI",
+        "M_KEIYAKU",
+        "M_SETTEI",
+        "T_DOKAJU",
+        "T_JISSEKI",
+        "T_YOTEI",
+        "T_YOTEI_SHIJI"
+      ],
+      9,
+      13,
+      6,
+      5,
+      39,
+      15,
+      2,
+      36,
+      536
+    ]
+  },
+  {
+    "id": "I0021",
+    "result": [
+      "ok",
+      "架空工場",
+      1,
+      "ok",
+      "",
+      {
+        "columns": [
+          "SETTEI_KEY",
+          "SETTEI_CHI",
+          "BIKO"
+        ],
+        "rows": [
+          "[\"GOSA_INJI_KETA\",\"0\",\"差（%）の小数桁\"]",
+          "[\"HANTEI_KIJUN_1\",\"1\",\"セメントの合否判定基準（±%）\"]",
+          "[\"HANTEI_KIJUN_2\",\"2\",\"混和材の合否判定基準（±%）\"]",
+          "[\"HANTEI_KIJUN_3\",\"1\",\"水の合否判定基準（±%）\"]",
+          "[\"HANTEI_KIJUN_4\",\"3\",\"細骨材の合否判定基準（±%）\"]",
+          "[\"HANTEI_KIJUN_5\",\"3\",\"粗骨材の合否判定基準（±%）\"]",
+          "[\"HANTEI_KIJUN_6\",\"3\",\"混和剤の合否判定基準（±%）\"]",
+          "[\"KAISHA_MEI\",\"架空生コンクリート株式会社\",\"帳票の会社名\"]",
+          "[\"KOJO_MEI\",\"\",\"帳票（納入書）の工場名\"]"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I0022",
+    "result": [
+      "ok",
+      1,
+      "ok",
+      "架空工場"
+    ]
+  },
+  {
+    "id": "I0023",
+    "result": [
+      "ok",
+      13,
+      "ok",
+      0
+    ]
+  },
+  {
+    "id": "I0024",
+    "result": [
+      "ok",
+      0,
+      "ok",
+      [
+        "M_BIN",
+        "M_HAIGO",
+        "M_HAIGO_TANNI",
+        "M_KEIYAKU",
+        "M_SETTEI",
+        "T_DOKAJU",
+        "T_JISSEKI",
+        "T_YOTEI",
+        "T_YOTEI_SHIJI"
+      ],
+      0
+    ]
+  },
+  {
+    "id": "I0025",
+    "result": [
+      0,
+      "ok",
+      [
+        "M_BIN",
+        "M_HAIGO",
+        "M_HAIGO_TANNI",
+        "M_KEIYAKU",
+        "M_SETTEI",
+        "T_DOKAJU",
+        "T_JISSEKI",
+        "T_YOTEI",
+        "T_YOTEI_SHIJI",
+        "X"
+      ]
+    ]
+  },
+  {
+    "id": "I0026",
+    "result": [
+      "ok",
+      {
+        "columns": [
+          "name",
+          "type"
+        ],
+        "rows": [
+          "[\"sqlite_autoindex_M_HAIGO_1\",\"index\"]",
+          "[\"sqlite_autoindex_M_HAIGO_TANNI_1\",\"index\"]",
+          "[\"sqlite_autoindex_M_KEIYAKU_1\",\"index\"]",
+          "[\"sqlite_autoindex_M_SETTEI_1\",\"index\"]",
+          "[\"sqlite_autoindex_T_DOKAJU_1\",\"index\"]",
+          "[\"sqlite_autoindex_T_JISSEKI_1\",\"index\"]",
+          "[\"sqlite_autoindex_T_YOTEI_1\",\"index\"]",
+          "[\"sqlite_autoindex_T_YOTEI_SHIJI_1\",\"index\"]"
+        ]
+      }
+    ]
+  }
+]

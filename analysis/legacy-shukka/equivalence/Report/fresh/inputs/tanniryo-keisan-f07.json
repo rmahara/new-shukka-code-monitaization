@@ -1,0 +1,99 @@
+[
+  {
+    "id": "F07",
+    "header": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": "001-01",
+      "sekoshaMei": "架空開発株式会社",
+      "genbaMei": "架空中央倉庫新築工事",
+      "haigoNo": "A04163",
+      "yobikata": "普通 21-15-20 N",
+      "shaBan": "101",
+      "seizoRyo": "1.0",
+      "ruikeiDaisu": 1,
+      "hatsuJikoku": "08:10",
+      "yosekiWarimashi": "1.000"
+    },
+    "bins": [
+      {
+        "binNo": 8,
+        "zairyoKbn": 1,
+        "zairyoMei": "C",
+        "keiryoKeta": 0,
+        "shiyo": true,
+        "binKigo": "C1"
+      },
+      {
+        "binNo": 4,
+        "zairyoKbn": 4,
+        "zairyoMei": "S1",
+        "keiryoKeta": 0,
+        "shiyo": true,
+        "binKigo": "S1"
+      },
+      {
+        "binNo": 7,
+        "zairyoKbn": 3,
+        "zairyoMei": "W",
+        "keiryoKeta": 1,
+        "shiyo": true,
+        "binKigo": "W1"
+      }
+    ],
+    "haigoTanni": [
+      {
+        "binNo": 8,
+        "tanniRyo": "100.5",
+        "shijiRyo": null
+      },
+      {
+        "binNo": 4,
+        "tanniRyo": "-2.5",
+        "shijiRyo": null
+      },
+      {
+        "binNo": 7,
+        "tanniRyo": "0.25",
+        "shijiRyo": null
+      }
+    ],
+    "dokaju": [
+      {
+        "batchNo": 1,
+        "binNo": 8,
+        "neriRyo": "1.0",
+        "setteiChi": "100.5",
+        "keiryoChi": "100.5",
+        "hyomensuiRitsu": null,
+        "keiryoJikoku": ""
+      },
+      {
+        "batchNo": 1,
+        "binNo": 4,
+        "neriRyo": "1.0",
+        "setteiChi": "-2.5",
+        "keiryoChi": "-2.5",
+        "hyomensuiRitsu": "0.0",
+        "keiryoJikoku": ""
+      },
+      {
+        "batchNo": 1,
+        "binNo": 7,
+        "neriRyo": "1.0",
+        "setteiChi": "0.25",
+        "keiryoChi": "0.25",
+        "hyomensuiRitsu": null,
+        "keiryoJikoku": ""
+      }
+    ],
+    "hanteiKijun": {
+      "1": "1",
+      "2": "1",
+      "3": "1",
+      "4": "1",
+      "5": "1",
+      "6": "1"
+    },
+    "gosaInjiKeta": 1
+  }
+]

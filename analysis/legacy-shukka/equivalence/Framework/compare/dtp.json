@@ -1,0 +1,35 @@
+{
+  "group": "dtp",
+  "cases": 11,
+  "comparedValues": 11,
+  "mismatchCount": 4,
+  "mismatchesByKey": {
+    "real shokiShukkaBi": 4
+  },
+  "mismatches": [
+    {
+      "id": "0001-01-01",
+      "key": "shokiShukkaBi",
+      "legacy": "1753-01-01",
+      "ts": "0001-01-01"
+    },
+    {
+      "id": "1752-12-31",
+      "key": "shokiShukkaBi",
+      "legacy": "1753-01-01",
+      "ts": "1752-12-31"
+    },
+    {
+      "id": "9999-01-01",
+      "key": "shokiShukkaBi",
+      "legacy": "9998-12-31",
+      "ts": "9999-01-01"
+    },
+    {
+      "id": "9999-12-31",
+      "key": "shokiShukkaBi",
+      "legacy": "9998-12-31",
+      "ts": "9999-12-31"
+    }
+  ]
+}

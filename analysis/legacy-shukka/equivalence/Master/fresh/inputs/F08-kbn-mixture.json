@@ -1,0 +1,13 @@
+{"group": "haigoHanei", "cases": [
+  {"id": "MH0001", "fn": "hanei", "bins": [{"binNo": 1, "kbn": 5, "keta": 1, "hiritsu": "50", "haigoRyo": "10"}, {"binNo": 2, "kbn": 5, "keta": 1, "hiritsu": "50", "haigoRyo": null}, {"binNo": 3, "kbn": 4, "keta": 1, "hiritsu": null, "haigoRyo": "20"}, {"binNo": 4, "kbn": 4, "keta": 1, "hiritsu": null, "haigoRyo": null}]},
+  {"id": "MH0002", "fn": "hanei", "bins": [{"binNo": 1, "kbn": 5, "keta": 1, "hiritsu": "50", "haigoRyo": null}, {"binNo": 2, "kbn": 5, "keta": 1, "hiritsu": "50", "haigoRyo": null}, {"binNo": 3, "kbn": 4, "keta": 1, "hiritsu": "10", "haigoRyo": "20"}, {"binNo": 4, "kbn": 4, "keta": 1, "hiritsu": "10", "haigoRyo": null}]},
+  {"id": "MH0003", "fn": "hanei", "bins": [{"binNo": 1, "kbn": 5, "keta": 1, "hiritsu": null, "haigoRyo": "10"}, {"binNo": 2, "kbn": 4, "keta": 1, "hiritsu": "100", "haigoRyo": "20"}, {"binNo": 3, "kbn": 6, "keta": 2, "hiritsu": null, "haigoRyo": "0.5"}]},
+  {"id": "MH0004", "fn": "hanei", "bins": [{"binNo": 1, "kbn": 6, "keta": 2, "hiritsu": null, "haigoRyo": null}, {"binNo": 2, "kbn": 6, "keta": 2, "hiritsu": null, "haigoRyo": null}, {"binNo": 3, "kbn": 5, "keta": 1, "hiritsu": "100", "haigoRyo": "9"}]},
+  {"id": "MH0005", "fn": "hanei", "bins": [{"binNo": 1, "kbn": 6, "keta": 2, "hiritsu": "60", "haigoRyo": null}, {"binNo": 2, "kbn": 6, "keta": 2, "hiritsu": "40", "haigoRyo": null}, {"binNo": 3, "kbn": 5, "keta": 1, "hiritsu": "100", "haigoRyo": "9"}]},
+  {"id": "MH0006", "fn": "hanei", "bins": [{"binNo": 1, "kbn": 0, "keta": 0, "hiritsu": "100", "haigoRyo": "5"}, {"binNo": 2, "kbn": 99, "keta": 0, "hiritsu": "100", "haigoRyo": "6"}, {"binNo": 3, "kbn": -1, "keta": 0, "hiritsu": "50", "haigoRyo": "7"}, {"binNo": 4, "kbn": -1, "keta": 0, "hiritsu": "50", "haigoRyo": null}]},
+  {"id": "MH0007", "fn": "hanei", "bins": [{"binNo": 1, "kbn": 3, "keta": 0, "hiritsu": "60", "haigoRyo": "5"}, {"binNo": 2, "kbn": 3, "keta": 0, "hiritsu": "50", "haigoRyo": null}]},
+  {"id": "MH0008", "fn": "hanei", "bins": [{"binNo": 1, "kbn": 2, "keta": 0, "hiritsu": "60", "haigoRyo": "5"}, {"binNo": 2, "kbn": 2, "keta": 0, "hiritsu": "50", "haigoRyo": null}]},
+  {"id": "MH0009", "fn": "hanei", "bins": [{"binNo": 1, "kbn": 6, "keta": 0, "hiritsu": "60", "haigoRyo": "5"}, {"binNo": 2, "kbn": 6, "keta": 0, "hiritsu": "50", "haigoRyo": null}]},
+  {"id": "MH0010", "fn": "hanei", "bins": [{"binNo": 1, "kbn": 0, "keta": 0, "hiritsu": "60", "haigoRyo": "5"}, {"binNo": 2, "kbn": 0, "keta": 0, "hiritsu": "50", "haigoRyo": null}]},
+  {"id": "MH0011", "fn": "hanei", "bins": [{"binNo": 1, "kbn": 7, "keta": 0, "hiritsu": "60", "haigoRyo": "5"}, {"binNo": 2, "kbn": 7, "keta": 0, "hiritsu": "50", "haigoRyo": null}]}
+]}

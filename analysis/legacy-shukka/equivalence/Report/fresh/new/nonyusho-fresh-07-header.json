@@ -1,0 +1,334 @@
+[
+  {
+    "id": "abc-0305",
+    "result": {
+      "denpyoNo": "1",
+      "nonyuBi": "2026年3月5日",
+      "atesaki": "ABC建設 殿",
+      "kaishaMei": "架空生コンクリート株式会社",
+      "kojoMei": "架空工場",
+      "nonyuBasho": "第２工区\"北\"側",
+      "shaBan": "111",
+      "hatsuJikoku": "08:00",
+      "chakuJikoku": "",
+      "nonyuYoseki": "4.50",
+      "ruikei": "4.50",
+      "yobikataKigo": "普通",
+      "yobiKyodo": "21",
+      "slump": "15",
+      "saidaiSunpo": "20",
+      "cementKigo": "N",
+      "haigoRetsu": [
+        {
+          "midashi": "セメント",
+          "atai": "302"
+        },
+        {
+          "midashi": "混和材①",
+          "atai": ""
+        },
+        {
+          "midashi": "混和材②",
+          "atai": ""
+        },
+        {
+          "midashi": "水",
+          "atai": "172.0"
+        },
+        {
+          "midashi": "細骨材①",
+          "atai": "337"
+        },
+        {
+          "midashi": "細骨材②",
+          "atai": "295"
+        },
+        {
+          "midashi": "細骨材③",
+          "atai": "211"
+        },
+        {
+          "midashi": "粗骨材①",
+          "atai": "541"
+        },
+        {
+          "midashi": "粗骨材②",
+          "atai": "443"
+        },
+        {
+          "midashi": "粗骨材③",
+          "atai": ""
+        },
+        {
+          "midashi": "混和剤①",
+          "atai": "3.02"
+        },
+        {
+          "midashi": "混和剤②",
+          "atai": "1.51"
+        },
+        {
+          "midashi": "混和剤③",
+          "atai": ""
+        }
+      ],
+      "mizuCementHi": "57.0",
+      "mizuKetsugozaiHi": "",
+      "saikotsuzaiRitsu": "47.0",
+      "sludgeKokeibunRitsu": "",
+      "biko": [
+        "配合の種別: 標準配合",
+        ""
+      ]
+    }
+  },
+  {
+    "id": "abc-0229-invalid",
+    "result": {
+      "denpyoNo": "1",
+      "nonyuBi": "2026-02-29",
+      "atesaki": "ABC建設 殿",
+      "kaishaMei": "架空生コンクリート株式会社",
+      "kojoMei": "架空工場",
+      "nonyuBasho": "第２工区\"北\"側",
+      "shaBan": "111",
+      "hatsuJikoku": "08:00",
+      "chakuJikoku": "",
+      "nonyuYoseki": "4.50",
+      "ruikei": "4.50",
+      "yobikataKigo": "普通",
+      "yobiKyodo": "21",
+      "slump": "15",
+      "saidaiSunpo": "20",
+      "cementKigo": "N",
+      "haigoRetsu": [
+        {
+          "midashi": "セメント",
+          "atai": "302"
+        },
+        {
+          "midashi": "混和材①",
+          "atai": ""
+        },
+        {
+          "midashi": "混和材②",
+          "atai": ""
+        },
+        {
+          "midashi": "水",
+          "atai": "172.0"
+        },
+        {
+          "midashi": "細骨材①",
+          "atai": "337"
+        },
+        {
+          "midashi": "細骨材②",
+          "atai": "295"
+        },
+        {
+          "midashi": "細骨材③",
+          "atai": "211"
+        },
+        {
+          "midashi": "粗骨材①",
+          "atai": "541"
+        },
+        {
+          "midashi": "粗骨材②",
+          "atai": "443"
+        },
+        {
+          "midashi": "粗骨材③",
+          "atai": ""
+        },
+        {
+          "midashi": "混和剤①",
+          "atai": "3.02"
+        },
+        {
+          "midashi": "混和剤②",
+          "atai": "1.51"
+        },
+        {
+          "midashi": "混和剤③",
+          "atai": ""
+        }
+      ],
+      "mizuCementHi": "57.0",
+      "mizuKetsugozaiHi": "",
+      "saikotsuzaiRitsu": "47.0",
+      "sludgeKokeibunRitsu": "",
+      "biko": [
+        "配合の種別: 標準配合",
+        ""
+      ]
+    }
+  },
+  {
+    "id": "abc-2027-1-5",
+    "result": {
+      "denpyoNo": "1",
+      "nonyuBi": "2027年1月5日",
+      "atesaki": "ABC建設 殿",
+      "kaishaMei": "架空生コンクリート株式会社",
+      "kojoMei": "架空工場",
+      "nonyuBasho": "第２工区\"北\"側",
+      "shaBan": "111",
+      "hatsuJikoku": "08:00",
+      "chakuJikoku": "",
+      "nonyuYoseki": "4.50",
+      "ruikei": "4.50",
+      "yobikataKigo": "普通",
+      "yobiKyodo": "21",
+      "slump": "15",
+      "saidaiSunpo": "20",
+      "cementKigo": "N",
+      "haigoRetsu": [
+        {
+          "midashi": "セメント",
+          "atai": "302"
+        },
+        {
+          "midashi": "混和材①",
+          "atai": ""
+        },
+        {
+          "midashi": "混和材②",
+          "atai": ""
+        },
+        {
+          "midashi": "水",
+          "atai": "172.0"
+        },
+        {
+          "midashi": "細骨材①",
+          "atai": "337"
+        },
+        {
+          "midashi": "細骨材②",
+          "atai": "295"
+        },
+        {
+          "midashi": "細骨材③",
+          "atai": "211"
+        },
+        {
+          "midashi": "粗骨材①",
+          "atai": "541"
+        },
+        {
+          "midashi": "粗骨材②",
+          "atai": "443"
+        },
+        {
+          "midashi": "粗骨材③",
+          "atai": ""
+        },
+        {
+          "midashi": "混和剤①",
+          "atai": "3.02"
+        },
+        {
+          "midashi": "混和剤②",
+          "atai": "1.51"
+        },
+        {
+          "midashi": "混和剤③",
+          "atai": ""
+        }
+      ],
+      "mizuCementHi": "57.0",
+      "mizuKetsugozaiHi": "",
+      "saikotsuzaiRitsu": "47.0",
+      "sludgeKokeibunRitsu": "",
+      "biko": [
+        "配合の種別: 標準配合",
+        ""
+      ]
+    }
+  },
+  {
+    "id": "abc-biko-settei",
+    "result": {
+      "denpyoNo": "1",
+      "nonyuBi": "2026年3月5日",
+      "atesaki": "ABC建設 殿",
+      "kaishaMei": "新旧比較生コン(株)",
+      "kojoMei": "第2工場",
+      "nonyuBasho": "第２工区\"北\"側",
+      "shaBan": "111",
+      "hatsuJikoku": "08:00",
+      "chakuJikoku": "",
+      "nonyuYoseki": "4.50",
+      "ruikei": "4.50",
+      "yobikataKigo": "普通",
+      "yobiKyodo": "21",
+      "slump": "15",
+      "saidaiSunpo": "20",
+      "cementKigo": "N",
+      "haigoRetsu": [
+        {
+          "midashi": "セメント",
+          "atai": "302"
+        },
+        {
+          "midashi": "混和材①",
+          "atai": ""
+        },
+        {
+          "midashi": "混和材②",
+          "atai": ""
+        },
+        {
+          "midashi": "水",
+          "atai": "172.0"
+        },
+        {
+          "midashi": "細骨材①",
+          "atai": "337"
+        },
+        {
+          "midashi": "細骨材②",
+          "atai": "295"
+        },
+        {
+          "midashi": "細骨材③",
+          "atai": "211"
+        },
+        {
+          "midashi": "粗骨材①",
+          "atai": "541"
+        },
+        {
+          "midashi": "粗骨材②",
+          "atai": "443"
+        },
+        {
+          "midashi": "粗骨材③",
+          "atai": ""
+        },
+        {
+          "midashi": "混和剤①",
+          "atai": "3.02"
+        },
+        {
+          "midashi": "混和剤②",
+          "atai": "1.51"
+        },
+        {
+          "midashi": "混和剤③",
+          "atai": ""
+        }
+      ],
+      "mizuCementHi": "57.0",
+      "mizuKetsugozaiHi": "",
+      "saikotsuzaiRitsu": "47.0",
+      "sludgeKokeibunRitsu": "",
+      "biko": [
+        "配合の種別: 標準配合",
+        "高温時は遅延剤"
+      ]
+    }
+  }
+]

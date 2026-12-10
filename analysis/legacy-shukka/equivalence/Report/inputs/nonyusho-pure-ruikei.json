@@ -1,0 +1,2280 @@
+[
+  {
+    "id": "empty",
+    "type": "ruikei",
+    "gyo": [],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "single",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "3.5"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "single-null-ryo",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": null
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "single-zero",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "0"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "single-neg",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "-3.5"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "not-found",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "3.5"
+      }
+    ],
+    "ruikeiDaisu": 2
+  },
+  {
+    "id": "not-found-zero",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "3.5"
+      }
+    ],
+    "ruikeiDaisu": 0
+  },
+  {
+    "id": "daisu-zero-present",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 0,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "1.25"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "2"
+      }
+    ],
+    "ruikeiDaisu": 0
+  },
+  {
+    "id": "daisu-negative",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": -1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "1.25"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "2"
+      }
+    ],
+    "ruikeiDaisu": -1
+  },
+  {
+    "id": "same-time-asc",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "2"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "1"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "4"
+      }
+    ],
+    "ruikeiDaisu": 3
+  },
+  {
+    "id": "same-time-mid",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "2"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "1"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "4"
+      }
+    ],
+    "ruikeiDaisu": 2
+  },
+  {
+    "id": "time-ordinal-9-30-vs-10-15-a",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "3"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "4"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "time-ordinal-9-30-vs-10-15-b",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "3"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "4"
+      }
+    ],
+    "ruikeiDaisu": 2
+  },
+  {
+    "id": "time-pad",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "09:30",
+        "seizoRyo": "3"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "4"
+      }
+    ],
+    "ruikeiDaisu": 2
+  },
+  {
+    "id": "time-empty-first",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "3"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "",
+        "seizoRyo": "4"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "time-empty-first-b",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "3"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "",
+        "seizoRyo": "4"
+      }
+    ],
+    "ruikeiDaisu": 2
+  },
+  {
+    "id": "time-uppercase-lower",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "a",
+        "seizoRyo": "1"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "B",
+        "seizoRyo": "2"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "A",
+        "seizoRyo": "4"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "time-fullwidth",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "０８:００",
+        "seizoRyo": "1"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "2"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "time-kana",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "あ",
+        "seizoRyo": "1"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "ア",
+        "seizoRyo": "2"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "Z",
+        "seizoRyo": "4"
+      }
+    ],
+    "ruikeiDaisu": 3
+  },
+  {
+    "id": "time-surrogate",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "😀",
+        "seizoRyo": "1"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "～",
+        "seizoRyo": "2"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "time-surrogate-b",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "😀",
+        "seizoRyo": "1"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "～",
+        "seizoRyo": "2"
+      }
+    ],
+    "ruikeiDaisu": 2
+  },
+  {
+    "id": "null-between",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "1.5"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:10",
+        "seizoRyo": null
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "08:20",
+        "seizoRyo": "2.25"
+      }
+    ],
+    "ruikeiDaisu": 3
+  },
+  {
+    "id": "null-self",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "1.5"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:10",
+        "seizoRyo": null
+      }
+    ],
+    "ruikeiDaisu": 2
+  },
+  {
+    "id": "trailing-zeros",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "1.50"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:10",
+        "seizoRyo": "2.500"
+      }
+    ],
+    "ruikeiDaisu": 2
+  },
+  {
+    "id": "rounding-2dp-half",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "0.005"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "rounding-2dp-half-b",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "1.005"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:01",
+        "seizoRyo": "1.000"
+      }
+    ],
+    "ruikeiDaisu": 2
+  },
+  {
+    "id": "rounding-2dp-neg-half",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "-0.005"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "rounding-2dp-neg-0004",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "-0.004"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "rounding-sum-small",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "0.001"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:01",
+        "seizoRyo": "0.001"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "08:02",
+        "seizoRyo": "0.001"
+      }
+    ],
+    "ruikeiDaisu": 3
+  },
+  {
+    "id": "rounding-sum-0.004x",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "0.004"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "zero-sum-after-neg",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "3.5"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:01",
+        "seizoRyo": "-3.5"
+      }
+    ],
+    "ruikeiDaisu": 2
+  },
+  {
+    "id": "dup-daisu-first",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "1"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "5"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "dup-daisu-order",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "5"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "1"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "dup-daisu-same-time",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "5"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "1"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "int-ryo",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "10"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "int-max-daisu",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 2147483647,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "1"
+      }
+    ],
+    "ruikeiDaisu": 2147483647
+  },
+  {
+    "id": "int-min-daisu",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": -2147483648,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "1"
+      }
+    ],
+    "ruikeiDaisu": -2147483648
+  },
+  {
+    "id": "rnd-00",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "0.005"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "5.91"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "8.50"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "7.59"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "",
+        "seizoRyo": "4.47"
+      }
+    ],
+    "ruikeiDaisu": 2
+  },
+  {
+    "id": "rnd-01",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "5.36"
+      },
+      {
+        "ruikeiDaisu": 7,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "7.62"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "08:30",
+        "seizoRyo": "2.45"
+      },
+      {
+        "ruikeiDaisu": 6,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "7.87"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "08:30",
+        "seizoRyo": "8.89"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "7.93"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "5.13"
+      }
+    ],
+    "ruikeiDaisu": 0
+  },
+  {
+    "id": "rnd-02",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "13:00",
+        "seizoRyo": "5.04"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "",
+        "seizoRyo": "1.52"
+      }
+    ],
+    "ruikeiDaisu": 2
+  },
+  {
+    "id": "rnd-03",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "6.08"
+      },
+      {
+        "ruikeiDaisu": 6,
+        "hatsuJikoku": "08:30",
+        "seizoRyo": "2.59"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "3.96"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "1.50"
+      },
+      {
+        "ruikeiDaisu": 7,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "0.015"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": null
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "4.04"
+      }
+    ],
+    "ruikeiDaisu": 5
+  },
+  {
+    "id": "rnd-04",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "",
+        "seizoRyo": "0.005"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "",
+        "seizoRyo": null
+      }
+    ],
+    "ruikeiDaisu": 3
+  },
+  {
+    "id": "rnd-05",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "0.005"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": null
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "1.125"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "0.39"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "1.125"
+      },
+      {
+        "ruikeiDaisu": 6,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "0.015"
+      }
+    ],
+    "ruikeiDaisu": 4
+  },
+  {
+    "id": "rnd-06",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "3.18"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "08:30",
+        "seizoRyo": "2.16"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "08:30",
+        "seizoRyo": "2.09"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "1.125"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "",
+        "seizoRyo": "3.05"
+      }
+    ],
+    "ruikeiDaisu": 6
+  },
+  {
+    "id": "rnd-07",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "5.23"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "",
+        "seizoRyo": "3.67"
+      },
+      {
+        "ruikeiDaisu": 7,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "3.13"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "5.1"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "7.24"
+      },
+      {
+        "ruikeiDaisu": 6,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "1.125"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "1.125"
+      }
+    ],
+    "ruikeiDaisu": 8
+  },
+  {
+    "id": "rnd-08",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "",
+        "seizoRyo": "6.82"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "7.37"
+      }
+    ],
+    "ruikeiDaisu": 2
+  },
+  {
+    "id": "rnd-09",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 6,
+        "hatsuJikoku": "",
+        "seizoRyo": "1.52"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "0.005"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "08:30",
+        "seizoRyo": "0.39"
+      },
+      {
+        "ruikeiDaisu": 7,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "0.005"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "6.06"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:30",
+        "seizoRyo": "1.125"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "08:30",
+        "seizoRyo": "4.14"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "rnd-10",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "1.125"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "",
+        "seizoRyo": "2.79"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "6.17"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:30",
+        "seizoRyo": "5.21"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "1.125"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "rnd-11",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 6,
+        "hatsuJikoku": "08:30",
+        "seizoRyo": "8.72"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "1.39"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "0.005"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "0.015"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "",
+        "seizoRyo": null
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "",
+        "seizoRyo": "4.21"
+      }
+    ],
+    "ruikeiDaisu": 0
+  },
+  {
+    "id": "rnd-12",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "3.17"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "rnd-13",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": null
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "2.09"
+      },
+      {
+        "ruikeiDaisu": 6,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "5.04"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "3.11"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "1.125"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "1.0"
+      },
+      {
+        "ruikeiDaisu": 7,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": null
+      }
+    ],
+    "ruikeiDaisu": 6
+  },
+  {
+    "id": "rnd-14",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "3.05"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "1.125"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "0.015"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "3.32"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "3.06"
+      }
+    ],
+    "ruikeiDaisu": 3
+  },
+  {
+    "id": "rnd-15",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "4.53"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "0.015"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "5.2"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "",
+        "seizoRyo": "0.015"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "",
+        "seizoRyo": "1.125"
+      },
+      {
+        "ruikeiDaisu": 6,
+        "hatsuJikoku": "08:30",
+        "seizoRyo": "7.81"
+      }
+    ],
+    "ruikeiDaisu": 4
+  },
+  {
+    "id": "rnd-16",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "6.27"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "4.81"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "1.56"
+      },
+      {
+        "ruikeiDaisu": 6,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "1.125"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "1.125"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "9.96"
+      }
+    ],
+    "ruikeiDaisu": 0
+  },
+  {
+    "id": "rnd-17",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 6,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "8.15"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "13:00",
+        "seizoRyo": "1.06"
+      },
+      {
+        "ruikeiDaisu": 7,
+        "hatsuJikoku": "08:30",
+        "seizoRyo": "2.3"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "13:00",
+        "seizoRyo": "6.75"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "5.96"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "13:00",
+        "seizoRyo": "0.005"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "",
+        "seizoRyo": "2.53"
+      },
+      {
+        "ruikeiDaisu": 8,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "3.41"
+      }
+    ],
+    "ruikeiDaisu": 0
+  },
+  {
+    "id": "rnd-18",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "",
+        "seizoRyo": "0.015"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "08:30",
+        "seizoRyo": "0.005"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "6.71"
+      }
+    ],
+    "ruikeiDaisu": 3
+  },
+  {
+    "id": "rnd-19",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 7,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": null
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "13:00",
+        "seizoRyo": "1.125"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "2.87"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "1.11"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "0.09"
+      },
+      {
+        "ruikeiDaisu": 6,
+        "hatsuJikoku": "",
+        "seizoRyo": "7.7"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "",
+        "seizoRyo": "1.125"
+      }
+    ],
+    "ruikeiDaisu": 8
+  },
+  {
+    "id": "rnd-20",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "",
+        "seizoRyo": "0.71"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "13:00",
+        "seizoRyo": "4.86"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "rnd-21",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "4.63"
+      }
+    ],
+    "ruikeiDaisu": 2
+  },
+  {
+    "id": "rnd-22",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "4.63"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "",
+        "seizoRyo": "2.16"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:30",
+        "seizoRyo": "7.79"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "5.08"
+      }
+    ],
+    "ruikeiDaisu": 5
+  },
+  {
+    "id": "rnd-23",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "13:00",
+        "seizoRyo": "3.82"
+      },
+      {
+        "ruikeiDaisu": 6,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "5.53"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "7.90"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "13:00",
+        "seizoRyo": "0.005"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "",
+        "seizoRyo": "1.41"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "2.0"
+      }
+    ],
+    "ruikeiDaisu": 6
+  },
+  {
+    "id": "rnd-24",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "0.005"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "4.30"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "5.92"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "rnd-25",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "0.015"
+      },
+      {
+        "ruikeiDaisu": 6,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "0.07"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "",
+        "seizoRyo": "4.56"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "13:00",
+        "seizoRyo": "5.32"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "13:00",
+        "seizoRyo": "5.17"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "6.6"
+      }
+    ],
+    "ruikeiDaisu": 2
+  },
+  {
+    "id": "rnd-26",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "3.09"
+      }
+    ],
+    "ruikeiDaisu": 0
+  },
+  {
+    "id": "rnd-27",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:30",
+        "seizoRyo": "3.68"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "13:00",
+        "seizoRyo": "5.52"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "6.07"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "6.58"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "1.125"
+      }
+    ],
+    "ruikeiDaisu": 5
+  },
+  {
+    "id": "rnd-28",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": null
+      },
+      {
+        "ruikeiDaisu": 6,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "5.83"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "5.92"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "0.70"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "13:00",
+        "seizoRyo": "6.76"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "5.72"
+      }
+    ],
+    "ruikeiDaisu": 4
+  },
+  {
+    "id": "rnd-29",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "4.35"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "3.58"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "4.25"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "0.41"
+      }
+    ],
+    "ruikeiDaisu": 4
+  },
+  {
+    "id": "rnd-30",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "5.08"
+      }
+    ],
+    "ruikeiDaisu": 0
+  },
+  {
+    "id": "rnd-31",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "1.125"
+      }
+    ],
+    "ruikeiDaisu": 2
+  },
+  {
+    "id": "rnd-32",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "2.38"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "1.125"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "",
+        "seizoRyo": "6.2"
+      }
+    ],
+    "ruikeiDaisu": 3
+  },
+  {
+    "id": "rnd-33",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "3.66"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "",
+        "seizoRyo": "6.30"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "rnd-34",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "08:30",
+        "seizoRyo": "8.63"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:30",
+        "seizoRyo": "2.53"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "13:00",
+        "seizoRyo": "3.39"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "0.005"
+      }
+    ],
+    "ruikeiDaisu": 4
+  },
+  {
+    "id": "rnd-35",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "",
+        "seizoRyo": "7.11"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": null
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "6.78"
+      },
+      {
+        "ruikeiDaisu": 7,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "5.08"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "5.82"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "4.61"
+      },
+      {
+        "ruikeiDaisu": 6,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "3.58"
+      }
+    ],
+    "ruikeiDaisu": 5
+  },
+  {
+    "id": "rnd-36",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "7.97"
+      },
+      {
+        "ruikeiDaisu": 8,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "3.8"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "7.05"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "6.15"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "0.015"
+      },
+      {
+        "ruikeiDaisu": 6,
+        "hatsuJikoku": "08:30",
+        "seizoRyo": "7.65"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "",
+        "seizoRyo": null
+      },
+      {
+        "ruikeiDaisu": 7,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "6.44"
+      }
+    ],
+    "ruikeiDaisu": 3
+  },
+  {
+    "id": "rnd-37",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "13:00",
+        "seizoRyo": "1.72"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "13:00",
+        "seizoRyo": "0.76"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "0.51"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "7.15"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "13:00",
+        "seizoRyo": "0.5"
+      },
+      {
+        "ruikeiDaisu": 6,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "4.27"
+      }
+    ],
+    "ruikeiDaisu": 5
+  },
+  {
+    "id": "rnd-38",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "0.015"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "4.20"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "",
+        "seizoRyo": "4.69"
+      }
+    ],
+    "ruikeiDaisu": 0
+  },
+  {
+    "id": "rnd-39",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "6.25"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": null
+      }
+    ],
+    "ruikeiDaisu": 3
+  },
+  {
+    "id": "rnd-40",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "7.19"
+      }
+    ],
+    "ruikeiDaisu": 0
+  },
+  {
+    "id": "rnd-41",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "0.015"
+      }
+    ],
+    "ruikeiDaisu": 0
+  },
+  {
+    "id": "rnd-42",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 7,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "3.2"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "",
+        "seizoRyo": "1.64"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "2.5"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "",
+        "seizoRyo": "5.74"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "5.35"
+      },
+      {
+        "ruikeiDaisu": 6,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "6.7"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "3.6"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "rnd-43",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "0.015"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "rnd-44",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "1.125"
+      },
+      {
+        "ruikeiDaisu": 7,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "7.24"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "2.83"
+      },
+      {
+        "ruikeiDaisu": 8,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "0.005"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "0.015"
+      },
+      {
+        "ruikeiDaisu": 6,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "0.005"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "0.005"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "0.44"
+      }
+    ],
+    "ruikeiDaisu": 0
+  },
+  {
+    "id": "rnd-45",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "3.05"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "6.67"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "7.77"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "1.125"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "7.69"
+      }
+    ],
+    "ruikeiDaisu": 4
+  },
+  {
+    "id": "rnd-46",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "2.51"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": null
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": null
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "0.005"
+      },
+      {
+        "ruikeiDaisu": 6,
+        "hatsuJikoku": "",
+        "seizoRyo": "1.95"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "",
+        "seizoRyo": "3.94"
+      }
+    ],
+    "ruikeiDaisu": 4
+  },
+  {
+    "id": "rnd-47",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "6.62"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "4.49"
+      }
+    ],
+    "ruikeiDaisu": 2
+  },
+  {
+    "id": "rnd-48",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:30",
+        "seizoRyo": "0.005"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "2.77"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "08:30",
+        "seizoRyo": "0.64"
+      }
+    ],
+    "ruikeiDaisu": 3
+  },
+  {
+    "id": "rnd-49",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:30",
+        "seizoRyo": "0.005"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "6.01"
+      }
+    ],
+    "ruikeiDaisu": 2
+  },
+  {
+    "id": "rnd-50",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": null
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "5.20"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "8.53"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "13:00",
+        "seizoRyo": "3.37"
+      }
+    ],
+    "ruikeiDaisu": 0
+  },
+  {
+    "id": "rnd-51",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "2.16"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "",
+        "seizoRyo": "1.26"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "13:00",
+        "seizoRyo": "1.125"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "0.005"
+      }
+    ],
+    "ruikeiDaisu": 2
+  },
+  {
+    "id": "rnd-52",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "1.98"
+      }
+    ],
+    "ruikeiDaisu": 1
+  },
+  {
+    "id": "rnd-53",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "3.91"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "6.18"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "1.57"
+      }
+    ],
+    "ruikeiDaisu": 2
+  },
+  {
+    "id": "rnd-54",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "7.20"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "7.38"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "3.8"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "",
+        "seizoRyo": "4.93"
+      }
+    ],
+    "ruikeiDaisu": 4
+  },
+  {
+    "id": "rnd-55",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "7.1"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "0.61"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": null
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "7.02"
+      },
+      {
+        "ruikeiDaisu": 7,
+        "hatsuJikoku": "13:00",
+        "seizoRyo": "3.62"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "7.73"
+      },
+      {
+        "ruikeiDaisu": 6,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "6.87"
+      }
+    ],
+    "ruikeiDaisu": 7
+  },
+  {
+    "id": "rnd-56",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "7.99"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "3.16"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:30",
+        "seizoRyo": "2.47"
+      }
+    ],
+    "ruikeiDaisu": 4
+  },
+  {
+    "id": "rnd-57",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "8.56"
+      },
+      {
+        "ruikeiDaisu": 6,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "1.11"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "0.015"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "1.12"
+      },
+      {
+        "ruikeiDaisu": 5,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": "6.09"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": null
+      }
+    ],
+    "ruikeiDaisu": 7
+  },
+  {
+    "id": "rnd-58",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "9:30",
+        "seizoRyo": "7.67"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "9.90"
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "08:00",
+        "seizoRyo": "2.12"
+      },
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "",
+        "seizoRyo": "0.24"
+      }
+    ],
+    "ruikeiDaisu": 4
+  },
+  {
+    "id": "rnd-59",
+    "type": "ruikei",
+    "gyo": [
+      {
+        "ruikeiDaisu": 2,
+        "hatsuJikoku": "13:00",
+        "seizoRyo": "0.015"
+      },
+      {
+        "ruikeiDaisu": 4,
+        "hatsuJikoku": "10:15",
+        "seizoRyo": "0.26"
+      },
+      {
+        "ruikeiDaisu": 3,
+        "hatsuJikoku": "09:00",
+        "seizoRyo": null
+      },
+      {
+        "ruikeiDaisu": 1,
+        "hatsuJikoku": "13:00",
+        "seizoRyo": "4.66"
+      }
+    ],
+    "ruikeiDaisu": 4
+  }
+]

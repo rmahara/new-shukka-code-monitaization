@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="203" failures="0" errors="0" time="0.0219313">
+    <testsuite name="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" timestamp="2026-12-09T05:54:07.836Z" hostname="SD186W102024" tests="203" failures="0" errors="0" skipped="0" time="0.0219313">
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="constants &gt; RULE-077 / RULE-074: formats and year range match the legacy constants" time="0.0016587">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="trimNet &gt; trimNet(&quot;  abc  &quot;) -&gt; &quot;abc&quot; (leading and trailing only; .NET whitespace set)" time="0.0002251">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="trimNet &gt; trimNet(&quot;a b&quot;) -&gt; &quot;a b&quot; (leading and trailing only; .NET whitespace set)" time="0.0001112">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="trimNet &gt; trimNet(&quot;  a  b  &quot;) -&gt; &quot;a  b&quot; (leading and trailing only; .NET whitespace set)" time="0.0001184">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="trimNet &gt; trimNet(&quot;　abc　&quot;) -&gt; &quot;abc&quot; (leading and trailing only; .NET whitespace set)" time="0.0001201">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="trimNet &gt; trimNet(&quot; abc &quot;) -&gt; &quot;abc&quot; (leading and trailing only; .NET whitespace set)" time="0.0000999">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="trimNet &gt; trimNet(&quot;abc&quot;) -&gt; &quot;abc&quot; (leading and trailing only; .NET whitespace set)" time="0.0001025">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="trimNet &gt; trimNet(&quot;\n\tabc\r\n&quot;) -&gt; &quot;abc&quot; (leading and trailing only; .NET whitespace set)" time="0.000081">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="trimNet &gt; trimNet(&quot; abc &quot;) -&gt; &quot;abc&quot; (leading and trailing only; .NET whitespace set)" time="0.0001006">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="trimNet &gt; trimNet(&quot;﻿abc﻿&quot;) -&gt; &quot;﻿abc﻿&quot; (leading and trailing only; .NET whitespace set)" time="0.0001485">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="trimNet &gt; trimNet(&quot;​abc​&quot;) -&gt; &quot;​abc​&quot; (leading and trailing only; .NET whitespace set)" time="0.0000733">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="trimNet &gt; trimNet(&quot;᠎abc&quot;) -&gt; &quot;᠎abc&quot; (leading and trailing only; .NET whitespace set)" time="0.0000609">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="trimNet &gt; trimNet(&quot;&quot;) -&gt; &quot;&quot; (leading and trailing only; .NET whitespace set)" time="0.000042">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="trimNet &gt; trimNet(&quot;   &quot;) -&gt; &quot;&quot; (leading and trailing only; .NET whitespace set)" time="0.0000388">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isHissu &gt; RULE-075: empty only is not entered -&gt; false" time="0.0001268">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isHissu &gt; RULE-075: spaces only is not entered -&gt; false" time="0.0000504">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isHissu &gt; RULE-075: tab only is not entered -&gt; false" time="0.0000318">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isHissu &gt; RULE-075: newline only is not entered -&gt; false" time="0.0000279">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isHissu &gt; RULE-075: CRLF only is not entered -&gt; false" time="0.0000486">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isHissu &gt; RULE-075: full-width space U+3000 only is not entered -&gt; false" time="0.0000272">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isHissu &gt; RULE-075: no-break space U+00A0 only is not entered -&gt; false" time="0.0000257">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isHissu &gt; RULE-075: next line U+0085 only is not entered -&gt; false" time="0.0000244">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isHissu &gt; RULE-075: en space U+2002 only is not entered -&gt; false" time="0.0000258">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isHissu &gt; RULE-075: a -&gt; true" time="0.0000781">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isHissu &gt; RULE-075:  a  -&gt; true" time="0.0000301">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isHissu &gt; RULE-075: 0 -&gt; true" time="0.0000267">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isHissu &gt; RULE-075: BOM U+FEFF alone (not whitespace in .NET) -&gt; true" time="0.0000268">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isHissu &gt; RULE-075: zero-width space U+200B alone -&gt; true" time="0.0000244">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isKetaNai &gt; RULE-072: text is trimmed before measuring (&apos;  abc  &apos;, max 3 -&gt; true)" time="0.0001793">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isKetaNai &gt; RULE-072: length equal to max passes" time="0.0000584">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isKetaNai &gt; RULE-072: length max+1 fails" time="0.0000611">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isKetaNai &gt; RULE-072: empty text with max 0 passes" time="0.0000426">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isKetaNai &gt; RULE-072: whitespace-only text with max 0 passes (trims to empty)" time="0.0000475">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isKetaNai &gt; RULE-072: one character with max 0 fails" time="0.0000379">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isKetaNai &gt; RULE-072: full-width characters count 1 each" time="0.0000503">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isKetaNai &gt; RULE-072: inner spaces count toward the length" time="0.0000685">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot;123.45&quot;, 3, 2) -&gt; true" time="0.0001912">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot;123&quot;, 3, 2) -&gt; true" time="0.0000828">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot;0&quot;, 3, 2) -&gt; true" time="0.0000326">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot;0.5&quot;, 3, 2) -&gt; true" time="0.000028">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot;012&quot;, 3, 2) -&gt; true" time="0.0000278">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot;1.23&quot;, 3, 2) -&gt; true" time="0.0000284">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot;1234&quot;, 3, 2) -&gt; false" time="0.0000371">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot;0123&quot;, 3, 2) -&gt; false" time="0.000157">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot;-1&quot;, 3, 2) -&gt; false" time="0.0000575">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot;+1&quot;, 3, 2) -&gt; false" time="0.0000422">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot;1.234&quot;, 3, 2) -&gt; false" time="0.0000297">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot;5.&quot;, 3, 2) -&gt; false" time="0.0000365">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot;.5&quot;, 3, 2) -&gt; false" time="0.0000314">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot;1,000&quot;, 3, 2) -&gt; false" time="0.0000263">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot;１２&quot;, 3, 2) -&gt; false" time="0.0000664">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot;&quot;, 3, 2) -&gt; false" time="0.0000318">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot; 12 &quot;, 3, 2) -&gt; true" time="0.0000294">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot;12\n&quot;, 3, 2) -&gt; true" time="0.0000255">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot;12 3&quot;, 3, 2) -&gt; false" time="0.0000243">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot;1e2&quot;, 3, 2) -&gt; false" time="0.0000547">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot;٣&quot;, 3, 2) -&gt; false" time="0.0000434">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot;1234.5&quot;, 3, 2) -&gt; false" time="0.0000303">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: isSuchi(&quot;12.3.4&quot;, 3, 2) -&gt; false" time="0.0000423">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: digit-limit boundary isSuchi(&quot;9&quot;, 1, 1) -&gt; true" time="0.0002789">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: digit-limit boundary isSuchi(&quot;10&quot;, 1, 1) -&gt; false" time="0.0000889">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: digit-limit boundary isSuchi(&quot;1.5&quot;, 3, 1) -&gt; true" time="0.0000571">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi (S=3, D=2) &gt; RULE-076: digit-limit boundary isSuchi(&quot;1.55&quot;, 3, 1) -&gt; false" time="0.0000513">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi / isSeisu integer-only &gt; RULE-076: isSuchi(&quot;12&quot;, 3, 0) -&gt; true (D=0 means integers only)" time="0.0000794">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi / isSeisu integer-only &gt; RULE-076: isSuchi(&quot;12.0&quot;, 3, 0) -&gt; false (D=0 means integers only)" time="0.0000556">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi / isSeisu integer-only &gt; RULE-076: isSuchi(&quot;12.&quot;, 3, 0) -&gt; false (D=0 means integers only)" time="0.0000302">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi / isSeisu integer-only &gt; RULE-076: isSuchi(&quot;.5&quot;, 3, 0) -&gt; false (D=0 means integers only)" time="0.0000259">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi / isSeisu integer-only &gt; RULE-076: isSuchi(&quot;123&quot;, 3, 0) -&gt; true (D=0 means integers only)" time="0.0000241">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi / isSeisu integer-only &gt; RULE-076: isSuchi(&quot;1234&quot;, 3, 0) -&gt; false (D=0 means integers only)" time="0.0000237">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi / isSeisu integer-only &gt; RULE-076: shosuKeta -1 behaves as integer-only like 0" time="0.0000591">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi / isSeisu integer-only &gt; RULE-076: isSeisu(&quot;12&quot;, 3) -&gt; true" time="0.0000681">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi / isSeisu integer-only &gt; RULE-076: isSeisu(&quot;12.0&quot;, 3) -&gt; false" time="0.0000286">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi / isSeisu integer-only &gt; RULE-076: isSeisu(&quot;1234&quot;, 3) -&gt; false" time="0.000026">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi / isSeisu integer-only &gt; RULE-076: isSeisu(&quot; 99 &quot;, 2) -&gt; true" time="0.0000431">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi / isSeisu integer-only &gt; RULE-076: isSeisu(&quot;100&quot;, 2) -&gt; false" time="0.0000432">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi / isSeisu integer-only &gt; RULE-076: isSeisu(&quot;-1&quot;, 3) -&gt; false" time="0.0000274">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi / isSeisu integer-only &gt; RULE-076: isSeisu(&quot;１&quot;, 3) -&gt; false" time="0.0000446">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi / isSeisu integer-only &gt; RULE-076: isSeisu(&quot;&quot;, 3) -&gt; false" time="0.0000294">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi invalid limits (D3) &gt; D3: seisuKeta 0 throws RangeError (legacy: invalid regex &apos;{1,0}&apos;)" time="0.0002975">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi invalid limits (D3) &gt; D3: seisuKeta -1 throws RangeError (legacy: invalid regex &apos;{1,0}&apos;)" time="0.0000696">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi invalid limits (D3) &gt; D3: non-integer seisuKeta throws RangeError" time="0.0000904">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi invalid limits (D3) &gt; D3: non-integer shosuKeta throws RangeError" time="0.0001306">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isSuchi invalid limits (D3) &gt; D3: shosuKeta 0 and negative integers do NOT throw" time="0.0006457">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isDate &gt; RULE-077: isDate(&quot;2026-12-01&quot;) -&gt; true" time="0.0002322">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isDate &gt; RULE-077: isDate(&quot;2000-01-01&quot;) -&gt; true" time="0.0000832">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isDate &gt; RULE-077: isDate(&quot;2099-12-31&quot;) -&gt; true" time="0.0000686">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isDate &gt; RULE-077: isDate(&quot;2024-02-29&quot;) -&gt; true" time="0.0000361">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isDate &gt; RULE-077: isDate(&quot; 2026-04-05 &quot;) -&gt; true" time="0.0000433">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isDate &gt; RULE-077: isDate(&quot;1999-12-31&quot;) -&gt; false" time="0.0000405">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isDate &gt; RULE-077: isDate(&quot;2100-01-01&quot;) -&gt; false" time="0.0000333">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isDate &gt; RULE-077: isDate(&quot;2026-02-30&quot;) -&gt; false" time="0.0000266">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isDate &gt; RULE-077: isDate(&quot;2025-02-29&quot;) -&gt; false" time="0.0000387">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isDate &gt; RULE-077: isDate(&quot;2100-02-29&quot;) -&gt; false" time="0.0000443">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isDate &gt; RULE-077: isDate(&quot;2026-13-01&quot;) -&gt; false" time="0.0000339">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isDate &gt; RULE-077: isDate(&quot;2026-00-10&quot;) -&gt; false" time="0.0000279">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isDate &gt; RULE-077: isDate(&quot;2026-04-31&quot;) -&gt; false" time="0.0000254">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isDate &gt; RULE-077: isDate(&quot;2026-04-00&quot;) -&gt; false" time="0.0000523">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isDate &gt; RULE-077: isDate(&quot;2026-4-5&quot;) -&gt; false" time="0.0000324">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isDate &gt; RULE-077: isDate(&quot;2026-04-5&quot;) -&gt; false" time="0.0000363">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isDate &gt; RULE-077: isDate(&quot;26-04-05&quot;) -&gt; false" time="0.0000387">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isDate &gt; RULE-077: isDate(&quot;2026/04/05&quot;) -&gt; false" time="0.0000277">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isDate &gt; RULE-077: isDate(&quot;20260405&quot;) -&gt; false" time="0.0000279">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isDate &gt; RULE-077: isDate(&quot;２０２６-０４-０５&quot;) -&gt; false" time="0.0000537">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isDate &gt; RULE-077: isDate(&quot;&quot;) -&gt; false" time="0.0000427">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isDate &gt; RULE-077: isDate(&quot;2026-04-05 10:00&quot;) -&gt; false" time="0.0000287">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isTime &gt; RULE-074: isTime(&quot;08:30&quot;) -&gt; true" time="0.0001472">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isTime &gt; RULE-074: isTime(&quot;00:00&quot;) -&gt; true" time="0.0000758">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isTime &gt; RULE-074: isTime(&quot;23:59&quot;) -&gt; true" time="0.0000383">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isTime &gt; RULE-074: isTime(&quot;19:59&quot;) -&gt; true" time="0.0000269">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isTime &gt; RULE-074: isTime(&quot;20:00&quot;) -&gt; true" time="0.0000257">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isTime &gt; RULE-074: isTime(&quot; 08:30 &quot;) -&gt; true" time="0.0000314">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isTime &gt; RULE-074: isTime(&quot;24:00&quot;) -&gt; false" time="0.0000254">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isTime &gt; RULE-074: isTime(&quot;8:30&quot;) -&gt; false" time="0.0000283">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isTime &gt; RULE-074: isTime(&quot;12:60&quot;) -&gt; false" time="0.0000267">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isTime &gt; RULE-074: isTime(&quot;23:60&quot;) -&gt; false" time="0.0000354">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isTime &gt; RULE-074: isTime(&quot;12:5&quot;) -&gt; false" time="0.0000431">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isTime &gt; RULE-074: isTime(&quot;12:30:00&quot;) -&gt; false" time="0.0000334">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isTime &gt; RULE-074: isTime(&quot;1230&quot;) -&gt; false" time="0.0000312">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isTime &gt; RULE-074: isTime(&quot;&quot;) -&gt; false" time="0.0000252">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isTime &gt; RULE-074: isTime(&quot;２３:５９&quot;) -&gt; false" time="0.0000714">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isCode &gt; RULE-073: isCode(&quot;AB-01&quot;) -&gt; true" time="0.0001263">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isCode &gt; RULE-073: isCode(&quot;ab-0-1&quot;) -&gt; true" time="0.0000903">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isCode &gt; RULE-073: isCode(&quot;-&quot;) -&gt; true" time="0.0000329">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isCode &gt; RULE-073: isCode(&quot;---&quot;) -&gt; true" time="0.0000431">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isCode &gt; RULE-073: isCode(&quot; AB &quot;) -&gt; true" time="0.0000522">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isCode &gt; RULE-073: isCode(&quot;AB_01&quot;) -&gt; false" time="0.0000335">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isCode &gt; RULE-073: isCode(&quot;&quot;) -&gt; false" time="0.0000448">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isCode &gt; RULE-073: isCode(&quot;AB 01&quot;) -&gt; false" time="0.0000278">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isCode &gt; RULE-073: isCode(&quot;ＡＢ&quot;) -&gt; false" time="0.0000517">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isCode &gt; RULE-073: isCode(&quot;AB.01&quot;) -&gt; false" time="0.0000425">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="isCode &gt; RULE-073: isCode(&quot;é&quot;) -&gt; false" time="0.0000384">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toDecimal &gt; RULE-076: toDecimal(&quot;12&quot;) -&gt; 12" time="0.0004685">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toDecimal &gt; RULE-076: toDecimal(&quot;12.50&quot;) -&gt; 12.5" time="0.0001469">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toDecimal &gt; RULE-076: toDecimal(&quot;0.001&quot;) -&gt; 0.001" time="0.0001032">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toDecimal &gt; RULE-076: toDecimal(&quot; 7 &quot;) -&gt; 7" time="0.0001229">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toDecimal &gt; RULE-076: toDecimal(&quot;007&quot;) -&gt; 7" time="0.0000451">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toDecimal &gt; RULE-076: toDecimal(&quot;0&quot;) -&gt; 0" time="0.0000458">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toDecimal &gt; D5: toDecimal(&quot;&quot;) throws" time="0.0001656">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toDecimal &gt; D5: toDecimal(&quot;abc&quot;) throws" time="0.0000756">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toDecimal &gt; D5: toDecimal(&quot;-1&quot;) throws" time="0.0000653">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toDecimal &gt; D5: toDecimal(&quot;1,5&quot;) throws" time="0.0000668">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toDecimal &gt; D5: toDecimal(&quot;.5&quot;) throws" time="0.0000626">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toDecimal &gt; D5: toDecimal(&quot;5.&quot;) throws" time="0.0000519">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toDecimal &gt; D5: toDecimal(&quot;1e2&quot;) throws" time="0.0000721">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toDecimal &gt; D5: toDecimal(&quot;１２&quot;) throws" time="0.0001343">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toDecimalOrNull &gt; RULE-075: toDecimalOrNull(&quot;&quot;) -&gt; null (blank)" time="0.0001142">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toDecimalOrNull &gt; RULE-075: toDecimalOrNull(&quot;   &quot;) -&gt; null (blank)" time="0.0000371">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toDecimalOrNull &gt; RULE-075: &apos;12.5&apos; -&gt; Dec 12.5" time="0.0000839">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toDecimalOrNull &gt; D5: non-blank invalid text &apos;abc&apos; throws" time="0.0001826">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toInt &gt; RULE-076: toInt(&quot;12&quot;) -&gt; 12" time="0.0001729">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toInt &gt; RULE-076: toInt(&quot;007&quot;) -&gt; 7" time="0.0000653">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toInt &gt; RULE-076: toInt(&quot; 5 &quot;) -&gt; 5" time="0.0000627">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toInt &gt; RULE-076: toInt(&quot;0&quot;) -&gt; 0" time="0.0000294">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toInt &gt; RULE-076: toInt(&quot;2147483647&quot;) -&gt; 2147483647" time="0.0000292">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toInt &gt; D6: toInt(&quot;2147483648&quot;) throws" time="0.0001171">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toInt &gt; D6: toInt(&quot;-1&quot;) throws" time="0.000104">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toInt &gt; D6: toInt(&quot;1.0&quot;) throws" time="0.0000742">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toInt &gt; D6: toInt(&quot;+1&quot;) throws" time="0.0000672">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toInt &gt; D6: toInt(&quot;&quot;) throws" time="0.0000608">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toInt &gt; D6: toInt(&quot;１２&quot;) throws" time="0.0000744">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toInt &gt; D6: toInt(&quot;1e2&quot;) throws" time="0.0000534">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toIntOrNull &gt; RULE-075: toIntOrNull(&quot;&quot;) -&gt; null (blank)" time="0.0000872">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toIntOrNull &gt; RULE-075: toIntOrNull(&quot;  &quot;) -&gt; null (blank)" time="0.0000318">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toIntOrNull &gt; RULE-075: &apos;12&apos; -&gt; 12" time="0.0000482">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="toIntOrNull &gt; D6: non-blank invalid text &apos;x&apos; throws" time="0.0001071">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="ketaFormat &gt; RULE-022: ketaFormat(0) -&gt; &quot;0&quot;" time="0.0000859">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="ketaFormat &gt; RULE-022: ketaFormat(1) -&gt; &quot;0.0&quot;" time="0.0000354">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="ketaFormat &gt; RULE-022: ketaFormat(3) -&gt; &quot;0.000&quot;" time="0.0000281">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="ketaFormat &gt; RULE-022: ketaFormat(-1) -&gt; &quot;0&quot;" time="0.0000268">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="ketaFormat &gt; RULE-022: ketaFormat(-5) -&gt; &quot;0&quot;" time="0.0000463">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="getShosuKeta &gt; RULE-022: null -&gt; 0" time="0.0001047">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="getShosuKeta &gt; RULE-022: getShosuKeta(6.150) -&gt; 2 (trailing zeros and sign ignored)" time="0.000216">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="getShosuKeta &gt; RULE-022: getShosuKeta(3.074) -&gt; 3 (trailing zeros and sign ignored)" time="0.0000766">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="getShosuKeta &gt; RULE-022: getShosuKeta(615) -&gt; 0 (trailing zeros and sign ignored)" time="0.0000753">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="getShosuKeta &gt; RULE-022: getShosuKeta(-3.074) -&gt; 3 (trailing zeros and sign ignored)" time="0.0000371">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="getShosuKeta &gt; RULE-022: getShosuKeta(0) -&gt; 0 (trailing zeros and sign ignored)" time="0.0000395">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="getShosuKeta &gt; RULE-022: getShosuKeta(0.5) -&gt; 1 (trailing zeros and sign ignored)" time="0.0000325">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="getShosuKeta &gt; RULE-022: getShosuKeta(100) -&gt; 0 (trailing zeros and sign ignored)" time="0.0000266">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="getShosuKeta &gt; RULE-022: getShosuKeta(1.5) -&gt; 1 (trailing zeros and sign ignored)" time="0.0000283">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="getShosuKeta &gt; RULE-022: getShosuKeta(0.0000000000000000000000000001) -&gt; 28 (trailing zeros and sign ignored)" time="0.0000288">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="getHyojiKeta &gt; RULE-022: getHyojiKeta(3.074, 2) -&gt; 3 (max of bin keta and actual places)" time="0.000095">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="getHyojiKeta &gt; RULE-022: getHyojiKeta(6.150, 3) -&gt; 3 (max of bin keta and actual places)" time="0.0000364">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="getHyojiKeta &gt; RULE-022: getHyojiKeta(615, 0) -&gt; 0 (max of bin keta and actual places)" time="0.0000378">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="getHyojiKeta &gt; RULE-022: getHyojiKeta(null, 2) -&gt; 2 (max of bin keta and actual places)" time="0.0000248">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="getHyojiKeta &gt; RULE-022: getHyojiKeta(null, 0) -&gt; 0 (max of bin keta and actual places)" time="0.000036">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="getHyojiKeta &gt; RULE-022: getHyojiKeta(1.5, 4) -&gt; 4 (max of bin keta and actual places)" time="0.0000357">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="getHyojiKeta &gt; RULE-022: getHyojiKeta(2.25, 0) -&gt; 2 (max of bin keta and actual places)" time="0.0000428">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="formatSuchi &gt; RULE-022: null -&gt; empty string" time="0.0000976">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="formatSuchi &gt; RULE-022: formatSuchi(3.074, 3) -&gt; &quot;3.074&quot; (no thousands separators, &apos;.&apos; separator)" time="0.0003918">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="formatSuchi &gt; RULE-022: formatSuchi(6.15, 3) -&gt; &quot;6.150&quot; (no thousands separators, &apos;.&apos; separator)" time="0.0000656">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="formatSuchi &gt; RULE-022: formatSuchi(615, 0) -&gt; &quot;615&quot; (no thousands separators, &apos;.&apos; separator)" time="0.0000589">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="formatSuchi &gt; RULE-022: formatSuchi(0, 2) -&gt; &quot;0.00&quot; (no thousands separators, &apos;.&apos; separator)" time="0.0000539">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="formatSuchi &gt; RULE-022: formatSuchi(0.5, 3) -&gt; &quot;0.500&quot; (no thousands separators, &apos;.&apos; separator)" time="0.0000419">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="formatSuchi &gt; RULE-022: formatSuchi(12, 2) -&gt; &quot;12.00&quot; (no thousands separators, &apos;.&apos; separator)" time="0.0000535">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="formatSuchi &gt; RULE-022: formatSuchi(-3.074, 3) -&gt; &quot;-3.074&quot; (no thousands separators, &apos;.&apos; separator)" time="0.0000814">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="formatSuchi &gt; RULE-022: formatSuchi(1234567.5, 2) -&gt; &quot;1234567.50&quot; (no thousands separators, &apos;.&apos; separator)" time="0.0000757">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="formatSuchi &gt; RULE-022: display (3.074, bin keta 2) shows &quot;3.074&quot; and never rounds the stored value" time="0.0001266">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="formatSuchi &gt; RULE-022: display (6.150, bin keta 3) shows &quot;6.150&quot; and never rounds the stored value" time="0.0000644">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="formatSuchi &gt; RULE-022: display (615, bin keta 0) shows &quot;615&quot; and never rounds the stored value" time="0.0000508">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="formatSuchi &gt; RULE-022: display (2.3456, bin keta 1) shows &quot;2.3456&quot; and never rounds the stored value" time="0.0000454">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="trimNet runs in linear time (legacy Trim() is linear) &gt; M2: a 100,000-character whitespace run in the middle of the text is handled in well under a second" time="0.0003066">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="trimNet runs in linear time (legacy Trim() is linear) &gt; M2: leading and trailing runs of 100,000 whitespace characters are trimmed" time="0.0023042">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/NyuryokuCheck/src/test/nyuryokuCheck.test.ts" name="trimNet runs in linear time (legacy Trim() is linear) &gt; M2: a whitespace-only text of 100,000 characters is judged not entered quickly" time="0.0010078">
+        </testcase>
+    </testsuite>
+</testsuites>

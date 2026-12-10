@@ -1,0 +1,1776 @@
+{
+ "system": "legacy-shukka(生コン出荷管理)",
+ "root": {
+  "id": "sys",
+  "name": "legacy-shukka",
+  "kind": "system",
+  "children": [
+   {
+    "id": "dom:start",
+    "name": "D1 起動・メニュー",
+    "kind": "domain",
+    "children": [
+     {
+      "id": "FrmMenu",
+      "name": "FrmMenu.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 274,
+      "file": "src/LegacyShukka/FrmMenu.cs"
+     },
+     {
+      "id": "Program",
+      "name": "Program.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 34,
+      "file": "src/LegacyShukka/Program.cs"
+     }
+    ]
+   },
+   {
+    "id": "dom:tanniryo",
+    "name": "D10 帳票:単位量一覧",
+    "kind": "domain",
+    "children": [
+     {
+      "id": "Report/FrmTanniryoJoken",
+      "name": "FrmTanniryoJoken.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 645,
+      "file": "src/LegacyShukka/Report/FrmTanniryoJoken.cs"
+     },
+     {
+      "id": "Report/FrmTanniryoPreview",
+      "name": "FrmTanniryoPreview.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 354,
+      "file": "src/LegacyShukka/Report/FrmTanniryoPreview.cs"
+     },
+     {
+      "id": "Report/TanniryoCalc",
+      "name": "TanniryoCalc.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 563,
+      "file": "src/LegacyShukka/Report/TanniryoCalc.cs"
+     },
+     {
+      "id": "Report/TanniryoCalc.Inji",
+      "name": "TanniryoCalc.Inji.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 237,
+      "file": "src/LegacyShukka/Report/TanniryoCalc.Inji.cs"
+     },
+     {
+      "id": "Report/TanniryoCalc.Junsan",
+      "name": "TanniryoCalc.Junsan.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 219,
+      "file": "src/LegacyShukka/Report/TanniryoCalc.Junsan.cs"
+     },
+     {
+      "id": "Report/TanniryoJokenCheck",
+      "name": "TanniryoJokenCheck.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 94,
+      "file": "src/LegacyShukka/Report/TanniryoJokenCheck.cs"
+     },
+     {
+      "id": "Report/TanniryoLayout",
+      "name": "TanniryoLayout.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 354,
+      "file": "src/LegacyShukka/Report/TanniryoLayout.cs"
+     },
+     {
+      "id": "Report/TanniryoModel",
+      "name": "TanniryoModel.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 283,
+      "file": "src/LegacyShukka/Report/TanniryoModel.cs"
+     },
+     {
+      "id": "Report/TanniryoPrint",
+      "name": "TanniryoPrint.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 296,
+      "file": "src/LegacyShukka/Report/TanniryoPrint.cs"
+     },
+     {
+      "id": "Report/TanniryoPrint.Hyo",
+      "name": "TanniryoPrint.Hyo.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 121,
+      "file": "src/LegacyShukka/Report/TanniryoPrint.Hyo.cs"
+     }
+    ]
+   },
+   {
+    "id": "dom:db",
+    "name": "D2 DBアクセス基盤",
+    "kind": "domain",
+    "children": [
+     {
+      "id": "Common/DbAccess",
+      "name": "DbAccess.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 243,
+      "file": "src/LegacyShukka/Common/DbAccess.cs"
+     },
+     {
+      "id": "Common/DbHojo",
+      "name": "DbHojo.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 46,
+      "file": "src/LegacyShukka/Common/DbHojo.cs"
+     }
+    ]
+   },
+   {
+    "id": "dom:schema",
+    "name": "D3 スキーマ初期化・移行",
+    "kind": "domain",
+    "children": [
+     {
+      "id": "Common/DbInit",
+      "name": "DbInit.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 265,
+      "file": "src/LegacyShukka/Common/DbInit.cs"
+     },
+     {
+      "id": "Common/DbInitIko",
+      "name": "DbInitIko.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 113,
+      "file": "src/LegacyShukka/Common/DbInitIko.cs"
+     },
+     {
+      "id": "Common/DbInitIkoKey",
+      "name": "DbInitIkoKey.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 225,
+      "file": "src/LegacyShukka/Common/DbInitIkoKey.cs"
+     },
+     {
+      "id": "Common/DbInitSample",
+      "name": "DbInitSample.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 615,
+      "file": "src/LegacyShukka/Common/DbInitSample.cs"
+     }
+    ]
+   },
+   {
+    "id": "dom:ui",
+    "name": "D4 画面共通部品",
+    "kind": "domain",
+    "children": [
+     {
+      "id": "Common/CodeComboRendo",
+      "name": "CodeComboRendo.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 172,
+      "file": "src/LegacyShukka/Common/CodeComboRendo.cs"
+     },
+     {
+      "id": "Common/ComboList",
+      "name": "ComboList.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 25,
+      "file": "src/LegacyShukka/Common/ComboList.cs"
+     },
+     {
+      "id": "Common/GamenFont",
+      "name": "GamenFont.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 114,
+      "file": "src/LegacyShukka/Common/GamenFont.cs"
+     },
+     {
+      "id": "Common/GamenUtil",
+      "name": "GamenUtil.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 257,
+      "file": "src/LegacyShukka/Common/GamenUtil.cs"
+     },
+     {
+      "id": "Common/NyuryokuCheck",
+      "name": "NyuryokuCheck.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 122,
+      "file": "src/LegacyShukka/Common/NyuryokuCheck.cs"
+     }
+    ]
+   },
+   {
+    "id": "dom:rules",
+    "name": "D5 キー・区分・丸め・設定",
+    "kind": "domain",
+    "children": [
+     {
+      "id": "Common/Marume",
+      "name": "Marume.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 32,
+      "file": "src/LegacyShukka/Common/Marume.cs"
+     },
+     {
+      "id": "Common/Settei",
+      "name": "Settei.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 113,
+      "file": "src/LegacyShukka/Common/Settei.cs"
+     },
+     {
+      "id": "Common/ShukkaKey",
+      "name": "ShukkaKey.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 146,
+      "file": "src/LegacyShukka/Common/ShukkaKey.cs"
+     },
+     {
+      "id": "Common/ZairyoKbn",
+      "name": "ZairyoKbn.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 40,
+      "file": "src/LegacyShukka/Common/ZairyoKbn.cs"
+     }
+    ]
+   },
+   {
+    "id": "dom:master",
+    "name": "D6 マスタ保守",
+    "kind": "domain",
+    "children": [
+     {
+      "id": "Master/FrmBin",
+      "name": "FrmBin.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 652,
+      "file": "src/LegacyShukka/Master/FrmBin.cs"
+     },
+     {
+      "id": "Master/FrmBin.Db",
+      "name": "FrmBin.Db.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 167,
+      "file": "src/LegacyShukka/Master/FrmBin.Db.cs"
+     },
+     {
+      "id": "Master/FrmHaigo",
+      "name": "FrmHaigo.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 1237,
+      "file": "src/LegacyShukka/Master/FrmHaigo.cs"
+     },
+     {
+      "id": "Master/FrmHaigo.Db",
+      "name": "FrmHaigo.Db.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 215,
+      "file": "src/LegacyShukka/Master/FrmHaigo.Db.cs"
+     },
+     {
+      "id": "Master/FrmKeiyaku",
+      "name": "FrmKeiyaku.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 652,
+      "file": "src/LegacyShukka/Master/FrmKeiyaku.cs"
+     },
+     {
+      "id": "Master/HaigoHanei",
+      "name": "HaigoHanei.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 117,
+      "file": "src/LegacyShukka/Master/HaigoHanei.cs"
+     }
+    ]
+   },
+   {
+    "id": "dom:shukka",
+    "name": "D7 出荷業務",
+    "kind": "domain",
+    "children": [
+     {
+      "id": "Shukka/FrmDokaju",
+      "name": "FrmDokaju.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 1188,
+      "file": "src/LegacyShukka/Shukka/FrmDokaju.cs"
+     },
+     {
+      "id": "Shukka/FrmDokaju.Db",
+      "name": "FrmDokaju.Db.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 201,
+      "file": "src/LegacyShukka/Shukka/FrmDokaju.Db.cs"
+     },
+     {
+      "id": "Shukka/FrmJisseki",
+      "name": "FrmJisseki.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 955,
+      "file": "src/LegacyShukka/Shukka/FrmJisseki.cs"
+     },
+     {
+      "id": "Shukka/FrmJisseki.Db",
+      "name": "FrmJisseki.Db.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 157,
+      "file": "src/LegacyShukka/Shukka/FrmJisseki.Db.cs"
+     },
+     {
+      "id": "Shukka/FrmYotei",
+      "name": "FrmYotei.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 988,
+      "file": "src/LegacyShukka/Shukka/FrmYotei.cs"
+     }
+    ]
+   },
+   {
+    "id": "dom:rpt-common",
+    "name": "D8 帳票共通",
+    "kind": "domain",
+    "children": [
+     {
+      "id": "Report/ChohyoHojo",
+      "name": "ChohyoHojo.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 75,
+      "file": "src/LegacyShukka/Report/ChohyoHojo.cs"
+     }
+    ]
+   },
+   {
+    "id": "dom:nonyusho",
+    "name": "D9 帳票:納入書",
+    "kind": "domain",
+    "children": [
+     {
+      "id": "Report/FrmNonyushoPreview",
+      "name": "FrmNonyushoPreview.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 324,
+      "file": "src/LegacyShukka/Report/FrmNonyushoPreview.cs"
+     },
+     {
+      "id": "Report/NonyushoData",
+      "name": "NonyushoData.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 323,
+      "file": "src/LegacyShukka/Report/NonyushoData.cs"
+     },
+     {
+      "id": "Report/NonyushoLayout",
+      "name": "NonyushoLayout.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 342,
+      "file": "src/LegacyShukka/Report/NonyushoLayout.cs"
+     },
+     {
+      "id": "Report/NonyushoPrint",
+      "name": "NonyushoPrint.cs",
+      "kind": "module",
+      "language": "csharp",
+      "loc": 323,
+      "file": "src/LegacyShukka/Report/NonyushoPrint.cs"
+     }
+    ]
+   },
+   {
+    "id": "dom:data",
+    "name": "SQLite データ(shukka.db)",
+    "kind": "domain",
+    "children": [
+     {
+      "id": "ds:M_BIN",
+      "name": "M_BIN",
+      "kind": "datastore"
+     },
+     {
+      "id": "ds:M_HAIGO",
+      "name": "M_HAIGO",
+      "kind": "datastore"
+     },
+     {
+      "id": "ds:M_HAIGO_TANNI",
+      "name": "M_HAIGO_TANNI",
+      "kind": "datastore"
+     },
+     {
+      "id": "ds:M_KEIYAKU",
+      "name": "M_KEIYAKU",
+      "kind": "datastore"
+     },
+     {
+      "id": "ds:M_SETTEI",
+      "name": "M_SETTEI",
+      "kind": "datastore"
+     },
+     {
+      "id": "ds:T_DOKAJU",
+      "name": "T_DOKAJU",
+      "kind": "datastore"
+     },
+     {
+      "id": "ds:T_JISSEKI",
+      "name": "T_JISSEKI",
+      "kind": "datastore"
+     },
+     {
+      "id": "ds:T_YOTEI",
+      "name": "T_YOTEI",
+      "kind": "datastore"
+     },
+     {
+      "id": "ds:T_YOTEI_SHIJI",
+      "name": "T_YOTEI_SHIJI",
+      "kind": "datastore"
+     }
+    ]
+   }
+  ]
+ },
+ "edges": [
+  {
+   "source": "Common/CodeComboRendo",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Common/CodeComboRendo",
+   "target": "Common/GamenUtil",
+   "kind": "call"
+  },
+  {
+   "source": "Common/ComboList",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Common/ComboList",
+   "target": "ds:M_HAIGO",
+   "kind": "read"
+  },
+  {
+   "source": "Common/ComboList",
+   "target": "ds:M_KEIYAKU",
+   "kind": "read"
+  },
+  {
+   "source": "Common/DbHojo",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Common/DbInit",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Common/DbInit",
+   "target": "Common/DbInitIko",
+   "kind": "call"
+  },
+  {
+   "source": "Common/DbInit",
+   "target": "Common/DbInitIkoKey",
+   "kind": "call"
+  },
+  {
+   "source": "Common/DbInit",
+   "target": "Common/DbInitSample",
+   "kind": "call"
+  },
+  {
+   "source": "Common/DbInit",
+   "target": "Common/Settei",
+   "kind": "call"
+  },
+  {
+   "source": "Common/DbInit",
+   "target": "Common/ShukkaKey",
+   "kind": "call"
+  },
+  {
+   "source": "Common/DbInit",
+   "target": "Common/ZairyoKbn",
+   "kind": "call"
+  },
+  {
+   "source": "Common/DbInit",
+   "target": "ds:M_BIN",
+   "kind": "read"
+  },
+  {
+   "source": "Common/DbInit",
+   "target": "ds:M_BIN",
+   "kind": "write"
+  },
+  {
+   "source": "Common/DbInit",
+   "target": "ds:M_HAIGO",
+   "kind": "write"
+  },
+  {
+   "source": "Common/DbInit",
+   "target": "ds:M_HAIGO_TANNI",
+   "kind": "write"
+  },
+  {
+   "source": "Common/DbInit",
+   "target": "ds:M_KEIYAKU",
+   "kind": "write"
+  },
+  {
+   "source": "Common/DbInit",
+   "target": "ds:M_SETTEI",
+   "kind": "write"
+  },
+  {
+   "source": "Common/DbInit",
+   "target": "ds:T_DOKAJU",
+   "kind": "read"
+  },
+  {
+   "source": "Common/DbInit",
+   "target": "ds:T_DOKAJU",
+   "kind": "write"
+  },
+  {
+   "source": "Common/DbInit",
+   "target": "ds:T_JISSEKI",
+   "kind": "read"
+  },
+  {
+   "source": "Common/DbInit",
+   "target": "ds:T_JISSEKI",
+   "kind": "write"
+  },
+  {
+   "source": "Common/DbInit",
+   "target": "ds:T_YOTEI",
+   "kind": "write"
+  },
+  {
+   "source": "Common/DbInit",
+   "target": "ds:T_YOTEI_SHIJI",
+   "kind": "write"
+  },
+  {
+   "source": "Common/DbInitIko",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Common/DbInitIko",
+   "target": "ds:M_HAIGO",
+   "kind": "write"
+  },
+  {
+   "source": "Common/DbInitIko",
+   "target": "ds:M_HAIGO_TANNI",
+   "kind": "write"
+  },
+  {
+   "source": "Common/DbInitIkoKey",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Common/DbInitIkoKey",
+   "target": "Common/ShukkaKey",
+   "kind": "call"
+  },
+  {
+   "source": "Common/DbInitIkoKey",
+   "target": "ds:T_DOKAJU",
+   "kind": "read"
+  },
+  {
+   "source": "Common/DbInitIkoKey",
+   "target": "ds:T_DOKAJU",
+   "kind": "write"
+  },
+  {
+   "source": "Common/DbInitIkoKey",
+   "target": "ds:T_JISSEKI",
+   "kind": "read"
+  },
+  {
+   "source": "Common/DbInitIkoKey",
+   "target": "ds:T_JISSEKI",
+   "kind": "write"
+  },
+  {
+   "source": "Common/DbInitIkoKey",
+   "target": "ds:T_YOTEI",
+   "kind": "read"
+  },
+  {
+   "source": "Common/DbInitIkoKey",
+   "target": "ds:T_YOTEI",
+   "kind": "write"
+  },
+  {
+   "source": "Common/DbInitSample",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Common/DbInitSample",
+   "target": "Common/Settei",
+   "kind": "call"
+  },
+  {
+   "source": "Common/DbInitSample",
+   "target": "Common/ShukkaKey",
+   "kind": "call"
+  },
+  {
+   "source": "Common/DbInitSample",
+   "target": "ds:M_BIN",
+   "kind": "write"
+  },
+  {
+   "source": "Common/DbInitSample",
+   "target": "ds:M_HAIGO",
+   "kind": "write"
+  },
+  {
+   "source": "Common/DbInitSample",
+   "target": "ds:M_HAIGO_TANNI",
+   "kind": "write"
+  },
+  {
+   "source": "Common/DbInitSample",
+   "target": "ds:M_KEIYAKU",
+   "kind": "write"
+  },
+  {
+   "source": "Common/DbInitSample",
+   "target": "ds:M_SETTEI",
+   "kind": "write"
+  },
+  {
+   "source": "Common/DbInitSample",
+   "target": "ds:T_DOKAJU",
+   "kind": "write"
+  },
+  {
+   "source": "Common/DbInitSample",
+   "target": "ds:T_JISSEKI",
+   "kind": "write"
+  },
+  {
+   "source": "Common/DbInitSample",
+   "target": "ds:T_YOTEI",
+   "kind": "read"
+  },
+  {
+   "source": "Common/DbInitSample",
+   "target": "ds:T_YOTEI",
+   "kind": "write"
+  },
+  {
+   "source": "Common/DbInitSample",
+   "target": "ds:T_YOTEI_SHIJI",
+   "kind": "write"
+  },
+  {
+   "source": "Common/GamenUtil",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Common/GamenUtil",
+   "target": "Common/NyuryokuCheck",
+   "kind": "call"
+  },
+  {
+   "source": "Common/Settei",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Common/Settei",
+   "target": "ds:M_SETTEI",
+   "kind": "read"
+  },
+  {
+   "source": "Common/Settei",
+   "target": "ds:M_SETTEI",
+   "kind": "write"
+  },
+  {
+   "source": "Common/ShukkaKey",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "FrmMenu",
+   "target": "Common/GamenFont",
+   "kind": "call"
+  },
+  {
+   "source": "FrmMenu",
+   "target": "Master/FrmBin",
+   "kind": "call"
+  },
+  {
+   "source": "FrmMenu",
+   "target": "Master/FrmHaigo",
+   "kind": "call"
+  },
+  {
+   "source": "FrmMenu",
+   "target": "Master/FrmKeiyaku",
+   "kind": "call"
+  },
+  {
+   "source": "FrmMenu",
+   "target": "Report/FrmTanniryoJoken",
+   "kind": "call"
+  },
+  {
+   "source": "FrmMenu",
+   "target": "Shukka/FrmDokaju",
+   "kind": "call"
+  },
+  {
+   "source": "FrmMenu",
+   "target": "Shukka/FrmJisseki",
+   "kind": "call"
+  },
+  {
+   "source": "FrmMenu",
+   "target": "Shukka/FrmYotei",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmBin",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmBin",
+   "target": "Common/GamenFont",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmBin",
+   "target": "Common/GamenUtil",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmBin",
+   "target": "Common/NyuryokuCheck",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmBin",
+   "target": "Common/ZairyoKbn",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmBin",
+   "target": "Master/FrmBin.Db",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmBin.Db",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmBin.Db",
+   "target": "Common/DbHojo",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmBin.Db",
+   "target": "Common/ZairyoKbn",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmBin.Db",
+   "target": "Report/TanniryoCalc",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmBin.Db",
+   "target": "ds:M_BIN",
+   "kind": "read"
+  },
+  {
+   "source": "Master/FrmBin.Db",
+   "target": "ds:M_BIN",
+   "kind": "write"
+  },
+  {
+   "source": "Master/FrmBin.Db",
+   "target": "ds:M_HAIGO",
+   "kind": "read"
+  },
+  {
+   "source": "Master/FrmBin.Db",
+   "target": "ds:M_HAIGO_TANNI",
+   "kind": "read"
+  },
+  {
+   "source": "Master/FrmBin.Db",
+   "target": "ds:T_DOKAJU",
+   "kind": "read"
+  },
+  {
+   "source": "Master/FrmHaigo",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmHaigo",
+   "target": "Common/DbInit",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmHaigo",
+   "target": "Common/GamenFont",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmHaigo",
+   "target": "Common/GamenUtil",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmHaigo",
+   "target": "Common/NyuryokuCheck",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmHaigo",
+   "target": "Common/ZairyoKbn",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmHaigo",
+   "target": "Master/FrmHaigo.Db",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmHaigo",
+   "target": "Master/HaigoHanei",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmHaigo",
+   "target": "Report/TanniryoCalc",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmHaigo",
+   "target": "Report/TanniryoModel",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmHaigo.Db",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmHaigo.Db",
+   "target": "Common/DbHojo",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmHaigo.Db",
+   "target": "Common/ZairyoKbn",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmHaigo.Db",
+   "target": "Master/FrmHaigo",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmHaigo.Db",
+   "target": "Master/HaigoHanei",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmHaigo.Db",
+   "target": "ds:M_BIN",
+   "kind": "read"
+  },
+  {
+   "source": "Master/FrmHaigo.Db",
+   "target": "ds:M_HAIGO",
+   "kind": "read"
+  },
+  {
+   "source": "Master/FrmHaigo.Db",
+   "target": "ds:M_HAIGO",
+   "kind": "write"
+  },
+  {
+   "source": "Master/FrmHaigo.Db",
+   "target": "ds:M_HAIGO_TANNI",
+   "kind": "read"
+  },
+  {
+   "source": "Master/FrmHaigo.Db",
+   "target": "ds:M_HAIGO_TANNI",
+   "kind": "write"
+  },
+  {
+   "source": "Master/FrmHaigo.Db",
+   "target": "ds:T_JISSEKI",
+   "kind": "read"
+  },
+  {
+   "source": "Master/FrmHaigo.Db",
+   "target": "ds:T_YOTEI",
+   "kind": "read"
+  },
+  {
+   "source": "Master/FrmKeiyaku",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmKeiyaku",
+   "target": "Common/DbHojo",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmKeiyaku",
+   "target": "Common/GamenFont",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmKeiyaku",
+   "target": "Common/GamenUtil",
+   "kind": "call"
+  },
+  {
+   "source": "Master/FrmKeiyaku",
+   "target": "ds:M_KEIYAKU",
+   "kind": "read"
+  },
+  {
+   "source": "Master/FrmKeiyaku",
+   "target": "ds:M_KEIYAKU",
+   "kind": "write"
+  },
+  {
+   "source": "Master/FrmKeiyaku",
+   "target": "ds:T_JISSEKI",
+   "kind": "read"
+  },
+  {
+   "source": "Master/FrmKeiyaku",
+   "target": "ds:T_YOTEI",
+   "kind": "read"
+  },
+  {
+   "source": "Master/HaigoHanei",
+   "target": "Common/Marume",
+   "kind": "call"
+  },
+  {
+   "source": "Master/HaigoHanei",
+   "target": "Common/ZairyoKbn",
+   "kind": "call"
+  },
+  {
+   "source": "Program",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Program",
+   "target": "Common/DbInit",
+   "kind": "call"
+  },
+  {
+   "source": "Program",
+   "target": "FrmMenu",
+   "kind": "call"
+  },
+  {
+   "source": "Report/FrmNonyushoPreview",
+   "target": "Common/GamenFont",
+   "kind": "call"
+  },
+  {
+   "source": "Report/FrmNonyushoPreview",
+   "target": "Common/ShukkaKey",
+   "kind": "call"
+  },
+  {
+   "source": "Report/FrmNonyushoPreview",
+   "target": "Report/NonyushoData",
+   "kind": "call"
+  },
+  {
+   "source": "Report/FrmNonyushoPreview",
+   "target": "Report/NonyushoPrint",
+   "kind": "call"
+  },
+  {
+   "source": "Report/FrmTanniryoJoken",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Report/FrmTanniryoJoken",
+   "target": "Common/GamenFont",
+   "kind": "call"
+  },
+  {
+   "source": "Report/FrmTanniryoJoken",
+   "target": "Common/GamenUtil",
+   "kind": "call"
+  },
+  {
+   "source": "Report/FrmTanniryoJoken",
+   "target": "Common/Settei",
+   "kind": "call"
+  },
+  {
+   "source": "Report/FrmTanniryoJoken",
+   "target": "Common/ShukkaKey",
+   "kind": "call"
+  },
+  {
+   "source": "Report/FrmTanniryoJoken",
+   "target": "Report/FrmTanniryoPreview",
+   "kind": "call"
+  },
+  {
+   "source": "Report/FrmTanniryoJoken",
+   "target": "Report/TanniryoCalc",
+   "kind": "call"
+  },
+  {
+   "source": "Report/FrmTanniryoJoken",
+   "target": "Report/TanniryoJokenCheck",
+   "kind": "call"
+  },
+  {
+   "source": "Report/FrmTanniryoJoken",
+   "target": "ds:T_JISSEKI",
+   "kind": "read"
+  },
+  {
+   "source": "Report/FrmTanniryoPreview",
+   "target": "Common/GamenFont",
+   "kind": "call"
+  },
+  {
+   "source": "Report/FrmTanniryoPreview",
+   "target": "Common/Settei",
+   "kind": "call"
+  },
+  {
+   "source": "Report/FrmTanniryoPreview",
+   "target": "Common/ShukkaKey",
+   "kind": "call"
+  },
+  {
+   "source": "Report/FrmTanniryoPreview",
+   "target": "Report/TanniryoCalc",
+   "kind": "call"
+  },
+  {
+   "source": "Report/FrmTanniryoPreview",
+   "target": "Report/TanniryoModel",
+   "kind": "call"
+  },
+  {
+   "source": "Report/FrmTanniryoPreview",
+   "target": "Report/TanniryoPrint",
+   "kind": "call"
+  },
+  {
+   "source": "Report/NonyushoData",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Report/NonyushoData",
+   "target": "Common/Marume",
+   "kind": "call"
+  },
+  {
+   "source": "Report/NonyushoData",
+   "target": "Common/Settei",
+   "kind": "call"
+  },
+  {
+   "source": "Report/NonyushoData",
+   "target": "Common/ShukkaKey",
+   "kind": "call"
+  },
+  {
+   "source": "Report/NonyushoData",
+   "target": "Report/TanniryoCalc",
+   "kind": "call"
+  },
+  {
+   "source": "Report/NonyushoData",
+   "target": "Report/TanniryoModel",
+   "kind": "call"
+  },
+  {
+   "source": "Report/NonyushoData",
+   "target": "ds:M_HAIGO",
+   "kind": "read"
+  },
+  {
+   "source": "Report/NonyushoData",
+   "target": "ds:M_KEIYAKU",
+   "kind": "read"
+  },
+  {
+   "source": "Report/NonyushoData",
+   "target": "ds:T_JISSEKI",
+   "kind": "read"
+  },
+  {
+   "source": "Report/NonyushoLayout",
+   "target": "Report/NonyushoData",
+   "kind": "call"
+  },
+  {
+   "source": "Report/NonyushoPrint",
+   "target": "Common/ShukkaKey",
+   "kind": "call"
+  },
+  {
+   "source": "Report/NonyushoPrint",
+   "target": "Report/ChohyoHojo",
+   "kind": "call"
+  },
+  {
+   "source": "Report/NonyushoPrint",
+   "target": "Report/NonyushoData",
+   "kind": "call"
+  },
+  {
+   "source": "Report/NonyushoPrint",
+   "target": "Report/NonyushoLayout",
+   "kind": "call"
+  },
+  {
+   "source": "Report/NonyushoPrint",
+   "target": "Report/TanniryoPrint",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoCalc",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoCalc",
+   "target": "Common/Marume",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoCalc",
+   "target": "Common/Settei",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoCalc",
+   "target": "Common/ShukkaKey",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoCalc",
+   "target": "Common/ZairyoKbn",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoCalc",
+   "target": "Report/TanniryoCalc.Inji",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoCalc",
+   "target": "Report/TanniryoCalc.Junsan",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoCalc",
+   "target": "Report/TanniryoModel",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoCalc",
+   "target": "ds:M_BIN",
+   "kind": "read"
+  },
+  {
+   "source": "Report/TanniryoCalc",
+   "target": "ds:M_HAIGO",
+   "kind": "read"
+  },
+  {
+   "source": "Report/TanniryoCalc",
+   "target": "ds:M_HAIGO_TANNI",
+   "kind": "read"
+  },
+  {
+   "source": "Report/TanniryoCalc",
+   "target": "ds:M_KEIYAKU",
+   "kind": "read"
+  },
+  {
+   "source": "Report/TanniryoCalc",
+   "target": "ds:T_DOKAJU",
+   "kind": "read"
+  },
+  {
+   "source": "Report/TanniryoCalc",
+   "target": "ds:T_JISSEKI",
+   "kind": "read"
+  },
+  {
+   "source": "Report/TanniryoCalc",
+   "target": "ds:T_YOTEI",
+   "kind": "read"
+  },
+  {
+   "source": "Report/TanniryoCalc",
+   "target": "ds:T_YOTEI_SHIJI",
+   "kind": "read"
+  },
+  {
+   "source": "Report/TanniryoCalc.Inji",
+   "target": "Common/ZairyoKbn",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoCalc.Inji",
+   "target": "Report/TanniryoModel",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoCalc.Junsan",
+   "target": "Common/Marume",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoCalc.Junsan",
+   "target": "Common/ZairyoKbn",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoCalc.Junsan",
+   "target": "Report/TanniryoModel",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoLayout",
+   "target": "Report/TanniryoModel",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoModel",
+   "target": "Common/Marume",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoModel",
+   "target": "Common/ZairyoKbn",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoModel",
+   "target": "Report/TanniryoCalc",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoPrint",
+   "target": "Report/ChohyoHojo",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoPrint",
+   "target": "Report/TanniryoCalc",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoPrint",
+   "target": "Report/TanniryoLayout",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoPrint",
+   "target": "Report/TanniryoModel",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoPrint",
+   "target": "Report/TanniryoPrint.Hyo",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoPrint.Hyo",
+   "target": "Report/TanniryoLayout",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoPrint.Hyo",
+   "target": "Report/TanniryoModel",
+   "kind": "call"
+  },
+  {
+   "source": "Report/TanniryoPrint.Hyo",
+   "target": "Report/TanniryoPrint",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmDokaju",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmDokaju",
+   "target": "Common/GamenFont",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmDokaju",
+   "target": "Common/GamenUtil",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmDokaju",
+   "target": "Common/NyuryokuCheck",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmDokaju",
+   "target": "Common/ShukkaKey",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmDokaju",
+   "target": "Common/ZairyoKbn",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmDokaju",
+   "target": "Shukka/FrmDokaju.Db",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmDokaju",
+   "target": "Shukka/FrmJisseki",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmDokaju.Db",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmDokaju.Db",
+   "target": "Common/DbHojo",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmDokaju.Db",
+   "target": "Common/ShukkaKey",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmDokaju.Db",
+   "target": "Shukka/FrmDokaju",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmDokaju.Db",
+   "target": "ds:M_BIN",
+   "kind": "read"
+  },
+  {
+   "source": "Shukka/FrmDokaju.Db",
+   "target": "ds:M_KEIYAKU",
+   "kind": "read"
+  },
+  {
+   "source": "Shukka/FrmDokaju.Db",
+   "target": "ds:T_DOKAJU",
+   "kind": "read"
+  },
+  {
+   "source": "Shukka/FrmDokaju.Db",
+   "target": "ds:T_DOKAJU",
+   "kind": "write"
+  },
+  {
+   "source": "Shukka/FrmDokaju.Db",
+   "target": "ds:T_JISSEKI",
+   "kind": "read"
+  },
+  {
+   "source": "Shukka/FrmJisseki",
+   "target": "Common/CodeComboRendo",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmJisseki",
+   "target": "Common/ComboList",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmJisseki",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmJisseki",
+   "target": "Common/GamenFont",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmJisseki",
+   "target": "Common/GamenUtil",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmJisseki",
+   "target": "Common/NyuryokuCheck",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmJisseki",
+   "target": "Common/ShukkaKey",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmJisseki",
+   "target": "Report/FrmNonyushoPreview",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmJisseki",
+   "target": "Shukka/FrmJisseki.Db",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmJisseki.Db",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmJisseki.Db",
+   "target": "Common/DbHojo",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmJisseki.Db",
+   "target": "Common/ShukkaKey",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmJisseki.Db",
+   "target": "Shukka/FrmJisseki",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmJisseki.Db",
+   "target": "ds:M_KEIYAKU",
+   "kind": "read"
+  },
+  {
+   "source": "Shukka/FrmJisseki.Db",
+   "target": "ds:T_DOKAJU",
+   "kind": "read"
+  },
+  {
+   "source": "Shukka/FrmJisseki.Db",
+   "target": "ds:T_JISSEKI",
+   "kind": "read"
+  },
+  {
+   "source": "Shukka/FrmJisseki.Db",
+   "target": "ds:T_JISSEKI",
+   "kind": "write"
+  },
+  {
+   "source": "Shukka/FrmJisseki.Db",
+   "target": "ds:T_YOTEI",
+   "kind": "read"
+  },
+  {
+   "source": "Shukka/FrmYotei",
+   "target": "Common/CodeComboRendo",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmYotei",
+   "target": "Common/ComboList",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmYotei",
+   "target": "Common/DbAccess",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmYotei",
+   "target": "Common/DbHojo",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmYotei",
+   "target": "Common/GamenFont",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmYotei",
+   "target": "Common/GamenUtil",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmYotei",
+   "target": "Common/NyuryokuCheck",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmYotei",
+   "target": "Common/ShukkaKey",
+   "kind": "call"
+  },
+  {
+   "source": "Shukka/FrmYotei",
+   "target": "ds:M_HAIGO",
+   "kind": "read"
+  },
+  {
+   "source": "Shukka/FrmYotei",
+   "target": "ds:M_KEIYAKU",
+   "kind": "read"
+  },
+  {
+   "source": "Shukka/FrmYotei",
+   "target": "ds:T_JISSEKI",
+   "kind": "read"
+  },
+  {
+   "source": "Shukka/FrmYotei",
+   "target": "ds:T_YOTEI",
+   "kind": "read"
+  },
+  {
+   "source": "Shukka/FrmYotei",
+   "target": "ds:T_YOTEI",
+   "kind": "write"
+  },
+  {
+   "source": "Shukka/FrmYotei",
+   "target": "ds:T_YOTEI_SHIJI",
+   "kind": "write"
+  }
+ ],
+ "entryPoints": [
+  "Program"
+ ],
+ "deadEnds": [],
+ "observations": [
+  "入口は Program.Main のみ(DbInit.Init → FrmMenu)。画面はすべて FrmMenu の OpenForm<T>() が開く(ジェネリクス引数で静的に解決でき、動的ディスパッチではない)。",
+  "被参照数の多いモジュール: Common/DbAccess(24), Common/ShukkaKey(14), Common/ZairyoKbn(11), Common/GamenFont(10), Report/TanniryoModel(9)。ここが変更の影響範囲の中心。",
+  "マスタ保守から帳票(単位量一覧)側への逆向き依存: Master/FrmBin.Db→Report/TanniryoCalc, Master/FrmHaigo→Report/TanniryoCalc, Master/FrmHaigo→Report/TanniryoModel。",
+  "データストアの書き込み元/読み込み元の数: M_BIN(書込3/読込5), M_HAIGO(書込4/読込6), M_HAIGO_TANNI(書込4/読込3), M_KEIYAKU(書込3/読込7), M_SETTEI(書込3/読込1), T_DOKAJU(書込4/読込6), T_JISSEKI(書込4/読込10), T_YOTEI(書込4/読込7), T_YOTEI_SHIJI(書込3/読込1)。",
+  "リフレクション等の動的呼び出しは検出なし(grep: Activator/Assembly/GetType/GetMethod/MethodInfo/Reflection。デリゲートの Invoke は除く)。",
+  "T_YOTEI_SHIJI への INSERT/UPDATE は DbInitSample(サンプル投入)にしかなく、画面側(FrmYotei)は DELETE のみ。読み取りは TanniryoCalc。画面から指示値を登録する経路は見当たらない。",
+  "FrmYotei / FrmKeiyaku は SQL を画面クラスに直書きしており、DB アクセスの層分けが他の画面と不揃い。"
+ ],
+ "flows": [
+  {
+   "name": "出荷の受付から納入書まで",
+   "persona": "出荷係(生コン工場の事務)",
+   "description": "出荷係が出荷予定を登録し、実績(伝票)を入れて、納入書を印刷またはPDFにする。",
+   "steps": [
+    {
+     "label": "アプリを起動してメニューを開く",
+     "nodes": [
+      "Program",
+      "FrmMenu",
+      "Common/DbInit"
+     ]
+    },
+    {
+     "label": "契約・配合を選んで出荷予定を登録する",
+     "nodes": [
+      "Shukka/FrmYotei",
+      "Common/ComboList",
+      "Common/ShukkaKey",
+      "ds:T_YOTEI",
+      "ds:M_KEIYAKU",
+      "ds:M_HAIGO"
+     ]
+    },
+    {
+     "label": "出荷実績(伝票)を入力する",
+     "nodes": [
+      "Shukka/FrmJisseki",
+      "Shukka/FrmJisseki.Db",
+      "ds:T_JISSEKI"
+     ]
+    },
+    {
+     "label": "同荷重(バッチ)を入力する",
+     "nodes": [
+      "Shukka/FrmDokaju",
+      "Shukka/FrmDokaju.Db",
+      "ds:T_DOKAJU"
+     ]
+    },
+    {
+     "label": "納入書をプレビューして印刷・PDF保存する",
+     "nodes": [
+      "Report/FrmNonyushoPreview",
+      "Report/NonyushoData",
+      "Report/NonyushoLayout",
+      "Report/NonyushoPrint"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "配合を整えて単位量一覧を出す",
+   "persona": "品質管理担当",
+   "description": "品質管理担当がビンと配合を整え、配合表の単位量を計算して一覧を印刷する。",
+   "steps": [
+    {
+     "label": "ビン(材料の入れ物)を設定する",
+     "nodes": [
+      "Master/FrmBin",
+      "Master/FrmBin.Db",
+      "Common/ZairyoKbn",
+      "ds:M_BIN"
+     ]
+    },
+    {
+     "label": "配合を登録し、配合表の単位量へ反映する",
+     "nodes": [
+      "Master/FrmHaigo",
+      "Master/FrmHaigo.Db",
+      "Master/HaigoHanei",
+      "ds:M_HAIGO",
+      "ds:M_HAIGO_TANNI"
+     ]
+    },
+    {
+     "label": "単位量一覧の条件を指定する",
+     "nodes": [
+      "Report/FrmTanniryoJoken",
+      "Report/TanniryoJokenCheck"
+     ]
+    },
+    {
+     "label": "単位量・誤差を計算してプレビューする",
+     "nodes": [
+      "Report/TanniryoCalc",
+      "Common/Marume",
+      "Common/Settei",
+      "Report/FrmTanniryoPreview"
+     ]
+    },
+    {
+     "label": "一覧を印刷する",
+     "nodes": [
+      "Report/TanniryoPrint",
+      "Report/TanniryoLayout",
+      "Report/ChohyoHojo"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "初回起動で使える状態にする",
+   "persona": "導入担当(現場で初めて起動する人)",
+   "description": "初めて起動すると、DBとサンプルデータが自動で作られて、すぐ画面を使える。",
+   "steps": [
+    {
+     "label": "起動するとDBがなければ作られる",
+     "nodes": [
+      "Program",
+      "Common/DbAccess",
+      "Common/DbInit"
+     ]
+    },
+    {
+     "label": "旧版DBは起動時に移行される",
+     "nodes": [
+      "Common/DbInitIko",
+      "Common/DbInitIkoKey"
+     ]
+    },
+    {
+     "label": "サンプルデータが入る",
+     "nodes": [
+      "Common/DbInitSample",
+      "ds:M_KEIYAKU",
+      "ds:M_HAIGO",
+      "ds:T_YOTEI"
+     ]
+    },
+    {
+     "label": "メニューが開く",
+     "nodes": [
+      "FrmMenu"
+     ]
+    }
+   ]
+  }
+ ]
+}

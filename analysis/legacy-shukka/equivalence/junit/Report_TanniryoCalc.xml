@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="247" failures="0" errors="0" time="0.5902123">
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" timestamp="2026-12-09T05:55:14.506Z" hostname="SD186W102024" tests="30" failures="0" errors="0" skipped="0" time="0.0317385">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: packing order (RULE-155) &gt; RULE-155 empty input gives no columns and no overflow" time="0.00264">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: packing order (RULE-155) &gt; RULE-155 sample mix A04163 (C1 W1 S1 S2 S3 G1 G2 AE1 AE2): one column per class slot" time="0.0005788">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: packing order (RULE-155) &gt; RULE-155 bins are packed upwards in ascending bin number: S1 and S3 -&gt; 細骨材①②" time="0.0002864">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: packing order (RULE-155) &gt; RULE-155 input order of haigoBinNos does not matter, bin number does" time="0.0032222">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: packing order (RULE-155) &gt; RULE-155 every class has its own column range: 混和材 -&gt; 1,2 ; 粗骨材 -&gt; 8,9,10 ; 混和剤 -&gt; 12,13,14" time="0.0002837">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: packing order (RULE-155) &gt; RULE-155 duplicates in haigoBinNos count once" time="0.0002644">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: packing order (RULE-155) &gt; RULE-155 accepts any iterable (Set, generator), not only arrays" time="0.0003606">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: bins that never get a column (RULE-155) &gt; RULE-155 a bin switched off (Shiyo=false) is skipped and does not take a column" time="0.0002934">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: bins that never get a column (RULE-155) &gt; RULE-155 a bin that is not in M_BIN is skipped" time="0.0002626">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: bins that never get a column (RULE-155) &gt; RULE-155 a bin of invalid class 0 is skipped (and is not counted as overflow)" time="0.0003621">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: bins that never get a column (RULE-155) &gt; RULE-155 a bin of invalid class 7 is skipped (and is not counted as overflow)" time="0.0001553">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: bins that never get a column (RULE-155) &gt; RULE-155 a bin of invalid class -1 is skipped (and is not counted as overflow)" time="0.0001258">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: bins that never get a column (RULE-155) &gt; RULE-155 a bin of invalid class 99 is skipped (and is not counted as overflow)" time="0.0001556">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: overflow (RULE-155) &gt; RULE-155 the 4th fine-aggregate bin does not fit in 3 columns: goes to afureBinNo, no error" time="0.000219">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: overflow (RULE-155) &gt; RULE-155 capacity per class: cement 1, water 1, 混和材 2 (the extra bin of each overflows, in bin order)" time="0.0050865">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: overflow (RULE-155) &gt; RULE-155 overflow of haigo bins is listed before overflow of tsuika bins" time="0.0010607">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: overflow (RULE-155) &gt; RULE-155 haigo overflow comes first even when the tsuika overflow bin has the smaller number" time="0.0002242">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: overflow (RULE-155) &gt; RULE-155 a haigo bin takes a column before a lower-numbered tsuika bin; the tsuika bin overflows" time="0.0002205">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: tsuika bins (values only in the dynamic load) (RULE-155) &gt; RULE-155 tsuika bins are put after the haigo bins, ascending: haigo [6], tsuika [5,4] -&gt; 6=①, 4=②, 5=③" time="0.0005201">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: tsuika bins (values only in the dynamic load) (RULE-155) &gt; RULE-155 a tsuika bin that is also a haigo bin is ignored (no second column, no overflow)" time="0.0058309">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: tsuika bins (values only in the dynamic load) (RULE-155) &gt; RULE-155 tsuika duplicates count once; unused / unknown / invalid-class tsuika bins are skipped" time="0.00028">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: tsuika bins (values only in the dynamic load) (RULE-155) &gt; RULE-155 omitting tsuikaBinNos equals passing an empty list" time="0.0001517">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: duplicate rows of one bin number in M_BIN (RULE-155) &gt; RULE-155 when the same bin no appears twice, the first row wins" time="0.0001297">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: duplicate rows of one bin number in M_BIN (RULE-155) &gt; RULE-155 the first row that is eligible wins: an unused first row is skipped before grouping" time="0.00012">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: duplicate rows of one bin number in M_BIN (RULE-155) &gt; RULE-155 an invalid-class first row is skipped before grouping" time="0.0001125">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsu: purity (RULE-155) &gt; RULE-155 does not modify its inputs (frozen arrays)" time="0.0051064">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsuMei (RULE-035) &gt; RULE-035 sample mix A04163: bin -&gt; column name" time="0.0003568">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsuMei (RULE-035) &gt; RULE-035 sample mix A05301 (S1,S3 / G1 / C1 W1 AE1 AE2): S3 is 細骨材②" time="0.0002037">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsuMei (RULE-035) &gt; RULE-035 bins without a column (overflow, unused, unknown) have no name" time="0.0001493">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getBinRetsu.test.ts" name="getBinRetsuMei (RULE-035) &gt; RULE-035 packing is the same as getBinRetsu (blank bin 2, bin 5 becomes ①)" time="0.0001195">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" timestamp="2026-12-09T05:55:14.526Z" hostname="SD186W102024" tests="31" failures="0" errors="0" skipped="0" time="0.0117798">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getRetsuMei (RULE-035, RULE-155) &gt; RULE-155 column 0 is named セメント" time="0.0025989">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getRetsuMei (RULE-035, RULE-155) &gt; RULE-155 column 1 is named 混和材①" time="0.0002011">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getRetsuMei (RULE-035, RULE-155) &gt; RULE-155 column 2 is named 混和材②" time="0.0001802">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getRetsuMei (RULE-035, RULE-155) &gt; RULE-155 column 3 is named 水" time="0.0001703">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getRetsuMei (RULE-035, RULE-155) &gt; RULE-155 column 4 is named 細骨材①" time="0.0001644">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getRetsuMei (RULE-035, RULE-155) &gt; RULE-155 column 5 is named 細骨材②" time="0.0001577">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getRetsuMei (RULE-035, RULE-155) &gt; RULE-155 column 6 is named 細骨材③" time="0.0001446">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getRetsuMei (RULE-035, RULE-155) &gt; RULE-155 column 7 is named 細骨材計" time="0.0001497">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getRetsuMei (RULE-035, RULE-155) &gt; RULE-155 column 8 is named 粗骨材①" time="0.0012706">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getRetsuMei (RULE-035, RULE-155) &gt; RULE-155 column 9 is named 粗骨材②" time="0.0002451">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getRetsuMei (RULE-035, RULE-155) &gt; RULE-155 column 10 is named 粗骨材③" time="0.0002776">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getRetsuMei (RULE-035, RULE-155) &gt; RULE-155 column 11 is named 粗骨材計" time="0.0000986">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getRetsuMei (RULE-035, RULE-155) &gt; RULE-155 column 12 is named 混和剤①" time="0.0001277">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getRetsuMei (RULE-035, RULE-155) &gt; RULE-155 column 13 is named 混和剤②" time="0.0001322">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getRetsuMei (RULE-035, RULE-155) &gt; RULE-155 column 14 is named 混和剤③" time="0.0001125">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getRetsuMei (RULE-035, RULE-155) &gt; RULE-155 all 15 names in order" time="0.0010872">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getRetsuMei (RULE-035, RULE-155) &gt; RULE-155 column -1 is out of range: RangeError (C# IndexOutOfRangeException)" time="0.0003046">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getRetsuMei (RULE-035, RULE-155) &gt; RULE-155 column 15 is out of range: RangeError (C# IndexOutOfRangeException)" time="0.0001098">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getRetsuMei (RULE-035, RULE-155) &gt; RULE-155 column 16 is out of range: RangeError (C# IndexOutOfRangeException)" time="0.0000977">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getRetsuMei (RULE-035, RULE-155) &gt; RULE-155 column 100 is out of range: RangeError (C# IndexOutOfRangeException)" time="0.0000789">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getRetsuMei (RULE-035, RULE-155) &gt; RULE-155 column -100 is out of range: RangeError (C# IndexOutOfRangeException)" time="0.0000805">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getBinSuMax (RULE-155) &gt; RULE-155 class 1 holds at most 1 bins" time="0.0002116">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getBinSuMax (RULE-155) &gt; RULE-155 class 2 holds at most 2 bins" time="0.0000727">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getBinSuMax (RULE-155) &gt; RULE-155 class 3 holds at most 1 bins" time="0.0000933">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getBinSuMax (RULE-155) &gt; RULE-155 class 4 holds at most 3 bins" time="0.0000617">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getBinSuMax (RULE-155) &gt; RULE-155 class 5 holds at most 3 bins" time="0.0000696">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getBinSuMax (RULE-155) &gt; RULE-155 class 6 holds at most 3 bins" time="0.0000741">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getBinSuMax (RULE-155) &gt; RULE-155 invalid class 0 has capacity 0" time="0.0001283">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getBinSuMax (RULE-155) &gt; RULE-155 invalid class 7 has capacity 0" time="0.0000608">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getBinSuMax (RULE-155) &gt; RULE-155 invalid class -1 has capacity 0" time="0.0000608">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/getRetsuMei.test.ts" name="getBinSuMax (RULE-155) &gt; RULE-155 invalid class 99 has capacity 0" time="0.0000678">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts" timestamp="2026-12-09T05:55:14.534Z" hostname="SD186W102024" tests="18" failures="0" errors="0" skipped="0" time="0.0443693">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts" name="keisan weighted average (RULE-009) &gt; RULE-009 reverse mix value is the neri-weighted average of the second-rounded values: 307 (not 309)" time="0.0073776">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts" name="keisan weighted average (RULE-009) &gt; RULE-009 per-batch second-rounded values: batch 1 = 304, batch 2 = 314, batches without usable neri are blank" time="0.0010588">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts" name="keisan weighted average (RULE-009) &gt; RULE-008 reverse capacity change and first rounding: neri null / 0 / negative give blank rows" time="0.0005752">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts" name="keisan weighted average (RULE-009) &gt; RULE-010 forward rows exist for every batch, but only batches with neri &gt; 0 have values" time="0.0007518">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts" name="keisan weighted average (RULE-009) &gt; RULE-029 actual settings / measured values are listed per batch (null stays null), totals sum every batch" time="0.0040326">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts" name="keisan weighted average (RULE-009) &gt; RULE-011 / RULE-012 [A] = 456, [B] = 1180.8, difference 159, criterion 1, fail" time="0.0005096">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts" name="keisan weighted average: more cases (RULE-009) &gt; RULE-009 a batch with a measured value but no neri does not enter the average (two usable batches only)" time="0.0046081">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts" name="keisan weighted average: more cases (RULE-009) &gt; RULE-009 average is rounded to KEIRYO_KETA once at the end: KETA 1, values 10.1 (neri 1) and 10.2 (neri 2) -&gt; 10.1666.. -&gt; 10.2" time="0.0062938">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts" name="keisan weighted average: more cases (RULE-009) &gt; RULE-009 no batch with a usable value for a column -&gt; that column&apos;s reverse mix value is blank" time="0.0039363">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts" name="keisan reverse: every rounding step (RULE-008) &gt; RULE-008 measured 761 / neri 2 = 380.5 -&gt; Round 381 (away from zero) -&gt; / 1.25 = 304.8 -&gt; Round 305 -&gt; mix value 305" time="0.0008928">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts" name="keisan reverse: every rounding step (RULE-008) &gt; RULE-008 the rounding of each step uses the column&apos;s KEIRYO_KETA (water KETA 1): measured 21.3 / neri 2 = 10.65 -&gt; 10.7 ; / 1.25 = 8.56 -&gt; 8.6" time="0.0007004">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts" name="keisan reverse: every rounding step (RULE-008) &gt; RULE-008 each batch uses its own surface-water rate in the reverse correction (S1: 2.5 % then 0 %)" time="0.0036315">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts" name="keisan batch rows (RULE-029) &gt; RULE-029 batches are listed in ascending batch number whatever the input order, one row per distinct batch" time="0.0008024">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts" name="keisan batch rows (RULE-029) &gt; RULE-029 the neri of a batch is the first non-null NeriRyo among ALL rows of the batch (also rows of bins without a column)" time="0.0028871">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts" name="keisan batch rows (RULE-029) &gt; RULE-029 a batch that only exists through a bin without a column still gets a (blank) row" time="0.0005602">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts" name="keisan batch rows (RULE-029) &gt; RULE-029 batch time = first non-empty time among all rows of the batch (rows of columnless bins count); empty if none" time="0.0005221">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts" name="keisan batch rows (RULE-029) &gt; RULE-029 two rows for the same batch and bin: the later row overwrites the earlier one (neri comes from the first non-null)" time="0.0004509">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts" name="keisan batch rows (RULE-029) &gt; RULE-029 without any T_DOKAJU row: no batch rows at all, no batch times, but plan / volume-guarantee columns still exist" time="0.0023902">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBlanks.test.ts" timestamp="2026-12-09T05:55:14.539Z" hostname="SD186W102024" tests="20" failures="0" errors="0" skipped="0" time="0.0648377">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBlanks.test.ts" name="RULE-094 volume markup null / 0 / negative &gt; RULE-094 markup null: forward blank from the volume guarantee on" time="0.0222715">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBlanks.test.ts" name="RULE-094 volume markup null / 0 / negative &gt; RULE-094 markup 0: forward blank from the volume guarantee on" time="0.0058613">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBlanks.test.ts" name="RULE-094 volume markup null / 0 / negative &gt; RULE-094 markup 0.0: forward blank from the volume guarantee on" time="0.0015171">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBlanks.test.ts" name="RULE-094 volume markup null / 0 / negative &gt; RULE-094 markup -1.015: forward blank from the volume guarantee on" time="0.0013173">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBlanks.test.ts" name="RULE-094 volume markup null / 0 / negative &gt; RULE-094 markup -0.001: forward blank from the volume guarantee on" time="0.0049112">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBlanks.test.ts" name="RULE-094 volume markup null / 0 / negative &gt; RULE-094 markup null: [A], [B], difference and judgement are blank, measured data stays" time="0.0036469">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBlanks.test.ts" name="RULE-094 volume markup null / 0 / negative &gt; RULE-094 markup 0: [A], [B], difference and judgement are blank, measured data stays" time="0.0014807">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBlanks.test.ts" name="RULE-094 volume markup null / 0 / negative &gt; RULE-094 markup -1.015: [A], [B], difference and judgement are blank, measured data stays" time="0.0006219">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBlanks.test.ts" name="RULE-094 volume markup null / 0 / negative &gt; RULE-094 markup null: reverse is computed up to the first rounding, blank from the volume guarantee row on" time="0.0033507">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBlanks.test.ts" name="RULE-094 volume markup null / 0 / negative &gt; RULE-094 markup 0: reverse is computed up to the first rounding, blank from the volume guarantee row on" time="0.0010439">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBlanks.test.ts" name="RULE-094 volume markup null / 0 / negative &gt; RULE-094 markup -1.015: reverse is computed up to the first rounding, blank from the volume guarantee row on" time="0.0029448">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBlanks.test.ts" name="RULE-011 manufactured quantity null / 0 / negative &gt; RULE-011 SeizoRyo null: [A], [B], difference, criterion and judgement are blank" time="0.000955">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBlanks.test.ts" name="RULE-011 manufactured quantity null / 0 / negative &gt; RULE-011 SeizoRyo 0: [A], [B], difference, criterion and judgement are blank" time="0.000565">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBlanks.test.ts" name="RULE-011 manufactured quantity null / 0 / negative &gt; RULE-011 SeizoRyo 0.00: [A], [B], difference, criterion and judgement are blank" time="0.0004727">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBlanks.test.ts" name="RULE-011 manufactured quantity null / 0 / negative &gt; RULE-011 SeizoRyo -2: [A], [B], difference, criterion and judgement are blank" time="0.0032924">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBlanks.test.ts" name="RULE-011 manufactured quantity null / 0 / negative &gt; RULE-011 SeizoRyo -0.01: [A], [B], difference, criterion and judgement are blank" time="0.0006051">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBlanks.test.ts" name="RULE-011 manufactured quantity null / 0 / negative &gt; RULE-010 / RULE-008 SeizoRyo null: forward and reverse are complete (they use the markup only)" time="0.0021027">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBlanks.test.ts" name="RULE-011 manufactured quantity null / 0 / negative &gt; RULE-010 / RULE-008 SeizoRyo 0: forward and reverse are complete (they use the markup only)" time="0.0011605">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBlanks.test.ts" name="RULE-011 manufactured quantity null / 0 / negative &gt; RULE-010 / RULE-008 SeizoRyo -2: forward and reverse are complete (they use the markup only)" time="0.0006899">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBlanks.test.ts" name="RULE-011 manufactured quantity null / 0 / negative &gt; RULE-011 the smallest positive SeizoRyo still calculates: SeizoRyo 0.01, markup 1 -&gt; [A] = Round(750 / 0.01, 1) = 75000" time="0.0033946">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanColumns.test.ts" timestamp="2026-12-09T05:55:14.544Z" hostname="SD186W102024" tests="16" failures="0" errors="0" skipped="0" time="0.0404399">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanColumns.test.ts" name="RULE-155 full column table of a mixed mix &gt; RULE-155 / RULE-035 all 15 column records" time="0.0145838">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanColumns.test.ts" name="RULE-155 KEIRYO_KETA of the total columns &gt; RULE-155 fine total takes the KETA of the first used fine bin in column order: S1 (2) before S3 (1) -&gt; 2" time="0.0007277">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanColumns.test.ts" name="RULE-155 KEIRYO_KETA of the total columns &gt; RULE-155 only S3 in the mix: it sits in 細骨材① -&gt; KETA 1" time="0.000449">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanColumns.test.ts" name="RULE-155 KEIRYO_KETA of the total columns &gt; RULE-155 column order, not M_BIN list order: M_BIN lists S3 (1) before S1 (2) -&gt; still 2" time="0.0005348">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanColumns.test.ts" name="RULE-155 KEIRYO_KETA of the total columns &gt; RULE-155 the first bin&apos;s KETA, not the largest: S1 (0), S2 (3) -&gt; 0" time="0.0004481">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanColumns.test.ts" name="RULE-155 KEIRYO_KETA of the total columns &gt; RULE-155 an unused first bin is skipped: S1 off (KETA 2), S2 on (KETA 1) -&gt; 1" time="0.0040327">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanColumns.test.ts" name="RULE-155 KEIRYO_KETA of the total columns &gt; RULE-155 no fine bin in use: total column unused, class 4 kept, KETA 0 (the default), name kept" time="0.0004209">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanColumns.test.ts" name="RULE-155 KEIRYO_KETA of the total columns &gt; RULE-155 coarse total follows its own bins: G1 (3), G2 (1) -&gt; 3 ; fine total from S1 (0) -&gt; 0" time="0.0004772">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanColumns.test.ts" name="RULE-155 KEIRYO_KETA of the total columns &gt; RULE-155 coarse total unused when only fine bins are in the mix" time="0.0004584">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanColumns.test.ts" name="RULE-154 plan value and instructed value &gt; RULE-154 plan values only where the plan value exists and the bin has a column" time="0.0066655">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanColumns.test.ts" name="RULE-154 plan value and instructed value &gt; RULE-154 instructed value falls back to the plan value; an instruction without a plan value is still shown" time="0.0052461">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanColumns.test.ts" name="RULE-154 plan value and instructed value &gt; RULE-010 volume guarantee uses the instructed value; rounding goes away from zero at the tie (386.5 -&gt; 387)" time="0.0010036">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanColumns.test.ts" name="RULE-154 plan value and instructed value &gt; RULE-154 two haigo rows for one bin: the later row overwrites (plan and instructed)" time="0.0012909">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanColumns.test.ts" name="RULE-154 plan value and instructed value &gt; RULE-154 plan value 0 is a value (bin gets a column, plan 0, volume guarantee 0, rounded 0)" time="0.0004651">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanColumns.test.ts" name="RULE-010 rounding digits follow the column&apos;s KEIRYO_KETA &gt; RULE-010 C1 KETA 0, W1 KETA 1, AE1 KETA 2: ties go away from zero" time="0.0006822">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanColumns.test.ts" name="RULE-010 rounding digits follow the column&apos;s KEIRYO_KETA &gt; RULE-010 setting = Round(capacity change, KETA): neri 1.5 * 387 = 580.5 -&gt; 581 ; setting unit amount = 581 / 1.5 / 1.25" time="0.0006178">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanDivideByZero.test.ts" timestamp="2026-12-09T05:55:14.548Z" hostname="SD186W102024" tests="2" failures="0" errors="0" skipped="0" time="0.0316809">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanDivideByZero.test.ts" name="keisan division by zero (RULE-008) &gt; RULE-008 surface-water rate -100 % makes the reverse divisor zero -&gt; RangeError (C# DivideByZeroException)" time="0.018693">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanDivideByZero.test.ts" name="keisan division by zero (RULE-008) &gt; RULE-008 a rate next to -100 % still calculates (no false positive)" time="0.0074798">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" timestamp="2026-12-09T05:55:14.549Z" hostname="SD186W102024" tests="29" failures="0" errors="0" skipped="0" time="0.0750294">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-012 border values (criterion cement = 1) &gt; RULE-012 settei 1000 measured 1010 keta 0 -&gt; Sa 1 pass=true" time="0.0172232">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-012 border values (criterion cement = 1) &gt; RULE-012 settei 1000 measured 990 keta 0 -&gt; Sa -1 pass=true" time="0.0041245">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-012 border values (criterion cement = 1) &gt; RULE-012 settei 1000 measured 1011 keta 1 -&gt; Sa 1.1 pass=false" time="0.0014666">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-012 border values (criterion cement = 1) &gt; RULE-012 settei 1000 measured 989 keta 1 -&gt; Sa -1.1 pass=false" time="0.0050328">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-012 border values (criterion cement = 1) &gt; RULE-012 settei 1000 measured 1014 keta 0 -&gt; Sa 1 pass=true" time="0.0008806">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-012 border values (criterion cement = 1) &gt; RULE-012 settei 1000 measured 1015 keta 0 -&gt; Sa 2 pass=false" time="0.0005758">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-012 border values (criterion cement = 1) &gt; RULE-012 settei 1000 measured 985 keta 0 -&gt; Sa -2 pass=false" time="0.0048943">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-012 border values (criterion cement = 1) &gt; RULE-012 settei 1000 measured 986 keta 0 -&gt; Sa -1 pass=true" time="0.0004746">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-012 border values (criterion cement = 1) &gt; RULE-012 settei 1000 measured 1000 keta 0 -&gt; Sa 0 pass=true" time="0.00421">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-012 border values (criterion cement = 1) &gt; RULE-012 criterion 0: Sa 0 passes, Sa 1 fails (the criterion entry exists, so Kijun is 0 not null)" time="0.0050244">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-012 border values (criterion cement = 1) &gt; RULE-012 decimal criterion 2.5 with 2 digits: Sa 2.5 passes, Sa 2.51 fails" time="0.0031119">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-012 minus zero &gt; RULE-012 a tiny negative difference rounds to -0 and is stored as 0 (not negative), GosaInjiKeta 0" time="0.0016398">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-012 minus zero &gt; RULE-012 a tiny negative difference rounds to -0 and is stored as 0 (not negative), GosaInjiKeta 1" time="0.0020879">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-012 minus zero &gt; RULE-012 a tiny positive difference is 0 as well" time="0.0004288">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-012 no difference is calculated &gt; RULE-012 [A] is 0 -&gt; blank Sa, Kijun and Gohi ([A] and [B] themselves are still shown)" time="0.0004693">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-012 no difference is calculated &gt; RULE-012 [A] is blank (no settei value) -&gt; blank Sa, Kijun and Gohi" time="0.0005102">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-012 no difference is calculated &gt; RULE-012 [B] is blank (no measured value) -&gt; blank Sa, Kijun and Gohi" time="0.0003979">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-012 no difference is calculated &gt; RULE-012 a class without a criterion gets Sa but Kijun and Gohi stay blank (empty map, and a map with other classes only)" time="0.0006375">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-011 [A] and [B] rounding &gt; RULE-011 Round to KEIRYO_KETA + 1 with ties away from zero: 100.25 -&gt; 100.3 (a banker&apos;s rounding would give 100.2)" time="0.0005085">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-011 [A] and [B] rounding &gt; RULE-011 Sa uses the rounded [A] and [B], not the raw totals" time="0.0003534">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-011 [A] and [B] rounding &gt; RULE-011 the number of digits follows the column&apos;s KEIRYO_KETA: water KETA 1 -&gt; 2 digits, additive KETA 2 -&gt; 3 digits" time="0.0007509">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-011 / RULE-012 total columns (細骨材計 / 粗骨材計) &gt; RULE-011 total = sum of the ROUNDED aggregate values: 100.04 + 100.04 -&gt; 100.0 + 100.0 = 200 (not Round(200.08) = 200.1); 100.06 x2 -&gt; 100.1 + 100.1 = 200.2" time="0.00173">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-011 / RULE-012 total columns (細骨材計 / 粗骨材計) &gt; RULE-012 total column: measured 103 + 103 against 100 + 100 -&gt; Sa 3 pass=true (criterion 3)" time="0.0007805">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-011 / RULE-012 total columns (細骨材計 / 粗骨材計) &gt; RULE-012 total column: measured 104 + 104 against 100 + 100 -&gt; Sa 4 pass=false (criterion 3)" time="0.007948">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-011 / RULE-012 total columns (細骨材計 / 粗骨材計) &gt; RULE-012 total column: measured 97 + 97 against 100 + 100 -&gt; Sa -3 pass=true (criterion 3)" time="0.0006167">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-011 / RULE-012 total columns (細骨材計 / 粗骨材計) &gt; RULE-012 total column: measured 96 + 96 against 100 + 100 -&gt; Sa -4 pass=false (criterion 3)" time="0.0003881">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-011 / RULE-012 total columns (細骨材計 / 粗骨材計) &gt; RULE-012 the coarse total uses the criterion of class 5, the fine total that of class 4 (4 -&gt; 3 %, 5 -&gt; 2 %), same 2.5 % deviation" time="0.000888">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-011 / RULE-012 total columns (細骨材計 / 粗骨材計) &gt; RULE-012 total column when only one aggregate has a value: total = that value" time="0.0007286">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanJudgement.test.ts" name="RULE-012 criterion of every class &gt; RULE-012 each column reads the criterion of its own class: 1 cement, 2 混和材, 3 water, 4 細骨材計, 5 粗骨材計, 6 混和剤" time="0.0007065">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" timestamp="2026-12-09T05:55:14.556Z" hostname="SD186W102024" tests="31" failures="0" errors="0" skipped="0" time="0.0653651">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 overflow warning &gt; RULE-095 class 1 (セメント): the bin that does not fit is reported with the exact text" time="0.0137647">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 overflow warning &gt; RULE-095 class 2 (混和材): the bin that does not fit is reported with the exact text" time="0.0006227">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 overflow warning &gt; RULE-095 class 3 (水): the bin that does not fit is reported with the exact text" time="0.0039965">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 overflow warning &gt; RULE-095 class 4 (細骨材): the bin that does not fit is reported with the exact text" time="0.0006476">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 overflow warning &gt; RULE-095 class 5 (粗骨材): the bin that does not fit is reported with the exact text" time="0.0010306">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 overflow warning &gt; RULE-095 class 6 (混和剤): the bin that does not fit is reported with the exact text" time="0.0003964">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 overflow warning &gt; RULE-095 an overflow bin of the haigo list is reported even when no dynamic-load row exists (code behaviour)" time="0.0068337">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 overflow warning &gt; RULE-095 the overflowing bin gets no column and its values are in no result: totals and rows only hold the bins in columns" time="0.0070277">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 unused bin warning &gt; RULE-095 unused bin 9 (混和材), row with keiryo only -&gt; warning: { keiryo: &apos;5&apos; }" time="0.0028508">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 unused bin warning &gt; RULE-095 unused bin 9 (混和材), row with settei only -&gt; warning: { settei: &apos;5&apos; }" time="0.000778">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 unused bin warning &gt; RULE-095 unused bin 9 (混和材), row with both -&gt; warning: { settei: &apos;5&apos;, keiryo: &apos;6&apos; }" time="0.0038705">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 unused bin warning &gt; RULE-095 unused bin 9 (混和材), row with surface-water rate only -&gt; warning: { hyo: &apos;2.0&apos; }" time="0.0006685">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 unused bin warning &gt; RULE-095 unused bin 9 (混和材), row with neri only -&gt; warning: {}" time="0.0003135">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 unused bin warning &gt; RULE-095 values of an unused bin appear in no result (no column, [A]/[B] and batch rows ignore it)" time="0.0025937">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 unused bin warning &gt; RULE-095 unused bin whose class 0 is invalid: the text has no （区分名） part" time="0.0004917">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 unused bin warning &gt; RULE-095 unused bin whose class 7 is invalid: the text has no （区分名） part" time="0.0003224">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 unused bin warning &gt; RULE-095 unused bin whose class -1 is invalid: the text has no （区分名） part" time="0.0002441">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 unused bin warning &gt; RULE-095 unused bin whose class 99 is invalid: the text has no （区分名） part" time="0.0002693">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 unused bin warning &gt; RULE-095 one warning per bin even when the bin has rows in several batches" time="0.0028142">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 bin missing from M_BIN warning &gt; RULE-095 exact text with the space before は" time="0.0006469">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 bin missing from M_BIN warning &gt; RULE-095 a row with no setting and no measured value (rate only) does not warn" time="0.0003089">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 silent drops &gt; RULE-095 a USED bin of invalid class 0 with values: no column and no warning at all" time="0.0005371">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 silent drops &gt; RULE-095 a USED bin of invalid class 7 with values: no column and no warning at all" time="0.0003919">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 silent drops &gt; RULE-095 a USED bin of invalid class -1 with values: no column and no warning at all" time="0.002727">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 silent drops &gt; RULE-155 / 8: a row with only a surface-water rate does not create a column for a bin that is not in the haigo" time="0.0006338">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 silent drops &gt; RULE-155 / 8: the same bin WITH a measured value (or a setting value) does get a column behind the haigo bins" time="0.0011578">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 silent drops &gt; RULE-155 / 8: a haigo bin whose plan value is blank is not a haigo bin: it gets a column only through a dynamic-load value" time="0.000776">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 order and mixture of warnings &gt; RULE-095 overflow (haigo bin 14, then tsuika bin 16) -&gt; unused (9, 12 ascending) -&gt; missing (98, 99 ascending)" time="0.0047145">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 order and mixture of warnings &gt; RULE-095 haigo overflow comes before tsuika overflow even if the tsuika bin has the lower number" time="0.000556">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-095 order and mixture of warnings &gt; RULE-095 no warnings at all for a clean slip" time="0.0003124">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanKeikoku.test.ts" name="RULE-155 duplicate M_BIN rows: first row for the column information, first ELIGIBLE row for the column (legacy quirk, pinned as is) &gt; RULE-155 column 8 carries the first row&apos;s class / use / KETA / symbol" time="0.0006624">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanMinimal.test.ts" timestamp="2026-12-09T05:55:14.564Z" hostname="SD186W102024" tests="10" failures="0" errors="0" skipped="0" time="0.0311902">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanMinimal.test.ts" name="keisan minimal case: cement only (RULE-010, RULE-011, RULE-012) &gt; RULE-010 plan value, instructed value, volume guarantee and its rounding" time="0.0072295">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanMinimal.test.ts" name="keisan minimal case: cement only (RULE-010, RULE-011, RULE-012) &gt; RULE-010 forward rows: capacity change, setting, setting unit amount (no surface-water rows for cement)" time="0.000944">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanMinimal.test.ts" name="keisan minimal case: cement only (RULE-010, RULE-011, RULE-012) &gt; RULE-011 actual setting / measured rows, measured total, unit amounts [A] and [B] (Round to KEIRYO_KETA + 1)" time="0.0004853">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanMinimal.test.ts" name="keisan minimal case: cement only (RULE-010, RULE-011, RULE-012) &gt; RULE-012 difference 1 %, criterion 1, pass (-1 &lt;= 1 &lt;= 1)" time="0.0003887">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanMinimal.test.ts" name="keisan minimal case: cement only (RULE-010, RULE-011, RULE-012) &gt; RULE-008 reverse rows and the reverse mix value" time="0.0052342">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanMinimal.test.ts" name="keisan minimal case: cement only (RULE-010, RULE-011, RULE-012) &gt; RULE-155 column info: 15 columns, only column 0 in use, unused columns keep their names, class 0 and KEIRYO_KETA 0" time="0.0007315">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanMinimal.test.ts" name="keisan minimal case: cement only (RULE-010, RULE-011, RULE-012) &gt; RULE-155 RULE-029 pass-through items come back as given: header, batch time, GOSA_INJI_KETA; no warnings" time="0.0005315">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanMinimal.test.ts" name="keisan: shape and purity (RULE-010, RULE-011) &gt; RULE-155 every per-column array has 15 entries and every batch row has 15 entries" time="0.0048328">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanMinimal.test.ts" name="keisan: shape and purity (RULE-010, RULE-011) &gt; RULE-010 does not modify its input (deep-frozen input does not throw, snapshot unchanged)" time="0.0028468">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanMinimal.test.ts" name="keisan: shape and purity (RULE-010, RULE-011) &gt; RULE-010 is deterministic: the same input gives the same result twice" time="0.0058852">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanRoundTrip.test.ts" timestamp="2026-12-09T05:55:14.566Z" hostname="SD186W102024" tests="2" failures="0" errors="0" skipped="0" time="0.019919">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanRoundTrip.test.ts" name="keisan round trip (RULE-007 / 008 / 009 / 010) &gt; scenario A: forward setting values, fed back as measured values, give the plan values again (surface water both ways)" time="0.0162148">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanRoundTrip.test.ts" name="keisan round trip (RULE-007 / 008 / 009 / 010) &gt; scenario B: two batches with different neri give the plan values again (weighted mean of equal values)" time="0.0021429">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanSurfaceWater.test.ts" timestamp="2026-12-09T05:55:14.567Z" hostname="SD186W102024" tests="14" failures="0" errors="0" skipped="0" time="0.0276506">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanSurfaceWater.test.ts" name="keisan surface water: forward (RULE-007, RULE-010) &gt; RULE-010 volume guarantee and rounding per column" time="0.0116747">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanSurfaceWater.test.ts" name="keisan surface water: forward (RULE-007, RULE-010) &gt; RULE-007 surface-water rates are kept for aggregates only (cement 9 and water 9.9 are dropped); blank stays blank" time="0.0004464">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanSurfaceWater.test.ts" name="keisan surface water: forward (RULE-007, RULE-010) &gt; RULE-007 aggregates are corrected up; blank rate counts as 0 %; water minus the total surface water (37.5)" time="0.0002856">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanSurfaceWater.test.ts" name="keisan surface water: forward (RULE-007, RULE-010) &gt; RULE-007 correction amount = corrected - rounded (water negative, aggregates positive, blank-rate aggregate 0)" time="0.0002695">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanSurfaceWater.test.ts" name="keisan surface water: forward (RULE-007, RULE-010) &gt; RULE-010 capacity change uses the corrected value where there is one, the rounded value otherwise (cement)" time="0.0003956">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanSurfaceWater.test.ts" name="keisan surface water: judgement (RULE-011, RULE-012) &gt; RULE-011 unit amounts [A] and [B]; the total columns are sums of the rounded aggregate values" time="0.0047419">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanSurfaceWater.test.ts" name="keisan surface water: judgement (RULE-011, RULE-012) &gt; RULE-012 difference and judgement only for cement, water and the two total columns (not for single aggregate columns)" time="0.0005542">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanSurfaceWater.test.ts" name="keisan surface water: reverse (RULE-008, RULE-028) &gt; RULE-008 capacity change = measured / neri" time="0.0002716">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanSurfaceWater.test.ts" name="keisan surface water: reverse (RULE-008, RULE-028) &gt; RULE-028 aggregates have the surface water removed (blank rate = 0 %); water gets the removed total (37.5) back" time="0.0004802">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanSurfaceWater.test.ts" name="keisan surface water: reverse (RULE-008, RULE-028) &gt; RULE-008 rounding, volume guarantee (divide by 1.25), second rounding" time="0.0004702">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanSurfaceWater.test.ts" name="keisan surface water: reverse (RULE-008, RULE-028) &gt; RULE-009 reverse mix value of a single batch equals its second-rounded value" time="0.0002075">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanSurfaceWater.test.ts" name="keisan surface water: details &gt; RULE-007 water is reduced by the aggregates&apos; surface water even when only one aggregate has a rate" time="0.0015396">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanSurfaceWater.test.ts" name="keisan surface water: details &gt; RULE-007 each batch uses its own rates: batch 1 rate 2.0 %, batch 2 rate 3.0 % (S1 only, no water)" time="0.003413">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanSurfaceWater.test.ts" name="keisan surface water: details &gt; RULE-028 reverse: water is not corrected when the water column has no measured value" time="0.0008021">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" timestamp="2026-12-09T05:55:14.571Z" hostname="SD186W102024" tests="44" failures="0" errors="0" skipped="0" time="0.1462119">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: fixture shape &gt; RULE-010 RULE-011 RULE-012 fixture file is present and holds exactly 36 slips, 5 dates (7+7+7+8+7), 66 batches, no warnings" time="0.0154124">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-01 001-01-01: all TanniryoKekka properties equal the fixture" time="0.0191407">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-01 001-01-02: all TanniryoKekka properties equal the fixture" time="0.0104737">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-01 001-02-01: all TanniryoKekka properties equal the fixture" time="0.0040193">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-01 001-02-02: all TanniryoKekka properties equal the fixture" time="0.0036608">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-01 002-01-01: all TanniryoKekka properties equal the fixture" time="0.0023875">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-01 001-02-03: all TanniryoKekka properties equal the fixture" time="0.0033165">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-01 002-01-02: all TanniryoKekka properties equal the fixture" time="0.0028473">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-02 001-01-01: all TanniryoKekka properties equal the fixture" time="0.002958">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-02 001-01-02: all TanniryoKekka properties equal the fixture" time="0.0035531">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-02 002-01-01: all TanniryoKekka properties equal the fixture" time="0.001644">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-02 001-01-03: all TanniryoKekka properties equal the fixture" time="0.0020497">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-02 002-01-02: all TanniryoKekka properties equal the fixture" time="0.0015681">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-02 003-01-01: all TanniryoKekka properties equal the fixture" time="0.0008471">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-02 003-01-02: all TanniryoKekka properties equal the fixture" time="0.0007605">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-03 001-01-01: all TanniryoKekka properties equal the fixture" time="0.001314">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-03 002-01-01: all TanniryoKekka properties equal the fixture" time="0.0009919">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-03 001-01-02: all TanniryoKekka properties equal the fixture" time="0.0017587">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-03 002-01-02: all TanniryoKekka properties equal the fixture" time="0.0013791">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-03 001-01-03: all TanniryoKekka properties equal the fixture" time="0.0013557">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-03 002-02-01: all TanniryoKekka properties equal the fixture" time="0.0018253">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-03 002-02-02: all TanniryoKekka properties equal the fixture" time="0.0013091">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-04 001-01-01: all TanniryoKekka properties equal the fixture" time="0.0018012">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-04 001-01-02: all TanniryoKekka properties equal the fixture" time="0.0013739">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-04 001-01-03: all TanniryoKekka properties equal the fixture" time="0.0013145">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-04 002-01-01: all TanniryoKekka properties equal the fixture" time="0.0010537">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-04 002-01-02: all TanniryoKekka properties equal the fixture" time="0.0011257">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-04 002-01-03: all TanniryoKekka properties equal the fixture" time="0.0007242">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-04 003-01-01: all TanniryoKekka properties equal the fixture" time="0.0010239">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-04 003-01-02: all TanniryoKekka properties equal the fixture" time="0.0009644">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-07 001-01-01: all TanniryoKekka properties equal the fixture" time="0.0009932">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-07 002-01-01: all TanniryoKekka properties equal the fixture" time="0.0010418">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-07 001-01-02: all TanniryoKekka properties equal the fixture" time="0.0010311">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-07 002-01-02: all TanniryoKekka properties equal the fixture" time="0.0012596">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-07 003-01-01: all TanniryoKekka properties equal the fixture" time="0.0022189">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-07 002-01-03: all TanniryoKekka properties equal the fixture" time="0.0011353">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; RULE-010 RULE-011 RULE-012 slip 2026-12-07 003-01-02: all TanniryoKekka properties equal the fixture" time="0.00099">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: keisan reproduces every property (RULE-007..012, RULE-154, RULE-155) &gt; equivalence cases executed: 36 slips compared on every TanniryoKekka property" time="0.0354623">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: hand-calculated spot checks (independent of the fixture values) &gt; RULE-011 RULE-012 slip 2026-12-01 001-01-01 cement: Warukazu 3.75 * 1.015 = 3.80625 ; [A] = Round(1151 / 3.80625, 1) = 302.4 ; [B] = Round(1149 / 3.80625, 1) = 301.9 ; Sa = Round(-0.165, 0) = 0" time="0.0016083">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: hand-calculated spot checks (independent of the fixture values) &gt; RULE-154 RULE-010 slip 2026-12-01 001-01-01 has instructed values: water 173.0 (plan 172.0), S1 335 (plan 337); 173 * 1.015 = 175.595 -&gt; 175.6 ; 335 * 1.015 = 340.025 -&gt; 340" time="0.0009881">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: hand-calculated spot checks (independent of the fixture values) &gt; RULE-012 slip 2026-12-02 002-01-01 water: A = Round(414.4 / 3.045, 2) = 136.09 ; B = Round(426.7 / 3.045, 2) = 140.13 ; Sa = Round(2.9686, 0) = 3 ; criterion 1 -&gt; fail" time="0.0006475">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: hand-calculated spot checks (independent of the fixture values) &gt; RULE-012 slip 2026-12-03 002-02-01 cement is exactly +1 % (A = Round(1096 / 4.06, 1) = 270 ; B = Round(1107 / 4.06, 1) = 272.7 ; (272.7 - 270) / 270 * 100 = 1) -&gt; border passes" time="0.0005961">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: hand-calculated spot checks (independent of the fixture values) &gt; RULE-155 slip 2026-12-01 001-01-01 columns: 9 bins -&gt; cement 0, water 3, S1..S3 = 4,5,6, G1 G2 = 8,9, AE1 AE2 = 12,13; totals 7 and 11 in use" time="0.0008196">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoCalc/src/test/tanniryoCalc.sample.test.ts" name="sample golden master: hand-calculated spot checks (independent of the fixture values) &gt; RULE-155 slip 2026-12-02 003-01-01 (B02418: S1 S2 only, G2 only, F1): G2 is 粗骨材①, F1 is 混和材①" time="0.0004888">
+        </testcase>
+    </testsuite>
+</testsuites>

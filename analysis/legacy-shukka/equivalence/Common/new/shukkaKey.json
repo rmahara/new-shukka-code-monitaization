@@ -1,0 +1,778 @@
+[
+  {
+    "id": "K0001",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "bangou": "001-01"
+    }
+  },
+  {
+    "id": "K0002",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "bangou": "001-01"
+    }
+  },
+  {
+    "id": "K0003",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "bangou": "001-01"
+    }
+  },
+  {
+    "id": "K0004",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "bangou": "001-01"
+    }
+  },
+  {
+    "id": "K0005",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "bangou": "001-01"
+    }
+  },
+  {
+    "id": "K0006",
+    "result": null
+  },
+  {
+    "id": "K0007",
+    "result": null
+  },
+  {
+    "id": "K0008",
+    "result": null
+  },
+  {
+    "id": "K0009",
+    "result": null
+  },
+  {
+    "id": "K0010",
+    "result": null
+  },
+  {
+    "id": "K0011",
+    "result": null
+  },
+  {
+    "id": "K0012",
+    "result": null
+  },
+  {
+    "id": "K0013",
+    "result": null
+  },
+  {
+    "id": "K0014",
+    "result": null
+  },
+  {
+    "id": "K0015",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "bangou": "001-01"
+    }
+  },
+  {
+    "id": "K0016",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1000,
+      "edaban": 1,
+      "bangou": "1000-01"
+    }
+  },
+  {
+    "id": "K0017",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 999,
+      "edaban": 99,
+      "bangou": "999-99"
+    }
+  },
+  {
+    "id": "K0018",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 100,
+      "edaban": 100,
+      "bangou": "100-100"
+    }
+  },
+  {
+    "id": "K0019",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 2147483647,
+      "edaban": 1,
+      "bangou": "2147483647-01"
+    }
+  },
+  {
+    "id": "K0020",
+    "result": null
+  },
+  {
+    "id": "K0021",
+    "result": null
+  },
+  {
+    "id": "K0022",
+    "result": null
+  },
+  {
+    "id": "K0023",
+    "result": null
+  },
+  {
+    "id": "K0024",
+    "result": null
+  },
+  {
+    "id": "K0025",
+    "result": null
+  },
+  {
+    "id": "K0026",
+    "result": null
+  },
+  {
+    "id": "K0027",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "bangou": "001-01"
+    }
+  },
+  {
+    "id": "K0028",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "bangou": "001-01"
+    }
+  },
+  {
+    "id": "K0029",
+    "result": null
+  },
+  {
+    "id": "K0030",
+    "result": null
+  },
+  {
+    "id": "K0031",
+    "result": null
+  },
+  {
+    "id": "K0032",
+    "result": null
+  },
+  {
+    "id": "K0033",
+    "result": null
+  },
+  {
+    "id": "K0034",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 12,
+      "edaban": 34,
+      "bangou": "012-34"
+    }
+  },
+  {
+    "id": "K0035",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 9,
+      "edaban": 9,
+      "bangou": "009-09"
+    }
+  },
+  {
+    "id": "K0036",
+    "result": null
+  },
+  {
+    "id": "K0037",
+    "result": {
+      "shukkaBi": "",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "bangou": "001-01"
+    }
+  },
+  {
+    "id": "K0038",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2,
+      "bangou": "001-01-02",
+      "denpyoNo": "2",
+      "hyoji": "出荷No 001-01 の伝票No 2",
+      "yoteiBangou": "001-01"
+    }
+  },
+  {
+    "id": "K0039",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 1,
+      "bangou": "001-01-01",
+      "denpyoNo": "1",
+      "hyoji": "出荷No 001-01 の伝票No 1",
+      "yoteiBangou": "001-01"
+    }
+  },
+  {
+    "id": "K0040",
+    "result": null
+  },
+  {
+    "id": "K0041",
+    "result": null
+  },
+  {
+    "id": "K0042",
+    "result": null
+  },
+  {
+    "id": "K0043",
+    "result": null
+  },
+  {
+    "id": "K0044",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 1,
+      "bangou": "001-01-01",
+      "denpyoNo": "1",
+      "hyoji": "出荷No 001-01 の伝票No 1",
+      "yoteiBangou": "001-01"
+    }
+  },
+  {
+    "id": "K0045",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2,
+      "bangou": "001-01-02",
+      "denpyoNo": "2",
+      "hyoji": "出荷No 001-01 の伝票No 2",
+      "yoteiBangou": "001-01"
+    }
+  },
+  {
+    "id": "K0046",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 999,
+      "edaban": 99,
+      "ruikeiDaisu": 99,
+      "bangou": "999-99-99",
+      "denpyoNo": "99",
+      "hyoji": "出荷No 999-99 の伝票No 99",
+      "yoteiBangou": "999-99"
+    }
+  },
+  {
+    "id": "K0047",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 100,
+      "bangou": "001-01-100",
+      "denpyoNo": "100",
+      "hyoji": "出荷No 001-01 の伝票No 100",
+      "yoteiBangou": "001-01"
+    }
+  },
+  {
+    "id": "K0048",
+    "result": null
+  },
+  {
+    "id": "K0049",
+    "result": null
+  },
+  {
+    "id": "K0050",
+    "result": null
+  },
+  {
+    "id": "K0051",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2147483647,
+      "bangou": "001-01-2147483647",
+      "denpyoNo": "2147483647",
+      "hyoji": "出荷No 001-01 の伝票No 2147483647",
+      "yoteiBangou": "001-01"
+    }
+  },
+  {
+    "id": "K0052",
+    "result": null
+  },
+  {
+    "id": "K0053",
+    "result": null
+  },
+  {
+    "id": "K0054",
+    "result": null
+  },
+  {
+    "id": "K0055",
+    "result": null
+  },
+  {
+    "id": "K0056",
+    "result": null
+  },
+  {
+    "id": "K0057",
+    "result": null
+  },
+  {
+    "id": "K0058",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2,
+      "bangou": "001-01-02",
+      "denpyoNo": "2",
+      "hyoji": "出荷No 001-01 の伝票No 2",
+      "yoteiBangou": "001-01"
+    }
+  },
+  {
+    "id": "K0059",
+    "result": null
+  },
+  {
+    "id": "K0060",
+    "result": "000-00"
+  },
+  {
+    "id": "K0061",
+    "result": "000-01"
+  },
+  {
+    "id": "K0062",
+    "result": "000-02"
+  },
+  {
+    "id": "K0063",
+    "result": "000-09"
+  },
+  {
+    "id": "K0064",
+    "result": "000-10"
+  },
+  {
+    "id": "K0065",
+    "result": "000-99"
+  },
+  {
+    "id": "K0066",
+    "result": "000-100"
+  },
+  {
+    "id": "K0067",
+    "result": "001-00"
+  },
+  {
+    "id": "K0068",
+    "result": "001-01"
+  },
+  {
+    "id": "K0069",
+    "result": "001-02"
+  },
+  {
+    "id": "K0070",
+    "result": "001-09"
+  },
+  {
+    "id": "K0071",
+    "result": "001-10"
+  },
+  {
+    "id": "K0072",
+    "result": "001-99"
+  },
+  {
+    "id": "K0073",
+    "result": "001-100"
+  },
+  {
+    "id": "K0074",
+    "result": "009-00"
+  },
+  {
+    "id": "K0075",
+    "result": "009-01"
+  },
+  {
+    "id": "K0076",
+    "result": "009-02"
+  },
+  {
+    "id": "K0077",
+    "result": "009-09"
+  },
+  {
+    "id": "K0078",
+    "result": "009-10"
+  },
+  {
+    "id": "K0079",
+    "result": "009-99"
+  },
+  {
+    "id": "K0080",
+    "result": "009-100"
+  },
+  {
+    "id": "K0081",
+    "result": "010-00"
+  },
+  {
+    "id": "K0082",
+    "result": "010-01"
+  },
+  {
+    "id": "K0083",
+    "result": "010-02"
+  },
+  {
+    "id": "K0084",
+    "result": "010-09"
+  },
+  {
+    "id": "K0085",
+    "result": "010-10"
+  },
+  {
+    "id": "K0086",
+    "result": "010-99"
+  },
+  {
+    "id": "K0087",
+    "result": "010-100"
+  },
+  {
+    "id": "K0088",
+    "result": "099-00"
+  },
+  {
+    "id": "K0089",
+    "result": "099-01"
+  },
+  {
+    "id": "K0090",
+    "result": "099-02"
+  },
+  {
+    "id": "K0091",
+    "result": "099-09"
+  },
+  {
+    "id": "K0092",
+    "result": "099-10"
+  },
+  {
+    "id": "K0093",
+    "result": "099-99"
+  },
+  {
+    "id": "K0094",
+    "result": "099-100"
+  },
+  {
+    "id": "K0095",
+    "result": "100-00"
+  },
+  {
+    "id": "K0096",
+    "result": "100-01"
+  },
+  {
+    "id": "K0097",
+    "result": "100-02"
+  },
+  {
+    "id": "K0098",
+    "result": "100-09"
+  },
+  {
+    "id": "K0099",
+    "result": "100-10"
+  },
+  {
+    "id": "K0100",
+    "result": "100-99"
+  },
+  {
+    "id": "K0101",
+    "result": "100-100"
+  },
+  {
+    "id": "K0102",
+    "result": "999-00"
+  },
+  {
+    "id": "K0103",
+    "result": "999-01"
+  },
+  {
+    "id": "K0104",
+    "result": "999-02"
+  },
+  {
+    "id": "K0105",
+    "result": "999-09"
+  },
+  {
+    "id": "K0106",
+    "result": "999-10"
+  },
+  {
+    "id": "K0107",
+    "result": "999-99"
+  },
+  {
+    "id": "K0108",
+    "result": "999-100"
+  },
+  {
+    "id": "K0109",
+    "result": "1000-00"
+  },
+  {
+    "id": "K0110",
+    "result": "1000-01"
+  },
+  {
+    "id": "K0111",
+    "result": "1000-02"
+  },
+  {
+    "id": "K0112",
+    "result": "1000-09"
+  },
+  {
+    "id": "K0113",
+    "result": "1000-10"
+  },
+  {
+    "id": "K0114",
+    "result": "1000-99"
+  },
+  {
+    "id": "K0115",
+    "result": "1000-100"
+  },
+  {
+    "id": "K0116",
+    "result": "12345-00"
+  },
+  {
+    "id": "K0117",
+    "result": "12345-01"
+  },
+  {
+    "id": "K0118",
+    "result": "12345-02"
+  },
+  {
+    "id": "K0119",
+    "result": "12345-09"
+  },
+  {
+    "id": "K0120",
+    "result": "12345-10"
+  },
+  {
+    "id": "K0121",
+    "result": "12345-99"
+  },
+  {
+    "id": "K0122",
+    "result": "12345-100"
+  },
+  {
+    "id": "K0123",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 1,
+      "bangou": "001-01-01",
+      "denpyoNo": "1",
+      "hyoji": "出荷No 001-01 の伝票No 1",
+      "yoteiBangou": "001-01"
+    }
+  },
+  {
+    "id": "K0124",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 2,
+      "ruikeiDaisu": 3,
+      "bangou": "001-02-03",
+      "denpyoNo": "3",
+      "hyoji": "出荷No 001-02 の伝票No 3",
+      "yoteiBangou": "001-02"
+    }
+  },
+  {
+    "id": "K0125",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 12,
+      "edaban": 3,
+      "ruikeiDaisu": 45,
+      "bangou": "012-03-45",
+      "denpyoNo": "45",
+      "hyoji": "出荷No 012-03 の伝票No 45",
+      "yoteiBangou": "012-03"
+    }
+  },
+  {
+    "id": "K0126",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 999,
+      "edaban": 99,
+      "ruikeiDaisu": 99,
+      "bangou": "999-99-99",
+      "denpyoNo": "99",
+      "hyoji": "出荷No 999-99 の伝票No 99",
+      "yoteiBangou": "999-99"
+    }
+  },
+  {
+    "id": "K0127",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1000,
+      "edaban": 100,
+      "ruikeiDaisu": 100,
+      "bangou": "1000-100-100",
+      "denpyoNo": "100",
+      "hyoji": "出荷No 1000-100 の伝票No 100",
+      "yoteiBangou": "1000-100"
+    }
+  },
+  {
+    "id": "K0128",
+    "result": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 5,
+      "edaban": 1,
+      "ruikeiDaisu": 0,
+      "bangou": "005-01-00",
+      "denpyoNo": "0",
+      "hyoji": "出荷No 005-01 の伝票No 0",
+      "yoteiBangou": "005-01"
+    }
+  },
+  {
+    "id": "K0129",
+    "result": {
+      "yoteiWhereConst": "SHUKKA_BI = @SHUKKA_BI AND SHUKKA_NO = @SHUKKA_NO AND EDABAN = @EDABAN",
+      "denpyoWhereConst": "SHUKKA_BI = @SHUKKA_BI AND SHUKKA_NO = @SHUKKA_NO AND EDABAN = @EDABAN AND RUIKEI_DAISU = @RUIKEI_DAISU",
+      "yoteiWhere": "a.SHUKKA_BI = @SHUKKA_BI AND a.SHUKKA_NO = @SHUKKA_NO AND a.EDABAN = @EDABAN",
+      "yoteiOn": "a.SHUKKA_BI = b.SHUKKA_BI AND a.SHUKKA_NO = b.SHUKKA_NO AND a.EDABAN = b.EDABAN",
+      "yoteiBangouSql": "printf('%03d-%02d', a.SHUKKA_NO, a.EDABAN)",
+      "denpyoWhere": "a.SHUKKA_BI = @SHUKKA_BI AND a.SHUKKA_NO = @SHUKKA_NO AND a.EDABAN = @EDABAN AND a.RUIKEI_DAISU = @RUIKEI_DAISU",
+      "denpyoOn": "a.SHUKKA_BI = b.SHUKKA_BI AND a.SHUKKA_NO = b.SHUKKA_NO AND a.EDABAN = b.EDABAN AND a.RUIKEI_DAISU = b.RUIKEI_DAISU",
+      "denpyoBangouSql": "printf('%03d-%02d-%02d', a.SHUKKA_NO, a.EDABAN, a.RUIKEI_DAISU)",
+      "denpyoHyojiSql": "printf('出荷No %03d-%02d の伝票No %d', a.SHUKKA_NO, a.EDABAN, a.RUIKEI_DAISU)"
+    }
+  },
+  {
+    "id": "K0130",
+    "result": {
+      "yoteiWhereConst": "SHUKKA_BI = @SHUKKA_BI AND SHUKKA_NO = @SHUKKA_NO AND EDABAN = @EDABAN",
+      "denpyoWhereConst": "SHUKKA_BI = @SHUKKA_BI AND SHUKKA_NO = @SHUKKA_NO AND EDABAN = @EDABAN AND RUIKEI_DAISU = @RUIKEI_DAISU",
+      "yoteiWhere": "T.SHUKKA_BI = @SHUKKA_BI AND T.SHUKKA_NO = @SHUKKA_NO AND T.EDABAN = @EDABAN",
+      "yoteiOn": "T.SHUKKA_BI = J.SHUKKA_BI AND T.SHUKKA_NO = J.SHUKKA_NO AND T.EDABAN = J.EDABAN",
+      "yoteiBangouSql": "printf('%03d-%02d', T.SHUKKA_NO, T.EDABAN)",
+      "denpyoWhere": "T.SHUKKA_BI = @SHUKKA_BI AND T.SHUKKA_NO = @SHUKKA_NO AND T.EDABAN = @EDABAN AND T.RUIKEI_DAISU = @RUIKEI_DAISU",
+      "denpyoOn": "T.SHUKKA_BI = J.SHUKKA_BI AND T.SHUKKA_NO = J.SHUKKA_NO AND T.EDABAN = J.EDABAN AND T.RUIKEI_DAISU = J.RUIKEI_DAISU",
+      "denpyoBangouSql": "printf('%03d-%02d-%02d', T.SHUKKA_NO, T.EDABAN, T.RUIKEI_DAISU)",
+      "denpyoHyojiSql": "printf('出荷No %03d-%02d の伝票No %d', T.SHUKKA_NO, T.EDABAN, T.RUIKEI_DAISU)"
+    }
+  },
+  {
+    "id": "K0131",
+    "result": {
+      "yoteiWhereConst": "SHUKKA_BI = @SHUKKA_BI AND SHUKKA_NO = @SHUKKA_NO AND EDABAN = @EDABAN",
+      "denpyoWhereConst": "SHUKKA_BI = @SHUKKA_BI AND SHUKKA_NO = @SHUKKA_NO AND EDABAN = @EDABAN AND RUIKEI_DAISU = @RUIKEI_DAISU",
+      "yoteiWhere": "YOTEI.SHUKKA_BI = @SHUKKA_BI AND YOTEI.SHUKKA_NO = @SHUKKA_NO AND YOTEI.EDABAN = @EDABAN",
+      "yoteiOn": "YOTEI.SHUKKA_BI = JISSEKI.SHUKKA_BI AND YOTEI.SHUKKA_NO = JISSEKI.SHUKKA_NO AND YOTEI.EDABAN = JISSEKI.EDABAN",
+      "yoteiBangouSql": "printf('%03d-%02d', YOTEI.SHUKKA_NO, YOTEI.EDABAN)",
+      "denpyoWhere": "YOTEI.SHUKKA_BI = @SHUKKA_BI AND YOTEI.SHUKKA_NO = @SHUKKA_NO AND YOTEI.EDABAN = @EDABAN AND YOTEI.RUIKEI_DAISU = @RUIKEI_DAISU",
+      "denpyoOn": "YOTEI.SHUKKA_BI = JISSEKI.SHUKKA_BI AND YOTEI.SHUKKA_NO = JISSEKI.SHUKKA_NO AND YOTEI.EDABAN = JISSEKI.EDABAN AND YOTEI.RUIKEI_DAISU = JISSEKI.RUIKEI_DAISU",
+      "denpyoBangouSql": "printf('%03d-%02d-%02d', YOTEI.SHUKKA_NO, YOTEI.EDABAN, YOTEI.RUIKEI_DAISU)",
+      "denpyoHyojiSql": "printf('出荷No %03d-%02d の伝票No %d', YOTEI.SHUKKA_NO, YOTEI.EDABAN, YOTEI.RUIKEI_DAISU)"
+    }
+  },
+  {
+    "id": "K0132",
+    "result": {
+      "yoteiWhereConst": "SHUKKA_BI = @SHUKKA_BI AND SHUKKA_NO = @SHUKKA_NO AND EDABAN = @EDABAN",
+      "denpyoWhereConst": "SHUKKA_BI = @SHUKKA_BI AND SHUKKA_NO = @SHUKKA_NO AND EDABAN = @EDABAN AND RUIKEI_DAISU = @RUIKEI_DAISU",
+      "yoteiWhere": ".SHUKKA_BI = @SHUKKA_BI AND .SHUKKA_NO = @SHUKKA_NO AND .EDABAN = @EDABAN",
+      "yoteiOn": ".SHUKKA_BI = x.SHUKKA_BI AND .SHUKKA_NO = x.SHUKKA_NO AND .EDABAN = x.EDABAN",
+      "yoteiBangouSql": "printf('%03d-%02d', .SHUKKA_NO, .EDABAN)",
+      "denpyoWhere": ".SHUKKA_BI = @SHUKKA_BI AND .SHUKKA_NO = @SHUKKA_NO AND .EDABAN = @EDABAN AND .RUIKEI_DAISU = @RUIKEI_DAISU",
+      "denpyoOn": ".SHUKKA_BI = x.SHUKKA_BI AND .SHUKKA_NO = x.SHUKKA_NO AND .EDABAN = x.EDABAN AND .RUIKEI_DAISU = x.RUIKEI_DAISU",
+      "denpyoBangouSql": "printf('%03d-%02d-%02d', .SHUKKA_NO, .EDABAN, .RUIKEI_DAISU)",
+      "denpyoHyojiSql": "printf('出荷No %03d-%02d の伝票No %d', .SHUKKA_NO, .EDABAN, .RUIKEI_DAISU)"
+    }
+  },
+  {
+    "id": "K0133",
+    "result": {
+      "shukkaNoMax": 999,
+      "edabanMax": 99
+    }
+  }
+]

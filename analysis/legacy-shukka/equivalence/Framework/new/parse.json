@@ -1,0 +1,3764 @@
+[
+  {
+    "id": "1",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "nyuryokuToInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseGosaKeta": {
+        "ok": true,
+        "value": "1"
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "setteiGetInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "trim": "1",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": true,
+      "isCode": true
+    }
+  },
+  {
+    "id": "0",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "0"
+      },
+      "nyuryokuToInt": {
+        "ok": true,
+        "value": "0"
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "0"
+      },
+      "tryParseGosaKeta": {
+        "ok": true,
+        "value": "0"
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "0"
+      },
+      "setteiGetInt": {
+        "ok": true,
+        "value": "0"
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "0"
+      },
+      "trim": "0",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": true,
+      "isCode": true
+    }
+  },
+  {
+    "id": "00012",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "12"
+      },
+      "nyuryokuToInt": {
+        "ok": true,
+        "value": "12"
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "12"
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "12"
+      },
+      "setteiGetInt": {
+        "ok": true,
+        "value": "12"
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "12"
+      },
+      "trim": "00012",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": true
+    }
+  },
+  {
+    "id": "123.45",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "123.45"
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "123.45"
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "123.45"
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "123.45"
+      },
+      "trim": "123.45",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "1.",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "1.",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": ".5",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "0.5"
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": ".5",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": ".",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": ".",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "-.5",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "-.5",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "-1",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "-1"
+      },
+      "setteiGetInt": {
+        "ok": true,
+        "value": "-1"
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "-1"
+      },
+      "trim": "-1",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": true
+    }
+  },
+  {
+    "id": "+1",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "setteiGetInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "trim": "+1",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "-",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "-",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": true
+    }
+  },
+  {
+    "id": "+",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "+",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "1,5",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "1,5",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "1,000",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "1,000",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "1,000.5",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "1,000.5",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": ",1",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": ",1",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "1,",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "1,",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "1.,5",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "1.,5",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "1.5.2",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "1.5.2",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "1 000",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "1 000",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "１２３",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "１２３",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "１.５",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "１.５",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "1.５",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "1.５",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "٣",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "٣",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "1e3",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "1000"
+      },
+      "trim": "1e3",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": true
+    }
+  },
+  {
+    "id": "1E3",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "1000"
+      },
+      "trim": "1E3",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": true
+    }
+  },
+  {
+    "id": "1e-2",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "0.01"
+      },
+      "trim": "1e-2",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": true
+    }
+  },
+  {
+    "id": "1.5e1",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "15"
+      },
+      "trim": "1.5e1",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": ".e1",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": ".e1",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "1e",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "1e",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": true
+    }
+  },
+  {
+    "id": "0x10",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "0x10",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": true
+    }
+  },
+  {
+    "id": "1_000",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "1_000",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "(1)",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "(1)",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "1-",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "1-",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": true
+    }
+  },
+  {
+    "id": "-1-",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "-1-",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": true
+    }
+  },
+  {
+    "id": "- 1",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "- 1",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "+ 1",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "+ 1",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "1 ",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "nyuryokuToInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseGosaKeta": {
+        "ok": true,
+        "value": "1"
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "setteiGetInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "trim": "1",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": true,
+      "isCode": true
+    }
+  },
+  {
+    "id": " 1",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "nyuryokuToInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseGosaKeta": {
+        "ok": true,
+        "value": "1"
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "setteiGetInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "trim": "1",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": true,
+      "isCode": true
+    }
+  },
+  {
+    "id": " 1 ",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "nyuryokuToInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseGosaKeta": {
+        "ok": true,
+        "value": "1"
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "setteiGetInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "trim": "1",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": true,
+      "isCode": true
+    }
+  },
+  {
+    "id": "  1.5  ",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "1.5"
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "1.5"
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "1.5"
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "1.5"
+      },
+      "trim": "1.5",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "\t1\t",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "nyuryokuToInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseGosaKeta": {
+        "ok": true,
+        "value": "1"
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "setteiGetInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "trim": "1",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": true,
+      "isCode": true
+    }
+  },
+  {
+    "id": "1\n",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "nyuryokuToInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseGosaKeta": {
+        "ok": true,
+        "value": "1"
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "setteiGetInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "trim": "1",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": true,
+      "isCode": true
+    }
+  },
+  {
+    "id": "\n1",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "nyuryokuToInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseGosaKeta": {
+        "ok": true,
+        "value": "1"
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "setteiGetInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "trim": "1",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": true,
+      "isCode": true
+    }
+  },
+  {
+    "id": "1\r\n",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "nyuryokuToInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseGosaKeta": {
+        "ok": true,
+        "value": "1"
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "setteiGetInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "trim": "1",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": true,
+      "isCode": true
+    }
+  },
+  {
+    "id": "\u000b1\f",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "nyuryokuToInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseGosaKeta": {
+        "ok": true,
+        "value": "1"
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "setteiGetInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "trim": "1",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": true,
+      "isCode": true
+    }
+  },
+  {
+    "id": " 1",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "nyuryokuToInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "trim": "1",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": true,
+      "isCode": true
+    }
+  },
+  {
+    "id": "1 ",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "nyuryokuToInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "trim": "1",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": true,
+      "isCode": true
+    }
+  },
+  {
+    "id": "　1",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "nyuryokuToInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "trim": "1",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": true,
+      "isCode": true
+    }
+  },
+  {
+    "id": "1　",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "nyuryokuToInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "trim": "1",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": true,
+      "isCode": true
+    }
+  },
+  {
+    "id": "1",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "nyuryokuToInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "1",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": true,
+      "isCode": true
+    }
+  },
+  {
+    "id": "1",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "nyuryokuToInt": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "1",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": true,
+      "isCode": true
+    }
+  },
+  {
+    "id": "﻿1",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "trim": "﻿1",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "1​",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "1​",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "​1",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "​1",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "1\u0000",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "1\u0000",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "\u00001",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "\u00001",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": null
+      },
+      "trim": "",
+      "isHissu": false,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": " ",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": null
+      },
+      "trim": "",
+      "isHissu": false,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "\t",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": null
+      },
+      "trim": "",
+      "isHissu": false,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "\n",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": null
+      },
+      "trim": "",
+      "isHissu": false,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "NaN",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "NaN",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": true
+    }
+  },
+  {
+    "id": "Infinity",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "Infinity",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": true
+    }
+  },
+  {
+    "id": "∞",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "∞",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "-0",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "0"
+      },
+      "setteiGetInt": {
+        "ok": true,
+        "value": "0"
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "0"
+      },
+      "trim": "-0",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": true
+    }
+  },
+  {
+    "id": "0.0",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "0"
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "0"
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "0"
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "0"
+      },
+      "trim": "0.0",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "-0.0",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "0"
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "0"
+      },
+      "trim": "-0.0",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "0.00000000000000000000000000001",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "0.00000000000000000000000000001"
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "0.00000000000000000000000000001"
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "0.00000000000000000000000000001"
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "0.00000000000000000000000000001"
+      },
+      "trim": "0.00000000000000000000000000001",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "0.00000000000000000000000000005",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "0.00000000000000000000000000005"
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "0.00000000000000000000000000005"
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "0.00000000000000000000000000005"
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "0.00000000000000000000000000005"
+      },
+      "trim": "0.00000000000000000000000000005",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "0.0000000000000000000000000000000001",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "0.0000000000000000000000000000000001"
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "0.0000000000000000000000000000000001"
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "0.0000000000000000000000000000000001"
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "0.0000000000000000000000000000000001"
+      },
+      "trim": "0.0000000000000000000000000000000001",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "79228162514264337593543950335",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "79228162514264337593543950335"
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "79228162514264337593543950335"
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "79228162514264337593543950335"
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "79228162514264337593543950335"
+      },
+      "trim": "79228162514264337593543950335",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": true
+    }
+  },
+  {
+    "id": "79228162514264337593543950336",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "79228162514264337593543950336"
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "79228162514264337593543950336",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": true
+    }
+  },
+  {
+    "id": "-79228162514264337593543950335",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "-79228162514264337593543950335"
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "-79228162514264337593543950335"
+      },
+      "trim": "-79228162514264337593543950335",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": true
+    }
+  },
+  {
+    "id": "79228162514264337593543950335.4",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "79228162514264337593543950335.4"
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "79228162514264337593543950335.4",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "79228162514264337593543950335.5",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "79228162514264337593543950335.5"
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "79228162514264337593543950335.5",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "7922816251426433759354395033.55",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "7922816251426433759354395033.55"
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "7922816251426433759354395033.55"
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "7922816251426433759354395033.55"
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "7922816251426433759354395033.55"
+      },
+      "trim": "7922816251426433759354395033.55",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "1.00000000000000000000000000000000000001",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "1.00000000000000000000000000000000000001"
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "1.00000000000000000000000000000000000001"
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "1.00000000000000000000000000000000000001"
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "1.00000000000000000000000000000000000001"
+      },
+      "trim": "1.00000000000000000000000000000000000001",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "2147483647",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "2147483647"
+      },
+      "nyuryokuToInt": {
+        "ok": true,
+        "value": "2147483647"
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "2147483647"
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "2147483647"
+      },
+      "setteiGetInt": {
+        "ok": true,
+        "value": "2147483647"
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "2147483647"
+      },
+      "trim": "2147483647",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": true
+    }
+  },
+  {
+    "id": "2147483648",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "2147483648"
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "2147483648"
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "2147483648"
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "2147483648"
+      },
+      "trim": "2147483648",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": true
+    }
+  },
+  {
+    "id": "-2147483648",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "-2147483648"
+      },
+      "setteiGetInt": {
+        "ok": true,
+        "value": "-2147483648"
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "-2147483648"
+      },
+      "trim": "-2147483648",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": true
+    }
+  },
+  {
+    "id": "-2147483649",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "-2147483649"
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "-2147483649"
+      },
+      "trim": "-2147483649",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": true
+    }
+  },
+  {
+    "id": "4294967296",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "4294967296"
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "4294967296"
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "4294967296"
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "4294967296"
+      },
+      "trim": "4294967296",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": true
+    }
+  },
+  {
+    "id": "99999999999999999999",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "99999999999999999999"
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "99999999999999999999"
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "99999999999999999999"
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "99999999999999999999"
+      },
+      "trim": "99999999999999999999",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": true
+    }
+  },
+  {
+    "id": "007",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "7"
+      },
+      "nyuryokuToInt": {
+        "ok": true,
+        "value": "7"
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "7"
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "7"
+      },
+      "setteiGetInt": {
+        "ok": true,
+        "value": "7"
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "7"
+      },
+      "trim": "007",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": true,
+      "isCode": true
+    }
+  },
+  {
+    "id": "1.0",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "1"
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "1"
+      },
+      "trim": "1.0",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "1.50",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "1.5"
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "1.5"
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "1.5"
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "1.5"
+      },
+      "trim": "1.50",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "3.30",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "3.3"
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "3.3"
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "3.3"
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "3.3"
+      },
+      "trim": "3.30",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "0..5",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "0..5",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "..5",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "..5",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "1..5",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "1..5",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "1.5-",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "1.5-",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "1.5+",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "1.5+",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "$1",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "$1",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "¥1",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "¥1",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "1%",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "1%",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "1 2",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "1 2",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "12 ",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": true,
+        "value": "12"
+      },
+      "nyuryokuToInt": {
+        "ok": true,
+        "value": "12"
+      },
+      "tryParseKijun": {
+        "ok": true,
+        "value": "12"
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": true,
+        "value": "12"
+      },
+      "setteiGetInt": {
+        "ok": true,
+        "value": "12"
+      },
+      "dbToDecimal": {
+        "ok": true,
+        "value": "12"
+      },
+      "trim": "12",
+      "isHissu": true,
+      "isSuchi_4_2": true,
+      "isSeisu_3": true,
+      "isCode": true
+    }
+  },
+  {
+    "id": "٠١٢",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "٠١٢",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  },
+  {
+    "id": "१२",
+    "result": {
+      "nyuryokuToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "nyuryokuToInt": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseKijun": {
+        "ok": false,
+        "value": null
+      },
+      "tryParseGosaKeta": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "setteiGetInt": {
+        "ok": false,
+        "value": null
+      },
+      "dbToDecimal": {
+        "ok": false,
+        "value": null
+      },
+      "trim": "१२",
+      "isHissu": true,
+      "isSuchi_4_2": false,
+      "isSeisu_3": false,
+      "isCode": false
+    }
+  }
+]

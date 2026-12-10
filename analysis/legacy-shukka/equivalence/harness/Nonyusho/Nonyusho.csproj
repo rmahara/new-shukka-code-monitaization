@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- 納入書のデータ(NonyushoData)の新旧比較ハーネス。レガシーのソースを Compile Include で読み取り専用に参照する。 -->
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="$(LegacySrc)Common\DbAccess.cs" />
+    <Compile Include="$(LegacySrc)Common\DbInit.cs" />
+    <Compile Include="$(LegacySrc)Common\DbInitSample.cs" />
+    <Compile Include="$(LegacySrc)Common\DbInitIko.cs" />
+    <Compile Include="$(LegacySrc)Common\DbInitIkoKey.cs" />
+    <Compile Include="$(LegacySrc)Common\ShukkaKey.cs" />
+    <Compile Include="$(LegacySrc)Common\Marume.cs" />
+    <Compile Include="$(LegacySrc)Common\NyuryokuCheck.cs" />
+    <Compile Include="$(LegacySrc)Common\Settei.cs" />
+    <Compile Include="$(LegacySrc)Common\ZairyoKbn.cs" />
+    <Compile Include="$(LegacySrc)Report\TanniryoCalc.cs" />
+    <Compile Include="$(LegacySrc)Report\TanniryoCalc.Inji.cs" />
+    <Compile Include="$(LegacySrc)Report\TanniryoCalc.Junsan.cs" />
+    <Compile Include="$(LegacySrc)Report\TanniryoModel.cs" />
+    <Compile Include="$(LegacySrc)Report\NonyushoData.cs" />
+  </ItemGroup>
+</Project>

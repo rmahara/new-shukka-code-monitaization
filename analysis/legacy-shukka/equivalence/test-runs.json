@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-09",
+ "legacy": {
+  "ran": true,
+  "how": "検証ハーネス(analysis/legacy-shukka/equivalence/harness/<名前>)が legacy のソースを Compile Include で参照し、dotnet run で実行(ユーザー許可 2026-12-09)。legacy には書き込まない。",
+  "why": ""
+ },
+ "leftOut": [
+  "Report: 28 桁超の decimal・桁あふれ・'.5' '5.' などの書式・負のキー書式は、新旧で差が出る領域。fresh では避けた(差は EQUIVALENCE に記録済みで未承認)",
+  "Common F16: SUM(CAST AS NUMERIC) の REAL セルは legacy ハーネスが出力できず比較不能",
+  "Common dbInit: legacy の DbAccess.Query が pragma_table_info('M_BIN') で例外(原因未調査)。M_BIN の構造は比較できていない",
+  "Report と Common の fresh は、差が出ない領域に限った入力を含む。破損レコード(書式不正)の網羅はしていない",
+  "レイアウト・PDF の描画は新旧比較の対象外(座標ゴールデンのテストで確認)"
+ ],
+ "suites": [
+  {
+   "module": "Common",
+   "name": "unit tests (vitest, per sub-module)",
+   "command": "npx vitest run modernized/legacy-shukka/<top>/<sub> --reporter=junit (one run per sub-module)",
+   "junit": [
+    "analysis/legacy-shukka/equivalence/junit/Common_DbAccess.xml",
+    "analysis/legacy-shukka/equivalence/junit/Common_DbHojo.xml",
+    "analysis/legacy-shukka/equivalence/junit/Common_DbInit.xml",
+    "analysis/legacy-shukka/equivalence/junit/Common_DbInitSample.xml",
+    "analysis/legacy-shukka/equivalence/junit/Common_GamenUtil.xml",
+    "analysis/legacy-shukka/equivalence/junit/Common_Marume.xml",
+    "analysis/legacy-shukka/equivalence/junit/Common_NyuryokuCheck.xml",
+    "analysis/legacy-shukka/equivalence/junit/Common_Settei.xml",
+    "analysis/legacy-shukka/equivalence/junit/Common_ShukkaKey.xml",
+    "analysis/legacy-shukka/equivalence/junit/Common_ZairyoKbn.xml",
+    "analysis/legacy-shukka/equivalence/junit/src_server.xml"
+   ],
+   "log": [
+    "analysis/legacy-shukka/equivalence/junit/Common_DbAccess.log",
+    "analysis/legacy-shukka/equivalence/junit/Common_DbHojo.log",
+    "analysis/legacy-shukka/equivalence/junit/Common_DbInit.log",
+    "analysis/legacy-shukka/equivalence/junit/Common_DbInitSample.log",
+    "analysis/legacy-shukka/equivalence/junit/Common_GamenUtil.log",
+    "analysis/legacy-shukka/equivalence/junit/Common_Marume.log",
+    "analysis/legacy-shukka/equivalence/junit/Common_NyuryokuCheck.log",
+    "analysis/legacy-shukka/equivalence/junit/Common_Settei.log",
+    "analysis/legacy-shukka/equivalence/junit/Common_ShukkaKey.log",
+    "analysis/legacy-shukka/equivalence/junit/Common_ZairyoKbn.log",
+    "analysis/legacy-shukka/equivalence/junit/src_server.log"
+   ],
+   "skippedReason": "",
+   "note": "Sub-modules were run separately; src/server handler tests: junit/src_server.xml."
+  },
+  {
+   "module": "Master",
+   "name": "unit tests (vitest, per sub-module)",
+   "command": "npx vitest run modernized/legacy-shukka/<top>/<sub> --reporter=junit (one run per sub-module)",
+   "junit": [
+    "analysis/legacy-shukka/equivalence/junit/Master_FrmBin.xml",
+    "analysis/legacy-shukka/equivalence/junit/Master_FrmHaigo.xml",
+    "analysis/legacy-shukka/equivalence/junit/Master_FrmKeiyaku.xml",
+    "analysis/legacy-shukka/equivalence/junit/Master_HaigoHanei.xml"
+   ],
+   "log": [
+    "analysis/legacy-shukka/equivalence/junit/Master_FrmBin.log",
+    "analysis/legacy-shukka/equivalence/junit/Master_FrmHaigo.log",
+    "analysis/legacy-shukka/equivalence/junit/Master_FrmKeiyaku.log",
+    "analysis/legacy-shukka/equivalence/junit/Master_HaigoHanei.log"
+   ],
+   "skippedReason": "",
+   "note": "Sub-modules were run separately; src/server handler tests: junit/src_server.xml."
+  },
+  {
+   "module": "Report",
+   "name": "unit tests (vitest, per sub-module)",
+   "command": "npx vitest run modernized/legacy-shukka/<top>/<sub> --reporter=junit (one run per sub-module)",
+   "junit": [
+    "analysis/legacy-shukka/equivalence/junit/Report_Nonyusho.xml",
+    "analysis/legacy-shukka/equivalence/junit/Report_TanniryoCalc.xml",
+    "analysis/legacy-shukka/equivalence/junit/Report_TanniryoInji.xml",
+    "analysis/legacy-shukka/equivalence/junit/Report_TanniryoModel.xml",
+    "analysis/legacy-shukka/equivalence/junit/Report_TanniryoPrint.xml",
+    "analysis/legacy-shukka/equivalence/junit/Report_TanniryoYomikomi.xml"
+   ],
+   "log": [
+    "analysis/legacy-shukka/equivalence/junit/Report_Nonyusho.log",
+    "analysis/legacy-shukka/equivalence/junit/Report_TanniryoCalc.log",
+    "analysis/legacy-shukka/equivalence/junit/Report_TanniryoInji.log",
+    "analysis/legacy-shukka/equivalence/junit/Report_TanniryoModel.log",
+    "analysis/legacy-shukka/equivalence/junit/Report_TanniryoPrint.log",
+    "analysis/legacy-shukka/equivalence/junit/Report_TanniryoYomikomi.log"
+   ],
+   "skippedReason": "",
+   "note": "Sub-modules were run separately; src/server handler tests: junit/src_server.xml."
+  },
+  {
+   "module": "Shukka",
+   "name": "unit tests (vitest, per sub-module)",
+   "command": "npx vitest run modernized/legacy-shukka/<top>/<sub> --reporter=junit (one run per sub-module)",
+   "junit": [
+    "analysis/legacy-shukka/equivalence/junit/Shukka_FrmDokaju.xml",
+    "analysis/legacy-shukka/equivalence/junit/Shukka_FrmJisseki.xml",
+    "analysis/legacy-shukka/equivalence/junit/Shukka_FrmYotei.xml"
+   ],
+   "log": [
+    "analysis/legacy-shukka/equivalence/junit/Shukka_FrmDokaju.log",
+    "analysis/legacy-shukka/equivalence/junit/Shukka_FrmJisseki.log",
+    "analysis/legacy-shukka/equivalence/junit/Shukka_FrmYotei.log"
+   ],
+   "skippedReason": "",
+   "note": "Sub-modules were run separately; src/server handler tests: junit/src_server.xml."
+  }
+ ],
+ "canaries": []
+}

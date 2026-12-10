@@ -1,0 +1,523 @@
+[
+  {
+    "id": "msg-ruikei-9",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 9
+    }
+  },
+  {
+    "id": "err-ruikei-9",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 9
+    }
+  },
+  {
+    "id": "msg-ruikei-0",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 0
+    }
+  },
+  {
+    "id": "err-ruikei-0",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 0
+    }
+  },
+  {
+    "id": "msg-ruikei-neg",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": -1
+    }
+  },
+  {
+    "id": "err-ruikei-neg",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": -1
+    }
+  },
+  {
+    "id": "msg-eda-9",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 9,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "err-eda-9",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 9,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "msg-eda-0",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 0,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "err-eda-0",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 0,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "msg-eda-neg",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": -1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "err-eda-neg",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": -1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "msg-no-999",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 999,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "err-no-999",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 999,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "msg-no-1234",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1234,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "err-no-1234",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1234,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "msg-no-0",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 0,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "err-no-0",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 0,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "msg-no-neg",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": -5,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "err-no-neg",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": -5,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "msg-eda-100",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 100,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "err-eda-100",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 100,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "msg-date-other",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-05",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "err-date-other",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-05",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "msg-date-empty",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "err-date-empty",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "msg-date-text",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "未定",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "err-date-text",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "未定",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "msg-date-slash",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026/12/01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "err-date-slash",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026/12/01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "msg-date-newline",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01\n",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "err-date-newline",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01\n",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "msg-date-quote",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01' OR '1'='1",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "err-date-quote",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01' OR '1'='1",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "msg-ruikei-max",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2147483647
+    }
+  },
+  {
+    "id": "err-ruikei-max",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2147483647
+    }
+  },
+  {
+    "id": "msg-ruikei-min",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": -2147483648
+    }
+  },
+  {
+    "id": "err-ruikei-min",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": -2147483648
+    }
+  },
+  {
+    "id": "msg-ruikei-12",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 12
+    }
+  },
+  {
+    "id": "err-ruikei-12",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 12
+    }
+  },
+  {
+    "id": "msg-no-5-eda-3-r7",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-04",
+      "shukkaNo": 5,
+      "edaban": 3,
+      "ruikeiDaisu": 7
+    }
+  },
+  {
+    "id": "err-no-5-eda-3-r7",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-04",
+      "shukkaNo": 5,
+      "edaban": 3,
+      "ruikeiDaisu": 7
+    }
+  },
+  {
+    "id": "msg-no-12-eda-12-r12",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-04",
+      "shukkaNo": 12,
+      "edaban": 12,
+      "ruikeiDaisu": 12
+    }
+  },
+  {
+    "id": "err-no-12-eda-12-r12",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-04",
+      "shukkaNo": 12,
+      "edaban": 12,
+      "ruikeiDaisu": 12
+    }
+  },
+  {
+    "id": "msg-slip-deleted",
+    "type": "denpyo-msg",
+    "sql": [
+      "DELETE FROM T_JISSEKI WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "msg-found",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "msg-table-empty",
+    "type": "denpyo-msg",
+    "sql": [
+      "DELETE FROM T_JISSEKI"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  }
+]

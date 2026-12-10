@@ -1,0 +1,3679 @@
+[
+  {
+    "id": "F0001",
+    "fn": "suchi",
+    "value": null,
+    "keta": 0
+  },
+  {
+    "id": "F0002",
+    "fn": "sa",
+    "value": null,
+    "keta": 0
+  },
+  {
+    "id": "F0003",
+    "fn": "suchi",
+    "value": null,
+    "keta": 1
+  },
+  {
+    "id": "F0004",
+    "fn": "sa",
+    "value": null,
+    "keta": 1
+  },
+  {
+    "id": "F0005",
+    "fn": "suchi",
+    "value": null,
+    "keta": 2
+  },
+  {
+    "id": "F0006",
+    "fn": "sa",
+    "value": null,
+    "keta": 2
+  },
+  {
+    "id": "F0007",
+    "fn": "suchi",
+    "value": null,
+    "keta": 3
+  },
+  {
+    "id": "F0008",
+    "fn": "sa",
+    "value": null,
+    "keta": 3
+  },
+  {
+    "id": "F0009",
+    "fn": "suchi",
+    "value": null,
+    "keta": 4
+  },
+  {
+    "id": "F0010",
+    "fn": "sa",
+    "value": null,
+    "keta": 4
+  },
+  {
+    "id": "F0011",
+    "fn": "suchi",
+    "value": null,
+    "keta": 12
+  },
+  {
+    "id": "F0012",
+    "fn": "sa",
+    "value": null,
+    "keta": 12
+  },
+  {
+    "id": "F0013",
+    "fn": "suchi",
+    "value": null,
+    "keta": 28
+  },
+  {
+    "id": "F0014",
+    "fn": "sa",
+    "value": null,
+    "keta": 28
+  },
+  {
+    "id": "F0015",
+    "fn": "suchi",
+    "value": null,
+    "keta": 29
+  },
+  {
+    "id": "F0016",
+    "fn": "sa",
+    "value": null,
+    "keta": 29
+  },
+  {
+    "id": "F0017",
+    "fn": "suchi",
+    "value": null,
+    "keta": -1
+  },
+  {
+    "id": "F0018",
+    "fn": "sa",
+    "value": null,
+    "keta": -1
+  },
+  {
+    "id": "F0019",
+    "fn": "suchi",
+    "value": "0",
+    "keta": 0
+  },
+  {
+    "id": "F0020",
+    "fn": "sa",
+    "value": "0",
+    "keta": 0
+  },
+  {
+    "id": "F0021",
+    "fn": "suchi",
+    "value": "0",
+    "keta": 1
+  },
+  {
+    "id": "F0022",
+    "fn": "sa",
+    "value": "0",
+    "keta": 1
+  },
+  {
+    "id": "F0023",
+    "fn": "suchi",
+    "value": "0",
+    "keta": 2
+  },
+  {
+    "id": "F0024",
+    "fn": "sa",
+    "value": "0",
+    "keta": 2
+  },
+  {
+    "id": "F0025",
+    "fn": "suchi",
+    "value": "0",
+    "keta": 3
+  },
+  {
+    "id": "F0026",
+    "fn": "sa",
+    "value": "0",
+    "keta": 3
+  },
+  {
+    "id": "F0027",
+    "fn": "suchi",
+    "value": "0",
+    "keta": 4
+  },
+  {
+    "id": "F0028",
+    "fn": "sa",
+    "value": "0",
+    "keta": 4
+  },
+  {
+    "id": "F0029",
+    "fn": "suchi",
+    "value": "0",
+    "keta": 12
+  },
+  {
+    "id": "F0030",
+    "fn": "suchi",
+    "value": "0",
+    "keta": 28
+  },
+  {
+    "id": "F0031",
+    "fn": "suchi",
+    "value": "0",
+    "keta": 29
+  },
+  {
+    "id": "F0032",
+    "fn": "suchi",
+    "value": "0",
+    "keta": -1
+  },
+  {
+    "id": "F0033",
+    "fn": "sa",
+    "value": "0",
+    "keta": -1
+  },
+  {
+    "id": "F0034",
+    "fn": "suchi",
+    "value": "0.0",
+    "keta": 0
+  },
+  {
+    "id": "F0035",
+    "fn": "sa",
+    "value": "0.0",
+    "keta": 0
+  },
+  {
+    "id": "F0036",
+    "fn": "suchi",
+    "value": "0.0",
+    "keta": 1
+  },
+  {
+    "id": "F0037",
+    "fn": "sa",
+    "value": "0.0",
+    "keta": 1
+  },
+  {
+    "id": "F0038",
+    "fn": "suchi",
+    "value": "0.0",
+    "keta": 2
+  },
+  {
+    "id": "F0039",
+    "fn": "sa",
+    "value": "0.0",
+    "keta": 2
+  },
+  {
+    "id": "F0040",
+    "fn": "suchi",
+    "value": "0.0",
+    "keta": 3
+  },
+  {
+    "id": "F0041",
+    "fn": "sa",
+    "value": "0.0",
+    "keta": 3
+  },
+  {
+    "id": "F0042",
+    "fn": "suchi",
+    "value": "0.0",
+    "keta": 4
+  },
+  {
+    "id": "F0043",
+    "fn": "sa",
+    "value": "0.0",
+    "keta": 4
+  },
+  {
+    "id": "F0044",
+    "fn": "suchi",
+    "value": "0.0",
+    "keta": 12
+  },
+  {
+    "id": "F0045",
+    "fn": "suchi",
+    "value": "0.0",
+    "keta": 28
+  },
+  {
+    "id": "F0046",
+    "fn": "suchi",
+    "value": "0.0",
+    "keta": 29
+  },
+  {
+    "id": "F0047",
+    "fn": "suchi",
+    "value": "0.0",
+    "keta": -1
+  },
+  {
+    "id": "F0048",
+    "fn": "sa",
+    "value": "0.0",
+    "keta": -1
+  },
+  {
+    "id": "F0049",
+    "fn": "suchi",
+    "value": "-0",
+    "keta": 0
+  },
+  {
+    "id": "F0050",
+    "fn": "sa",
+    "value": "-0",
+    "keta": 0
+  },
+  {
+    "id": "F0051",
+    "fn": "suchi",
+    "value": "-0",
+    "keta": 1
+  },
+  {
+    "id": "F0052",
+    "fn": "sa",
+    "value": "-0",
+    "keta": 1
+  },
+  {
+    "id": "F0053",
+    "fn": "suchi",
+    "value": "-0",
+    "keta": 2
+  },
+  {
+    "id": "F0054",
+    "fn": "sa",
+    "value": "-0",
+    "keta": 2
+  },
+  {
+    "id": "F0055",
+    "fn": "suchi",
+    "value": "-0",
+    "keta": 3
+  },
+  {
+    "id": "F0056",
+    "fn": "sa",
+    "value": "-0",
+    "keta": 3
+  },
+  {
+    "id": "F0057",
+    "fn": "suchi",
+    "value": "-0",
+    "keta": 4
+  },
+  {
+    "id": "F0058",
+    "fn": "sa",
+    "value": "-0",
+    "keta": 4
+  },
+  {
+    "id": "F0059",
+    "fn": "suchi",
+    "value": "-0",
+    "keta": 12
+  },
+  {
+    "id": "F0060",
+    "fn": "suchi",
+    "value": "-0",
+    "keta": 28
+  },
+  {
+    "id": "F0061",
+    "fn": "suchi",
+    "value": "-0",
+    "keta": 29
+  },
+  {
+    "id": "F0062",
+    "fn": "suchi",
+    "value": "-0",
+    "keta": -1
+  },
+  {
+    "id": "F0063",
+    "fn": "sa",
+    "value": "-0",
+    "keta": -1
+  },
+  {
+    "id": "F0064",
+    "fn": "suchi",
+    "value": "-0.0",
+    "keta": 0
+  },
+  {
+    "id": "F0065",
+    "fn": "sa",
+    "value": "-0.0",
+    "keta": 0
+  },
+  {
+    "id": "F0066",
+    "fn": "suchi",
+    "value": "-0.0",
+    "keta": 1
+  },
+  {
+    "id": "F0067",
+    "fn": "sa",
+    "value": "-0.0",
+    "keta": 1
+  },
+  {
+    "id": "F0068",
+    "fn": "suchi",
+    "value": "-0.0",
+    "keta": 2
+  },
+  {
+    "id": "F0069",
+    "fn": "sa",
+    "value": "-0.0",
+    "keta": 2
+  },
+  {
+    "id": "F0070",
+    "fn": "suchi",
+    "value": "-0.0",
+    "keta": 3
+  },
+  {
+    "id": "F0071",
+    "fn": "sa",
+    "value": "-0.0",
+    "keta": 3
+  },
+  {
+    "id": "F0072",
+    "fn": "suchi",
+    "value": "-0.0",
+    "keta": 4
+  },
+  {
+    "id": "F0073",
+    "fn": "sa",
+    "value": "-0.0",
+    "keta": 4
+  },
+  {
+    "id": "F0074",
+    "fn": "suchi",
+    "value": "-0.0",
+    "keta": 12
+  },
+  {
+    "id": "F0075",
+    "fn": "suchi",
+    "value": "-0.0",
+    "keta": 28
+  },
+  {
+    "id": "F0076",
+    "fn": "suchi",
+    "value": "-0.0",
+    "keta": 29
+  },
+  {
+    "id": "F0077",
+    "fn": "suchi",
+    "value": "-0.0",
+    "keta": -1
+  },
+  {
+    "id": "F0078",
+    "fn": "sa",
+    "value": "-0.0",
+    "keta": -1
+  },
+  {
+    "id": "F0079",
+    "fn": "suchi",
+    "value": "0.5",
+    "keta": 0
+  },
+  {
+    "id": "F0080",
+    "fn": "sa",
+    "value": "0.5",
+    "keta": 0
+  },
+  {
+    "id": "F0081",
+    "fn": "suchi",
+    "value": "0.5",
+    "keta": 1
+  },
+  {
+    "id": "F0082",
+    "fn": "sa",
+    "value": "0.5",
+    "keta": 1
+  },
+  {
+    "id": "F0083",
+    "fn": "suchi",
+    "value": "0.5",
+    "keta": 2
+  },
+  {
+    "id": "F0084",
+    "fn": "sa",
+    "value": "0.5",
+    "keta": 2
+  },
+  {
+    "id": "F0085",
+    "fn": "suchi",
+    "value": "0.5",
+    "keta": 3
+  },
+  {
+    "id": "F0086",
+    "fn": "sa",
+    "value": "0.5",
+    "keta": 3
+  },
+  {
+    "id": "F0087",
+    "fn": "suchi",
+    "value": "0.5",
+    "keta": 4
+  },
+  {
+    "id": "F0088",
+    "fn": "sa",
+    "value": "0.5",
+    "keta": 4
+  },
+  {
+    "id": "F0089",
+    "fn": "suchi",
+    "value": "0.5",
+    "keta": 12
+  },
+  {
+    "id": "F0090",
+    "fn": "suchi",
+    "value": "0.5",
+    "keta": 28
+  },
+  {
+    "id": "F0091",
+    "fn": "suchi",
+    "value": "0.5",
+    "keta": 29
+  },
+  {
+    "id": "F0092",
+    "fn": "suchi",
+    "value": "0.5",
+    "keta": -1
+  },
+  {
+    "id": "F0093",
+    "fn": "sa",
+    "value": "0.5",
+    "keta": -1
+  },
+  {
+    "id": "F0094",
+    "fn": "suchi",
+    "value": "1.5",
+    "keta": 0
+  },
+  {
+    "id": "F0095",
+    "fn": "sa",
+    "value": "1.5",
+    "keta": 0
+  },
+  {
+    "id": "F0096",
+    "fn": "suchi",
+    "value": "1.5",
+    "keta": 1
+  },
+  {
+    "id": "F0097",
+    "fn": "sa",
+    "value": "1.5",
+    "keta": 1
+  },
+  {
+    "id": "F0098",
+    "fn": "suchi",
+    "value": "1.5",
+    "keta": 2
+  },
+  {
+    "id": "F0099",
+    "fn": "sa",
+    "value": "1.5",
+    "keta": 2
+  },
+  {
+    "id": "F0100",
+    "fn": "suchi",
+    "value": "1.5",
+    "keta": 3
+  },
+  {
+    "id": "F0101",
+    "fn": "sa",
+    "value": "1.5",
+    "keta": 3
+  },
+  {
+    "id": "F0102",
+    "fn": "suchi",
+    "value": "1.5",
+    "keta": 4
+  },
+  {
+    "id": "F0103",
+    "fn": "sa",
+    "value": "1.5",
+    "keta": 4
+  },
+  {
+    "id": "F0104",
+    "fn": "suchi",
+    "value": "1.5",
+    "keta": 12
+  },
+  {
+    "id": "F0105",
+    "fn": "sa",
+    "value": "1.5",
+    "keta": 12
+  },
+  {
+    "id": "F0106",
+    "fn": "suchi",
+    "value": "1.5",
+    "keta": 28
+  },
+  {
+    "id": "F0107",
+    "fn": "sa",
+    "value": "1.5",
+    "keta": 28
+  },
+  {
+    "id": "F0108",
+    "fn": "suchi",
+    "value": "1.5",
+    "keta": 29
+  },
+  {
+    "id": "F0109",
+    "fn": "sa",
+    "value": "1.5",
+    "keta": 29
+  },
+  {
+    "id": "F0110",
+    "fn": "suchi",
+    "value": "1.5",
+    "keta": -1
+  },
+  {
+    "id": "F0111",
+    "fn": "sa",
+    "value": "1.5",
+    "keta": -1
+  },
+  {
+    "id": "F0112",
+    "fn": "suchi",
+    "value": "2.5",
+    "keta": 0
+  },
+  {
+    "id": "F0113",
+    "fn": "sa",
+    "value": "2.5",
+    "keta": 0
+  },
+  {
+    "id": "F0114",
+    "fn": "suchi",
+    "value": "2.5",
+    "keta": 1
+  },
+  {
+    "id": "F0115",
+    "fn": "sa",
+    "value": "2.5",
+    "keta": 1
+  },
+  {
+    "id": "F0116",
+    "fn": "suchi",
+    "value": "2.5",
+    "keta": 2
+  },
+  {
+    "id": "F0117",
+    "fn": "sa",
+    "value": "2.5",
+    "keta": 2
+  },
+  {
+    "id": "F0118",
+    "fn": "suchi",
+    "value": "2.5",
+    "keta": 3
+  },
+  {
+    "id": "F0119",
+    "fn": "sa",
+    "value": "2.5",
+    "keta": 3
+  },
+  {
+    "id": "F0120",
+    "fn": "suchi",
+    "value": "2.5",
+    "keta": 4
+  },
+  {
+    "id": "F0121",
+    "fn": "sa",
+    "value": "2.5",
+    "keta": 4
+  },
+  {
+    "id": "F0122",
+    "fn": "suchi",
+    "value": "2.5",
+    "keta": 12
+  },
+  {
+    "id": "F0123",
+    "fn": "suchi",
+    "value": "2.5",
+    "keta": 28
+  },
+  {
+    "id": "F0124",
+    "fn": "suchi",
+    "value": "2.5",
+    "keta": 29
+  },
+  {
+    "id": "F0125",
+    "fn": "suchi",
+    "value": "2.5",
+    "keta": -1
+  },
+  {
+    "id": "F0126",
+    "fn": "sa",
+    "value": "2.5",
+    "keta": -1
+  },
+  {
+    "id": "F0127",
+    "fn": "suchi",
+    "value": "-0.5",
+    "keta": 0
+  },
+  {
+    "id": "F0128",
+    "fn": "sa",
+    "value": "-0.5",
+    "keta": 0
+  },
+  {
+    "id": "F0129",
+    "fn": "suchi",
+    "value": "-0.5",
+    "keta": 1
+  },
+  {
+    "id": "F0130",
+    "fn": "sa",
+    "value": "-0.5",
+    "keta": 1
+  },
+  {
+    "id": "F0131",
+    "fn": "suchi",
+    "value": "-0.5",
+    "keta": 2
+  },
+  {
+    "id": "F0132",
+    "fn": "sa",
+    "value": "-0.5",
+    "keta": 2
+  },
+  {
+    "id": "F0133",
+    "fn": "suchi",
+    "value": "-0.5",
+    "keta": 3
+  },
+  {
+    "id": "F0134",
+    "fn": "sa",
+    "value": "-0.5",
+    "keta": 3
+  },
+  {
+    "id": "F0135",
+    "fn": "suchi",
+    "value": "-0.5",
+    "keta": 4
+  },
+  {
+    "id": "F0136",
+    "fn": "sa",
+    "value": "-0.5",
+    "keta": 4
+  },
+  {
+    "id": "F0137",
+    "fn": "suchi",
+    "value": "-0.5",
+    "keta": 12
+  },
+  {
+    "id": "F0138",
+    "fn": "suchi",
+    "value": "-0.5",
+    "keta": 28
+  },
+  {
+    "id": "F0139",
+    "fn": "suchi",
+    "value": "-0.5",
+    "keta": 29
+  },
+  {
+    "id": "F0140",
+    "fn": "suchi",
+    "value": "-0.5",
+    "keta": -1
+  },
+  {
+    "id": "F0141",
+    "fn": "sa",
+    "value": "-0.5",
+    "keta": -1
+  },
+  {
+    "id": "F0142",
+    "fn": "suchi",
+    "value": "-1.5",
+    "keta": 0
+  },
+  {
+    "id": "F0143",
+    "fn": "sa",
+    "value": "-1.5",
+    "keta": 0
+  },
+  {
+    "id": "F0144",
+    "fn": "suchi",
+    "value": "-1.5",
+    "keta": 1
+  },
+  {
+    "id": "F0145",
+    "fn": "sa",
+    "value": "-1.5",
+    "keta": 1
+  },
+  {
+    "id": "F0146",
+    "fn": "suchi",
+    "value": "-1.5",
+    "keta": 2
+  },
+  {
+    "id": "F0147",
+    "fn": "sa",
+    "value": "-1.5",
+    "keta": 2
+  },
+  {
+    "id": "F0148",
+    "fn": "suchi",
+    "value": "-1.5",
+    "keta": 3
+  },
+  {
+    "id": "F0149",
+    "fn": "sa",
+    "value": "-1.5",
+    "keta": 3
+  },
+  {
+    "id": "F0150",
+    "fn": "suchi",
+    "value": "-1.5",
+    "keta": 4
+  },
+  {
+    "id": "F0151",
+    "fn": "sa",
+    "value": "-1.5",
+    "keta": 4
+  },
+  {
+    "id": "F0152",
+    "fn": "suchi",
+    "value": "-1.5",
+    "keta": 12
+  },
+  {
+    "id": "F0153",
+    "fn": "suchi",
+    "value": "-1.5",
+    "keta": 28
+  },
+  {
+    "id": "F0154",
+    "fn": "suchi",
+    "value": "-1.5",
+    "keta": 29
+  },
+  {
+    "id": "F0155",
+    "fn": "suchi",
+    "value": "-1.5",
+    "keta": -1
+  },
+  {
+    "id": "F0156",
+    "fn": "sa",
+    "value": "-1.5",
+    "keta": -1
+  },
+  {
+    "id": "F0157",
+    "fn": "suchi",
+    "value": "-2.5",
+    "keta": 0
+  },
+  {
+    "id": "F0158",
+    "fn": "sa",
+    "value": "-2.5",
+    "keta": 0
+  },
+  {
+    "id": "F0159",
+    "fn": "suchi",
+    "value": "-2.5",
+    "keta": 1
+  },
+  {
+    "id": "F0160",
+    "fn": "sa",
+    "value": "-2.5",
+    "keta": 1
+  },
+  {
+    "id": "F0161",
+    "fn": "suchi",
+    "value": "-2.5",
+    "keta": 2
+  },
+  {
+    "id": "F0162",
+    "fn": "sa",
+    "value": "-2.5",
+    "keta": 2
+  },
+  {
+    "id": "F0163",
+    "fn": "suchi",
+    "value": "-2.5",
+    "keta": 3
+  },
+  {
+    "id": "F0164",
+    "fn": "sa",
+    "value": "-2.5",
+    "keta": 3
+  },
+  {
+    "id": "F0165",
+    "fn": "suchi",
+    "value": "-2.5",
+    "keta": 4
+  },
+  {
+    "id": "F0166",
+    "fn": "sa",
+    "value": "-2.5",
+    "keta": 4
+  },
+  {
+    "id": "F0167",
+    "fn": "suchi",
+    "value": "-2.5",
+    "keta": 12
+  },
+  {
+    "id": "F0168",
+    "fn": "suchi",
+    "value": "-2.5",
+    "keta": 28
+  },
+  {
+    "id": "F0169",
+    "fn": "suchi",
+    "value": "-2.5",
+    "keta": 29
+  },
+  {
+    "id": "F0170",
+    "fn": "suchi",
+    "value": "-2.5",
+    "keta": -1
+  },
+  {
+    "id": "F0171",
+    "fn": "sa",
+    "value": "-2.5",
+    "keta": -1
+  },
+  {
+    "id": "F0172",
+    "fn": "suchi",
+    "value": "0.05",
+    "keta": 0
+  },
+  {
+    "id": "F0173",
+    "fn": "sa",
+    "value": "0.05",
+    "keta": 0
+  },
+  {
+    "id": "F0174",
+    "fn": "suchi",
+    "value": "0.05",
+    "keta": 1
+  },
+  {
+    "id": "F0175",
+    "fn": "sa",
+    "value": "0.05",
+    "keta": 1
+  },
+  {
+    "id": "F0176",
+    "fn": "suchi",
+    "value": "0.05",
+    "keta": 2
+  },
+  {
+    "id": "F0177",
+    "fn": "sa",
+    "value": "0.05",
+    "keta": 2
+  },
+  {
+    "id": "F0178",
+    "fn": "suchi",
+    "value": "0.05",
+    "keta": 3
+  },
+  {
+    "id": "F0179",
+    "fn": "sa",
+    "value": "0.05",
+    "keta": 3
+  },
+  {
+    "id": "F0180",
+    "fn": "suchi",
+    "value": "0.05",
+    "keta": 4
+  },
+  {
+    "id": "F0181",
+    "fn": "sa",
+    "value": "0.05",
+    "keta": 4
+  },
+  {
+    "id": "F0182",
+    "fn": "suchi",
+    "value": "0.05",
+    "keta": 12
+  },
+  {
+    "id": "F0183",
+    "fn": "suchi",
+    "value": "0.05",
+    "keta": 28
+  },
+  {
+    "id": "F0184",
+    "fn": "suchi",
+    "value": "0.05",
+    "keta": 29
+  },
+  {
+    "id": "F0185",
+    "fn": "suchi",
+    "value": "0.05",
+    "keta": -1
+  },
+  {
+    "id": "F0186",
+    "fn": "sa",
+    "value": "0.05",
+    "keta": -1
+  },
+  {
+    "id": "F0187",
+    "fn": "suchi",
+    "value": "0.005",
+    "keta": 0
+  },
+  {
+    "id": "F0188",
+    "fn": "sa",
+    "value": "0.005",
+    "keta": 0
+  },
+  {
+    "id": "F0189",
+    "fn": "suchi",
+    "value": "0.005",
+    "keta": 1
+  },
+  {
+    "id": "F0190",
+    "fn": "sa",
+    "value": "0.005",
+    "keta": 1
+  },
+  {
+    "id": "F0191",
+    "fn": "suchi",
+    "value": "0.005",
+    "keta": 2
+  },
+  {
+    "id": "F0192",
+    "fn": "sa",
+    "value": "0.005",
+    "keta": 2
+  },
+  {
+    "id": "F0193",
+    "fn": "suchi",
+    "value": "0.005",
+    "keta": 3
+  },
+  {
+    "id": "F0194",
+    "fn": "sa",
+    "value": "0.005",
+    "keta": 3
+  },
+  {
+    "id": "F0195",
+    "fn": "suchi",
+    "value": "0.005",
+    "keta": 4
+  },
+  {
+    "id": "F0196",
+    "fn": "sa",
+    "value": "0.005",
+    "keta": 4
+  },
+  {
+    "id": "F0197",
+    "fn": "suchi",
+    "value": "0.005",
+    "keta": 12
+  },
+  {
+    "id": "F0198",
+    "fn": "suchi",
+    "value": "0.005",
+    "keta": 28
+  },
+  {
+    "id": "F0199",
+    "fn": "suchi",
+    "value": "0.005",
+    "keta": 29
+  },
+  {
+    "id": "F0200",
+    "fn": "suchi",
+    "value": "0.005",
+    "keta": -1
+  },
+  {
+    "id": "F0201",
+    "fn": "sa",
+    "value": "0.005",
+    "keta": -1
+  },
+  {
+    "id": "F0202",
+    "fn": "suchi",
+    "value": "0.0005",
+    "keta": 0
+  },
+  {
+    "id": "F0203",
+    "fn": "sa",
+    "value": "0.0005",
+    "keta": 0
+  },
+  {
+    "id": "F0204",
+    "fn": "suchi",
+    "value": "0.0005",
+    "keta": 1
+  },
+  {
+    "id": "F0205",
+    "fn": "sa",
+    "value": "0.0005",
+    "keta": 1
+  },
+  {
+    "id": "F0206",
+    "fn": "suchi",
+    "value": "0.0005",
+    "keta": 2
+  },
+  {
+    "id": "F0207",
+    "fn": "sa",
+    "value": "0.0005",
+    "keta": 2
+  },
+  {
+    "id": "F0208",
+    "fn": "suchi",
+    "value": "0.0005",
+    "keta": 3
+  },
+  {
+    "id": "F0209",
+    "fn": "sa",
+    "value": "0.0005",
+    "keta": 3
+  },
+  {
+    "id": "F0210",
+    "fn": "suchi",
+    "value": "0.0005",
+    "keta": 4
+  },
+  {
+    "id": "F0211",
+    "fn": "sa",
+    "value": "0.0005",
+    "keta": 4
+  },
+  {
+    "id": "F0212",
+    "fn": "suchi",
+    "value": "0.0005",
+    "keta": 12
+  },
+  {
+    "id": "F0213",
+    "fn": "suchi",
+    "value": "0.0005",
+    "keta": 28
+  },
+  {
+    "id": "F0214",
+    "fn": "suchi",
+    "value": "0.0005",
+    "keta": 29
+  },
+  {
+    "id": "F0215",
+    "fn": "suchi",
+    "value": "0.0005",
+    "keta": -1
+  },
+  {
+    "id": "F0216",
+    "fn": "sa",
+    "value": "0.0005",
+    "keta": -1
+  },
+  {
+    "id": "F0217",
+    "fn": "suchi",
+    "value": "1.005",
+    "keta": 0
+  },
+  {
+    "id": "F0218",
+    "fn": "sa",
+    "value": "1.005",
+    "keta": 0
+  },
+  {
+    "id": "F0219",
+    "fn": "suchi",
+    "value": "1.005",
+    "keta": 1
+  },
+  {
+    "id": "F0220",
+    "fn": "sa",
+    "value": "1.005",
+    "keta": 1
+  },
+  {
+    "id": "F0221",
+    "fn": "suchi",
+    "value": "1.005",
+    "keta": 2
+  },
+  {
+    "id": "F0222",
+    "fn": "sa",
+    "value": "1.005",
+    "keta": 2
+  },
+  {
+    "id": "F0223",
+    "fn": "suchi",
+    "value": "1.005",
+    "keta": 3
+  },
+  {
+    "id": "F0224",
+    "fn": "sa",
+    "value": "1.005",
+    "keta": 3
+  },
+  {
+    "id": "F0225",
+    "fn": "suchi",
+    "value": "1.005",
+    "keta": 4
+  },
+  {
+    "id": "F0226",
+    "fn": "sa",
+    "value": "1.005",
+    "keta": 4
+  },
+  {
+    "id": "F0227",
+    "fn": "suchi",
+    "value": "1.005",
+    "keta": 12
+  },
+  {
+    "id": "F0228",
+    "fn": "suchi",
+    "value": "1.005",
+    "keta": 28
+  },
+  {
+    "id": "F0229",
+    "fn": "suchi",
+    "value": "1.005",
+    "keta": 29
+  },
+  {
+    "id": "F0230",
+    "fn": "suchi",
+    "value": "1.005",
+    "keta": -1
+  },
+  {
+    "id": "F0231",
+    "fn": "sa",
+    "value": "1.005",
+    "keta": -1
+  },
+  {
+    "id": "F0232",
+    "fn": "suchi",
+    "value": "-1.005",
+    "keta": 0
+  },
+  {
+    "id": "F0233",
+    "fn": "sa",
+    "value": "-1.005",
+    "keta": 0
+  },
+  {
+    "id": "F0234",
+    "fn": "suchi",
+    "value": "-1.005",
+    "keta": 1
+  },
+  {
+    "id": "F0235",
+    "fn": "sa",
+    "value": "-1.005",
+    "keta": 1
+  },
+  {
+    "id": "F0236",
+    "fn": "suchi",
+    "value": "-1.005",
+    "keta": 2
+  },
+  {
+    "id": "F0237",
+    "fn": "sa",
+    "value": "-1.005",
+    "keta": 2
+  },
+  {
+    "id": "F0238",
+    "fn": "suchi",
+    "value": "-1.005",
+    "keta": 3
+  },
+  {
+    "id": "F0239",
+    "fn": "sa",
+    "value": "-1.005",
+    "keta": 3
+  },
+  {
+    "id": "F0240",
+    "fn": "suchi",
+    "value": "-1.005",
+    "keta": 4
+  },
+  {
+    "id": "F0241",
+    "fn": "sa",
+    "value": "-1.005",
+    "keta": 4
+  },
+  {
+    "id": "F0242",
+    "fn": "suchi",
+    "value": "-1.005",
+    "keta": 12
+  },
+  {
+    "id": "F0243",
+    "fn": "suchi",
+    "value": "-1.005",
+    "keta": 28
+  },
+  {
+    "id": "F0244",
+    "fn": "suchi",
+    "value": "-1.005",
+    "keta": 29
+  },
+  {
+    "id": "F0245",
+    "fn": "suchi",
+    "value": "-1.005",
+    "keta": -1
+  },
+  {
+    "id": "F0246",
+    "fn": "sa",
+    "value": "-1.005",
+    "keta": -1
+  },
+  {
+    "id": "F0247",
+    "fn": "suchi",
+    "value": "1.0049999",
+    "keta": 0
+  },
+  {
+    "id": "F0248",
+    "fn": "sa",
+    "value": "1.0049999",
+    "keta": 0
+  },
+  {
+    "id": "F0249",
+    "fn": "suchi",
+    "value": "1.0049999",
+    "keta": 1
+  },
+  {
+    "id": "F0250",
+    "fn": "sa",
+    "value": "1.0049999",
+    "keta": 1
+  },
+  {
+    "id": "F0251",
+    "fn": "suchi",
+    "value": "1.0049999",
+    "keta": 2
+  },
+  {
+    "id": "F0252",
+    "fn": "sa",
+    "value": "1.0049999",
+    "keta": 2
+  },
+  {
+    "id": "F0253",
+    "fn": "suchi",
+    "value": "1.0049999",
+    "keta": 3
+  },
+  {
+    "id": "F0254",
+    "fn": "sa",
+    "value": "1.0049999",
+    "keta": 3
+  },
+  {
+    "id": "F0255",
+    "fn": "suchi",
+    "value": "1.0049999",
+    "keta": 4
+  },
+  {
+    "id": "F0256",
+    "fn": "sa",
+    "value": "1.0049999",
+    "keta": 4
+  },
+  {
+    "id": "F0257",
+    "fn": "suchi",
+    "value": "1.0049999",
+    "keta": 12
+  },
+  {
+    "id": "F0258",
+    "fn": "suchi",
+    "value": "1.0049999",
+    "keta": 28
+  },
+  {
+    "id": "F0259",
+    "fn": "suchi",
+    "value": "1.0049999",
+    "keta": 29
+  },
+  {
+    "id": "F0260",
+    "fn": "suchi",
+    "value": "1.0049999",
+    "keta": -1
+  },
+  {
+    "id": "F0261",
+    "fn": "sa",
+    "value": "1.0049999",
+    "keta": -1
+  },
+  {
+    "id": "F0262",
+    "fn": "suchi",
+    "value": "0.0004",
+    "keta": 0
+  },
+  {
+    "id": "F0263",
+    "fn": "sa",
+    "value": "0.0004",
+    "keta": 0
+  },
+  {
+    "id": "F0264",
+    "fn": "suchi",
+    "value": "0.0004",
+    "keta": 1
+  },
+  {
+    "id": "F0265",
+    "fn": "sa",
+    "value": "0.0004",
+    "keta": 1
+  },
+  {
+    "id": "F0266",
+    "fn": "suchi",
+    "value": "0.0004",
+    "keta": 2
+  },
+  {
+    "id": "F0267",
+    "fn": "sa",
+    "value": "0.0004",
+    "keta": 2
+  },
+  {
+    "id": "F0268",
+    "fn": "suchi",
+    "value": "0.0004",
+    "keta": 3
+  },
+  {
+    "id": "F0269",
+    "fn": "sa",
+    "value": "0.0004",
+    "keta": 3
+  },
+  {
+    "id": "F0270",
+    "fn": "suchi",
+    "value": "0.0004",
+    "keta": 4
+  },
+  {
+    "id": "F0271",
+    "fn": "sa",
+    "value": "0.0004",
+    "keta": 4
+  },
+  {
+    "id": "F0272",
+    "fn": "suchi",
+    "value": "0.0004",
+    "keta": 12
+  },
+  {
+    "id": "F0273",
+    "fn": "suchi",
+    "value": "0.0004",
+    "keta": 28
+  },
+  {
+    "id": "F0274",
+    "fn": "suchi",
+    "value": "0.0004",
+    "keta": 29
+  },
+  {
+    "id": "F0275",
+    "fn": "suchi",
+    "value": "0.0004",
+    "keta": -1
+  },
+  {
+    "id": "F0276",
+    "fn": "sa",
+    "value": "0.0004",
+    "keta": -1
+  },
+  {
+    "id": "F0277",
+    "fn": "suchi",
+    "value": "-0.0004",
+    "keta": 0
+  },
+  {
+    "id": "F0278",
+    "fn": "sa",
+    "value": "-0.0004",
+    "keta": 0
+  },
+  {
+    "id": "F0279",
+    "fn": "suchi",
+    "value": "-0.0004",
+    "keta": 1
+  },
+  {
+    "id": "F0280",
+    "fn": "sa",
+    "value": "-0.0004",
+    "keta": 1
+  },
+  {
+    "id": "F0281",
+    "fn": "suchi",
+    "value": "-0.0004",
+    "keta": 2
+  },
+  {
+    "id": "F0282",
+    "fn": "sa",
+    "value": "-0.0004",
+    "keta": 2
+  },
+  {
+    "id": "F0283",
+    "fn": "suchi",
+    "value": "-0.0004",
+    "keta": 3
+  },
+  {
+    "id": "F0284",
+    "fn": "sa",
+    "value": "-0.0004",
+    "keta": 3
+  },
+  {
+    "id": "F0285",
+    "fn": "suchi",
+    "value": "-0.0004",
+    "keta": 4
+  },
+  {
+    "id": "F0286",
+    "fn": "sa",
+    "value": "-0.0004",
+    "keta": 4
+  },
+  {
+    "id": "F0287",
+    "fn": "suchi",
+    "value": "-0.0004",
+    "keta": 12
+  },
+  {
+    "id": "F0288",
+    "fn": "sa",
+    "value": "-0.0004",
+    "keta": 12
+  },
+  {
+    "id": "F0289",
+    "fn": "suchi",
+    "value": "-0.0004",
+    "keta": 28
+  },
+  {
+    "id": "F0290",
+    "fn": "sa",
+    "value": "-0.0004",
+    "keta": 28
+  },
+  {
+    "id": "F0291",
+    "fn": "suchi",
+    "value": "-0.0004",
+    "keta": 29
+  },
+  {
+    "id": "F0292",
+    "fn": "sa",
+    "value": "-0.0004",
+    "keta": 29
+  },
+  {
+    "id": "F0293",
+    "fn": "suchi",
+    "value": "-0.0004",
+    "keta": -1
+  },
+  {
+    "id": "F0294",
+    "fn": "sa",
+    "value": "-0.0004",
+    "keta": -1
+  },
+  {
+    "id": "F0295",
+    "fn": "suchi",
+    "value": "-0.00049",
+    "keta": 0
+  },
+  {
+    "id": "F0296",
+    "fn": "sa",
+    "value": "-0.00049",
+    "keta": 0
+  },
+  {
+    "id": "F0297",
+    "fn": "suchi",
+    "value": "-0.00049",
+    "keta": 1
+  },
+  {
+    "id": "F0298",
+    "fn": "sa",
+    "value": "-0.00049",
+    "keta": 1
+  },
+  {
+    "id": "F0299",
+    "fn": "suchi",
+    "value": "-0.00049",
+    "keta": 2
+  },
+  {
+    "id": "F0300",
+    "fn": "sa",
+    "value": "-0.00049",
+    "keta": 2
+  },
+  {
+    "id": "F0301",
+    "fn": "suchi",
+    "value": "-0.00049",
+    "keta": 3
+  },
+  {
+    "id": "F0302",
+    "fn": "sa",
+    "value": "-0.00049",
+    "keta": 3
+  },
+  {
+    "id": "F0303",
+    "fn": "suchi",
+    "value": "-0.00049",
+    "keta": 4
+  },
+  {
+    "id": "F0304",
+    "fn": "sa",
+    "value": "-0.00049",
+    "keta": 4
+  },
+  {
+    "id": "F0305",
+    "fn": "suchi",
+    "value": "-0.00049",
+    "keta": 12
+  },
+  {
+    "id": "F0306",
+    "fn": "suchi",
+    "value": "-0.00049",
+    "keta": 28
+  },
+  {
+    "id": "F0307",
+    "fn": "suchi",
+    "value": "-0.00049",
+    "keta": 29
+  },
+  {
+    "id": "F0308",
+    "fn": "suchi",
+    "value": "-0.00049",
+    "keta": -1
+  },
+  {
+    "id": "F0309",
+    "fn": "sa",
+    "value": "-0.00049",
+    "keta": -1
+  },
+  {
+    "id": "F0310",
+    "fn": "suchi",
+    "value": "-0.0005",
+    "keta": 0
+  },
+  {
+    "id": "F0311",
+    "fn": "sa",
+    "value": "-0.0005",
+    "keta": 0
+  },
+  {
+    "id": "F0312",
+    "fn": "suchi",
+    "value": "-0.0005",
+    "keta": 1
+  },
+  {
+    "id": "F0313",
+    "fn": "sa",
+    "value": "-0.0005",
+    "keta": 1
+  },
+  {
+    "id": "F0314",
+    "fn": "suchi",
+    "value": "-0.0005",
+    "keta": 2
+  },
+  {
+    "id": "F0315",
+    "fn": "sa",
+    "value": "-0.0005",
+    "keta": 2
+  },
+  {
+    "id": "F0316",
+    "fn": "suchi",
+    "value": "-0.0005",
+    "keta": 3
+  },
+  {
+    "id": "F0317",
+    "fn": "sa",
+    "value": "-0.0005",
+    "keta": 3
+  },
+  {
+    "id": "F0318",
+    "fn": "suchi",
+    "value": "-0.0005",
+    "keta": 4
+  },
+  {
+    "id": "F0319",
+    "fn": "sa",
+    "value": "-0.0005",
+    "keta": 4
+  },
+  {
+    "id": "F0320",
+    "fn": "suchi",
+    "value": "-0.0005",
+    "keta": 12
+  },
+  {
+    "id": "F0321",
+    "fn": "suchi",
+    "value": "-0.0005",
+    "keta": 28
+  },
+  {
+    "id": "F0322",
+    "fn": "suchi",
+    "value": "-0.0005",
+    "keta": 29
+  },
+  {
+    "id": "F0323",
+    "fn": "suchi",
+    "value": "-0.0005",
+    "keta": -1
+  },
+  {
+    "id": "F0324",
+    "fn": "sa",
+    "value": "-0.0005",
+    "keta": -1
+  },
+  {
+    "id": "F0325",
+    "fn": "suchi",
+    "value": "0.00049999",
+    "keta": 0
+  },
+  {
+    "id": "F0326",
+    "fn": "sa",
+    "value": "0.00049999",
+    "keta": 0
+  },
+  {
+    "id": "F0327",
+    "fn": "suchi",
+    "value": "0.00049999",
+    "keta": 1
+  },
+  {
+    "id": "F0328",
+    "fn": "sa",
+    "value": "0.00049999",
+    "keta": 1
+  },
+  {
+    "id": "F0329",
+    "fn": "suchi",
+    "value": "0.00049999",
+    "keta": 2
+  },
+  {
+    "id": "F0330",
+    "fn": "sa",
+    "value": "0.00049999",
+    "keta": 2
+  },
+  {
+    "id": "F0331",
+    "fn": "suchi",
+    "value": "0.00049999",
+    "keta": 3
+  },
+  {
+    "id": "F0332",
+    "fn": "sa",
+    "value": "0.00049999",
+    "keta": 3
+  },
+  {
+    "id": "F0333",
+    "fn": "suchi",
+    "value": "0.00049999",
+    "keta": 4
+  },
+  {
+    "id": "F0334",
+    "fn": "sa",
+    "value": "0.00049999",
+    "keta": 4
+  },
+  {
+    "id": "F0335",
+    "fn": "suchi",
+    "value": "0.00049999",
+    "keta": 12
+  },
+  {
+    "id": "F0336",
+    "fn": "suchi",
+    "value": "0.00049999",
+    "keta": 28
+  },
+  {
+    "id": "F0337",
+    "fn": "suchi",
+    "value": "0.00049999",
+    "keta": 29
+  },
+  {
+    "id": "F0338",
+    "fn": "suchi",
+    "value": "0.00049999",
+    "keta": -1
+  },
+  {
+    "id": "F0339",
+    "fn": "sa",
+    "value": "0.00049999",
+    "keta": -1
+  },
+  {
+    "id": "F0340",
+    "fn": "suchi",
+    "value": "123456.789",
+    "keta": 0
+  },
+  {
+    "id": "F0341",
+    "fn": "sa",
+    "value": "123456.789",
+    "keta": 0
+  },
+  {
+    "id": "F0342",
+    "fn": "suchi",
+    "value": "123456.789",
+    "keta": 1
+  },
+  {
+    "id": "F0343",
+    "fn": "sa",
+    "value": "123456.789",
+    "keta": 1
+  },
+  {
+    "id": "F0344",
+    "fn": "suchi",
+    "value": "123456.789",
+    "keta": 2
+  },
+  {
+    "id": "F0345",
+    "fn": "sa",
+    "value": "123456.789",
+    "keta": 2
+  },
+  {
+    "id": "F0346",
+    "fn": "suchi",
+    "value": "123456.789",
+    "keta": 3
+  },
+  {
+    "id": "F0347",
+    "fn": "sa",
+    "value": "123456.789",
+    "keta": 3
+  },
+  {
+    "id": "F0348",
+    "fn": "suchi",
+    "value": "123456.789",
+    "keta": 4
+  },
+  {
+    "id": "F0349",
+    "fn": "sa",
+    "value": "123456.789",
+    "keta": 4
+  },
+  {
+    "id": "F0350",
+    "fn": "suchi",
+    "value": "123456.789",
+    "keta": 12
+  },
+  {
+    "id": "F0351",
+    "fn": "suchi",
+    "value": "123456.789",
+    "keta": 28
+  },
+  {
+    "id": "F0352",
+    "fn": "suchi",
+    "value": "123456.789",
+    "keta": 29
+  },
+  {
+    "id": "F0353",
+    "fn": "suchi",
+    "value": "123456.789",
+    "keta": -1
+  },
+  {
+    "id": "F0354",
+    "fn": "sa",
+    "value": "123456.789",
+    "keta": -1
+  },
+  {
+    "id": "F0355",
+    "fn": "suchi",
+    "value": "99.995",
+    "keta": 0
+  },
+  {
+    "id": "F0356",
+    "fn": "sa",
+    "value": "99.995",
+    "keta": 0
+  },
+  {
+    "id": "F0357",
+    "fn": "suchi",
+    "value": "99.995",
+    "keta": 1
+  },
+  {
+    "id": "F0358",
+    "fn": "sa",
+    "value": "99.995",
+    "keta": 1
+  },
+  {
+    "id": "F0359",
+    "fn": "suchi",
+    "value": "99.995",
+    "keta": 2
+  },
+  {
+    "id": "F0360",
+    "fn": "sa",
+    "value": "99.995",
+    "keta": 2
+  },
+  {
+    "id": "F0361",
+    "fn": "suchi",
+    "value": "99.995",
+    "keta": 3
+  },
+  {
+    "id": "F0362",
+    "fn": "sa",
+    "value": "99.995",
+    "keta": 3
+  },
+  {
+    "id": "F0363",
+    "fn": "suchi",
+    "value": "99.995",
+    "keta": 4
+  },
+  {
+    "id": "F0364",
+    "fn": "sa",
+    "value": "99.995",
+    "keta": 4
+  },
+  {
+    "id": "F0365",
+    "fn": "suchi",
+    "value": "99.995",
+    "keta": 12
+  },
+  {
+    "id": "F0366",
+    "fn": "suchi",
+    "value": "99.995",
+    "keta": 28
+  },
+  {
+    "id": "F0367",
+    "fn": "suchi",
+    "value": "99.995",
+    "keta": 29
+  },
+  {
+    "id": "F0368",
+    "fn": "suchi",
+    "value": "99.995",
+    "keta": -1
+  },
+  {
+    "id": "F0369",
+    "fn": "sa",
+    "value": "99.995",
+    "keta": -1
+  },
+  {
+    "id": "F0370",
+    "fn": "suchi",
+    "value": "-99.995",
+    "keta": 0
+  },
+  {
+    "id": "F0371",
+    "fn": "sa",
+    "value": "-99.995",
+    "keta": 0
+  },
+  {
+    "id": "F0372",
+    "fn": "suchi",
+    "value": "-99.995",
+    "keta": 1
+  },
+  {
+    "id": "F0373",
+    "fn": "sa",
+    "value": "-99.995",
+    "keta": 1
+  },
+  {
+    "id": "F0374",
+    "fn": "suchi",
+    "value": "-99.995",
+    "keta": 2
+  },
+  {
+    "id": "F0375",
+    "fn": "sa",
+    "value": "-99.995",
+    "keta": 2
+  },
+  {
+    "id": "F0376",
+    "fn": "suchi",
+    "value": "-99.995",
+    "keta": 3
+  },
+  {
+    "id": "F0377",
+    "fn": "sa",
+    "value": "-99.995",
+    "keta": 3
+  },
+  {
+    "id": "F0378",
+    "fn": "suchi",
+    "value": "-99.995",
+    "keta": 4
+  },
+  {
+    "id": "F0379",
+    "fn": "sa",
+    "value": "-99.995",
+    "keta": 4
+  },
+  {
+    "id": "F0380",
+    "fn": "suchi",
+    "value": "-99.995",
+    "keta": 12
+  },
+  {
+    "id": "F0381",
+    "fn": "suchi",
+    "value": "-99.995",
+    "keta": 28
+  },
+  {
+    "id": "F0382",
+    "fn": "suchi",
+    "value": "-99.995",
+    "keta": 29
+  },
+  {
+    "id": "F0383",
+    "fn": "suchi",
+    "value": "-99.995",
+    "keta": -1
+  },
+  {
+    "id": "F0384",
+    "fn": "sa",
+    "value": "-99.995",
+    "keta": -1
+  },
+  {
+    "id": "F0385",
+    "fn": "suchi",
+    "value": "9.9999",
+    "keta": 0
+  },
+  {
+    "id": "F0386",
+    "fn": "sa",
+    "value": "9.9999",
+    "keta": 0
+  },
+  {
+    "id": "F0387",
+    "fn": "suchi",
+    "value": "9.9999",
+    "keta": 1
+  },
+  {
+    "id": "F0388",
+    "fn": "sa",
+    "value": "9.9999",
+    "keta": 1
+  },
+  {
+    "id": "F0389",
+    "fn": "suchi",
+    "value": "9.9999",
+    "keta": 2
+  },
+  {
+    "id": "F0390",
+    "fn": "sa",
+    "value": "9.9999",
+    "keta": 2
+  },
+  {
+    "id": "F0391",
+    "fn": "suchi",
+    "value": "9.9999",
+    "keta": 3
+  },
+  {
+    "id": "F0392",
+    "fn": "sa",
+    "value": "9.9999",
+    "keta": 3
+  },
+  {
+    "id": "F0393",
+    "fn": "suchi",
+    "value": "9.9999",
+    "keta": 4
+  },
+  {
+    "id": "F0394",
+    "fn": "sa",
+    "value": "9.9999",
+    "keta": 4
+  },
+  {
+    "id": "F0395",
+    "fn": "suchi",
+    "value": "9.9999",
+    "keta": 12
+  },
+  {
+    "id": "F0396",
+    "fn": "suchi",
+    "value": "9.9999",
+    "keta": 28
+  },
+  {
+    "id": "F0397",
+    "fn": "suchi",
+    "value": "9.9999",
+    "keta": 29
+  },
+  {
+    "id": "F0398",
+    "fn": "suchi",
+    "value": "9.9999",
+    "keta": -1
+  },
+  {
+    "id": "F0399",
+    "fn": "sa",
+    "value": "9.9999",
+    "keta": -1
+  },
+  {
+    "id": "F0400",
+    "fn": "suchi",
+    "value": "0.9999999",
+    "keta": 0
+  },
+  {
+    "id": "F0401",
+    "fn": "sa",
+    "value": "0.9999999",
+    "keta": 0
+  },
+  {
+    "id": "F0402",
+    "fn": "suchi",
+    "value": "0.9999999",
+    "keta": 1
+  },
+  {
+    "id": "F0403",
+    "fn": "sa",
+    "value": "0.9999999",
+    "keta": 1
+  },
+  {
+    "id": "F0404",
+    "fn": "suchi",
+    "value": "0.9999999",
+    "keta": 2
+  },
+  {
+    "id": "F0405",
+    "fn": "sa",
+    "value": "0.9999999",
+    "keta": 2
+  },
+  {
+    "id": "F0406",
+    "fn": "suchi",
+    "value": "0.9999999",
+    "keta": 3
+  },
+  {
+    "id": "F0407",
+    "fn": "sa",
+    "value": "0.9999999",
+    "keta": 3
+  },
+  {
+    "id": "F0408",
+    "fn": "suchi",
+    "value": "0.9999999",
+    "keta": 4
+  },
+  {
+    "id": "F0409",
+    "fn": "sa",
+    "value": "0.9999999",
+    "keta": 4
+  },
+  {
+    "id": "F0410",
+    "fn": "suchi",
+    "value": "0.9999999",
+    "keta": 12
+  },
+  {
+    "id": "F0411",
+    "fn": "suchi",
+    "value": "0.9999999",
+    "keta": 28
+  },
+  {
+    "id": "F0412",
+    "fn": "suchi",
+    "value": "0.9999999",
+    "keta": 29
+  },
+  {
+    "id": "F0413",
+    "fn": "suchi",
+    "value": "0.9999999",
+    "keta": -1
+  },
+  {
+    "id": "F0414",
+    "fn": "sa",
+    "value": "0.9999999",
+    "keta": -1
+  },
+  {
+    "id": "F0415",
+    "fn": "suchi",
+    "value": "1E-10",
+    "keta": 0
+  },
+  {
+    "id": "F0416",
+    "fn": "sa",
+    "value": "1E-10",
+    "keta": 0
+  },
+  {
+    "id": "F0417",
+    "fn": "suchi",
+    "value": "1E-10",
+    "keta": 1
+  },
+  {
+    "id": "F0418",
+    "fn": "sa",
+    "value": "1E-10",
+    "keta": 1
+  },
+  {
+    "id": "F0419",
+    "fn": "suchi",
+    "value": "1E-10",
+    "keta": 2
+  },
+  {
+    "id": "F0420",
+    "fn": "sa",
+    "value": "1E-10",
+    "keta": 2
+  },
+  {
+    "id": "F0421",
+    "fn": "suchi",
+    "value": "1E-10",
+    "keta": 3
+  },
+  {
+    "id": "F0422",
+    "fn": "sa",
+    "value": "1E-10",
+    "keta": 3
+  },
+  {
+    "id": "F0423",
+    "fn": "suchi",
+    "value": "1E-10",
+    "keta": 4
+  },
+  {
+    "id": "F0424",
+    "fn": "sa",
+    "value": "1E-10",
+    "keta": 4
+  },
+  {
+    "id": "F0425",
+    "fn": "suchi",
+    "value": "1E-10",
+    "keta": 12
+  },
+  {
+    "id": "F0426",
+    "fn": "suchi",
+    "value": "1E-10",
+    "keta": 28
+  },
+  {
+    "id": "F0427",
+    "fn": "suchi",
+    "value": "1E-10",
+    "keta": 29
+  },
+  {
+    "id": "F0428",
+    "fn": "suchi",
+    "value": "1E-10",
+    "keta": -1
+  },
+  {
+    "id": "F0429",
+    "fn": "sa",
+    "value": "1E-10",
+    "keta": -1
+  },
+  {
+    "id": "F0430",
+    "fn": "suchi",
+    "value": "-1E-10",
+    "keta": 0
+  },
+  {
+    "id": "F0431",
+    "fn": "sa",
+    "value": "-1E-10",
+    "keta": 0
+  },
+  {
+    "id": "F0432",
+    "fn": "suchi",
+    "value": "-1E-10",
+    "keta": 1
+  },
+  {
+    "id": "F0433",
+    "fn": "sa",
+    "value": "-1E-10",
+    "keta": 1
+  },
+  {
+    "id": "F0434",
+    "fn": "suchi",
+    "value": "-1E-10",
+    "keta": 2
+  },
+  {
+    "id": "F0435",
+    "fn": "sa",
+    "value": "-1E-10",
+    "keta": 2
+  },
+  {
+    "id": "F0436",
+    "fn": "suchi",
+    "value": "-1E-10",
+    "keta": 3
+  },
+  {
+    "id": "F0437",
+    "fn": "sa",
+    "value": "-1E-10",
+    "keta": 3
+  },
+  {
+    "id": "F0438",
+    "fn": "suchi",
+    "value": "-1E-10",
+    "keta": 4
+  },
+  {
+    "id": "F0439",
+    "fn": "sa",
+    "value": "-1E-10",
+    "keta": 4
+  },
+  {
+    "id": "F0440",
+    "fn": "suchi",
+    "value": "-1E-10",
+    "keta": 12
+  },
+  {
+    "id": "F0441",
+    "fn": "suchi",
+    "value": "-1E-10",
+    "keta": 28
+  },
+  {
+    "id": "F0442",
+    "fn": "suchi",
+    "value": "-1E-10",
+    "keta": 29
+  },
+  {
+    "id": "F0443",
+    "fn": "suchi",
+    "value": "-1E-10",
+    "keta": -1
+  },
+  {
+    "id": "F0444",
+    "fn": "sa",
+    "value": "-1E-10",
+    "keta": -1
+  },
+  {
+    "id": "F0445",
+    "fn": "suchi",
+    "value": "0.0000000000000000000000000001",
+    "keta": 0
+  },
+  {
+    "id": "F0446",
+    "fn": "sa",
+    "value": "0.0000000000000000000000000001",
+    "keta": 0
+  },
+  {
+    "id": "F0447",
+    "fn": "suchi",
+    "value": "0.0000000000000000000000000001",
+    "keta": 1
+  },
+  {
+    "id": "F0448",
+    "fn": "sa",
+    "value": "0.0000000000000000000000000001",
+    "keta": 1
+  },
+  {
+    "id": "F0449",
+    "fn": "suchi",
+    "value": "0.0000000000000000000000000001",
+    "keta": 2
+  },
+  {
+    "id": "F0450",
+    "fn": "sa",
+    "value": "0.0000000000000000000000000001",
+    "keta": 2
+  },
+  {
+    "id": "F0451",
+    "fn": "suchi",
+    "value": "0.0000000000000000000000000001",
+    "keta": 3
+  },
+  {
+    "id": "F0452",
+    "fn": "sa",
+    "value": "0.0000000000000000000000000001",
+    "keta": 3
+  },
+  {
+    "id": "F0453",
+    "fn": "suchi",
+    "value": "0.0000000000000000000000000001",
+    "keta": 4
+  },
+  {
+    "id": "F0454",
+    "fn": "sa",
+    "value": "0.0000000000000000000000000001",
+    "keta": 4
+  },
+  {
+    "id": "F0455",
+    "fn": "suchi",
+    "value": "0.0000000000000000000000000001",
+    "keta": 12
+  },
+  {
+    "id": "F0456",
+    "fn": "suchi",
+    "value": "0.0000000000000000000000000001",
+    "keta": 28
+  },
+  {
+    "id": "F0457",
+    "fn": "suchi",
+    "value": "0.0000000000000000000000000001",
+    "keta": 29
+  },
+  {
+    "id": "F0458",
+    "fn": "suchi",
+    "value": "0.0000000000000000000000000001",
+    "keta": -1
+  },
+  {
+    "id": "F0459",
+    "fn": "sa",
+    "value": "0.0000000000000000000000000001",
+    "keta": -1
+  },
+  {
+    "id": "F0460",
+    "fn": "suchi",
+    "value": "-0.0000000000000000000000000001",
+    "keta": 0
+  },
+  {
+    "id": "F0461",
+    "fn": "sa",
+    "value": "-0.0000000000000000000000000001",
+    "keta": 0
+  },
+  {
+    "id": "F0462",
+    "fn": "suchi",
+    "value": "-0.0000000000000000000000000001",
+    "keta": 1
+  },
+  {
+    "id": "F0463",
+    "fn": "sa",
+    "value": "-0.0000000000000000000000000001",
+    "keta": 1
+  },
+  {
+    "id": "F0464",
+    "fn": "suchi",
+    "value": "-0.0000000000000000000000000001",
+    "keta": 2
+  },
+  {
+    "id": "F0465",
+    "fn": "sa",
+    "value": "-0.0000000000000000000000000001",
+    "keta": 2
+  },
+  {
+    "id": "F0466",
+    "fn": "suchi",
+    "value": "-0.0000000000000000000000000001",
+    "keta": 3
+  },
+  {
+    "id": "F0467",
+    "fn": "sa",
+    "value": "-0.0000000000000000000000000001",
+    "keta": 3
+  },
+  {
+    "id": "F0468",
+    "fn": "suchi",
+    "value": "-0.0000000000000000000000000001",
+    "keta": 4
+  },
+  {
+    "id": "F0469",
+    "fn": "sa",
+    "value": "-0.0000000000000000000000000001",
+    "keta": 4
+  },
+  {
+    "id": "F0470",
+    "fn": "suchi",
+    "value": "-0.0000000000000000000000000001",
+    "keta": 12
+  },
+  {
+    "id": "F0471",
+    "fn": "suchi",
+    "value": "-0.0000000000000000000000000001",
+    "keta": 28
+  },
+  {
+    "id": "F0472",
+    "fn": "suchi",
+    "value": "-0.0000000000000000000000000001",
+    "keta": 29
+  },
+  {
+    "id": "F0473",
+    "fn": "suchi",
+    "value": "-0.0000000000000000000000000001",
+    "keta": -1
+  },
+  {
+    "id": "F0474",
+    "fn": "sa",
+    "value": "-0.0000000000000000000000000001",
+    "keta": -1
+  },
+  {
+    "id": "F0475",
+    "fn": "suchi",
+    "value": "79228162514264337593543950335",
+    "keta": 0
+  },
+  {
+    "id": "F0476",
+    "fn": "sa",
+    "value": "79228162514264337593543950335",
+    "keta": 0
+  },
+  {
+    "id": "F0477",
+    "fn": "suchi",
+    "value": "79228162514264337593543950335",
+    "keta": 1
+  },
+  {
+    "id": "F0478",
+    "fn": "sa",
+    "value": "79228162514264337593543950335",
+    "keta": 1
+  },
+  {
+    "id": "F0479",
+    "fn": "suchi",
+    "value": "79228162514264337593543950335",
+    "keta": 2
+  },
+  {
+    "id": "F0480",
+    "fn": "sa",
+    "value": "79228162514264337593543950335",
+    "keta": 2
+  },
+  {
+    "id": "F0481",
+    "fn": "suchi",
+    "value": "79228162514264337593543950335",
+    "keta": 3
+  },
+  {
+    "id": "F0482",
+    "fn": "sa",
+    "value": "79228162514264337593543950335",
+    "keta": 3
+  },
+  {
+    "id": "F0483",
+    "fn": "suchi",
+    "value": "79228162514264337593543950335",
+    "keta": 4
+  },
+  {
+    "id": "F0484",
+    "fn": "sa",
+    "value": "79228162514264337593543950335",
+    "keta": 4
+  },
+  {
+    "id": "F0485",
+    "fn": "suchi",
+    "value": "79228162514264337593543950335",
+    "keta": 12
+  },
+  {
+    "id": "F0486",
+    "fn": "sa",
+    "value": "79228162514264337593543950335",
+    "keta": 12
+  },
+  {
+    "id": "F0487",
+    "fn": "suchi",
+    "value": "79228162514264337593543950335",
+    "keta": 28
+  },
+  {
+    "id": "F0488",
+    "fn": "sa",
+    "value": "79228162514264337593543950335",
+    "keta": 28
+  },
+  {
+    "id": "F0489",
+    "fn": "suchi",
+    "value": "79228162514264337593543950335",
+    "keta": 29
+  },
+  {
+    "id": "F0490",
+    "fn": "sa",
+    "value": "79228162514264337593543950335",
+    "keta": 29
+  },
+  {
+    "id": "F0491",
+    "fn": "suchi",
+    "value": "79228162514264337593543950335",
+    "keta": -1
+  },
+  {
+    "id": "F0492",
+    "fn": "sa",
+    "value": "79228162514264337593543950335",
+    "keta": -1
+  },
+  {
+    "id": "F0493",
+    "fn": "suchi",
+    "value": "-79228162514264337593543950335",
+    "keta": 0
+  },
+  {
+    "id": "F0494",
+    "fn": "sa",
+    "value": "-79228162514264337593543950335",
+    "keta": 0
+  },
+  {
+    "id": "F0495",
+    "fn": "suchi",
+    "value": "-79228162514264337593543950335",
+    "keta": 1
+  },
+  {
+    "id": "F0496",
+    "fn": "sa",
+    "value": "-79228162514264337593543950335",
+    "keta": 1
+  },
+  {
+    "id": "F0497",
+    "fn": "suchi",
+    "value": "-79228162514264337593543950335",
+    "keta": 2
+  },
+  {
+    "id": "F0498",
+    "fn": "sa",
+    "value": "-79228162514264337593543950335",
+    "keta": 2
+  },
+  {
+    "id": "F0499",
+    "fn": "suchi",
+    "value": "-79228162514264337593543950335",
+    "keta": 3
+  },
+  {
+    "id": "F0500",
+    "fn": "sa",
+    "value": "-79228162514264337593543950335",
+    "keta": 3
+  },
+  {
+    "id": "F0501",
+    "fn": "suchi",
+    "value": "-79228162514264337593543950335",
+    "keta": 4
+  },
+  {
+    "id": "F0502",
+    "fn": "sa",
+    "value": "-79228162514264337593543950335",
+    "keta": 4
+  },
+  {
+    "id": "F0503",
+    "fn": "suchi",
+    "value": "-79228162514264337593543950335",
+    "keta": 12
+  },
+  {
+    "id": "F0504",
+    "fn": "suchi",
+    "value": "-79228162514264337593543950335",
+    "keta": 28
+  },
+  {
+    "id": "F0505",
+    "fn": "suchi",
+    "value": "-79228162514264337593543950335",
+    "keta": 29
+  },
+  {
+    "id": "F0506",
+    "fn": "suchi",
+    "value": "-79228162514264337593543950335",
+    "keta": -1
+  },
+  {
+    "id": "F0507",
+    "fn": "sa",
+    "value": "-79228162514264337593543950335",
+    "keta": -1
+  },
+  {
+    "id": "F0508",
+    "fn": "suchi",
+    "value": "12345678901234567890.12345678",
+    "keta": 0
+  },
+  {
+    "id": "F0509",
+    "fn": "sa",
+    "value": "12345678901234567890.12345678",
+    "keta": 0
+  },
+  {
+    "id": "F0510",
+    "fn": "suchi",
+    "value": "12345678901234567890.12345678",
+    "keta": 1
+  },
+  {
+    "id": "F0511",
+    "fn": "sa",
+    "value": "12345678901234567890.12345678",
+    "keta": 1
+  },
+  {
+    "id": "F0512",
+    "fn": "suchi",
+    "value": "12345678901234567890.12345678",
+    "keta": 2
+  },
+  {
+    "id": "F0513",
+    "fn": "sa",
+    "value": "12345678901234567890.12345678",
+    "keta": 2
+  },
+  {
+    "id": "F0514",
+    "fn": "suchi",
+    "value": "12345678901234567890.12345678",
+    "keta": 3
+  },
+  {
+    "id": "F0515",
+    "fn": "sa",
+    "value": "12345678901234567890.12345678",
+    "keta": 3
+  },
+  {
+    "id": "F0516",
+    "fn": "suchi",
+    "value": "12345678901234567890.12345678",
+    "keta": 4
+  },
+  {
+    "id": "F0517",
+    "fn": "sa",
+    "value": "12345678901234567890.12345678",
+    "keta": 4
+  },
+  {
+    "id": "F0518",
+    "fn": "suchi",
+    "value": "12345678901234567890.12345678",
+    "keta": 12
+  },
+  {
+    "id": "F0519",
+    "fn": "suchi",
+    "value": "12345678901234567890.12345678",
+    "keta": 28
+  },
+  {
+    "id": "F0520",
+    "fn": "suchi",
+    "value": "12345678901234567890.12345678",
+    "keta": 29
+  },
+  {
+    "id": "F0521",
+    "fn": "suchi",
+    "value": "12345678901234567890.12345678",
+    "keta": -1
+  },
+  {
+    "id": "F0522",
+    "fn": "sa",
+    "value": "12345678901234567890.12345678",
+    "keta": -1
+  },
+  {
+    "id": "F0523",
+    "fn": "suchi",
+    "value": "7.2500",
+    "keta": 0
+  },
+  {
+    "id": "F0524",
+    "fn": "sa",
+    "value": "7.2500",
+    "keta": 0
+  },
+  {
+    "id": "F0525",
+    "fn": "suchi",
+    "value": "7.2500",
+    "keta": 1
+  },
+  {
+    "id": "F0526",
+    "fn": "sa",
+    "value": "7.2500",
+    "keta": 1
+  },
+  {
+    "id": "F0527",
+    "fn": "suchi",
+    "value": "7.2500",
+    "keta": 2
+  },
+  {
+    "id": "F0528",
+    "fn": "sa",
+    "value": "7.2500",
+    "keta": 2
+  },
+  {
+    "id": "F0529",
+    "fn": "suchi",
+    "value": "7.2500",
+    "keta": 3
+  },
+  {
+    "id": "F0530",
+    "fn": "sa",
+    "value": "7.2500",
+    "keta": 3
+  },
+  {
+    "id": "F0531",
+    "fn": "suchi",
+    "value": "7.2500",
+    "keta": 4
+  },
+  {
+    "id": "F0532",
+    "fn": "sa",
+    "value": "7.2500",
+    "keta": 4
+  },
+  {
+    "id": "F0533",
+    "fn": "suchi",
+    "value": "7.2500",
+    "keta": 12
+  },
+  {
+    "id": "F0534",
+    "fn": "suchi",
+    "value": "7.2500",
+    "keta": 28
+  },
+  {
+    "id": "F0535",
+    "fn": "suchi",
+    "value": "7.2500",
+    "keta": 29
+  },
+  {
+    "id": "F0536",
+    "fn": "suchi",
+    "value": "7.2500",
+    "keta": -1
+  },
+  {
+    "id": "F0537",
+    "fn": "sa",
+    "value": "7.2500",
+    "keta": -1
+  },
+  {
+    "id": "F0538",
+    "fn": "suchi",
+    "value": "100",
+    "keta": 0
+  },
+  {
+    "id": "F0539",
+    "fn": "sa",
+    "value": "100",
+    "keta": 0
+  },
+  {
+    "id": "F0540",
+    "fn": "suchi",
+    "value": "100",
+    "keta": 1
+  },
+  {
+    "id": "F0541",
+    "fn": "sa",
+    "value": "100",
+    "keta": 1
+  },
+  {
+    "id": "F0542",
+    "fn": "suchi",
+    "value": "100",
+    "keta": 2
+  },
+  {
+    "id": "F0543",
+    "fn": "sa",
+    "value": "100",
+    "keta": 2
+  },
+  {
+    "id": "F0544",
+    "fn": "suchi",
+    "value": "100",
+    "keta": 3
+  },
+  {
+    "id": "F0545",
+    "fn": "sa",
+    "value": "100",
+    "keta": 3
+  },
+  {
+    "id": "F0546",
+    "fn": "suchi",
+    "value": "100",
+    "keta": 4
+  },
+  {
+    "id": "F0547",
+    "fn": "sa",
+    "value": "100",
+    "keta": 4
+  },
+  {
+    "id": "F0548",
+    "fn": "suchi",
+    "value": "100",
+    "keta": 12
+  },
+  {
+    "id": "F0549",
+    "fn": "suchi",
+    "value": "100",
+    "keta": 28
+  },
+  {
+    "id": "F0550",
+    "fn": "suchi",
+    "value": "100",
+    "keta": 29
+  },
+  {
+    "id": "F0551",
+    "fn": "suchi",
+    "value": "100",
+    "keta": -1
+  },
+  {
+    "id": "F0552",
+    "fn": "sa",
+    "value": "100",
+    "keta": -1
+  },
+  {
+    "id": "F0553",
+    "fn": "suchi",
+    "value": "1e5",
+    "keta": 0
+  },
+  {
+    "id": "F0554",
+    "fn": "sa",
+    "value": "1e5",
+    "keta": 0
+  },
+  {
+    "id": "F0555",
+    "fn": "suchi",
+    "value": "1e5",
+    "keta": 1
+  },
+  {
+    "id": "F0556",
+    "fn": "sa",
+    "value": "1e5",
+    "keta": 1
+  },
+  {
+    "id": "F0557",
+    "fn": "suchi",
+    "value": "1e5",
+    "keta": 2
+  },
+  {
+    "id": "F0558",
+    "fn": "sa",
+    "value": "1e5",
+    "keta": 2
+  },
+  {
+    "id": "F0559",
+    "fn": "suchi",
+    "value": "1e5",
+    "keta": 3
+  },
+  {
+    "id": "F0560",
+    "fn": "sa",
+    "value": "1e5",
+    "keta": 3
+  },
+  {
+    "id": "F0561",
+    "fn": "suchi",
+    "value": "1e5",
+    "keta": 4
+  },
+  {
+    "id": "F0562",
+    "fn": "sa",
+    "value": "1e5",
+    "keta": 4
+  },
+  {
+    "id": "F0563",
+    "fn": "suchi",
+    "value": "1e5",
+    "keta": 12
+  },
+  {
+    "id": "F0564",
+    "fn": "suchi",
+    "value": "1e5",
+    "keta": 28
+  },
+  {
+    "id": "F0565",
+    "fn": "suchi",
+    "value": "1e5",
+    "keta": 29
+  },
+  {
+    "id": "F0566",
+    "fn": "suchi",
+    "value": "1e5",
+    "keta": -1
+  },
+  {
+    "id": "F0567",
+    "fn": "sa",
+    "value": "1e5",
+    "keta": -1
+  },
+  {
+    "id": "F0568",
+    "fn": "kijun",
+    "value": null
+  },
+  {
+    "id": "F0569",
+    "fn": "kijun",
+    "value": "0"
+  },
+  {
+    "id": "F0570",
+    "fn": "kijun",
+    "value": "0.0"
+  },
+  {
+    "id": "F0571",
+    "fn": "kijun",
+    "value": "-0"
+  },
+  {
+    "id": "F0572",
+    "fn": "kijun",
+    "value": "-0.0"
+  },
+  {
+    "id": "F0573",
+    "fn": "kijun",
+    "value": "0.5"
+  },
+  {
+    "id": "F0574",
+    "fn": "kijun",
+    "value": "1.5"
+  },
+  {
+    "id": "F0575",
+    "fn": "kijun",
+    "value": "2.5"
+  },
+  {
+    "id": "F0576",
+    "fn": "kijun",
+    "value": "-0.5"
+  },
+  {
+    "id": "F0577",
+    "fn": "kijun",
+    "value": "-1.5"
+  },
+  {
+    "id": "F0578",
+    "fn": "kijun",
+    "value": "-2.5"
+  },
+  {
+    "id": "F0579",
+    "fn": "kijun",
+    "value": "0.05"
+  },
+  {
+    "id": "F0580",
+    "fn": "kijun",
+    "value": "0.005"
+  },
+  {
+    "id": "F0581",
+    "fn": "kijun",
+    "value": "0.0005"
+  },
+  {
+    "id": "F0582",
+    "fn": "kijun",
+    "value": "1.005"
+  },
+  {
+    "id": "F0583",
+    "fn": "kijun",
+    "value": "-1.005"
+  },
+  {
+    "id": "F0584",
+    "fn": "kijun",
+    "value": "1.0049999"
+  },
+  {
+    "id": "F0585",
+    "fn": "kijun",
+    "value": "0.0004"
+  },
+  {
+    "id": "F0586",
+    "fn": "kijun",
+    "value": "-0.0004"
+  },
+  {
+    "id": "F0587",
+    "fn": "kijun",
+    "value": "-0.00049"
+  },
+  {
+    "id": "F0588",
+    "fn": "kijun",
+    "value": "-0.0005"
+  },
+  {
+    "id": "F0589",
+    "fn": "kijun",
+    "value": "0.00049999"
+  },
+  {
+    "id": "F0590",
+    "fn": "kijun",
+    "value": "123456.789"
+  },
+  {
+    "id": "F0591",
+    "fn": "kijun",
+    "value": "99.995"
+  },
+  {
+    "id": "F0592",
+    "fn": "kijun",
+    "value": "-99.995"
+  },
+  {
+    "id": "F0593",
+    "fn": "kijun",
+    "value": "9.9999"
+  },
+  {
+    "id": "F0594",
+    "fn": "kijun",
+    "value": "0.9999999"
+  },
+  {
+    "id": "F0595",
+    "fn": "kijun",
+    "value": "1E-10"
+  },
+  {
+    "id": "F0596",
+    "fn": "kijun",
+    "value": "-1E-10"
+  },
+  {
+    "id": "F0597",
+    "fn": "kijun",
+    "value": "0.0000000000000000000000000001"
+  },
+  {
+    "id": "F0598",
+    "fn": "kijun",
+    "value": "-0.0000000000000000000000000001"
+  },
+  {
+    "id": "F0599",
+    "fn": "kijun",
+    "value": "79228162514264337593543950335"
+  },
+  {
+    "id": "F0600",
+    "fn": "kijun",
+    "value": "-79228162514264337593543950335"
+  },
+  {
+    "id": "F0601",
+    "fn": "kijun",
+    "value": "12345678901234567890.12345678"
+  },
+  {
+    "id": "F0602",
+    "fn": "kijun",
+    "value": "7.2500"
+  },
+  {
+    "id": "F0603",
+    "fn": "kijun",
+    "value": "100"
+  },
+  {
+    "id": "F0604",
+    "fn": "kijun",
+    "value": "1e5"
+  },
+  {
+    "id": "F0605",
+    "fn": "kijun",
+    "value": "35"
+  },
+  {
+    "id": "F0606",
+    "fn": "kijun",
+    "value": "2.50"
+  },
+  {
+    "id": "F0607",
+    "fn": "kijun",
+    "value": "1.0000000000005"
+  },
+  {
+    "id": "F0608",
+    "fn": "kijun",
+    "value": "1.0000000000004999"
+  },
+  {
+    "id": "F0609",
+    "fn": "kijun",
+    "value": "0.1234567890125"
+  },
+  {
+    "id": "F0610",
+    "fn": "kijun",
+    "value": "0.1234567890124"
+  },
+  {
+    "id": "F0611",
+    "fn": "kijun",
+    "value": "-1.0000000000005"
+  },
+  {
+    "id": "F0612",
+    "fn": "kijun",
+    "value": "0.0000000000005"
+  },
+  {
+    "id": "F0613",
+    "fn": "kijun",
+    "value": "0.0000000000004"
+  },
+  {
+    "id": "F0614",
+    "fn": "kijun",
+    "value": "123456789012.345678901234"
+  },
+  {
+    "id": "F0615",
+    "fn": "kijun",
+    "value": "1.50"
+  },
+  {
+    "id": "F0616",
+    "fn": "kijun",
+    "value": "10.000"
+  },
+  {
+    "id": "F0617",
+    "fn": "kijun",
+    "value": "0.100000000000"
+  },
+  {
+    "id": "F0618",
+    "fn": "kijun",
+    "value": "5E-13"
+  },
+  {
+    "id": "F0619",
+    "fn": "kijun",
+    "value": "4.9E-13"
+  },
+  {
+    "id": "F0620",
+    "fn": "gohi",
+    "value": true
+  },
+  {
+    "id": "F0621",
+    "fn": "gohi",
+    "value": false
+  },
+  {
+    "id": "F0622",
+    "fn": "gohi",
+    "value": null
+  }
+]

@@ -1,0 +1,133 @@
+{
+  "system": "legacy-shukka",
+  "legacy": {
+    "label": "C# .NET 10 (net10.0-windows)",
+    "command": "dotnet run harness/Nonyusho (Report/inputs -> legacy)"
+  },
+  "new": {
+    "label": "TypeScript (vitest)",
+    "command": "npx vitest run --config vitest.equiv.config.ts analysis/legacy-shukka/equivalence/runners/nonyusho.equiv.test.ts"
+  },
+  "cases": [
+    {
+      "id": "nonyusho-db-dates",
+      "title": "新旧比較 納入書データ db-dates (38 入力)",
+      "legacy": "legacy/nonyusho-db-dates.json",
+      "new": "new/nonyusho-db-dates.json"
+    },
+    {
+      "id": "nonyusho-db-haigoretsu",
+      "title": "新旧比較 納入書データ db-haigoretsu (84 入力)",
+      "legacy": "legacy/nonyusho-db-haigoretsu.json",
+      "new": "new/nonyusho-db-haigoretsu.json"
+    },
+    {
+      "id": "nonyusho-db-notfound",
+      "title": "新旧比較 納入書データ db-notfound (47 入力)",
+      "legacy": "legacy/nonyusho-db-notfound.json",
+      "new": "new/nonyusho-db-notfound.json"
+    },
+    {
+      "id": "nonyusho-db-ruikei",
+      "title": "新旧比較 納入書データ db-ruikei (66 入力)",
+      "legacy": "legacy/nonyusho-db-ruikei.json",
+      "new": "new/nonyusho-db-ruikei.json"
+    },
+    {
+      "id": "nonyusho-db-values",
+      "title": "新旧比較 納入書データ db-values (185 入力)",
+      "legacy": "legacy/nonyusho-db-values.json",
+      "new": "new/nonyusho-db-values.json"
+    },
+    {
+      "id": "nonyusho-pure-extreme",
+      "title": "新旧比較 納入書データ pure-extreme (31 入力)",
+      "legacy": "legacy/nonyusho-pure-extreme.json",
+      "new": "new/nonyusho-pure-extreme.json"
+    },
+    {
+      "id": "nonyusho-pure-ketsugozai",
+      "title": "新旧比較 納入書データ pure-ketsugozai (404 入力)",
+      "legacy": "legacy/nonyusho-pure-ketsugozai.json",
+      "new": "new/nonyusho-pure-ketsugozai.json"
+    },
+    {
+      "id": "nonyusho-pure-mizucement",
+      "title": "新旧比較 納入書データ pure-mizucement (286 入力)",
+      "legacy": "legacy/nonyusho-pure-mizucement.json",
+      "new": "new/nonyusho-pure-mizucement.json"
+    },
+    {
+      "id": "nonyusho-pure-parse",
+      "title": "新旧比較 納入書データ pure-parse (25 入力)",
+      "legacy": "legacy/nonyusho-pure-parse.json",
+      "new": "new/nonyusho-pure-parse.json"
+    },
+    {
+      "id": "nonyusho-pure-ruikei",
+      "title": "新旧比較 納入書データ pure-ruikei (97 入力)",
+      "legacy": "legacy/nonyusho-pure-ruikei.json",
+      "new": "new/nonyusho-pure-ruikei.json"
+    },
+    {
+      "id": "nonyusho-sample-all",
+      "title": "新旧比較 納入書データ sample-all (1 入力)",
+      "legacy": "legacy/nonyusho-sample-all.json",
+      "new": "new/nonyusho-sample-all.json"
+    },
+    {
+      "id": "tanniryo-sakusei",
+      "title": "tanniryo-sakusei",
+      "legacy": "legacy/tanniryo-sakusei.json",
+      "new": "new/tanniryo-sakusei.json"
+    },
+    {
+      "id": "tanniryo-sakusei-raw",
+      "title": "tanniryo-sakusei-raw",
+      "legacy": "legacy/tanniryo-sakusei-raw.json",
+      "new": "new/tanniryo-sakusei-raw.json"
+    },
+    {
+      "id": "tanniryo-sakusei-sql",
+      "title": "tanniryo-sakusei-sql",
+      "legacy": "legacy/tanniryo-sakusei-sql.json",
+      "new": "new/tanniryo-sakusei-sql.json"
+    },
+    {
+      "id": "tanniryo-sakusei-sql-raw",
+      "title": "tanniryo-sakusei-sql-raw",
+      "legacy": "legacy/tanniryo-sakusei-sql-raw.json",
+      "new": "new/tanniryo-sakusei-sql-raw.json"
+    },
+    {
+      "id": "tanniryo-keisan",
+      "title": "tanniryo-keisan",
+      "legacy": "legacy/tanniryo-keisan.json",
+      "new": "new/tanniryo-keisan.json"
+    },
+    {
+      "id": "tanniryo-keisan-raw",
+      "title": "tanniryo-keisan-raw",
+      "legacy": "legacy/tanniryo-keisan-raw.json",
+      "new": "new/tanniryo-keisan-raw.json"
+    },
+    {
+      "id": "tanniryo-format",
+      "title": "tanniryo-format",
+      "legacy": "legacy/tanniryo-format.json",
+      "new": "new/tanniryo-format.json"
+    },
+    {
+      "id": "tanniryo-list",
+      "title": "tanniryo-list",
+      "legacy": "legacy/tanniryo-list.json",
+      "new": "new/tanniryo-list.json"
+    },
+    {
+      "id": "tanniryo-binretsu",
+      "title": "tanniryo-binretsu",
+      "legacy": "legacy/tanniryo-binretsu.json",
+      "new": "new/tanniryo-binretsu.json"
+    }
+  ]
+}

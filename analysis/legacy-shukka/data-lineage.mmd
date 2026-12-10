@@ -1,0 +1,59 @@
+graph LR
+  M_BIN[("M_BIN")]
+  M_HAIGO[("M_HAIGO")]
+  M_HAIGO_TANNI[("M_HAIGO_TANNI")]
+  M_KEIYAKU[("M_KEIYAKU")]
+  M_SETTEI[("M_SETTEI")]
+  T_DOKAJU[("T_DOKAJU")]
+  T_JISSEKI[("T_JISSEKI")]
+  T_YOTEI[("T_YOTEI")]
+  T_YOTEI_SHIJI[("T_YOTEI_SHIJI")]
+  master["D6 マスタ保守"] -.->|read 2| M_BIN
+  master["D6 マスタ保守"] ==>|write 1| M_BIN
+  master["D6 マスタ保守"] -.->|read 2| M_HAIGO
+  master["D6 マスタ保守"] ==>|write 1| M_HAIGO
+  master["D6 マスタ保守"] -.->|read 2| M_HAIGO_TANNI
+  master["D6 マスタ保守"] ==>|write 1| M_HAIGO_TANNI
+  master["D6 マスタ保守"] -.->|read 1| M_KEIYAKU
+  master["D6 マスタ保守"] ==>|write 1| M_KEIYAKU
+  master["D6 マスタ保守"] -.->|read 1| T_DOKAJU
+  master["D6 マスタ保守"] -.->|read 2| T_JISSEKI
+  master["D6 マスタ保守"] -.->|read 2| T_YOTEI
+  nonyusho["D9 帳票:納入書"] -.->|read 1| M_HAIGO
+  nonyusho["D9 帳票:納入書"] -.->|read 1| M_KEIYAKU
+  nonyusho["D9 帳票:納入書"] -.->|read 1| T_JISSEKI
+  rules["D5 キー・区分・丸め・設定"] -.->|read 1| M_SETTEI
+  rules["D5 キー・区分・丸め・設定"] ==>|write 1| M_SETTEI
+  schema["D3 スキーマ初期化・移行"] -.->|read 1| M_BIN
+  schema["D3 スキーマ初期化・移行"] ==>|write 2| M_BIN
+  schema["D3 スキーマ初期化・移行"] ==>|write 3| M_HAIGO
+  schema["D3 スキーマ初期化・移行"] ==>|write 3| M_HAIGO_TANNI
+  schema["D3 スキーマ初期化・移行"] ==>|write 2| M_KEIYAKU
+  schema["D3 スキーマ初期化・移行"] ==>|write 2| M_SETTEI
+  schema["D3 スキーマ初期化・移行"] -.->|read 2| T_DOKAJU
+  schema["D3 スキーマ初期化・移行"] ==>|write 3| T_DOKAJU
+  schema["D3 スキーマ初期化・移行"] -.->|read 2| T_JISSEKI
+  schema["D3 スキーマ初期化・移行"] ==>|write 3| T_JISSEKI
+  schema["D3 スキーマ初期化・移行"] -.->|read 2| T_YOTEI
+  schema["D3 スキーマ初期化・移行"] ==>|write 3| T_YOTEI
+  schema["D3 スキーマ初期化・移行"] ==>|write 2| T_YOTEI_SHIJI
+  shukka["D7 出荷業務"] -.->|read 1| M_BIN
+  shukka["D7 出荷業務"] -.->|read 1| M_HAIGO
+  shukka["D7 出荷業務"] -.->|read 3| M_KEIYAKU
+  shukka["D7 出荷業務"] -.->|read 2| T_DOKAJU
+  shukka["D7 出荷業務"] ==>|write 1| T_DOKAJU
+  shukka["D7 出荷業務"] -.->|read 3| T_JISSEKI
+  shukka["D7 出荷業務"] ==>|write 1| T_JISSEKI
+  shukka["D7 出荷業務"] -.->|read 2| T_YOTEI
+  shukka["D7 出荷業務"] ==>|write 1| T_YOTEI
+  shukka["D7 出荷業務"] ==>|write 1| T_YOTEI_SHIJI
+  tanniryo["D10 帳票:単位量一覧"] -.->|read 1| M_BIN
+  tanniryo["D10 帳票:単位量一覧"] -.->|read 1| M_HAIGO
+  tanniryo["D10 帳票:単位量一覧"] -.->|read 1| M_HAIGO_TANNI
+  tanniryo["D10 帳票:単位量一覧"] -.->|read 1| M_KEIYAKU
+  tanniryo["D10 帳票:単位量一覧"] -.->|read 1| T_DOKAJU
+  tanniryo["D10 帳票:単位量一覧"] -.->|read 2| T_JISSEKI
+  tanniryo["D10 帳票:単位量一覧"] -.->|read 1| T_YOTEI
+  tanniryo["D10 帳票:単位量一覧"] -.->|read 1| T_YOTEI_SHIJI
+  ui["D4 画面共通部品"] -.->|read 1| M_HAIGO
+  ui["D4 画面共通部品"] -.->|read 1| M_KEIYAKU

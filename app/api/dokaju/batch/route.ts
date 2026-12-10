@@ -1,0 +1,9 @@
+import { withDb } from "../../../../src/server/db";
+import { batchDokaju } from "../../../../src/server/handlers/dokaju";
+
+export const dynamic = "force-dynamic";
+
+export function GET(request: Request) {
+  const r = withDb((db) => batchDokaju(db, new URL(request.url).searchParams));
+  return Response.json(r.body, { status: r.status });
+}

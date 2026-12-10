@@ -1,0 +1,274 @@
+{
+  "system": "legacy-shukka",
+  "generated": "2026-12-09T09:04:48Z",
+  "legacy": {
+    "label": "C# .NET 10 (WinForms), Microsoft.Data.Sqlite",
+    "command": "dotnet run --project harness/Common/Common.csproj -- Common/inputs Common/legacy"
+  },
+  "new": {
+    "label": "TypeScript, vitest, better-sqlite3",
+    "command": "npx vitest run --config vitest.equiv.config.ts analysis/legacy-shukka/equivalence/runners/common.equiv.test.ts"
+  },
+  "selfCheck": {
+    "passed": true,
+    "detail": "each legacy output was compared with a copy changed by one byte and reported as different"
+  },
+  "totals": {
+    "cases": 10,
+    "executed": 10,
+    "same": 6,
+    "differs": 4,
+    "differsApproved": 0,
+    "missing": 0
+  },
+  "cases": [
+    {
+      "id": "dbAccess",
+      "title": "DbAccess \u5909\u63db\u30fb\u554f\u5408\u305b\u30fb\u30c8\u30e9\u30f3\u30b6\u30af\u30b7\u30e7\u30f3",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 438, byte 4707.",
+      "legacyPath": "legacy/dbAccess.json",
+      "newPath": "new/dbAccess.json",
+      "legacySha256": "bd7d19ca0cd004855eca0da9010d2b8cb8b755035a5c70f3e81f8a274f83c937",
+      "newSha256": "b3b8cd6b7fb064c9135038bef625c69cad50e2d27c3be32180af441192bccce6",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 13307,
+        "new": 13588
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 4707,
+        "line": 438,
+        "legacy": "  \"error\": \"NumberError\"\\n      }\\n    ]",
+        "new": "  \"error\": \"RangeError\"\\n      }\\n    ]\\",
+        "at": 12
+      }
+    },
+    {
+      "id": "dbHojo",
+      "title": "DbHojo \u4ef6\u6570\u306e\u53d6\u5f97",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 89, byte 918.",
+      "legacyPath": "legacy/dbHojo.json",
+      "newPath": "new/dbHojo.json",
+      "legacySha256": "668be69c17fc2891dd67e2f12c918943e67ecf9947f02c9c8f4613d30fbad778",
+      "newSha256": "360145001b8bb9c29f2b851caa89370c28798adfaea1cda177cb6b5667992d07",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 1421,
+        "new": 1441
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 918,
+        "line": 89,
+        "legacy": "lse,\\n      9223372036854775807,\\n      ",
+        "new": "lse,\\n      {\\n        \"error\": \"RangeEr",
+        "at": 12
+      }
+    },
+    {
+      "id": "dbInit",
+      "title": "DbInit \u30c6\u30fc\u30d6\u30eb\u5b9a\u7fa9\u3068\u518d\u5b9f\u884c",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 45, byte 759.",
+      "legacyPath": "legacy/dbInit.json",
+      "newPath": "new/dbInit.json",
+      "legacySha256": "8e9a07f87bc7108af871e86123eab3097ca029205d9c30a8feb5305419df0214",
+      "newSha256": "f368fa4fecbc8cd92cce3c3f96ee3a7802030f69b8be3acffaae5601ab70cf03",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 9359,
+        "new": 9873
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 759,
+        "line": 45,
+        "legacy": "{\\n        \"error\": \"ArgumentError\"\\n   ",
+        "new": "{\\n        \"columns\": [\\n          \"cid\"",
+        "at": 12
+      }
+    },
+    {
+      "id": "dbInitSample",
+      "title": "DbInitSample \u30b5\u30f3\u30d7\u30eb\u30c7\u30fc\u30bf\u306e\u5168\u8868\u30c0\u30f3\u30d7",
+      "verdict": "same",
+      "reason": "Identical, 59246 bytes.",
+      "legacyPath": "legacy/dbInitSample.json",
+      "newPath": "new/dbInitSample.json",
+      "legacySha256": "dc8a60730b6449ce1d5057a70cbd5ce14dc372460f3de25e7c6cffbb30f7bc4b",
+      "newSha256": "dc8a60730b6449ce1d5057a70cbd5ce14dc372460f3de25e7c6cffbb30f7bc4b",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 59246,
+        "new": 59246
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "gamenUtil",
+      "title": "GamenUtil \u753b\u9762\u90e8\u54c1\u306b\u4f9d\u5b58\u3057\u306a\u3044\u95a2\u6570",
+      "verdict": "same",
+      "reason": "Identical, 2843 bytes.",
+      "legacyPath": "legacy/gamenUtil.json",
+      "newPath": "new/gamenUtil.json",
+      "legacySha256": "b34e2f334c646aee1ec3cf715a52090b8c71997f73af6b62f963cc54c65be9d0",
+      "newSha256": "b34e2f334c646aee1ec3cf715a52090b8c71997f73af6b62f963cc54c65be9d0",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 2843,
+        "new": 2843
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "marume",
+      "title": "Marume \u56db\u6368\u4e94\u5165(\u68410\u301c4\u30fb\u8ca0\u6570\u30fb\u4e2d\u9593\u5024\u30fbnull)",
+      "verdict": "same",
+      "reason": "Identical, 31674 bytes.",
+      "legacyPath": "legacy/marume.json",
+      "newPath": "new/marume.json",
+      "legacySha256": "2d68aae7b93683e083dddb51e5d87ec93dc10de9aa6d091877c385d2a85ab258",
+      "newSha256": "2d68aae7b93683e083dddb51e5d87ec93dc10de9aa6d091877c385d2a85ab258",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 31674,
+        "new": 31674
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "nyuryokuCheck",
+      "title": "NyuryokuCheck \u5168\u95a2\u6570(\u7a7a\u767d\u30fb\u5168\u89d2\u30fb\u7b26\u53f7\u30fb\u6841\u5883\u754c\u30fb\u65e5\u4ed8\u30fb\u6642\u523b\u30fb\u30b3\u30fc\u30c9)",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 3700, byte 44145.",
+      "legacyPath": "legacy/nyuryokuCheck.json",
+      "newPath": "new/nyuryokuCheck.json",
+      "legacySha256": "610e6fd8101f915a501e08e3f1aaa9a6d2917bb1f2708bd119543c76e7f8285b",
+      "newSha256": "3a915242684029bd3a0c675ebdf95d86a7d78cacb078330222427cbba21f18e7",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 56633,
+        "new": 56657
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 44145,
+        "line": 3700,
+        "legacy": "925\",\\n    \"result\": \"1\"\\n  },\\n  {\\n   ",
+        "new": "925\",\\n    \"error\": \"NumberError\"\\n  },\\",
+        "at": 12
+      }
+    },
+    {
+      "id": "settei",
+      "title": "Settei \u8a2d\u5b9a\u306e\u66f8\u8fbc\u307f\u3068\u8aad\u51fa\u3057\u30fb\u5224\u5b9a\u57fa\u6e96",
+      "verdict": "same",
+      "reason": "Identical, 16451 bytes.",
+      "legacyPath": "legacy/settei.json",
+      "newPath": "new/settei.json",
+      "legacySha256": "462807d385cf7ec9c665ed809663f0d56a95696263fae66e4721a9ebadf2d916",
+      "newSha256": "462807d385cf7ec9c665ed809663f0d56a95696263fae66e4721a9ebadf2d916",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 16451,
+        "new": 16451
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "shukkaKey",
+      "title": "ShukkaKey \u4e88\u5b9a\u30fb\u4f1d\u7968\u30ad\u30fc\u306e\u7d44\u7acb\u3068\u89e3\u6790",
+      "verdict": "same",
+      "reason": "Identical, 15413 bytes.",
+      "legacyPath": "legacy/shukkaKey.json",
+      "newPath": "new/shukkaKey.json",
+      "legacySha256": "e2e9f378b7f1c95d95cf1c26bb24027859d18ccb94161574ca6e54ab54411493",
+      "newSha256": "e2e9f378b7f1c95d95cf1c26bb24027859d18ccb94161574ca6e54ab54411493",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 15413,
+        "new": 15413
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "zairyoKbn",
+      "title": "ZairyoKbn \u6750\u6599\u533a\u5206\u306e\u540d\u524d\u30fb\u8a18\u53f7\u30fb\u9aa8\u6750\u5224\u5b9a",
+      "verdict": "same",
+      "reason": "Identical, 1603 bytes.",
+      "legacyPath": "legacy/zairyoKbn.json",
+      "newPath": "new/zairyoKbn.json",
+      "legacySha256": "24defb36fc94e496df57c3c2ecd98371119edde38f55f5164db7e9cab9d840cf",
+      "newSha256": "24defb36fc94e496df57c3c2ecd98371119edde38f55f5164db7e9cab9d840cf",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 1603,
+        "new": 1603
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    }
+  ]
+}

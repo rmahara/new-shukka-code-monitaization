@@ -1,0 +1,660 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="317" failures="0" errors="0" time="3.6614896">
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" timestamp="2026-12-09T05:55:29.514Z" hostname="SD186W102024" tests="24" failures="0" errors="0" skipped="0" time="0.6001351">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="getShokiHyoji: dates (J:68-81, RULE-175 / 168) &gt; RULE-175 sample DB: min / max of T_JISSEKI.SHUKKA_BI = 2026-12-01 .. 2026-12-07" time="0.0452994">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="getShokiHyoji: dates (J:68-81, RULE-175 / 168) &gt; RULE-175 no results -&gt; today .. today" time="0.0034794">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="getShokiHyoji: dates (J:68-81, RULE-175 / 168) &gt; RULE-175 one result day -&gt; that day twice" time="0.002778">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="getShokiHyoji: dates (J:68-81, RULE-175 / 168) &gt; RULE-175 an unparseable min and max (ToHizuke null) -&gt; each falls back to today separately" time="0.0015767">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="getShokiHyoji: dates (J:68-81, RULE-175 / 168) &gt; RULE-175 only the max is unparseable (&apos;2026-13-01&apos; sorts after &apos;2026-12-05&apos;) -&gt; from = real min, to = today; no swap even if from &gt; to" time="0.0027351">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="getShokiHyoji: dates (J:68-81, RULE-175 / 168) &gt; RULE-168 a year typo is clamped to the picker range (no exception): 0001-01-01 -&gt; 1753-01-01, 9999-12-31 -&gt; 9998-12-31" time="0.0019612">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="getShokiHyoji: dates (J:68-81, RULE-175 / 168) &gt; RULE-168 dates inside the range are kept (1753-01-01 and 9998-12-31 are the boundaries)" time="0.0023228">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="getShokiHyoji: criteria and digits (J:84-92) &gt; RULE-148 sample DB: 1, 2, 1, 3, 3, 3 and digits 0, as texts" time="0.0396629">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="getShokiHyoji: criteria and digits (J:84-92) &gt; RULE-148 format &apos;0.############&apos;: trailing zeros dropped, up to 12 decimals, leading zero kept" time="0.0369833">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="getShokiHyoji: criteria and digits (J:84-92) &gt; RULE-148 missing key or non-numeric value -&gt; &apos;0&apos; (Settei default); missing digits -&gt; &apos;0&apos;; a stored 5 or -1 is shown as is (no range check)" time="0.0362423">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="getShokiHyoji: the two parts fail independently (J:36-62) &gt; RULE-175 date part fails -&gt; message &apos;出荷日の初期表示に失敗しました。\n&apos; + detail, dates null, criteria still shown" time="0.0334037">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="getShokiHyoji: the two parts fail independently (J:36-62) &gt; RULE-148 settings part fails -&gt; message &apos;合否判定基準と差の桁の表示に失敗しました。\n&apos; + detail, settings null, dates still shown" time="0.0267398">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="getShokiHyoji: the two parts fail independently (J:36-62) &gt; RULE-175 both fail -&gt; two messages in the order dates, settings" time="0.0329282">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="hozonSettei (J:179-186, RULE-148) &gt; RULE-148 writes HANTEI_KIJUN_1..6 and GOSA_INJI_KETA (integers keep their text)" time="0.0317774">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="hozonSettei (J:179-186, RULE-148) &gt; RULE-148 other settings are untouched" time="0.0346555">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="prepareTanniryoPreview (J:98-123) &gt; RULE-088 invalid input -&gt; { ok:false, error } and NOTHING is saved" time="0.0315342">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="prepareTanniryoPreview (J:98-123) &gt; RULE-149 / 148 2026-12-01 No 001-01..001-01 -&gt; the 2 slips 001-01-01 and 001-01-02, criteria saved" time="0.0301314">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="prepareTanniryoPreview (J:98-123) &gt; RULE-149 the No text is passed untrimmed to the search, which trims it: &apos; 001-01 &apos; gives the same 2 slips" time="0.0288205">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="prepareTanniryoPreview (J:98-123) &gt; RULE-149 no condition on No, full range -&gt; all 36 slips in order (date, No, branch, slip No)" time="0.0271611">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="prepareTanniryoPreview (J:98-123) &gt; RULE-149 prefix compare: No &apos;002&apos;..&apos;002&apos; on 2026-12-03 -&gt; 002-01-01, 002-01-02, 002-02-01, 002-02-02" time="0.0277714">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="prepareTanniryoPreview (J:98-123) &gt; RULE-149 no slips -&gt; ok with an empty list and the information message; the settings ARE saved (J:107-111)" time="0.0286848">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="prepareTanniryoPreview (J:98-123) &gt; RULE-159 isKijunInji is handed on unchanged" time="0.0298541">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="prepareTanniryoPreview (J:98-123) &gt; RULE-149 DB failure while saving -&gt; { ok:false, field none, &apos;プレビューの準備に失敗しました。\n&apos; + detail }" time="0.0330453">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/jokenScreen.test.ts" name="prepareTanniryoPreview (J:98-123) &gt; RULE-148 DB failure in the search comes AFTER the settings were saved (7 separate writes, no transaction; spec open point 8)" time="0.027535">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" timestamp="2026-12-09T05:55:29.531Z" hostname="SD186W102024" tests="26" failures="0" errors="0" skipped="0" time="0.0593583">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 the fixture has the expected scenarios (guards against an emptied fixture)" time="0.0032758">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 spec_full_9col_39rows page 1/1 (849 ops): all cells non-empty; spec 4.2 / 4.3" time="0.0079855">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 spec_full_9col_38rows_kijun_off page 1/1 (836 ops): HanteiKijun row removed" time="0.0033298">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 sample_2026-12-01_001-01-01 page 1/1 (817 ops): real slip, 9 columns, empty cells skipped" time="0.0062007">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 sample_2026-12-01_001-01-01_kijun_off page 1/1 (804 ops): same, criteria row removed" time="0.0028298">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 sample_2026-12-01_002-01-01_7col page 1/1 (675 ops): 7 columns: RetsuHaba capped at 72" time="0.0017998">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 sample_2026-12-01_001-02-03_1batch page 1/1 (531 ops): 1 batch: 24 rows" time="0.0016605">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 sample_2026-12-03_001-01-02_fugokaku_right page 1/1 (818 ops): FUGOKAKU in a non-aggregated (right aligned) cell" time="0.0029024">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 sample_001-01-01_fugokaku_center page 1/1 (818 ops): FUGOKAKU in the fine aggregate cell (centered)" time="0.0033321">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 cols13_yoko_shrink page 1/1 (1163 ops): 13 columns (RetsuHaba 41.15), 9 char values -&gt; HonbunFontSize &lt; 8" time="0.0043573">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 no_columns page 1/1 (79 ops): retsu = []: RetsuHaba 72, HyoRight 252, no ketsugo" time="0.0007113">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 no_rows page 1/1 (66 ops): gyo = []: HyoBottom = [MidashiRect.Bottom]" time="0.0004144">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 batches6_99rows_3col page 1/2 (752 ops): tate 0.8, blocks pushed to next page" time="0.002787">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 batches6_99rows_3col page 2/2 (171 ops): tate 0.8, blocks pushed to next page" time="0.0014829">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 oversize_block_97rows page 1/3 (40 ops): 95-row block: moved to page 2, then continues on page 3" time="0.0003787">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 oversize_block_97rows page 2/3 (393 ops): 95-row block: moved to page 2, then continues on page 3" time="0.0010029">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 oversize_block_97rows page 3/3 (88 ops): 95-row block: moved to page 2, then continues on page 3" time="0.0004163">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 shiki_on_next_page_65rows page 1/2 (430 ops): 65 rows * 13.5 -&gt; bottom 1048.5; formulas (135) do not fit -&gt; page 2" time="0.0029342">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 shiki_on_next_page_65rows page 2/2 (50 ops): 65 rows * 13.5 -&gt; bottom 1048.5; formulas (135) do not fit -&gt; page 2" time="0.0003387">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 long_texts_shrink page 1/1 (1163 ops): min size 5 vs 0, header / title / midashi shrink" time="0.0017895">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 header_nulls_and_empty_kaisha page 1/1 (215 ops): null decimals / empty company: those texts are not drawn" time="0.0006304">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 header_rounding page 1/1 (220 ops): FormatSuchi 2 / 3 digits round half away from zero" time="0.0012908">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="golden scenarios (page by page) &gt; RULE-156 reports how many ops were compared (zero would mean nothing was proven)" time="0.0024214">
+            <system-out>
+equivalence cases executed (layout ops): 10978 ops over 21 pages
+
+            </system-out>
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="what the golden scenarios must contain to be meaningful &gt; RULE-187 both alignments of 不合格 occur" time="0.0014728">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="what the golden scenarios must contain to be meaningful &gt; RULE-157 page counts of the scenarios (from the reference): 1 for single-page slips, 2 / 3 / 2 for 99 rows / 95-row block / formulas pushed" time="0.0002551">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutGolden.test.ts" name="what the golden scenarios must contain to be meaningful &gt; RULE-031 shrink cases occur: some text op has a font size below the standard 8 / 9 / 7 / 5" time="0.0012412">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" timestamp="2026-12-09T05:55:29.539Z" hostname="SD186W102024" tests="62" failures="0" errors="0" skipped="0" time="0.1280424">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="constants (L:35-130, T:17-27, 229-236, H:553-558; spec 3.1 / 3.2) &gt; RULE-172 / 030 / 031 / 039 the 19 dimension constants of spec 3.2 (plus paper, margins and fonts)" time="0.0034435">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="constants (L:35-130, T:17-27, 229-236, H:553-558; spec 3.1 / 3.2) &gt; RULE-187 / 186 print constants: font, title, line widths, dash, frame, 不合格" time="0.0003527">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="constants (L:35-130, T:17-27, 229-236, H:553-558; spec 3.1 / 3.2) &gt; RULE-158 the 22 formula sentences (spec 3.12) equal KEISAN_SHIKI and the C# literals the reference script checked" time="0.0129309">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="op totals and drawing order of the spec page (T:150-174, spec 3.13) &gt; RULE-156 / 186 text 501 (hand count in the reference script), line 347, rect 1" time="0.0125484">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="op totals and drawing order of the spec page (T:150-174, spec 3.13) &gt; RULE-156 every text op names the font &apos;MS Gothic&apos;" time="0.0031229">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="op totals and drawing order of the spec page (T:150-174, spec 3.13) &gt; RULE-156 order: title, page, company, 12 header items (name, value), 3 + 18 column heads, row texts, then all lines, the frame last of the table, formulas last" time="0.0020135">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="title, page, company (T:196-206, spec 3.5) &gt; RULE-032 title (40,35,747,36) 14pt centered; page &apos;P. 1&apos; (40,35,747,18) 9pt right; company (40,53,747,18) 9pt right" time="0.0054692">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="title, page, company (T:196-206, spec 3.5) &gt; RULE-157 the page number is the page&apos;s own number; page 2 of a slip adds &apos;（つづき）&apos; to the title" time="0.0025829">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="title, page, company (T:196-206, spec 3.5) &gt; RULE-032 an empty company name draws nothing (DrawMoji returns for empty text)" time="0.001718">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="header: 12 items (spec 3.4): name rect = (x, y, 56, 16), value rect from the name&apos;s right edge to item right - 3 &gt; RULE-032 出荷日付: name and value rect, 9pt, left aligned" time="0.0028755">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="header: 12 items (spec 3.4): name rect = (x, y, 56, 16), value rect from the name&apos;s right edge to item right - 3 &gt; RULE-032 施工者名: name and value rect, 9pt, left aligned" time="0.0015382">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="header: 12 items (spec 3.4): name rect = (x, y, 56, 16), value rect from the name&apos;s right edge to item right - 3 &gt; RULE-032 配合番号: name and value rect, 9pt, left aligned" time="0.0011935">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="header: 12 items (spec 3.4): name rect = (x, y, 56, 16), value rect from the name&apos;s right edge to item right - 3 &gt; RULE-032 出荷No: name and value rect, 9pt, left aligned" time="0.0019544">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="header: 12 items (spec 3.4): name rect = (x, y, 56, 16), value rect from the name&apos;s right edge to item right - 3 &gt; RULE-032 現 場 名: name and value rect, 9pt, left aligned" time="0.0020174">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="header: 12 items (spec 3.4): name rect = (x, y, 56, 16), value rect from the name&apos;s right edge to item right - 3 &gt; RULE-032 呼 び 方: name and value rect, 9pt, left aligned" time="0.00112">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="header: 12 items (spec 3.4): name rect = (x, y, 56, 16), value rect from the name&apos;s right edge to item right - 3 &gt; RULE-032 伝票No: name and value rect, 9pt, left aligned" time="0.0011115">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="header: 12 items (spec 3.4): name rect = (x, y, 56, 16), value rect from the name&apos;s right edge to item right - 3 &gt; RULE-032 車    番: name and value rect, 9pt, left aligned" time="0.0014131">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="header: 12 items (spec 3.4): name rect = (x, y, 56, 16), value rect from the name&apos;s right edge to item right - 3 &gt; RULE-032 製 造 量: name and value rect, 9pt, left aligned" time="0.0029675">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="header: 12 items (spec 3.4): name rect = (x, y, 56, 16), value rect from the name&apos;s right edge to item right - 3 &gt; RULE-032 容積割増: name and value rect, 9pt, left aligned" time="0.0012956">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="header: 12 items (spec 3.4): name rect = (x, y, 56, 16), value rect from the name&apos;s right edge to item right - 3 &gt; RULE-032 発 時 刻: name and value rect, 9pt, left aligned" time="0.0011474">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="header: 12 items (spec 3.4): name rect = (x, y, 56, 16), value rect from the name&apos;s right edge to item right - 3 &gt; RULE-032 時    刻: name and value rect, 9pt, left aligned" time="0.0017292">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="header: 12 items (spec 3.4): name rect = (x, y, 56, 16), value rect from the name&apos;s right edge to item right - 3 &gt; RULE-032 the row 3 left cell (0 - 0.25) has no item; item order is the table order" time="0.0012072">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="header: 12 items (spec 3.4): name rect = (x, y, 56, 16), value rect from the name&apos;s right edge to item right - 3 &gt; RULE-032 shipment date &apos;2026-12-09&apos; is shown as &apos;2026/12/09&apos; (yyyy-MM-dd that is a real date -&gt; yyyy/MM/dd, otherwise unchanged)" time="0.0010032">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="header: 12 items (spec 3.4): name rect = (x, y, 56, 16), value rect from the name&apos;s right edge to item right - 3 &gt; RULE-032 shipment date &apos;2026-02-30&apos; is shown as &apos;2026-02-30&apos; (yyyy-MM-dd that is a real date -&gt; yyyy/MM/dd, otherwise unchanged)" time="0.0012231">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="header: 12 items (spec 3.4): name rect = (x, y, 56, 16), value rect from the name&apos;s right edge to item right - 3 &gt; RULE-032 shipment date &apos;2026-1-1&apos; is shown as &apos;2026-1-1&apos; (yyyy-MM-dd that is a real date -&gt; yyyy/MM/dd, otherwise unchanged)" time="0.0007458">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="header: 12 items (spec 3.4): name rect = (x, y, 56, 16), value rect from the name&apos;s right edge to item right - 3 &gt; RULE-032 shipment date &apos;abc&apos; is shown as &apos;abc&apos; (yyyy-MM-dd that is a real date -&gt; yyyy/MM/dd, otherwise unchanged)" time="0.0009933">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="header: 12 items (spec 3.4): name rect = (x, y, 56, 16), value rect from the name&apos;s right edge to item right - 3 &gt; RULE-032 shipment date &apos;2026-12-01x&apos; is shown as &apos;2026-12-01x&apos; (yyyy-MM-dd that is a real date -&gt; yyyy/MM/dd, otherwise unchanged)" time="0.0011697">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="header: 12 items (spec 3.4): name rect = (x, y, 56, 16), value rect from the name&apos;s right edge to item right - 3 &gt; RULE-032 shipment date &apos;2028-02-29&apos; is shown as &apos;2028/02/29&apos; (yyyy-MM-dd that is a real date -&gt; yyyy/MM/dd, otherwise unchanged)" time="0.0010088">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="header: 12 items (spec 3.4): name rect = (x, y, 56, 16), value rect from the name&apos;s right edge to item right - 3 &gt; RULE-032 FormatSuchi: quantity 2 digits, surcharge 3 digits, half away from zero (&apos;3.755&apos; -&gt; &apos;3.76&apos;, &apos;1.0155&apos; -&gt; &apos;1.016&apos;); null -&gt; nothing drawn" time="0.0032671">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="header: 12 items (spec 3.4): name rect = (x, y, 56, 16), value rect from the name&apos;s right edge to item right - 3 &gt; RULE-032 batch times are joined by two spaces; no batch -&gt; the name only" time="0.001878">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="column heads (T:264-277, spec 3.6) &gt; RULE-155 left three heads: 材料 (40,141,160,30), 単位 (200,141,34,30), ﾊﾞｯﾁ (234,141,18,30); 8pt centered" time="0.0011364">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="column heads (T:264-277, spec 3.6) &gt; RULE-030 / 155 column i: upper (RetsuX+3, 141, 53.444, 15) name, lower (…, 156, …) bin symbol; 8pt centered; RetsuHaba = 535/9" time="0.0026892">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="rows: positions and cell rules (H:23-68, spec 3.7 - 3.9, 4.3) &gt; RULE-156 / 031 39 rows of height 13.5: Top = 171 + 13.5 * row; the last row ends at 697.5 (vertical scale 1: 526.5 &lt;= 963)" time="0.0012771">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="rows: positions and cell rules (H:23-68, spec 3.7 - 3.9, 4.3) &gt; RULE-186 headings: drawn at the first row of each block, and for each differing row; 24 heading texts, zairyo rect (43, Top, 154, 13.5), left, 8pt" time="0.0017493">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="rows: positions and cell rules (H:23-68, spec 3.7 - 3.9, 4.3) &gt; RULE-186 the second batch row of a block has no heading, but unit and batch number (rows 2 / 3: &apos;e 容積保証&apos; block)" time="0.0010404">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="rows: positions and cell rules (H:23-68, spec 3.7 - 3.9, 4.3) &gt; RULE-186 sub-heading &apos;(2.00m3)&apos; is drawn right aligned in the heading rect; unit (201.5, Top, 31, 13.5) centered; batch (235.5, Top, 15, 13.5) right" time="0.0009493">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="rows: positions and cell rules (H:23-68, spec 3.7 - 3.9, 4.3) &gt; RULE-155 / 156 ordinary cells: right aligned, (RetsuX + 3, Top, 53.444, 13.5), 8pt; 306 filled cells in 34 non-aggregate rows" time="0.0014484">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="rows: positions and cell rules (H:23-68, spec 3.7 - 3.9, 4.3) &gt; RULE-152 aggregate rows (18, 22, 23, 24, 25): 6 cells; the fine / coarse aggregate cells are merged, centered, width 3 x / 2 x RetsuHaba - 6" time="0.0015829">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="rows: positions and cell rules (H:23-68, spec 3.7 - 3.9, 4.3) &gt; RULE-152 a row that is not an aggregate row never merges, even if its cells are on aggregate columns" time="0.0013303">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="rows: positions and cell rules (H:23-68, spec 3.7 - 3.9, 4.3) &gt; RULE-156 empty / null cells are not drawn" time="0.0010746">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="不合格 (H:43-79, RULE-187) &gt; RULE-187 ordinary column: bold text, right aligned, frame x = cell right - width - 1.5, width + 3, line width 1, centered in the cell" time="0.0018204">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="不合格 (H:43-79, RULE-187) &gt; RULE-187 aggregate cell (merged, centered): frame x = left + (width - text width) / 2 - 1.5" time="0.001123">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="不合格 (H:43-79, RULE-187) &gt; RULE-187 only on a Hantei row and only for the exact text: &apos;不合格&apos; on another row, &apos; 不合格&apos;, &apos;合格&apos;, &apos;&apos; get no frame and no bold" time="0.0023279">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="不合格 (H:43-79, RULE-187) &gt; RULE-187 two failures -&gt; two frames in drawing order, each right after its own text" time="0.0019766">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="lines (H:85-128, spec 3.11 / 4.3) &gt; RULE-186 row separators: 2 thick (1.2) above TanniA (414) and GyakuYoryoHenko (522)" time="0.0009371">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="lines (H:85-128, spec 3.11 / 4.3) &gt; RULE-186 block separators: 19 thin (0.6) solid lines" time="0.0013377">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="lines (H:85-128, spec 3.11 / 4.3) &gt; RULE-186 inside a block: 17 dotted lines (0.4, dash [2, 2])" time="0.0007033">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="lines (H:85-128, spec 3.11 / 4.3) &gt; RULE-186 the line that starts the aggregate block row (Sa after TanniB) is thin, not thick; between Sa / criteria / verdict dotted" time="0.0007732">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="lines (H:85-128, spec 3.11 / 4.3) &gt; RULE-156 three vertical lines at x = 200, 234, 252 from 141 to 697.5 (0.6); column dividers x = RetsuX[1..8]" time="0.0012144">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="lines (H:85-128, spec 3.11 / 4.3) &gt; RULE-152 column dividers per row: not drawn inside an aggregate range on aggregate rows (columns 3, 4 and 6), drawn for column 2 and 5; 297 in total" time="0.0012963">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="lines (H:85-128, spec 3.11 / 4.3) &gt; RULE-156 under the heads: thick line (40,171)-(787,171) width 1.2; frame (40,141,747,556.5) width 1.2" time="0.0009151">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="formulas (T:179-193, L:239-253, spec 3.12): 22 sentences in 2 columns &gt; RULE-158 heading &apos;計算式&apos; (40, 705.5, 747, 14) 7pt left; sentence i: column i / 11, row i % 11, x = 43 | 416.5, y = 719.5 + 11 r, 367.5 x 11" time="0.0018311">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="formulas (T:179-193, L:239-253, spec 3.12): 22 sentences in 2 columns &gt; RULE-158 no formulas are drawn on a page that is not the formula page (second page of a two page slip, formulas on page 2: not on page 1)" time="0.0028906">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="shrinking of text with the fake measure (ChohyoHojo.DrawMoji, spec 3.8; RULE-039) &gt; RULE-039 a text that fits keeps the font size (&lt;= rect width); one that does not is scaled by width / textWidth" time="0.0038432">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="shrinking of text with the fake measure (ChohyoHojo.DrawMoji, spec 3.8; RULE-039) &gt; RULE-039 floor 5pt where minSize is 5 (header, headings, cells), none for 単位 / column heads (minSize 0)" time="0.0031638">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="shrinking of text with the fake measure (ChohyoHojo.DrawMoji, spec 3.8; RULE-039) &gt; RULE-039 long company name (right aligned, width 747, 9pt): 100 full-width characters -&gt; 9 * 747 / 900" time="0.0010862">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="scale to fit (L:Keisan, RULE-031 / 039, spec 3.3) &gt; RULE-031 13 columns: RetsuHaba = 535 / 13, horizontal ratio from the longest estimated text -&gt; cell font 8 * (35.154 / 50), head font 8 * (35.154 / 44.44)" time="0.0016043">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="scale to fit (L:Keisan, RULE-031 / 039, spec 3.3) &gt; RULE-031 99 rows (6 batches): vertical ratio 0.8 (963 / 1336.5 = 0.72 is floored) -&gt; row height 10.8, font 6.4; slip needs 2 pages" time="0.0009539">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="scale to fit (L:Keisan, RULE-031 / 039, spec 3.3) &gt; RULE-157 a block that does not fit moves whole to the next page, a block larger than a page splits at the bottom (95-row block: page 1 gets 89 rows, page 2 the other 6)" time="0.0018729">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="scale to fit (L:Keisan, RULE-031 / 039, spec 3.3) &gt; RULE-158 formulas that do not fit under a 65-row table get their own page: page 1 has no table, only title (つづき), header and formulas starting at y = 141" time="0.0010384">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="scale to fit (L:Keisan, RULE-031 / 039, spec 3.3) &gt; RULE-030 no printed column: RetsuHaba 72, HyoRight 252 (the ﾊﾞｯﾁ head runs to the table&apos;s right edge, frame width 212)" time="0.0003861">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/layoutHand.test.ts" name="scale to fit (L:Keisan, RULE-031 / 039, spec 3.3) &gt; RULE-156 no rows: the table is the heads only (frame bottom = 171), no row lines" time="0.0003843">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" timestamp="2026-12-09T05:55:29.554Z" hostname="SD186W102024" tests="30" failures="0" errors="0" skipped="0" time="0.3241963">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="constants (P:14-22, PD) &gt; RULE-176 zoom list: label and factor (0 = whole page), the first is the initial choice" time="0.0037121">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="getPageHyoji / maeStartPage / tsugiStartPage (P:141-171) &gt; RULE-176 startPage 0 of 0 pages -&gt; &apos;0 / 0&apos; mae=false tsugi=false insatsu=false" time="0.00092">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="getPageHyoji / maeStartPage / tsugiStartPage (P:141-171) &gt; RULE-176 startPage 0 of 1 pages -&gt; &apos;1 / 1&apos; mae=false tsugi=false insatsu=true" time="0.0003879">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="getPageHyoji / maeStartPage / tsugiStartPage (P:141-171) &gt; RULE-176 startPage 0 of 3 pages -&gt; &apos;1 / 3&apos; mae=false tsugi=true insatsu=true" time="0.000261">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="getPageHyoji / maeStartPage / tsugiStartPage (P:141-171) &gt; RULE-176 startPage 1 of 3 pages -&gt; &apos;2 / 3&apos; mae=true tsugi=true insatsu=true" time="0.000403">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="getPageHyoji / maeStartPage / tsugiStartPage (P:141-171) &gt; RULE-176 startPage 2 of 3 pages -&gt; &apos;3 / 3&apos; mae=true tsugi=false insatsu=true" time="0.0002071">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="getPageHyoji / maeStartPage / tsugiStartPage (P:141-171) &gt; RULE-176 startPage 7 of 3 pages -&gt; &apos;3 / 3&apos; mae=true tsugi=false insatsu=true" time="0.000163">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="getPageHyoji / maeStartPage / tsugiStartPage (P:141-171) &gt; RULE-176 startPage 5 of 0 pages -&gt; &apos;0 / 0&apos; mae=false tsugi=false insatsu=false" time="0.0001758">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="getPageHyoji / maeStartPage / tsugiStartPage (P:141-171) &gt; RULE-176 startPage 0 of 36 pages -&gt; &apos;1 / 36&apos; mae=false tsugi=true insatsu=true" time="0.0002088">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="getPageHyoji / maeStartPage / tsugiStartPage (P:141-171) &gt; RULE-176 previous: start 0 -&gt; 0 (never below 0)" time="0.0003116">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="getPageHyoji / maeStartPage / tsugiStartPage (P:141-171) &gt; RULE-176 previous: start 1 -&gt; 0 (never below 0)" time="0.0001224">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="getPageHyoji / maeStartPage / tsugiStartPage (P:141-171) &gt; RULE-176 previous: start 2 -&gt; 1 (never below 0)" time="0.000106">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="getPageHyoji / maeStartPage / tsugiStartPage (P:141-171) &gt; RULE-176 previous: start 5 -&gt; 4 (never below 0)" time="0.0001041">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="getPageHyoji / maeStartPage / tsugiStartPage (P:141-171) &gt; RULE-176 next: start 0 of 3 pages -&gt; 1 (only while start &lt; pages - 1)" time="0.0001563">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="getPageHyoji / maeStartPage / tsugiStartPage (P:141-171) &gt; RULE-176 next: start 1 of 3 pages -&gt; 2 (only while start &lt; pages - 1)" time="0.0001017">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="getPageHyoji / maeStartPage / tsugiStartPage (P:141-171) &gt; RULE-176 next: start 2 of 3 pages -&gt; 2 (only while start &lt; pages - 1)" time="0.0000893">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="getPageHyoji / maeStartPage / tsugiStartPage (P:141-171) &gt; RULE-176 next: start 0 of 1 pages -&gt; 0 (only while start &lt; pages - 1)" time="0.0000744">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="getPageHyoji / maeStartPage / tsugiStartPage (P:141-171) &gt; RULE-176 next: start 0 of 0 pages -&gt; 0 (only while start &lt; pages - 1)" time="0.0000822">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="getPageHyoji / maeStartPage / tsugiStartPage (P:141-171) &gt; RULE-176 next: start 4 of 3 pages -&gt; 4 (only while start &lt; pages - 1)" time="0.0000731">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="getKeikokuMessage (P:97-109, RULE-095) &gt; RULE-095 no warnings -&gt; null (also for an empty list)" time="0.0003041">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="getKeikokuMessage (P:97-109, RULE-095) &gt; RULE-095 one line per warning: &apos;{ShukkaBi} 出荷No {ShukkaNo} の伝票No {DenpyoNo}: {msg}&apos;, joined by LF after the head and one blank line" time="0.0002083">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="getKeikokuMessage (P:97-109, RULE-095) &gt; RULE-095 a slip without a cumulative count has an empty slip number" time="0.0001507">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="preparePreview (Load, P:65-82) &gt; RULE-149 two slips -&gt; ok, 2 pages, no warning" time="0.0693524">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="preparePreview (Load, P:65-82) &gt; RULE-159 the criteria flag decides 39 / 38 rows" time="0.0823458">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="preparePreview (Load, P:65-82) &gt; RULE-176 an empty list -&gt; ok with no pages (the screen then shows &apos;0 / 0&apos;)" time="0.030034">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="preparePreview (Load, P:65-82) &gt; RULE-095 a bin with values that is &apos;unused&apos; in M_BIN gives the warning text for every slip that uses it, in slip order" time="0.0341224">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="preparePreview (Load, P:65-82) &gt; RULE-なし(プレビュー画面の文言) a slip that does not exist -&gt; &apos;帳票の作成に失敗しました。\n&apos; + the calculation&apos;s message; nothing is shown at all (P:77-80)" time="0.0327141">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="preparePreview (Load, P:65-82) &gt; RULE-なし(プレビュー画面の文言) the failing slip may come first as well (the whole list fails)" time="0.0273538">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="insatsuErrorMessage (P:198-201) &gt; RULE-177 print failure text: &apos;印刷できませんでした。\n&apos; + detail" time="0.0002397">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/previewScreen.test.ts" name="the 9 distinct SQL texts of the whole Preview flow (spec 1.9 / 2.9) &gt; RULE-148 / 149 initial display + Preview button + Load issue exactly these 9 SELECT / INSERT texts (whitespace collapsed), no others" time="0.0372047">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" timestamp="2026-12-09T05:55:29.560Z" hostname="SD186W102024" tests="42" failures="0" errors="0" skipped="0" time="1.5110019">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="makeTanniryoPages: the spec example (2026-12-01, No 001-01..001-01) &gt; RULE-149 / 157 two slips -&gt; two pages, page numbers 1 and 2, one page per slip" time="0.0665817">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="makeTanniryoPages: the spec example (2026-12-01, No 001-01..001-01) &gt; RULE-156 / 186 39 rows: kinds, headings, units, batch numbers exactly as spec 3.10 / 4.3 (2 batches); the 練量 sub-headings of j and q" time="0.0414092">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="makeTanniryoPages: the spec example (2026-12-01, No 001-01..001-01) &gt; RULE-155 / 030 9 printed columns: positions, bins, names, symbols, digits (spec 4.2); totals columns are not printed" time="0.0391864">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="makeTanniryoPages: the spec example (2026-12-01, No 001-01..001-01) &gt; RULE-152 aggregate merge ranges: fine aggregate (3 columns from 2, total column 7), coarse (2 columns from 5, total column 11)" time="0.0349889">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="makeTanniryoPages: the spec example (2026-12-01, No 001-01..001-01) &gt; RULE-032 header and batch times of both slips come from the slip (08:12 / 08:16 and 08:33 / 08:37)" time="0.0361858">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="makeTanniryoPages: the spec example (2026-12-01, No 001-01..001-01) &gt; RULE-159 criteria row off -&gt; 38 rows, no HanteiKijun, all other rows in the same order; both pages" time="0.0385525">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="makeTanniryoPages: the spec example (2026-12-01, No 001-01..001-01) &gt; RULE-149 nothing matches -&gt; no pages" time="0.0318237">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="makeTanniryoPages: the spec example (2026-12-01, No 001-01..001-01) &gt; RULE-149 an empty No condition and a day range -&gt; all slips of the range in order, page numbers 1..n over all slips (T:334-342)" time="0.0615504">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="getInjiGyo (T:292-298) &gt; RULE-159 true keeps 39 rows, false drops only the HanteiKijun row" time="0.0335138">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="sample fixtures are readable and complete (fails loudly if a fixture is missing) &gt; RULE-155 36 slips, 15 distinct 出荷No (the 15 plans), layout golden present" time="0.0086842">
+            <system-out>
+equivalence cases executed (print data): 30 出荷No runs over 36 slips
+
+            </system-out>
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = true (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-01 001-01" time="0.032144">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = true (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-01 001-02" time="0.0352941">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = true (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-01 002-01" time="0.0389567">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = true (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-02 001-01" time="0.0351481">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = true (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-02 002-01" time="0.0326672">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = true (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-02 003-01" time="0.0381266">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = true (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-03 001-01" time="0.0349598">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = true (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-03 002-01" time="0.0327857">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = true (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-03 002-02" time="0.0331613">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = true (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-04 001-01" time="0.0409637">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = true (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-04 002-01" time="0.0340387">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = true (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-04 003-01" time="0.031317">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = true (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-07 001-01" time="0.0344228">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = true (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-07 002-01" time="0.0310626">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = true (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-07 003-01" time="0.028721">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = false (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-01 001-01" time="0.0286528">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = false (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-01 001-02" time="0.0336198">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = false (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-01 002-01" time="0.034253">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = false (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-02 001-01" time="0.0365326">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = false (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-02 002-01" time="0.0380676">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = false (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-02 003-01" time="0.0373513">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = false (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-03 001-01" time="0.0353312">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = false (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-03 002-01" time="0.0346539">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = false (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-03 002-02" time="0.0347437">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = false (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-04 001-01" time="0.0356228">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = false (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-04 002-01" time="0.0378442">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = false (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-04 003-01" time="0.0422241">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = false (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-07 001-01" time="0.0425756">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = false (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-07 002-01" time="0.0318206">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="every sample 出荷No, criteria row printed = false (structure: rows = 9 + 15 x batches - (0|1), columns, pages) &gt; RULE-156 / 155 / 157 2026-12-07 003-01" time="0.0302751">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="a slip with 6 batches (99 rows) needs 2 pages &gt; RULE-157 / 031 99 rows -&gt; 2 pages (page count from the reference: vertical scale 0.8, blocks pushed to page 2); page numbers 1, 2; kekkaPage 0, 1" time="0.0312267">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/printPages.test.ts" name="a slip with 6 batches (99 rows) needs 2 pages &gt; RULE-159 / 157 criteria row off: 98 rows, still 2 pages" time="0.0360118">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoPrint/src/test/renderPdf.test.ts" timestamp="2026-12-09T05:55:29.568Z" hostname="SD186W102024" tests="6" failures="0" errors="0" skipped="0" time="1.0103173">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/renderPdf.test.ts" name="renderTanniryoPdf &gt; RULE-157 two slips -&gt; &apos;%PDF&apos; header, a Uint8Array, 2 PDF pages" time="0.2159428">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/renderPdf.test.ts" name="renderTanniryoPdf &gt; RULE-157 all 36 sample slips -&gt; 36 PDF pages" time="0.5505628">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/renderPdf.test.ts" name="renderTanniryoPdf &gt; RULE-172 every page is A4 portrait (595.28 x 841.89 pt, +-0.5)" time="0.0947817">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/renderPdf.test.ts" name="renderTanniryoPdf &gt; RULE-なし(PDF) the font may come from the environment variable SHUKKA_FONT_PATH when no option is given" time="0.0854636">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/renderPdf.test.ts" name="renderTanniryoPdf &gt; RULE-なし(PDF) SHUKKA_FONT_PATH points to a missing file -&gt; rejects with an Error that names the variable and the path (no silent fallback)" time="0.0308282">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/renderPdf.test.ts" name="renderTanniryoPdf &gt; RULE-なし(PDF) options.fontPath to a missing file -&gt; rejects with an Error naming the path (options win over the environment)" time="0.0305334">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" timestamp="2026-12-09T05:55:29.570Z" hostname="SD186W102024" tests="127" failures="0" errors="0" skipped="0" time="0.0284383">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="constants (J:12-15, C:11-14, JD) &gt; RULE-088 item names, digit range, max lengths, title" time="0.0040847">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="validateJoken: all valid &gt; RULE-088 valid input -&gt; ok with Dec criteria and numeric digits; empty No range is allowed" time="0.0012306">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="validateJoken: all valid &gt; RULE-088 criteria keep their value: &apos; 2.50 &apos; -&gt; 2.5, &apos;.5&apos; -&gt; 0.5, &apos;1.&apos; -&gt; 1, &apos;0&apos; -&gt; 0; digits &apos; 2 &apos; -&gt; 2" time="0.0005163">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="validateJoken: all valid &gt; RULE-088 same day is allowed (C:54 uses &gt;), range with both No filled and ordered" time="0.0003262">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 1: shukkaBi (C:52-59, J:144) &gt; RULE-088 from &gt; to -&gt; message, focus shukkaBiFrom" time="0.0002843">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 1: shukkaBi (C:52-59, J:144) &gt; RULE-088 checkShukkaBi(2026-12-02, 2026-12-01) -&gt; 出荷日の開始が終了より後になっています。" time="0.0002147">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 1: shukkaBi (C:52-59, J:144) &gt; RULE-088 checkShukkaBi(2027-01-01, 2026-12-31) -&gt; 出荷日の開始が終了より後になっています。" time="0.0001493">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 1: shukkaBi (C:52-59, J:144) &gt; RULE-088 checkShukkaBi(2026-12-01, 2026-12-01) -&gt; null" time="0.000196">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 1: shukkaBi (C:52-59, J:144) &gt; RULE-088 checkShukkaBi(2026-12-01, 2026-12-02) -&gt; null" time="0.0002491">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 1: shukkaBi (C:52-59, J:144) &gt; RULE-088 date error wins over every later error" time="0.000505">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;001&apos; is a valid form" time="0.000285">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;999&apos; is a valid form" time="0.0001236">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;000&apos; is a valid form" time="0.0001319">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;001-01&apos; is a valid form" time="0.0002594">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;001-01-02&apos; is a valid form" time="0.0001309">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;001-100&apos; is a valid form" time="0.0000928">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;001-00&apos; is a valid form" time="0.0000926">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;001-150-999&apos; is a valid form" time="0.0000765">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;001-01-100&apos; is a valid form" time="0.0001056">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos; 001-01 &apos; is a valid form" time="0.0000831">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;　001　&apos; is a valid form" time="0.0000821">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;	001
+&apos; is a valid form" time="0.0000892">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;1&apos; -&gt; form message, focus shukkaNoFrom" time="0.0001706">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;01&apos; -&gt; form message, focus shukkaNoFrom" time="0.0000935">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;0011&apos; -&gt; form message, focus shukkaNoFrom" time="0.0000981">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;001-&apos; -&gt; form message, focus shukkaNoFrom" time="0.0000912">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;001-1&apos; -&gt; form message, focus shukkaNoFrom" time="0.000104">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;001-01-1&apos; -&gt; form message, focus shukkaNoFrom" time="0.0000844">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;001-01-02-03&apos; -&gt; form message, focus shukkaNoFrom" time="0.0000886">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;001-1000&apos; -&gt; form message, focus shukkaNoFrom" time="0.0009921">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;001-01-1000&apos; -&gt; form message, focus shukkaNoFrom" time="0.0003394">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;001_01&apos; -&gt; form message, focus shukkaNoFrom" time="0.0000966">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;001/01&apos; -&gt; form message, focus shukkaNoFrom" time="0.0000768">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;abc&apos; -&gt; form message, focus shukkaNoFrom" time="0.0000726">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;００１&apos; -&gt; form message, focus shukkaNoFrom" time="0.0001343">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;001-０１&apos; -&gt; form message, focus shukkaNoFrom" time="0.0001054">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;001 -01&apos; -&gt; form message, focus shukkaNoFrom" time="0.000069">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;001-01 -02&apos; -&gt; form message, focus shukkaNoFrom" time="0.0000843">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;+001&apos; -&gt; form message, focus shukkaNoFrom" time="0.0000631">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 &apos;001.01&apos; -&gt; form message, focus shukkaNoFrom" time="0.0000608">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 a bad TO also moves the focus to FROM (J:152)" time="0.0001222">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 blank No (&apos;&apos;, &apos;&apos;) = no condition -&gt; null" time="0.0000845">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 blank No (&apos;   &apos;, &apos;  &apos;) = no condition -&gt; null" time="0.0000536">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 blank No (&apos;　&apos;, &apos;	&apos;) = no condition -&gt; null" time="0.0000521">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 blank FROM with a bad TO still reports the form (the loop checks every non-blank one)" time="0.0000763">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2a: shukkaNo form (C:70-79, 94-97) &gt; RULE-088 the form is checked before the order: (&apos;002&apos;, &apos;x&apos;) -&gt; form message" time="0.0000905">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2b: shukkaNo order (C:80-90): CompareOrdinal over the shorter length, only when both are filled &gt; RULE-088 checkShukkaNo(&apos;001&apos;, &apos;001&apos;) -&gt; error=false" time="0.0001037">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2b: shukkaNo order (C:80-90): CompareOrdinal over the shorter length, only when both are filled &gt; RULE-088 checkShukkaNo(&apos;001&apos;, &apos;002&apos;) -&gt; error=false" time="0.0000705">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2b: shukkaNo order (C:80-90): CompareOrdinal over the shorter length, only when both are filled &gt; RULE-088 checkShukkaNo(&apos;002&apos;, &apos;001&apos;) -&gt; error=true" time="0.0000773">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2b: shukkaNo order (C:80-90): CompareOrdinal over the shorter length, only when both are filled &gt; RULE-088 checkShukkaNo(&apos;002-01&apos;, &apos;002&apos;) -&gt; error=false" time="0.0000571">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2b: shukkaNo order (C:80-90): CompareOrdinal over the shorter length, only when both are filled &gt; RULE-088 checkShukkaNo(&apos;002&apos;, &apos;002-01&apos;) -&gt; error=false" time="0.0000511">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2b: shukkaNo order (C:80-90): CompareOrdinal over the shorter length, only when both are filled &gt; RULE-088 checkShukkaNo(&apos;002-02&apos;, &apos;002&apos;) -&gt; error=false" time="0.0000513">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2b: shukkaNo order (C:80-90): CompareOrdinal over the shorter length, only when both are filled &gt; RULE-088 checkShukkaNo(&apos;001-02&apos;, &apos;001-01&apos;) -&gt; error=true" time="0.0000517">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2b: shukkaNo order (C:80-90): CompareOrdinal over the shorter length, only when both are filled &gt; RULE-088 checkShukkaNo(&apos;001-01&apos;, &apos;001-02&apos;) -&gt; error=false" time="0.0000514">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2b: shukkaNo order (C:80-90): CompareOrdinal over the shorter length, only when both are filled &gt; RULE-088 checkShukkaNo(&apos;001-01-02&apos;, &apos;001-01-01&apos;) -&gt; error=true" time="0.0014454">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2b: shukkaNo order (C:80-90): CompareOrdinal over the shorter length, only when both are filled &gt; RULE-088 checkShukkaNo(&apos;001-01-01&apos;, &apos;001-01-01&apos;) -&gt; error=false" time="0.0001151">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2b: shukkaNo order (C:80-90): CompareOrdinal over the shorter length, only when both are filled &gt; RULE-088 checkShukkaNo(&apos;001-01-02&apos;, &apos;001-01&apos;) -&gt; error=false" time="0.000068">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2b: shukkaNo order (C:80-90): CompareOrdinal over the shorter length, only when both are filled &gt; RULE-088 checkShukkaNo(&apos;001-01&apos;, &apos;001-01-02&apos;) -&gt; error=false" time="0.0000595">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2b: shukkaNo order (C:80-90): CompareOrdinal over the shorter length, only when both are filled &gt; RULE-088 checkShukkaNo(&apos;001-02&apos;, &apos;001-01-05&apos;) -&gt; error=true" time="0.0000576">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2b: shukkaNo order (C:80-90): CompareOrdinal over the shorter length, only when both are filled &gt; RULE-088 checkShukkaNo(&apos;001-99&apos;, &apos;001-100&apos;) -&gt; error=true" time="0.0000562">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2b: shukkaNo order (C:80-90): CompareOrdinal over the shorter length, only when both are filled &gt; RULE-088 checkShukkaNo(&apos;001-100&apos;, &apos;001-99&apos;) -&gt; error=false" time="0.0000527">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2b: shukkaNo order (C:80-90): CompareOrdinal over the shorter length, only when both are filled &gt; RULE-088 checkShukkaNo(&apos; 002 &apos;, &apos;001&apos;) -&gt; error=true" time="0.0000593">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2b: shukkaNo order (C:80-90): CompareOrdinal over the shorter length, only when both are filled &gt; RULE-088 checkShukkaNo(&apos;001&apos;, &apos; 002 &apos;) -&gt; error=false" time="0.0000714">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2b: shukkaNo order (C:80-90): CompareOrdinal over the shorter length, only when both are filled &gt; RULE-088 checkShukkaNo(&apos;010&apos;, &apos;009&apos;) -&gt; error=true" time="0.0000521">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2b: shukkaNo order (C:80-90): CompareOrdinal over the shorter length, only when both are filled &gt; RULE-088 checkShukkaNo(&apos;999&apos;, &apos;000&apos;) -&gt; error=true" time="0.0000532">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2b: shukkaNo order (C:80-90): CompareOrdinal over the shorter length, only when both are filled &gt; RULE-088 checkShukkaNo(&apos;000&apos;, &apos;999&apos;) -&gt; error=false" time="0.000051">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2b: shukkaNo order (C:80-90): CompareOrdinal over the shorter length, only when both are filled &gt; RULE-088 order error -&gt; focus shukkaNoFrom" time="0.0001279">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 2b: shukkaNo order (C:80-90): CompareOrdinal over the shorter length, only when both are filled &gt; RULE-088 one side only never gives an order error" time="0.0001186">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun rejects empty &apos;&apos;" time="0.0001184">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun rejects spaces &apos;   &apos;" time="0.0000548">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun rejects U+3000 &apos;　&apos;" time="0.0000483">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun rejects minus &apos;-1&apos;" time="0.0000481">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun rejects minus zero &apos;-0&apos;" time="0.0000467">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun rejects plus &apos;+1&apos;" time="0.0000467">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun rejects letters &apos;abc&apos;" time="0.0000465">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun rejects thousands sep &apos;1,0&apos;" time="0.0000469">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun rejects comma as decimal &apos;1,5&apos;" time="0.000049">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun rejects exponent &apos;1e2&apos;" time="0.0000546">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun rejects two points &apos;1.2.3&apos;" time="0.0000507">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun rejects only point &apos;.&apos;" time="0.0000499">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun rejects inner space &apos;1 0&apos;" time="0.0000476">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun rejects full-width digit &apos;１&apos;" time="0.0001313">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun rejects percent &apos;1%&apos;" time="0.0000711">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun rejects hex &apos;0x1&apos;" time="0.0000875">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun(&apos;0&apos;) -&gt; 0" time="0.0001229">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun(&apos;1&apos;) -&gt; 1" time="0.0000636">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun(&apos;0.5&apos;) -&gt; 0.5" time="0.0004212">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun(&apos;2.50&apos;) -&gt; 2.5" time="0.0001007">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun(&apos;1.&apos;) -&gt; 1" time="0.0000635">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun(&apos;.5&apos;) -&gt; 0.5" time="0.0000583">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun(&apos; 3 &apos;) -&gt; 3" time="0.0000572">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun(&apos;	3	&apos;) -&gt; 3" time="0.0002487">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun(&apos;000.1&apos;) -&gt; 0.1" time="0.000097">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun(&apos;99999&apos;) -&gt; 99999" time="0.0000768">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 tryParseKijun(null) -&gt; null" time="0.0000899">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 item 0 bad -&gt; its name and focus kijunNaN; items before it are not blamed" time="0.0002067">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 item 1 bad -&gt; its name and focus kijunNaN; items before it are not blamed" time="0.0000938">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 item 2 bad -&gt; its name and focus kijunNaN; items before it are not blamed" time="0.0000821">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 item 3 bad -&gt; its name and focus kijunNaN; items before it are not blamed" time="0.0000786">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 item 4 bad -&gt; its name and focus kijunNaN; items before it are not blamed" time="0.0000766">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 item 5 bad -&gt; its name and focus kijunNaN; items before it are not blamed" time="0.0000956">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 first bad item wins: kijun2 and kijun5 bad -&gt; kijun2 (混和材)" time="0.0001036">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 3: criteria x 6 (C:18-32, J:154-160) &gt; RULE-088 criteria are checked after the No range and before the digits" time="0.0001744">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 tryParseGosaKeta(&apos;0&apos;) -&gt; 0" time="0.0001232">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 tryParseGosaKeta(&apos;1&apos;) -&gt; 1" time="0.0000573">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 tryParseGosaKeta(&apos;2&apos;) -&gt; 2" time="0.000051">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 tryParseGosaKeta(&apos; 1 &apos;) -&gt; 1" time="0.0000503">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 tryParseGosaKeta(&apos;00&apos;) -&gt; 0" time="0.0000524">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 tryParseGosaKeta(&apos;02&apos;) -&gt; 2" time="0.0000525">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 tryParseGosaKeta(&apos;	2&apos;) -&gt; 2" time="0.0000585">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 tryParseGosaKeta rejects empty &apos;&apos;" time="0.0000771">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 tryParseGosaKeta rejects spaces &apos; &apos;" time="0.0000674">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 tryParseGosaKeta rejects 3 &apos;3&apos;" time="0.000051">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 tryParseGosaKeta rejects -1 &apos;-1&apos;" time="0.0000505">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 tryParseGosaKeta rejects +1 &apos;+1&apos;" time="0.0000517">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 tryParseGosaKeta rejects 1.0 &apos;1.0&apos;" time="0.0000478">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 tryParseGosaKeta rejects 1.5 &apos;1.5&apos;" time="0.0001784">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 tryParseGosaKeta rejects letters &apos;a&apos;" time="0.0001084">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 tryParseGosaKeta rejects full-width &apos;１&apos;" time="0.0001497">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 tryParseGosaKeta rejects huge &apos;99999999999&apos;" time="0.00007">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 tryParseGosaKeta rejects two digits &apos;12&apos;" time="0.0000526">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 tryParseGosaKeta(null) -&gt; null" time="0.0001104">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 validateJoken gosaKeta &apos;&apos; -&gt; message with U+FF5E, focus gosaKeta" time="0.0002127">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 validateJoken gosaKeta &apos;3&apos; -&gt; message with U+FF5E, focus gosaKeta" time="0.0001036">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 validateJoken gosaKeta &apos;-1&apos; -&gt; message with U+FF5E, focus gosaKeta" time="0.0000884">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="stage 4: digits of the difference (C:38-47, J:162-166) &gt; RULE-088 validateJoken gosaKeta &apos;x&apos; -&gt; message with U+FF5E, focus gosaKeta" time="0.0001051">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoPrint/src/test/validateJoken.test.ts" name="validateJoken does not touch isKijunInji and never throws on blank input &gt; RULE-088 isKijunInji is not validated (a check box)" time="0.0003347">
+        </testcase>
+    </testsuite>
+</testsuites>

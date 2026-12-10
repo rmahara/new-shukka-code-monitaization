@@ -1,0 +1,195 @@
+[
+  {
+    "id": "FG0001",
+    "result": {
+      "shukkaBi": "2099-12-31",
+      "shukkaNo": 2147483647,
+      "edaban": 2147483647,
+      "bangou": "2147483647-2147483647"
+    }
+  },
+  {
+    "id": "FG0002",
+    "result": null
+  },
+  {
+    "id": "FG0003",
+    "result": null
+  },
+  {
+    "id": "FG0004",
+    "result": {
+      "shukkaBi": "2099-12-31",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "bangou": "001-01"
+    }
+  },
+  {
+    "id": "FG0005",
+    "result": null
+  },
+  {
+    "id": "FG0006",
+    "result": null
+  },
+  {
+    "id": "FG0007",
+    "result": null
+  },
+  {
+    "id": "FG0008",
+    "result": null
+  },
+  {
+    "id": "FG0009",
+    "result": {
+      "shukkaBi": "2099-12-31",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "bangou": "001-01"
+    }
+  },
+  {
+    "id": "FG0010",
+    "result": null
+  },
+  {
+    "id": "FG0011",
+    "result": null
+  },
+  {
+    "id": "FG0012",
+    "result": {
+      "shukkaBi": "2099-12-31",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "bangou": "001-01"
+    }
+  },
+  {
+    "id": "FG0013",
+    "result": null
+  },
+  {
+    "id": "FG0014",
+    "result": null
+  },
+  {
+    "id": "FG0015",
+    "result": null
+  },
+  {
+    "id": "FG0016",
+    "result": null
+  },
+  {
+    "id": "FG0017",
+    "result": null
+  },
+  {
+    "id": "FG0018",
+    "result": null
+  },
+  {
+    "id": "FG0019",
+    "result": null
+  },
+  {
+    "id": "FG0020",
+    "result": null
+  },
+  {
+    "id": "FG0021",
+    "result": {
+      "shukkaBi": "2000-01-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2147483647,
+      "bangou": "001-01-2147483647",
+      "denpyoNo": "2147483647",
+      "hyoji": "出荷No 001-01 の伝票No 2147483647",
+      "yoteiBangou": "001-01"
+    }
+  },
+  {
+    "id": "FG0022",
+    "result": {
+      "shukkaBi": "2000-01-01",
+      "shukkaNo": 2147483647,
+      "edaban": 2147483647,
+      "ruikeiDaisu": 2147483647,
+      "bangou": "2147483647-2147483647-2147483647",
+      "denpyoNo": "2147483647",
+      "hyoji": "出荷No 2147483647-2147483647 の伝票No 2147483647",
+      "yoteiBangou": "2147483647-2147483647"
+    }
+  },
+  {
+    "id": "FG0023",
+    "result": null
+  },
+  {
+    "id": "FG0024",
+    "result": {
+      "shukkaBi": "2000-01-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 1,
+      "bangou": "001-01-01",
+      "denpyoNo": "1",
+      "hyoji": "出荷No 001-01 の伝票No 1",
+      "yoteiBangou": "001-01"
+    }
+  },
+  {
+    "id": "FG0025",
+    "result": null
+  },
+  {
+    "id": "FG0026",
+    "result": null
+  },
+  {
+    "id": "FG0027",
+    "result": null
+  },
+  {
+    "id": "FG0028",
+    "result": {
+      "shukkaBi": "2000-01-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 1,
+      "bangou": "001-01-01",
+      "denpyoNo": "1",
+      "hyoji": "出荷No 001-01 の伝票No 1",
+      "yoteiBangou": "001-01"
+    }
+  },
+  {
+    "id": "FG0029",
+    "result": null
+  },
+  {
+    "id": "FG0030",
+    "result": null
+  },
+  {
+    "id": "FG0031",
+    "result": null
+  },
+  {
+    "id": "FG0032",
+    "result": {
+      "shukkaBi": "2000-01-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 1,
+      "bangou": "001-01-01",
+      "denpyoNo": "1",
+      "hyoji": "出荷No 001-01 の伝票No 1",
+      "yoteiBangou": "001-01"
+    }
+  }
+]

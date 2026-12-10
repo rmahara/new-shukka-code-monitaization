@@ -1,0 +1,214 @@
+{
+  "system": "legacy-shukka",
+  "legacy": {
+    "label": "C# .NET 10 (harness/Tanniryo)"
+  },
+  "new": {
+    "label": "TypeScript (modernized/legacy-shukka/Report)"
+  },
+  "cases": [
+    {
+      "id": "tanniryo-binretsu-f12",
+      "input": "F12",
+      "title": "fresh tanniryo-binretsu-f12",
+      "legacy": "fresh/legacy/tanniryo-binretsu-f12.json",
+      "new": "fresh/new/tanniryo-binretsu-f12.json"
+    },
+    {
+      "id": "tanniryo-format-f15",
+      "input": "F15",
+      "title": "fresh tanniryo-format-f15",
+      "legacy": "fresh/legacy/tanniryo-format-f15.json",
+      "new": "fresh/new/tanniryo-format-f15.json"
+    },
+    {
+      "id": "tanniryo-keisan-f01-raw",
+      "input": "F01",
+      "title": "fresh tanniryo-keisan-f01-raw",
+      "legacy": "fresh/legacy/tanniryo-keisan-f01-raw.json",
+      "new": "fresh/new/tanniryo-keisan-f01-raw.json"
+    },
+    {
+      "id": "tanniryo-keisan-f01",
+      "input": "F01",
+      "title": "fresh tanniryo-keisan-f01",
+      "legacy": "fresh/legacy/tanniryo-keisan-f01.json",
+      "new": "fresh/new/tanniryo-keisan-f01.json"
+    },
+    {
+      "id": "tanniryo-keisan-f02-raw",
+      "input": "F02",
+      "title": "fresh tanniryo-keisan-f02-raw",
+      "legacy": "fresh/legacy/tanniryo-keisan-f02-raw.json",
+      "new": "fresh/new/tanniryo-keisan-f02-raw.json"
+    },
+    {
+      "id": "tanniryo-keisan-f02",
+      "input": "F02",
+      "title": "fresh tanniryo-keisan-f02",
+      "legacy": "fresh/legacy/tanniryo-keisan-f02.json",
+      "new": "fresh/new/tanniryo-keisan-f02.json"
+    },
+    {
+      "id": "tanniryo-keisan-f03-raw",
+      "input": "F03",
+      "title": "fresh tanniryo-keisan-f03-raw",
+      "legacy": "fresh/legacy/tanniryo-keisan-f03-raw.json",
+      "new": "fresh/new/tanniryo-keisan-f03-raw.json"
+    },
+    {
+      "id": "tanniryo-keisan-f03",
+      "input": "F03",
+      "title": "fresh tanniryo-keisan-f03",
+      "legacy": "fresh/legacy/tanniryo-keisan-f03.json",
+      "new": "fresh/new/tanniryo-keisan-f03.json"
+    },
+    {
+      "id": "tanniryo-keisan-f04-raw",
+      "input": "F04",
+      "title": "fresh tanniryo-keisan-f04-raw",
+      "legacy": "fresh/legacy/tanniryo-keisan-f04-raw.json",
+      "new": "fresh/new/tanniryo-keisan-f04-raw.json"
+    },
+    {
+      "id": "tanniryo-keisan-f04",
+      "input": "F04",
+      "title": "fresh tanniryo-keisan-f04",
+      "legacy": "fresh/legacy/tanniryo-keisan-f04.json",
+      "new": "fresh/new/tanniryo-keisan-f04.json"
+    },
+    {
+      "id": "tanniryo-keisan-f05-raw",
+      "input": "F05",
+      "title": "fresh tanniryo-keisan-f05-raw",
+      "legacy": "fresh/legacy/tanniryo-keisan-f05-raw.json",
+      "new": "fresh/new/tanniryo-keisan-f05-raw.json"
+    },
+    {
+      "id": "tanniryo-keisan-f05",
+      "input": "F05",
+      "title": "fresh tanniryo-keisan-f05",
+      "legacy": "fresh/legacy/tanniryo-keisan-f05.json",
+      "new": "fresh/new/tanniryo-keisan-f05.json"
+    },
+    {
+      "id": "tanniryo-keisan-f06-raw",
+      "input": "F06",
+      "title": "fresh tanniryo-keisan-f06-raw",
+      "legacy": "fresh/legacy/tanniryo-keisan-f06-raw.json",
+      "new": "fresh/new/tanniryo-keisan-f06-raw.json"
+    },
+    {
+      "id": "tanniryo-keisan-f06",
+      "input": "F06",
+      "title": "fresh tanniryo-keisan-f06",
+      "legacy": "fresh/legacy/tanniryo-keisan-f06.json",
+      "new": "fresh/new/tanniryo-keisan-f06.json"
+    },
+    {
+      "id": "tanniryo-keisan-f07-raw",
+      "input": "F07",
+      "title": "fresh tanniryo-keisan-f07-raw",
+      "legacy": "fresh/legacy/tanniryo-keisan-f07-raw.json",
+      "new": "fresh/new/tanniryo-keisan-f07-raw.json"
+    },
+    {
+      "id": "tanniryo-keisan-f07",
+      "input": "F07",
+      "title": "fresh tanniryo-keisan-f07",
+      "legacy": "fresh/legacy/tanniryo-keisan-f07.json",
+      "new": "fresh/new/tanniryo-keisan-f07.json"
+    },
+    {
+      "id": "tanniryo-keisan-f08-raw",
+      "input": "F08",
+      "title": "fresh tanniryo-keisan-f08-raw",
+      "legacy": "fresh/legacy/tanniryo-keisan-f08-raw.json",
+      "new": "fresh/new/tanniryo-keisan-f08-raw.json"
+    },
+    {
+      "id": "tanniryo-keisan-f08",
+      "input": "F08",
+      "title": "fresh tanniryo-keisan-f08",
+      "legacy": "fresh/legacy/tanniryo-keisan-f08.json",
+      "new": "fresh/new/tanniryo-keisan-f08.json"
+    },
+    {
+      "id": "tanniryo-keisan-f09-raw",
+      "input": "F09",
+      "title": "fresh tanniryo-keisan-f09-raw",
+      "legacy": "fresh/legacy/tanniryo-keisan-f09-raw.json",
+      "new": "fresh/new/tanniryo-keisan-f09-raw.json"
+    },
+    {
+      "id": "tanniryo-keisan-f09",
+      "input": "F09",
+      "title": "fresh tanniryo-keisan-f09",
+      "legacy": "fresh/legacy/tanniryo-keisan-f09.json",
+      "new": "fresh/new/tanniryo-keisan-f09.json"
+    },
+    {
+      "id": "tanniryo-keisan-f10-raw",
+      "input": "F10",
+      "title": "fresh tanniryo-keisan-f10-raw",
+      "legacy": "fresh/legacy/tanniryo-keisan-f10-raw.json",
+      "new": "fresh/new/tanniryo-keisan-f10-raw.json"
+    },
+    {
+      "id": "tanniryo-keisan-f10",
+      "input": "F10",
+      "title": "fresh tanniryo-keisan-f10",
+      "legacy": "fresh/legacy/tanniryo-keisan-f10.json",
+      "new": "fresh/new/tanniryo-keisan-f10.json"
+    },
+    {
+      "id": "tanniryo-keisan-f11-raw",
+      "input": "F11",
+      "title": "fresh tanniryo-keisan-f11-raw",
+      "legacy": "fresh/legacy/tanniryo-keisan-f11-raw.json",
+      "new": "fresh/new/tanniryo-keisan-f11-raw.json"
+    },
+    {
+      "id": "tanniryo-keisan-f11",
+      "input": "F11",
+      "title": "fresh tanniryo-keisan-f11",
+      "legacy": "fresh/legacy/tanniryo-keisan-f11.json",
+      "new": "fresh/new/tanniryo-keisan-f11.json"
+    },
+    {
+      "id": "tanniryo-list-f16",
+      "input": "F16",
+      "title": "fresh tanniryo-list-f16",
+      "legacy": "fresh/legacy/tanniryo-list-f16.json",
+      "new": "fresh/new/tanniryo-list-f16.json"
+    },
+    {
+      "id": "tanniryo-sakusei-sql-f13-raw",
+      "input": "F13",
+      "title": "fresh tanniryo-sakusei-sql-f13-raw",
+      "legacy": "fresh/legacy/tanniryo-sakusei-sql-f13-raw.json",
+      "new": "fresh/new/tanniryo-sakusei-sql-f13-raw.json"
+    },
+    {
+      "id": "tanniryo-sakusei-sql-f13",
+      "input": "F13",
+      "title": "fresh tanniryo-sakusei-sql-f13",
+      "legacy": "fresh/legacy/tanniryo-sakusei-sql-f13.json",
+      "new": "fresh/new/tanniryo-sakusei-sql-f13.json"
+    },
+    {
+      "id": "tanniryo-sakusei-sql-f14-raw",
+      "input": "F14",
+      "title": "fresh tanniryo-sakusei-sql-f14-raw",
+      "legacy": "fresh/legacy/tanniryo-sakusei-sql-f14-raw.json",
+      "new": "fresh/new/tanniryo-sakusei-sql-f14-raw.json"
+    },
+    {
+      "id": "tanniryo-sakusei-sql-f14",
+      "input": "F14",
+      "title": "fresh tanniryo-sakusei-sql-f14",
+      "legacy": "fresh/legacy/tanniryo-sakusei-sql-f14.json",
+      "new": "fresh/new/tanniryo-sakusei-sql-f14.json"
+    }
+  ]
+}

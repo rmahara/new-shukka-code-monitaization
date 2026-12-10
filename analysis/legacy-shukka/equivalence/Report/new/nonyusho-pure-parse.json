@@ -1,0 +1,141 @@
+[
+  {
+    "id": "exp-input",
+    "result": {
+      "value": "100",
+      "text": "100.00"
+    }
+  },
+  {
+    "id": "whitespace-input",
+    "result": {
+      "value": "3.5",
+      "text": "3.50"
+    }
+  },
+  {
+    "id": "empty-string-ryo",
+    "result": {
+      "value": "0",
+      "text": "0.00"
+    }
+  },
+  {
+    "id": "plus-sign",
+    "result": {
+      "value": "3.5",
+      "text": "3.50"
+    }
+  },
+  {
+    "id": "leading-dot",
+    "error": "FormatException"
+  },
+  {
+    "id": "trailing-dot",
+    "error": "FormatException"
+  },
+  {
+    "id": "thousands",
+    "error": "FormatException"
+  },
+  {
+    "id": "invalid-text",
+    "error": "FormatException"
+  },
+  {
+    "id": "pt-w1e2-c4e2",
+    "result": {
+      "value": "25",
+      "text": "25.0"
+    }
+  },
+  {
+    "id": "pt-w 172.0 -c302 ",
+    "result": {
+      "value": "57",
+      "text": "57.0"
+    }
+  },
+  {
+    "id": "pt-w172,0-c302",
+    "error": "FormatException"
+  },
+  {
+    "id": "pt-wabc-c302",
+    "error": "FormatException"
+  },
+  {
+    "id": "pt-w172-cabc",
+    "error": "FormatException"
+  },
+  {
+    "id": "pt-w+172-c+302",
+    "result": {
+      "value": "57",
+      "text": "57.0"
+    }
+  },
+  {
+    "id": "pt-w.5-c.5",
+    "error": "FormatException"
+  },
+  {
+    "id": "pt-w5.-c5.",
+    "error": "FormatException"
+  },
+  {
+    "id": "pt-w-c302",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "pt-w172-c",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "pt-w1e2-c1e2-k1e1",
+    "result": {
+      "value": "90.9",
+      "text": "90.9"
+    }
+  },
+  {
+    "id": "pt-wabc-c1-k1",
+    "error": "FormatException"
+  },
+  {
+    "id": "pt-w1-cabc-k1",
+    "error": "FormatException"
+  },
+  {
+    "id": "pt-w1-c1-kabc",
+    "error": "FormatException"
+  },
+  {
+    "id": "pt-w1-c1-k",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "pt-w1-c1-k 5 ",
+    "result": {
+      "value": "16.7",
+      "text": "16.7"
+    }
+  },
+  {
+    "id": "pt-w-c1-k1",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  }
+]

@@ -1,0 +1,111 @@
+{
+  "system": "legacy-shukka",
+  "legacy": {
+    "label": "C# .NET 10 (net10.0-windows)",
+    "command": "dotnet run harness/Nonyusho (Report/fresh/inputs -> fresh/legacy)"
+  },
+  "new": {
+    "label": "TypeScript (vitest)",
+    "command": "npx vitest run --config vitest.equiv.config.ts analysis/legacy-shukka/equivalence/runners/nonyusho.equiv.test.ts"
+  },
+  "cases": [
+    {
+      "id": "nonyusho-fresh-01-ruikei-spec",
+      "title": "新旧比較 納入書データ(fresh) fresh-01-ruikei-spec (4 入力)",
+      "legacy": "fresh/legacy/nonyusho-fresh-01-ruikei-spec.json",
+      "new": "fresh/new/nonyusho-fresh-01-ruikei-spec.json",
+      "input": "nonyusho-fresh-01-ruikei-spec"
+    },
+    {
+      "id": "nonyusho-fresh-02-ruikei-order",
+      "title": "新旧比較 納入書データ(fresh) fresh-02-ruikei-order (5 入力)",
+      "legacy": "fresh/legacy/nonyusho-fresh-02-ruikei-order.json",
+      "new": "fresh/new/nonyusho-fresh-02-ruikei-order.json",
+      "input": "nonyusho-fresh-02-ruikei-order"
+    },
+    {
+      "id": "nonyusho-fresh-03-mizucement",
+      "title": "新旧比較 納入書データ(fresh) fresh-03-mizucement (7 入力)",
+      "legacy": "fresh/legacy/nonyusho-fresh-03-mizucement.json",
+      "new": "fresh/new/nonyusho-fresh-03-mizucement.json",
+      "input": "nonyusho-fresh-03-mizucement"
+    },
+    {
+      "id": "nonyusho-fresh-04-mizuketsugo",
+      "title": "新旧比較 納入書データ(fresh) fresh-04-mizuketsugo (8 入力)",
+      "legacy": "fresh/legacy/nonyusho-fresh-04-mizuketsugo.json",
+      "new": "fresh/new/nonyusho-fresh-04-mizuketsugo.json",
+      "input": "nonyusho-fresh-04-mizuketsugo"
+    },
+    {
+      "id": "nonyusho-fresh-05-yobikata",
+      "title": "新旧比較 納入書データ(fresh) fresh-05-yobikata (8 入力)",
+      "legacy": "fresh/legacy/nonyusho-fresh-05-yobikata.json",
+      "new": "fresh/new/nonyusho-fresh-05-yobikata.json",
+      "input": "nonyusho-fresh-05-yobikata"
+    },
+    {
+      "id": "nonyusho-fresh-06-packing",
+      "title": "新旧比較 納入書データ(fresh) fresh-06-packing (5 入力)",
+      "legacy": "fresh/legacy/nonyusho-fresh-06-packing.json",
+      "new": "fresh/new/nonyusho-fresh-06-packing.json",
+      "input": "nonyusho-fresh-06-packing"
+    },
+    {
+      "id": "nonyusho-fresh-07-header",
+      "title": "新旧比較 納入書データ(fresh) fresh-07-header (4 入力)",
+      "legacy": "fresh/legacy/nonyusho-fresh-07-header.json",
+      "new": "fresh/new/nonyusho-fresh-07-header.json",
+      "input": "nonyusho-fresh-07-header"
+    },
+    {
+      "id": "nonyusho-fresh-08-pure-ruikei",
+      "title": "新旧比較 納入書データ(fresh) fresh-08-pure-ruikei (25 入力)",
+      "legacy": "fresh/legacy/nonyusho-fresh-08-pure-ruikei.json",
+      "new": "fresh/new/nonyusho-fresh-08-pure-ruikei.json",
+      "input": "nonyusho-fresh-08-pure-ruikei"
+    },
+    {
+      "id": "nonyusho-fresh-09-pure-mizucement",
+      "title": "新旧比較 納入書データ(fresh) fresh-09-pure-mizucement (60 入力)",
+      "legacy": "fresh/legacy/nonyusho-fresh-09-pure-mizucement.json",
+      "new": "fresh/new/nonyusho-fresh-09-pure-mizucement.json",
+      "input": "nonyusho-fresh-09-pure-mizucement"
+    },
+    {
+      "id": "nonyusho-fresh-10-pure-mizuketsugo",
+      "title": "新旧比較 納入書データ(fresh) fresh-10-pure-mizuketsugo (50 入力)",
+      "legacy": "fresh/legacy/nonyusho-fresh-10-pure-mizuketsugo.json",
+      "new": "fresh/new/nonyusho-fresh-10-pure-mizuketsugo.json",
+      "input": "nonyusho-fresh-10-pure-mizuketsugo"
+    },
+    {
+      "id": "nonyusho-fresh-11-all-modified",
+      "title": "新旧比較 納入書データ(fresh) fresh-11-all-modified (1 入力)",
+      "legacy": "fresh/legacy/nonyusho-fresh-11-all-modified.json",
+      "new": "fresh/new/nonyusho-fresh-11-all-modified.json",
+      "input": "nonyusho-fresh-11-all-modified"
+    },
+    {
+      "id": "nonyusho-fresh-12-notfound",
+      "title": "新旧比較 納入書データ(fresh) fresh-12-notfound (5 入力)",
+      "legacy": "fresh/legacy/nonyusho-fresh-12-notfound.json",
+      "new": "fresh/new/nonyusho-fresh-12-notfound.json",
+      "input": "nonyusho-fresh-12-notfound"
+    },
+    {
+      "id": "nonyusho-fresh-13-orphans",
+      "title": "新旧比較 納入書データ(fresh) fresh-13-orphans (2 入力)",
+      "legacy": "fresh/legacy/nonyusho-fresh-13-orphans.json",
+      "new": "fresh/new/nonyusho-fresh-13-orphans.json",
+      "input": "nonyusho-fresh-13-orphans"
+    },
+    {
+      "id": "nonyusho-fresh-14-missing-bins",
+      "title": "新旧比較 納入書データ(fresh) fresh-14-missing-bins (4 入力)",
+      "legacy": "fresh/legacy/nonyusho-fresh-14-missing-bins.json",
+      "new": "fresh/new/nonyusho-fresh-14-missing-bins.json",
+      "input": "nonyusho-fresh-14-missing-bins"
+    }
+  ]
+}

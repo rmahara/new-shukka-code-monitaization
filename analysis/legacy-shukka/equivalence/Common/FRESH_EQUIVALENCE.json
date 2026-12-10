@@ -1,0 +1,469 @@
+{
+  "system": "legacy-shukka",
+  "generated": "2026-12-09T09:04:49Z",
+  "legacy": {
+    "label": "C# .NET 10 (WinForms), Microsoft.Data.Sqlite",
+    "command": "dotnet run --project harness/Common/Common.csproj -- fresh/Common/inputs fresh/Common/legacy"
+  },
+  "new": {
+    "label": "TypeScript, vitest, better-sqlite3",
+    "command": "npx vitest run --config vitest.equiv.config.ts analysis/legacy-shukka/equivalence/runners/common.equiv.test.ts"
+  },
+  "selfCheck": {
+    "passed": true,
+    "detail": "each legacy output was compared with a copy changed by one byte and reported as different"
+  },
+  "totals": {
+    "cases": 16,
+    "executed": 16,
+    "same": 3,
+    "differs": 13,
+    "differsApproved": 0,
+    "missing": 0
+  },
+  "cases": [
+    {
+      "id": "C-F01",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F01-marume-limits",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 164, byte 2202.",
+      "legacyPath": "fresh/legacy/F01-marume-limits.json",
+      "newPath": "fresh/new/F01-marume-limits.json",
+      "legacySha256": "a9196e6c4c9ad975867f940cf7696da4d50311fd9621188919a72ae409b2c39c",
+      "newSha256": "b68d6b391e41ec509e760d1e2f6068406cd613e16b69e6a6fd4db6d5a6744953",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 3186,
+        "new": 3192
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 2202,
+        "line": 164,
+        "legacy": "7593543950334\"\\n  },\\n  {\\n    \"id\": \"FA",
+        "new": "7593543950335\"\\n  },\\n  {\\n    \"id\": \"FA",
+        "at": 12
+      }
+    },
+    {
+      "id": "C-F02",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F02-whitespace-kinds",
+      "verdict": "same",
+      "reason": "Identical, 8148 bytes.",
+      "legacyPath": "fresh/legacy/F02-whitespace-kinds.json",
+      "newPath": "fresh/new/F02-whitespace-kinds.json",
+      "legacySha256": "84ec00721ea9377ea37d256d083b0c783152c7d9158922b99da35e186ae19a20",
+      "newSha256": "84ec00721ea9377ea37d256d083b0c783152c7d9158922b99da35e186ae19a20",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 8148,
+        "new": 8148
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "C-F03",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F03-suchi-digits",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 548, byte 6834.",
+      "legacyPath": "fresh/legacy/F03-suchi-digits.json",
+      "newPath": "fresh/new/F03-suchi-digits.json",
+      "legacySha256": "07fcea96373ba1535e85af774b60f08b435b891ded47b5921243ce82d1020436",
+      "newSha256": "bf460ccc1d9cc562b6835b3e9a60962854e814e976a4579e42a01dbfd54c4a6d",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 7103,
+        "new": 7115
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 6834,
+        "line": 548,
+        "legacy": "137\",\\n    \"result\": false\\n  },\\n  {\\n ",
+        "new": "137\",\\n    \"error\": \"RangeError\"\\n  },\\n",
+        "at": 12
+      }
+    },
+    {
+      "id": "C-F04",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F04-date-boundaries",
+      "verdict": "same",
+      "reason": "Identical, 1366 bytes.",
+      "legacyPath": "fresh/legacy/F04-date-boundaries.json",
+      "newPath": "fresh/new/F04-date-boundaries.json",
+      "legacySha256": "091784c57d8fe39d348ac44901db64726cb071a9da79bff7b7f4206f98a87c2e",
+      "newSha256": "091784c57d8fe39d348ac44901db64726cb071a9da79bff7b7f4206f98a87c2e",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 1366,
+        "new": 1366
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "C-F05",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F05-conversion-edges",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 4, byte 31.",
+      "legacyPath": "fresh/legacy/F05-conversion-edges.json",
+      "newPath": "fresh/new/F05-conversion-edges.json",
+      "legacySha256": "8e3c80ea3083eb523a266ed45d2978b8b90b18dfde977091501bd62a1ea9e95a",
+      "newSha256": "a96300358e40bd19d3feed6ac71063537aa2e3a6256fcbb5af322e2c4d9bf309",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 4341,
+        "new": 4609
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 31,
+        "line": 4,
+        "legacy": "001\",\\n    \"result\": \"5\"\\n  },\\n  {\\n   ",
+        "new": "001\",\\n    \"error\": \"NumberError\"\\n  },\\",
+        "at": 12
+      }
+    },
+    {
+      "id": "C-F06",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F06-display-digits",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 308, byte 4180.",
+      "legacyPath": "fresh/legacy/F06-display-digits.json",
+      "newPath": "fresh/new/F06-display-digits.json",
+      "legacySha256": "7868deed2461bbae71cb94922ac5dbc0572a4f700bef5fe982dde545487da2a7",
+      "newSha256": "79febf584746a8dde44bf1894789f3b791d9b1b5b53206faeaa1f90ee61575d9",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 7093,
+        "new": 7099
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 4180,
+        "line": 308,
+        "legacy": " \"result\": \"0\"\\n  },\\n  {\\n    \"id\": \"FF",
+        "new": " \"result\": \"-0\"\\n  },\\n  {\\n    \"id\": \"F",
+        "at": 12
+      }
+    },
+    {
+      "id": "C-F07",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F07-key-parse-edges",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 55, byte 805.",
+      "legacyPath": "fresh/legacy/F07-key-parse-edges.json",
+      "newPath": "fresh/new/F07-key-parse-edges.json",
+      "legacySha256": "2efdd4d3c1eea1d02672b96df766c59262aacd6ca5e1c2e6cb9041d8725c8a2d",
+      "newSha256": "d745703a68f04f585fc0aabfc3669ad08096168ddd412ceb722c0b2aba7913a6",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 3450,
+        "new": 3250
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 805,
+        "line": 55,
+        "legacy": "  \"result\": {\\n      \"shukkaBi\": \"2099-1",
+        "new": "  \"result\": null\\n  },\\n  {\\n    \"id\": \"",
+        "at": 12
+      }
+    },
+    {
+      "id": "C-F08",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F08-key-format-edges",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 4, byte 41.",
+      "legacyPath": "fresh/legacy/F08-key-format-edges.json",
+      "newPath": "fresh/new/F08-key-format-edges.json",
+      "legacySha256": "c4d42952ad883751d52c9e27e4a3ef0919c7f52dac00557894fdc4e1dc97296b",
+      "newSha256": "254958ec2119f41f68fe7567b43fd5551e039e08dde1bd94a2cf52cd3bf16c6d",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 3396,
+        "new": 3376
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 41,
+        "line": 4,
+        "legacy": " \"result\": \"-001--01\"\\n  },\\n  {\\n    \"i",
+        "new": " \"result\": \"0-1--1\"\\n  },\\n  {\\n    \"id\"",
+        "at": 12
+      }
+    },
+    {
+      "id": "C-F09",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F09-zairyokbn-out-of-range",
+      "verdict": "same",
+      "reason": "Identical, 899 bytes.",
+      "legacyPath": "fresh/legacy/F09-zairyokbn-out-of-range.json",
+      "newPath": "fresh/new/F09-zairyokbn-out-of-range.json",
+      "legacySha256": "de2294e9b3e6d56ea75901754ab77e8872709c401bd1b53f401046bcce61c443",
+      "newSha256": "de2294e9b3e6d56ea75901754ab77e8872709c401bd1b53f401046bcce61c443",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 899,
+        "new": 899
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "C-F10",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F10-gamenutil-edges",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 4, byte 31.",
+      "legacyPath": "fresh/legacy/F10-gamenutil-edges.json",
+      "newPath": "fresh/new/F10-gamenutil-edges.json",
+      "legacySha256": "c2c5937607e5373f8e6971ffaf50dbd414de22557c3ec423262677c6f2b6da9a",
+      "newSha256": "5ddf0e65e6560d20a0cbf62694418131573a41ff524bc914f9390256e217a481",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 1672,
+        "new": 1617
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 31,
+        "line": 4,
+        "legacy": "001\",\\n    \"error\": \"NumberError\"\\n  },\\",
+        "new": "001\",\\n    \"result\": 2\\n  },\\n  {\\n    \"",
+        "at": 12
+      }
+    },
+    {
+      "id": "C-F11",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F11-settei-parse-edges",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 7, byte 73.",
+      "legacyPath": "fresh/legacy/F11-settei-parse-edges.json",
+      "newPath": "fresh/new/F11-settei-parse-edges.json",
+      "legacySha256": "00b2b90a210cffa80a9d9f1dd9b613e35a04df0c64dc60a5da7fc588be328ecb",
+      "newSha256": "6590486f399f60d580ca1f2019307c27c859a53f05a0173541e332c9ff06739e",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 3054,
+        "new": 3057
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 73,
+        "line": 7,
+        "legacy": "k\",\\n      \"0.5\",\\n      -7\\n    ]\\n  },",
+        "new": "k\",\\n      \"-9.5\",\\n      -7\\n    ]\\n  }",
+        "at": 12
+      }
+    },
+    {
+      "id": "C-F12",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F12-settei-kijun-edges",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 7, byte 76.",
+      "legacyPath": "fresh/legacy/F12-settei-kijun-edges.json",
+      "newPath": "fresh/new/F12-settei-kijun-edges.json",
+      "legacySha256": "07c90803e5fb63a6c30703a233ebbae1c8c57afa3f7a48b82f1dfb47b67f3143",
+      "newSha256": "929c903e4de8a56edde82abf7bc3fb50bb6aaf2709e609fb5a45e1bd7f20fbf9",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 3727,
+        "new": 3714
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 76,
+        "line": 7,
+        "legacy": "\\n      \"1.50\",\\n      \"1.5\",\\n      {\\n",
+        "new": "\\n      \"1.5\",\\n      \"1.5\",\\n      {\\n ",
+        "at": 12
+      }
+    },
+    {
+      "id": "C-F13",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F13-dbaccess-conversion-edges",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 5, byte 48.",
+      "legacyPath": "fresh/legacy/F13-dbaccess-conversion-edges.json",
+      "newPath": "fresh/new/F13-dbaccess-conversion-edges.json",
+      "legacySha256": "c64d9f5c319dfd06ff16483553ffa30caf11d0eeef002027bf7d0cdbb37e8713",
+      "newSha256": "c84697e25f96325bc4d7a187e2cb1ba49c2e52fd55a03f9cd7ba4d4cff579794",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 9319,
+        "new": 9917
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 48,
+        "line": 5,
+        "legacy": "\": [\\n      \"1000\"\\n    ]\\n  },\\n  {\\n  ",
+        "new": "\": [\\n      {\\n        \"error\": \"NumberE",
+        "at": 12
+      }
+    },
+    {
+      "id": "C-F14",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F14-dbhojo-count-types",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 5, byte 48.",
+      "legacyPath": "fresh/legacy/F14-dbhojo-count-types.json",
+      "newPath": "fresh/new/F14-dbhojo-count-types.json",
+      "legacySha256": "144ad84d655e0793b3e482eec77612a5c90212563b2dd25a267c6c7643ee6811",
+      "newSha256": "6920a0f907f2e71bb04263614285558b7bc05704a8ac1a155cad9bf4b9947957",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 1964,
+        "new": 2652
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 48,
+        "line": 5,
+        "legacy": "\": [\\n      3,\\n      true\\n    ]\\n  },\\",
+        "new": "\": [\\n      {\\n        \"error\": \"Argumen",
+        "at": 12
+      }
+    },
+    {
+      "id": "C-F15",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F15-dbinit-existing-db",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 18, byte 275.",
+      "legacyPath": "fresh/legacy/F15-dbinit-existing-db.json",
+      "newPath": "fresh/new/F15-dbinit-existing-db.json",
+      "legacySha256": "1fefe083873316d009a4e57e51e0e987d06a92b0cd09e0966b0175d24450e808",
+      "newSha256": "5e63f83381c0e96ed48c26b7c9b498a3328e3f9687892672312b860017b020ea",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 2585,
+        "new": 2970
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 275,
+        "line": 18,
+        "legacy": "  ],\\n      1,\\n      0,\\n      0,\\n    ",
+        "new": "  ],\\n      9,\\n      13,\\n      6,\\n   ",
+        "at": 12
+      }
+    },
+    {
+      "id": "C-F16",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F16-sample-aggregates",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 55, byte 876.",
+      "legacyPath": "fresh/legacy/F16-sample-aggregates.json",
+      "newPath": "fresh/new/F16-sample-aggregates.json",
+      "legacySha256": "0a728b8c8410441c4bdd61d40400e445f42c1e7eaee9d1412f326943a47c8ce5",
+      "newSha256": "9b914c4a5cb8563bbe5afe1e52df6acdc973fe2d6e9e32c77a1f17ee22b25000",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 4597,
+        "new": 4587
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 876,
+        "line": 55,
+        "legacy": " \"error\": \"NotSupportedException\"\\n     ",
+        "new": " \"error\": \"NumberError\"\\n      }\\n    ]\\",
+        "at": 12
+      }
+    }
+  ]
+}

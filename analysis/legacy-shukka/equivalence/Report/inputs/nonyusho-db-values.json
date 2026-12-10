@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "base-spec-example1",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "base-A02418",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 2,
+      "ruikeiDaisu": 3
+    }
+  },
+  {
+    "id": "base-B02418",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "base-A01808",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "base-A05301",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "mizucement-cement0",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '0' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '172.0' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "mizucement-cement-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = NULL WHERE HAIGO_NO = 'A04163' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '172.0' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "mizucement-cement-empty",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '172.0' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "mizucement-cement-neg",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '-302' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '172.0' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "mizucement-water-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '302' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = NULL WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "mizucement-water-empty",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '302' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "mizucement-water0",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '302' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '0' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "mizucement-water-neg",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '302' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '-5' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "mizucement-both-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = NULL WHERE HAIGO_NO = 'A04163' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = NULL WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "mizucement-both0",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '0' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '0' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "mizucement-ratio-41.25",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '400' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '165' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "mizucement-ratio-41.25b",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '4' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '1.65' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "mizucement-ratio-57.45",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '100' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '57.45' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "mizucement-ratio-57.55",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '100' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '57.55' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "mizucement-ratio-third",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '3' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '1' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "mizucement-ratio-171.5-300",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '300' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '171.5' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "mizucement-ratio-neg-half",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '-400' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '165' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "mizucement-ratio-big",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '1' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '99999' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "mizucement-ratio-sci",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '4e2' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '1.65e2' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "mizucement-ratio-ws",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = ' 400 ' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = ' 165 ' WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "cement-row-deleted",
+    "type": "denpyo",
+    "sql": [
+      "DELETE FROM M_HAIGO_TANNI WHERE HAIGO_NO = 'A04163' AND BIN_NO = 8"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "water-row-deleted",
+    "type": "denpyo",
+    "sql": [
+      "DELETE FROM M_HAIGO_TANNI WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "cement-and-water-rows-deleted",
+    "type": "denpyo",
+    "sql": [
+      "DELETE FROM M_HAIGO_TANNI WHERE HAIGO_NO = 'A04163' AND BIN_NO = 8",
+      "DELETE FROM M_HAIGO_TANNI WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "konwazai-f1-only",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-f1-zero",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '0' WHERE HAIGO_NO = 'B02418' AND BIN_NO = 9"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-f1-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = NULL WHERE HAIGO_NO = 'B02418' AND BIN_NO = 9"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-f1-row-deleted",
+    "type": "denpyo",
+    "sql": [
+      "DELETE FROM M_HAIGO_TANNI WHERE HAIGO_NO = 'B02418' AND BIN_NO = 9"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-f1-neg",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '-30' WHERE HAIGO_NO = 'B02418' AND BIN_NO = 9"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-f1-f2",
+    "type": "denpyo",
+    "sql": [
+      "INSERT INTO M_HAIGO_TANNI (HAIGO_NO, BIN_NO, HAIGO_RYO, TANNI_RYO, KONGO_HIRITSU) VALUES ('B02418', 10, NULL, '50', NULL)"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-f2-only",
+    "type": "denpyo",
+    "sql": [
+      "DELETE FROM M_HAIGO_TANNI WHERE HAIGO_NO = 'B02418' AND BIN_NO = 9",
+      "INSERT INTO M_HAIGO_TANNI (HAIGO_NO, BIN_NO, HAIGO_RYO, TANNI_RYO, KONGO_HIRITSU) VALUES ('B02418', 10, NULL, '50', NULL)"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-f1-f2-cancel",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '30' WHERE HAIGO_NO = 'B02418' AND BIN_NO = 9",
+      "INSERT INTO M_HAIGO_TANNI (HAIGO_NO, BIN_NO, HAIGO_RYO, TANNI_RYO, KONGO_HIRITSU) VALUES ('B02418', 10, NULL, '-30', NULL)"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-f1-f2-cancel-cement0",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '30' WHERE HAIGO_NO = 'B02418' AND BIN_NO = 9",
+      "INSERT INTO M_HAIGO_TANNI (HAIGO_NO, BIN_NO, HAIGO_RYO, TANNI_RYO, KONGO_HIRITSU) VALUES ('B02418', 10, NULL, '-30', NULL)",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '0' WHERE HAIGO_NO = 'B02418' AND BIN_NO = 8"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-f1-cement0",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '0' WHERE HAIGO_NO = 'B02418' AND BIN_NO = 8"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-f1-cement-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = NULL WHERE HAIGO_NO = 'B02418' AND BIN_NO = 8"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-f1-cement-deleted",
+    "type": "denpyo",
+    "sql": [
+      "DELETE FROM M_HAIGO_TANNI WHERE HAIGO_NO = 'B02418' AND BIN_NO = 8"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-f1-cement-neg",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '-30' WHERE HAIGO_NO = 'B02418' AND BIN_NO = 8"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-f1-cement-neg-sum0",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '-30' WHERE HAIGO_NO = 'B02418' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '30' WHERE HAIGO_NO = 'B02418' AND BIN_NO = 9"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-f1-water-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = NULL WHERE HAIGO_NO = 'B02418' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-f1-water-deleted",
+    "type": "denpyo",
+    "sql": [
+      "DELETE FROM M_HAIGO_TANNI WHERE HAIGO_NO = 'B02418' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-f1-water0",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '0' WHERE HAIGO_NO = 'B02418' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-f1-f2-water-null",
+    "type": "denpyo",
+    "sql": [
+      "INSERT INTO M_HAIGO_TANNI (HAIGO_NO, BIN_NO, HAIGO_RYO, TANNI_RYO, KONGO_HIRITSU) VALUES ('B02418', 10, NULL, '50', NULL)",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = NULL WHERE HAIGO_NO = 'B02418' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-f1-f2-null",
+    "type": "denpyo",
+    "sql": [
+      "INSERT INTO M_HAIGO_TANNI (HAIGO_NO, BIN_NO, HAIGO_RYO, TANNI_RYO, KONGO_HIRITSU) VALUES ('B02418', 10, NULL, NULL, NULL)"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-f1-unused-bin",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_BIN SET SHIYO_FLG = 0 WHERE BIN_NO = 9"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-f1-f2-three-bins",
+    "type": "denpyo",
+    "sql": [
+      "INSERT INTO M_BIN (BIN_NO, ZAIRYO_KBN, ZAIRYO_MEI, KEIRYO_KETA, SHIYO_FLG, BIN_KIGO) VALUES (20, 2, 'x', 0, 1, 'X20')",
+      "INSERT INTO M_HAIGO_TANNI (HAIGO_NO, BIN_NO, HAIGO_RYO, TANNI_RYO, KONGO_HIRITSU) VALUES ('B02418', 10, NULL, '50', NULL)",
+      "INSERT INTO M_HAIGO_TANNI (HAIGO_NO, BIN_NO, HAIGO_RYO, TANNI_RYO, KONGO_HIRITSU) VALUES ('B02418', 20, NULL, '70', NULL)"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-ratio-rounding-1",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '250' WHERE HAIGO_NO = 'B02418' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '50' WHERE HAIGO_NO = 'B02418' AND BIN_NO = 9",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '172.45' WHERE HAIGO_NO = 'B02418' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-ratio-rounding-2",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '250' WHERE HAIGO_NO = 'B02418' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '50' WHERE HAIGO_NO = 'B02418' AND BIN_NO = 9",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '172.35' WHERE HAIGO_NO = 'B02418' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-ratio-boundary-1500",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '1000' WHERE HAIGO_NO = 'B02418' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '500' WHERE HAIGO_NO = 'B02418' AND BIN_NO = 9",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '620.25' WHERE HAIGO_NO = 'B02418' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "konwazai-ratio-boundary-1500b",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '1000' WHERE HAIGO_NO = 'B02418' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '500' WHERE HAIGO_NO = 'B02418' AND BIN_NO = 9",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '-620.25' WHERE HAIGO_NO = 'B02418' AND BIN_NO = 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "yobikata-empty",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = '' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobikata-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = NULL WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobikata-one",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = 'N' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobikata-two",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = '普通 21' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobikata-three",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = '普通 21-15-20 N' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobikata-four",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = '普通 21 15-20 N' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobikata-spaces",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = '  普通  21-15-20　N  ' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobikata-tab",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = '普通\t21-15-20\tN' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobikata-fullwidth-only",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = '　　' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobikata-space-only",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = '   ' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobikata-mixed-sep",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = '普通　21-15-20　　N' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobikata-long",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = 'a b c d e f' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobikata-nbsp",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = '普通 21-15-20 N' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobikata-newline",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = '普通 21-15-20\nN' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobikata-two-trailing",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = '普通 21-15-20 ' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobikata-vtab",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = '普通\u000b21-15-20\u000bN' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobikata-zwsp",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = '普通​21-15-20 N' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobi_kyodo-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBI_KYODO = NULL WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobi_kyodo-zero",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBI_KYODO = 0 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobi_kyodo-neg",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBI_KYODO = -1 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobi_kyodo-text",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBI_KYODO = '24' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobi_kyodo-real",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBI_KYODO = 24.0 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobi_kyodo-real-half-even",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBI_KYODO = 24.5 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobi_kyodo-real-half-odd",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBI_KYODO = 25.5 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobi_kyodo-text-real",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBI_KYODO = '24.5' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobi_kyodo-big",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBI_KYODO = 2147483647 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobi_kyodo-over",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBI_KYODO = 2147483648 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobi_kyodo-text-abc",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBI_KYODO = 'abc' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobi_kyodo-empty",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBI_KYODO = '' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "yobi_kyodo-ws",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBI_KYODO = ' 24 ' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "slump-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SLUMP = NULL WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "slump-zero",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SLUMP = 0 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "slump-neg",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SLUMP = -1 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "slump-text",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SLUMP = '24' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "slump-real",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SLUMP = 24.0 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "slump-real-half-even",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SLUMP = 24.5 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "slump-real-half-odd",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SLUMP = 25.5 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "slump-text-real",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SLUMP = '24.5' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "slump-big",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SLUMP = 2147483647 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "slump-over",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SLUMP = 2147483648 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "slump-text-abc",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SLUMP = 'abc' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "slump-empty",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SLUMP = '' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "slump-ws",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SLUMP = ' 24 ' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saidai_sunpo-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIDAI_SUNPO = NULL WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saidai_sunpo-zero",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIDAI_SUNPO = 0 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saidai_sunpo-neg",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIDAI_SUNPO = -1 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saidai_sunpo-text",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIDAI_SUNPO = '24' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saidai_sunpo-real",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIDAI_SUNPO = 24.0 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saidai_sunpo-real-half-even",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIDAI_SUNPO = 24.5 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saidai_sunpo-real-half-odd",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIDAI_SUNPO = 25.5 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saidai_sunpo-text-real",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIDAI_SUNPO = '24.5' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saidai_sunpo-big",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIDAI_SUNPO = 2147483647 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saidai_sunpo-over",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIDAI_SUNPO = 2147483648 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saidai_sunpo-text-abc",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIDAI_SUNPO = 'abc' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saidai_sunpo-empty",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIDAI_SUNPO = '' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saidai_sunpo-ws",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIDAI_SUNPO = ' 24 ' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saikotsuzai-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIKOTSUZAI_RITSU = NULL WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saikotsuzai-empty",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIKOTSUZAI_RITSU = '' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saikotsuzai-zero",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIKOTSUZAI_RITSU = '0' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saikotsuzai-half",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIKOTSUZAI_RITSU = '47.05' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saikotsuzai-below-half",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIKOTSUZAI_RITSU = '47.04999' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saikotsuzai-neg-small",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIKOTSUZAI_RITSU = '-0.04' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saikotsuzai-neg-half",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIKOTSUZAI_RITSU = '-0.05' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saikotsuzai-abc",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIKOTSUZAI_RITSU = 'abc' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saikotsuzai-sci",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIKOTSUZAI_RITSU = '4.7e1' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saikotsuzai-int",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIKOTSUZAI_RITSU = 47 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saikotsuzai-real",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIKOTSUZAI_RITSU = 47.25 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "saikotsuzai-big",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET SAIKOTSUZAI_RITSU = '999999999' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "seizo-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SEIZO_RYO = NULL WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "seizo-empty",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SEIZO_RYO = '' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "seizo-zero",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SEIZO_RYO = '0' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "seizo-half",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SEIZO_RYO = '3.005' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "seizo-below-half",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SEIZO_RYO = '3.004' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "seizo-neg-half",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SEIZO_RYO = '-0.005' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "seizo-neg-small",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SEIZO_RYO = '-0.004' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "seizo-sci",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SEIZO_RYO = '1e1' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "seizo-big",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SEIZO_RYO = '12345.678' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "seizo-ws",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SEIZO_RYO = ' 3.5 ' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "seizo-int",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SEIZO_RYO = 3 WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "seizo-real",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SEIZO_RYO = 3.5 WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "seizo-abc",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SEIZO_RYO = 'abc' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-sekosha-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_KEIYAKU SET SEKOSHA_MEI = NULL WHERE KEIYAKU_CD = 'K001'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-sekosha-empty",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_KEIYAKU SET SEKOSHA_MEI = '' WHERE KEIYAKU_CD = 'K001'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-sekosha-long",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_KEIYAKU SET SEKOSHA_MEI = '架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架架' WHERE KEIYAKU_CD = 'K001'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-sekosha-spaces",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_KEIYAKU SET SEKOSHA_MEI = ' 前後 空白 ' WHERE KEIYAKU_CD = 'K001'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-sekosha-dono",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_KEIYAKU SET SEKOSHA_MEI = '架空開発株式会社 殿' WHERE KEIYAKU_CD = 'K001'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-genba-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_KEIYAKU SET GENBA_MEI = NULL WHERE KEIYAKU_CD = 'K001'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-genba-quote",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_KEIYAKU SET GENBA_MEI = 'a\"b\\c\td' WHERE KEIYAKU_CD = 'K001'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-genba-newline",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_KEIYAKU SET GENBA_MEI = '一行目\n二行目\r\n三行目' WHERE KEIYAKU_CD = 'K001'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-genba-emoji",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_KEIYAKU SET GENBA_MEI = '現場😀𠮷野家　末尾' WHERE KEIYAKU_CD = 'K001'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-genba-control",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_KEIYAKU SET GENBA_MEI = 'x\u0001yz w' WHERE KEIYAKU_CD = 'K001'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-keiyaku-deleted",
+    "type": "denpyo",
+    "sql": [
+      "DELETE FROM M_KEIYAKU WHERE KEIYAKU_CD = 'K001'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-slip-keiyaku-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET KEIYAKU_CD = NULL WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-slip-keiyaku-unknown",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET KEIYAKU_CD = 'K999' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-haigo-deleted",
+    "type": "denpyo",
+    "sql": [
+      "DELETE FROM M_HAIGO WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-slip-haigo-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET HAIGO_NO = NULL WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-slip-haigo-unknown",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET HAIGO_NO = 'ZZZ' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-slip-haigo-other",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET HAIGO_NO = 'A05301' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-slip-haigo-lowercase",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET HAIGO_NO = 'a04163' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-shaban-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHA_BAN = NULL WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-shaban-empty",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHA_BAN = '' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-shaban-number",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHA_BAN = 526 WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-shaban-long",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHA_BAN = '123456789012345' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-jikoku-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET HATSU_JIKOKU = NULL WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-jikoku-short",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET HATSU_JIKOKU = '8:42' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-jikoku-seconds",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET HATSU_JIKOKU = '08:42:30' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1 AND RUIKEI_DAISU = 2"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-biko-text",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET BIKO = '寒中コンクリート' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-biko-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET BIKO = NULL WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-biko-quote",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET BIKO = 'a\"b\\c' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-biko-newline",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET BIKO = '1行目\n2行目' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-biko-number",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET BIKO = 123 WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "text-biko-long",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET BIKO = 'ああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああ' WHERE HAIGO_NO = 'A04163'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "settei-kaisha-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_SETTEI SET SETTEI_CHI = NULL WHERE SETTEI_KEY = 'KAISHA_MEI'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "settei-kojo-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_SETTEI SET SETTEI_CHI = NULL WHERE SETTEI_KEY = 'KOJO_MEI'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "settei-kaisha-empty",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_SETTEI SET SETTEI_CHI = '' WHERE SETTEI_KEY = 'KAISHA_MEI'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "settei-kojo-empty",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_SETTEI SET SETTEI_CHI = '' WHERE SETTEI_KEY = 'KOJO_MEI'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "settei-kaisha-spaces",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_SETTEI SET SETTEI_CHI = '  株式会社 　' WHERE SETTEI_KEY = 'KAISHA_MEI'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "settei-kojo-spaces",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_SETTEI SET SETTEI_CHI = '  株式会社 　' WHERE SETTEI_KEY = 'KOJO_MEI'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "settei-kaisha-number",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_SETTEI SET SETTEI_CHI = 123 WHERE SETTEI_KEY = 'KAISHA_MEI'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "settei-kojo-number",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_SETTEI SET SETTEI_CHI = 123 WHERE SETTEI_KEY = 'KOJO_MEI'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "settei-kaisha-long",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_SETTEI SET SETTEI_CHI = '社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社' WHERE SETTEI_KEY = 'KAISHA_MEI'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "settei-kojo-long",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_SETTEI SET SETTEI_CHI = '社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社社' WHERE SETTEI_KEY = 'KOJO_MEI'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "settei-kaisha-quote",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_SETTEI SET SETTEI_CHI = 'A\"B' WHERE SETTEI_KEY = 'KAISHA_MEI'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "settei-kojo-quote",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_SETTEI SET SETTEI_CHI = 'A\"B' WHERE SETTEI_KEY = 'KOJO_MEI'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "settei-kaisha-deleted",
+    "type": "denpyo",
+    "sql": [
+      "DELETE FROM M_SETTEI WHERE SETTEI_KEY = 'KAISHA_MEI'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "settei-kojo-deleted",
+    "type": "denpyo",
+    "sql": [
+      "DELETE FROM M_SETTEI WHERE SETTEI_KEY = 'KOJO_MEI'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "settei-all-deleted",
+    "type": "denpyo",
+    "sql": [
+      "DELETE FROM M_SETTEI"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "all-water-null-A04163",
+    "type": "denpyo-all",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = NULL WHERE HAIGO_NO = 'A04163' AND BIN_NO = 7"
+    ]
+  },
+  {
+    "id": "all-cement-zero",
+    "type": "denpyo-all",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '0' WHERE BIN_NO = 8"
+    ]
+  },
+  {
+    "id": "all-kaisha-deleted",
+    "type": "denpyo-all",
+    "sql": [
+      "DELETE FROM M_SETTEI WHERE SETTEI_KEY = 'KAISHA_MEI'"
+    ]
+  },
+  {
+    "id": "all-water-keta2",
+    "type": "denpyo-all",
+    "sql": [
+      "UPDATE M_BIN SET KEIRYO_KETA = 2 WHERE BIN_NO = 7"
+    ]
+  },
+  {
+    "id": "all-yobikata-blank",
+    "type": "denpyo-all",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = ''"
+    ]
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "system": "legacy-shukka",
+  "legacy": {
+    "label": "C# .NET 10 (WinForms), Microsoft.Data.Sqlite",
+    "command": "dotnet run --project harness/Common/Common.csproj -- Common/inputs Common/legacy"
+  },
+  "new": {
+    "label": "TypeScript, vitest, better-sqlite3",
+    "command": "npx vitest run --config vitest.equiv.config.ts analysis/legacy-shukka/equivalence/runners/common.equiv.test.ts"
+  },
+  "cases": [
+    {
+      "id": "dbAccess",
+      "title": "DbAccess 変換・問合せ・トランザクション",
+      "legacy": "legacy/dbAccess.json",
+      "new": "new/dbAccess.json"
+    },
+    {
+      "id": "dbHojo",
+      "title": "DbHojo 件数の取得",
+      "legacy": "legacy/dbHojo.json",
+      "new": "new/dbHojo.json"
+    },
+    {
+      "id": "dbInit",
+      "title": "DbInit テーブル定義と再実行",
+      "legacy": "legacy/dbInit.json",
+      "new": "new/dbInit.json"
+    },
+    {
+      "id": "dbInitSample",
+      "title": "DbInitSample サンプルデータの全表ダンプ",
+      "legacy": "legacy/dbInitSample.json",
+      "new": "new/dbInitSample.json"
+    },
+    {
+      "id": "gamenUtil",
+      "title": "GamenUtil 画面部品に依存しない関数",
+      "legacy": "legacy/gamenUtil.json",
+      "new": "new/gamenUtil.json"
+    },
+    {
+      "id": "marume",
+      "title": "Marume 四捨五入(桁0〜4・負数・中間値・null)",
+      "legacy": "legacy/marume.json",
+      "new": "new/marume.json"
+    },
+    {
+      "id": "nyuryokuCheck",
+      "title": "NyuryokuCheck 全関数(空白・全角・符号・桁境界・日付・時刻・コード)",
+      "legacy": "legacy/nyuryokuCheck.json",
+      "new": "new/nyuryokuCheck.json"
+    },
+    {
+      "id": "settei",
+      "title": "Settei 設定の書込みと読出し・判定基準",
+      "legacy": "legacy/settei.json",
+      "new": "new/settei.json"
+    },
+    {
+      "id": "shukkaKey",
+      "title": "ShukkaKey 予定・伝票キーの組立と解析",
+      "legacy": "legacy/shukkaKey.json",
+      "new": "new/shukkaKey.json"
+    },
+    {
+      "id": "zairyoKbn",
+      "title": "ZairyoKbn 材料区分の名前・記号・骨材判定",
+      "legacy": "legacy/zairyoKbn.json",
+      "new": "new/zairyoKbn.json"
+    }
+  ]
+}

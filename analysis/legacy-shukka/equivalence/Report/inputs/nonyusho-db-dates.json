@@ -1,0 +1,527 @@
+[
+  {
+    "id": "date-normal",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '2026-12-01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '2026-12-01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-leap-valid",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '2028-02-29' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '2028-02-29' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "2028-02-29",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-leap-invalid",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '2026-02-29' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '2026-02-29' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "2026-02-29",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-feb30",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '2026-02-30' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '2026-02-30' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "2026-02-30",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-month13",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '2026-13-01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '2026-13-01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "2026-13-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-day0",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '2026-12-00' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '2026-12-00' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-00",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-month0",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '2026-00-10' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '2026-00-10' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "2026-00-10",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-nopad-month",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '2026-2-03' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '2026-2-03' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "2026-2-03",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-nopad-day",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '2026-12-1' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '2026-12-1' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-1",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-nopad-both",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '2026-2-3' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '2026-2-3' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "2026-2-3",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-slash",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '2026/12/01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '2026/12/01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "2026/12/01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-compact",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '20261201' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '20261201' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "20261201",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-trail-space",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '2026-12-01 ' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '2026-12-01 ' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01 ",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-lead-space",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = ' 2026-12-01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = ' 2026-12-01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": " 2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-empty",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-year1",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '0001-01-01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '0001-01-01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "0001-01-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-year0",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '0000-12-01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '0000-12-01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "0000-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-year9999",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '9999-12-31' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '9999-12-31' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "9999-12-31",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-year-5digit",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '12026-12-01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '12026-12-01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "12026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-year-2digit",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '26-12-01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '26-12-01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "26-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-fullwidth",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '２０２６-１２-０１' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '２０２６-１２-０１' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "２０２６-１２-０１",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-time-suffix",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '2026-12-01T00:00:00' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '2026-12-01T00:00:00' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01T00:00:00",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-date-time",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '2026-12-01 08:00' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '2026-12-01 08:00' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01 08:00",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-text",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '未定' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '未定' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "未定",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-dots",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '2026.12.01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '2026.12.01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "2026.12.01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-reiwa",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '令和8年12月1日' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '令和8年12月1日' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "令和8年12月1日",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-min-day",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '2026-01-01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '2026-01-01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "2026-01-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-max-day",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '2026-12-31' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '2026-12-31' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-31",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-dec31-leap",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '2024-12-31' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '2024-12-31' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "2024-12-31",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-sep31",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '2026-09-31' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '2026-09-31' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "2026-09-31",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-arabic-indic",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '٢٠٢٦-١٢-٠١' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '٢٠٢٦-١٢-٠١' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "٢٠٢٦-١٢-٠١",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-tab",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '2026-12-01\t' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '2026-12-01\t' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01\t",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-newline",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '2026-12-01\n' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '2026-12-01\n' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01\n",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-year1582",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '1582-10-10' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '1582-10-10' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "1582-10-10",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-year1753",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '1753-01-01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '1753-01-01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "1753-01-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-month-name",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '2026-Dec-01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '2026-Dec-01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "2026-Dec-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-negative",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = '-2026-12-01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1",
+      "UPDATE T_YOTEI SET SHUKKA_BI = '-2026-12-01' WHERE SHUKKA_BI = '2026-12-01' AND SHUKKA_NO = 1 AND EDABAN = 1"
+    ],
+    "key": {
+      "shukkaBi": "-2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "date-all-slash-1201",
+    "type": "denpyo-all",
+    "sql": [
+      "UPDATE T_JISSEKI SET SHUKKA_BI = REPLACE(SHUKKA_BI, '-', '/') WHERE SHUKKA_BI = '2026-12-01'"
+    ]
+  }
+]

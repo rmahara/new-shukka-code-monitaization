@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="167" failures="0" errors="0" time="2.4234311">
+    <testsuite name="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" timestamp="2026-12-09T05:54:54.245Z" hostname="SD186W102024" tests="41" failures="0" errors="0" skipped="0" time="1.2893551">
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="sample data preconditions (hand count above) &gt; RULE-044 the sample DB has the hand-counted rows per contract in T_JISSEKI (36) and T_YOTEI (15)" time="0.0486553">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: nothing selected / not registered (KC:124-129) &gt; RULE-044 blank code (empty) -&gt; &apos;select from the list&apos;, focus the list" time="0.0390764">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: nothing selected / not registered (KC:124-129) &gt; RULE-044 blank code (spaces only) -&gt; &apos;select from the list&apos;, focus the list" time="0.0386397">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: nothing selected / not registered (KC:124-129) &gt; RULE-044 blank code (U+3000 only) -&gt; &apos;select from the list&apos;, focus the list" time="0.039101">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: nothing selected / not registered (KC:124-129) &gt; RULE-044 blank code (tab / newline only) -&gt; &apos;select from the list&apos;, focus the list" time="0.034738">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: nothing selected / not registered (KC:124-129) &gt; RULE-044 code not in the table -&gt; &apos;select from the list&apos;, focus the list" time="0.035247">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: nothing selected / not registered (KC:124-129) &gt; RULE-044 lookup is exact BINARY match: &apos;k001&apos; is not registered even though &apos;K001&apos; is" time="0.0394503">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: nothing selected / not registered (KC:124-129) &gt; RULE-044 empty table -&gt; &apos;select from the list&apos;" time="0.0016248">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: nothing selected / not registered (KC:124-129) &gt; RULE-044 the &apos;not registered&apos; test comes before the usage guard (no usage message for a code nobody owns)" time="0.0344428">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: usage guard on the sample data (GetSakujoFukaRiyu KC:325-340) &gt; RULE-044 sample K001 is used by results -&gt; results message with its hand-counted number" time="0.0362061">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: usage guard on the sample data (GetSakujoFukaRiyu KC:325-340) &gt; RULE-044 sample K002 is used by results -&gt; results message with its hand-counted number" time="0.0423154">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: usage guard on the sample data (GetSakujoFukaRiyu KC:325-340) &gt; RULE-044 sample K003 is used by results -&gt; results message with its hand-counted number" time="0.0418802">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: usage guard on the sample data (GetSakujoFukaRiyu KC:325-340) &gt; RULE-044 sample K004 is used by results -&gt; results message with its hand-counted number" time="0.0356158">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: usage guard on the sample data (GetSakujoFukaRiyu KC:325-340) &gt; RULE-044 sample K005 is used by results -&gt; results message with its hand-counted number" time="0.0333006">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: usage guard on the sample data (GetSakujoFukaRiyu KC:325-340) &gt; RULE-044 sample K006 is used by results -&gt; results message with its hand-counted number" time="0.030817">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: usage guard on the sample data (GetSakujoFukaRiyu KC:325-340) &gt; RULE-044 K001 literal: &apos;…出荷実績（11 件）…&apos; (full-width brackets, one space before 件)" time="0.0335462">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: usage guard on the sample data (GetSakujoFukaRiyu KC:325-340) &gt; RULE-044 K001 is also used by plans (4) but only the FIRST reason (results) is reported" time="0.0369421">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: usage guard on the sample data (GetSakujoFukaRiyu KC:325-340) &gt; RULE-044 sample K001 with all its results removed -&gt; plans message with its hand-counted number" time="0.0321354">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: usage guard on the sample data (GetSakujoFukaRiyu KC:325-340) &gt; RULE-044 sample K002 with all its results removed -&gt; plans message with its hand-counted number" time="0.045035">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: usage guard on the sample data (GetSakujoFukaRiyu KC:325-340) &gt; RULE-044 sample K003 with all its results removed -&gt; plans message with its hand-counted number" time="0.0375143">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: usage guard on the sample data (GetSakujoFukaRiyu KC:325-340) &gt; RULE-044 sample K004 with all its results removed -&gt; plans message with its hand-counted number" time="0.0307917">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: usage guard on the sample data (GetSakujoFukaRiyu KC:325-340) &gt; RULE-044 sample K005 with all its results removed -&gt; plans message with its hand-counted number" time="0.0321708">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: usage guard on the sample data (GetSakujoFukaRiyu KC:325-340) &gt; RULE-044 sample K006 with all its results removed -&gt; plans message with its hand-counted number" time="0.035963">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: usage guard on the sample data (GetSakujoFukaRiyu KC:325-340) &gt; RULE-044 K002 plans literal: &apos;…出荷予定（2 件）…&apos;" time="0.033811">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: usage guard on the sample data (GetSakujoFukaRiyu KC:325-340) &gt; RULE-044 guard error does not delete or change anything" time="0.0338606">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: usage guard on the sample data (GetSakujoFukaRiyu KC:325-340) &gt; RULE-044 a contract used by neither table (K006: results and plans removed) -&gt; deletable" time="0.0287934">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: usage guard on the sample data (GetSakujoFukaRiyu KC:325-340) &gt; RULE-044 results removed from only ONE contract does not free the others (K003 stays blocked)" time="0.034955">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: hand-made cases &gt; RULE-044 unused new contract -&gt; ok with trimmed code and the confirm text" time="0.0352699">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: hand-made cases &gt; RULE-044 the code is trimmed (KC:124): &apos;  K900 &apos; -&gt; ok, keiyakuCd &apos;K900&apos;, confirm uses the trimmed code" time="0.0312165">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: hand-made cases &gt; RULE-044 only plans use the contract (3 plans, no results) -&gt; plans message" time="0.0017118">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: hand-made cases &gt; RULE-044 both tables use the contract -&gt; results message first (plans 1 row, results 2 rows)" time="0.0015078">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: hand-made cases &gt; RULE-044 count has no thousands separator: 1000 results -&gt; &apos;（1000 件）&apos; (string concatenation of a long, KC:331)" time="0.029663">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: hand-made cases &gt; RULE-044 rows with another / NULL KEIYAKU_CD do not count: &apos;K9&apos; is free while &apos;K90&apos; and NULL are used (exact match)" time="0.0017103">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="checkSakujoKeiyaku: hand-made cases &gt; RULE-044 there is no &apos;new-entry state&apos; input: any registered, unused code passes (legacy fact KC:124-125: _isShinki is not consulted)" time="0.0012613">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="deleteKeiyaku (SQL-5, KC:343-346: no checks) &gt; RULE-044 removes exactly the row and keeps the other contracts" time="0.0358532">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="deleteKeiyaku (SQL-5, KC:343-346: no checks) &gt; RULE-044 check -&gt; delete -&gt; list: the list no longer shows the deleted contract" time="0.0320882">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="deleteKeiyaku (SQL-5, KC:343-346: no checks) &gt; RULE-044 deleting an unregistered code does nothing and does not throw" time="0.0340912">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="deleteKeiyaku (SQL-5, KC:343-346: no checks) &gt; RULE-044 exact BINARY match: &apos;k001&apos; deletes nothing" time="0.0379432">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="deleteKeiyaku (SQL-5, KC:343-346: no checks) &gt; RULE-044 the code is NOT trimmed by deleteKeiyaku (KC:345 passes the parameter as is; the screen passes the trimmed code)" time="0.0310038">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="deleteKeiyaku (SQL-5, KC:343-346: no checks) &gt; RULE-044 deleteKeiyaku itself does NOT consult the guard: K001 (11 results) is removed and T_JISSEKI / T_YOTEI keep their rows (no FK, DbAccess.cs:33)" time="0.0319084">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts" name="deleteKeiyaku (SQL-5, KC:343-346: no checks) &gt; RULE-044 after the delete, the same code can be registered again as new (the guard no longer sees it)" time="0.0338686">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" timestamp="2026-12-09T05:54:54.269Z" hostname="SD186W102024" tests="40" failures="0" errors="0" skipped="1" time="1.1042068">
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="getKeiyakuIchiran (KC:278-282) &gt; RULE-122 sample DB -&gt; 6 rows K001..K006 with the 6 columns as strings" time="0.0560143">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="getKeiyakuIchiran (KC:278-282) &gt; RULE-122 empty table -&gt; empty list" time="0.0018482">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="getKeiyakuIchiran (KC:278-282) &gt; RULE-122 NULL columns come back as empty strings (DbAccess.ToStr, KC:203-209)" time="0.0016434">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="getKeiyakuIchiran (KC:278-282) &gt; RULE-122 order is BINARY on the code: &apos;-&apos; &lt; digits &lt; upper &lt; lower; &apos;K001&apos; &lt; &apos;K01&apos; &lt; &apos;K010&apos; (no natural/case-insensitive sort)" time="0.0020201">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="checkShinkiJufuku (KC:228-238) &gt; RULE-122 new + code already registered -&gt; 2-line message joined with LF, focus keiyakuCd" time="0.0372652">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="checkShinkiJufuku (KC:228-238) &gt; RULE-122 new + code not registered -&gt; null" time="0.0434338">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="checkShinkiJufuku (KC:228-238) &gt; RULE-122 update state + code registered -&gt; null (the guard only applies to new entry)" time="0.0374349">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="checkShinkiJufuku (KC:228-238) &gt; RULE-122 update state + code not registered -&gt; null" time="0.033967">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="checkShinkiJufuku (KC:228-238) &gt; RULE-122 the code is trimmed before lookup and in the message (KC:230)" time="0.0354201">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="checkShinkiJufuku (KC:228-238) &gt; RULE-122 lookup is exact BINARY match: &apos;k001&apos; is not &apos;K001&apos; -&gt; null (SQLite default collation, M_KEIYAKU has no COLLATE)" time="0.0360504">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="checkShinkiJufuku (KC:228-238) &gt; RULE-122 empty table + new -&gt; null" time="0.0016238">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="kakuninTorokuKeiyaku (KC:94-103) &gt; RULE-122 new + free code -&gt; confirm text with 追加" time="0.03507">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="kakuninTorokuKeiyaku (KC:94-103) &gt; RULE-122 update + registered code -&gt; confirm text with 更新" time="0.0353535">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="kakuninTorokuKeiyaku (KC:94-103) &gt; RULE-122 update + code NOT in the table -&gt; still 更新 (no existence check in update state)" time="0.0430384">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="kakuninTorokuKeiyaku (KC:94-103) &gt; RULE-122 new + registered code -&gt; duplicate error (not a confirm)" time="0.0364712">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="kakuninTorokuKeiyaku (KC:94-103) &gt; RULE-122 confirm text uses the TRIMMED code (GetInputData KC:264)" time="0.0372105">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="kakuninTorokuKeiyaku (KC:94-103) &gt; RULE-084 field check error comes back as is (InputCheck first)" time="0.0321821">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="kakuninTorokuKeiyaku (KC:94-103) &gt; RULE-084 + RULE-122 field error AND duplicate code -&gt; the field error wins (KC:94: InputCheck before CheckShinkiJufuku)" time="0.0323701">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="kakuninTorokuKeiyaku (KC:94-103) &gt; RULE-084 update state still checks the code format (KC:94,217: CheckCode runs in update state too)" time="0.0303375">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="kakuninTorokuKeiyaku (KC:94-103) &gt; RULE-122 does not write anything" time="0.0371881">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="saveKeiyaku: new INSERT (KC:306-317) &gt; RULE-122 new + free code -&gt; ok with the code, one row added, all six columns stored" time="0.0358094">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="saveKeiyaku: new INSERT (KC:306-317) &gt; RULE-084 values are stored TRIMMED (KC:264-269) and the returned code is trimmed" time="0.001873">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="saveKeiyaku: new INSERT (KC:306-317) &gt; RULE-084 inner spaces are kept as typed (Trim only touches both ends)" time="0.001473">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="saveKeiyaku: new INSERT (KC:306-317) &gt; RULE-122 empty / blank optional fields are stored as the empty string, NOT NULL (DbAccess.P, spec 2.1)" time="0.0014236">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="saveKeiyaku: new INSERT (KC:306-317) &gt; RULE-122 case differs -&gt; a different code: &apos;k001&apos; is inserted next to &apos;K001&apos; (BINARY)" time="0.0407075">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="saveKeiyaku: new INSERT (KC:306-317) &gt; RULE-122 does not change the input object" time="0.0020438">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="saveKeiyaku: UPDATE (existing code, update state) &gt; RULE-122 update + registered code -&gt; the five non-key columns are replaced, code unchanged, row count unchanged" time="0.0421344">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="saveKeiyaku: UPDATE (existing code, update state) &gt; RULE-122 update leaves every other contract untouched" time="0.0328831">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="saveKeiyaku: UPDATE (existing code, update state) &gt; RULE-122 update with blank optional fields overwrites existing values with the empty string (K002 biko &apos;午前のみ受入&apos; -&gt; &apos;&apos;)" time="0.0361308">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="saveKeiyaku: UPDATE (existing code, update state) &gt; RULE-122 update trims the values and the code used for the lookup" time="0.0377102">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="saveKeiyaku: UPDATE (existing code, update state) &gt; RULE-122 update state but the row has disappeared -&gt; INSERT (KC:306,309), row count +1" time="0.0331486">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="saveKeiyaku: UPDATE (existing code, update state) &gt; RULE-084 update state still runs the full check: a stored code outside the rule (e.g. &apos;k_01&apos;) cannot be updated (KC:94,217)" time="0.0015686">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="saveKeiyaku: rejected before writing &gt; RULE-122 new + registered code -&gt; { ok:false, error: duplicate }, DB unchanged (K001 keeps its values)" time="0.0307717">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="saveKeiyaku: rejected before writing &gt; RULE-122 new + registered code, padded with spaces -&gt; still the duplicate error with the trimmed code" time="0.0308672">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="saveKeiyaku: rejected before writing &gt; RULE-084 required name empty -&gt; { ok:false, error }, nothing written" time="0.0349506">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="saveKeiyaku: rejected before writing &gt; RULE-084 code too long -&gt; { ok:false, error }, nothing written" time="0.0327672">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="saveKeiyaku: rejected before writing &gt; RULE-084 phone charset -&gt; { ok:false, error }, nothing written" time="0.0332051">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="saveKeiyaku: rejected before writing &gt; RULE-084 remarks too long -&gt; { ok:false, error }, nothing written" time="0.03084">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="saveKeiyaku: rejected before writing &gt; RULE-084 + RULE-122 field error AND duplicate code -&gt; the field error is returned" time="0.0330654">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/toroku.test.ts" name="saveKeiyaku: rejected before writing &gt; RULE-122 pending Q1: new + registered code INSIDE the transaction -&gt; throws Error(&apos;契約コード K001 はすでに登録されています。&apos;), DB unchanged" time="0">
+            <skipped/>
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" timestamp="2026-12-09T05:54:54.282Z" hostname="SD186W102024" tests="86" failures="0" errors="0" skipped="0" time="0.0298692">
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="constants (Designer MaxLength and KC:12-17, labels of KC:217-222) &gt; RULE-084 max lengths are 10 / 50 / 50 / 100 / 20 / 200 (KC:12-17 = Designer.cs:70,88,106,124,142,160)" time="0.0036272">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="constants (Designer MaxLength and KC:12-17, labels of KC:217-222) &gt; RULE-084 labels are the item names of the check messages, without the required mark (KC:217-222; Designer labels have （*）)" time="0.0006755">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: valid input &gt; RULE-084 minimum valid input (3 required fields only) -&gt; null" time="0.0008119">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: valid input &gt; RULE-084 every optional field filled with a valid value -&gt; null" time="0.0005727">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: valid input &gt; RULE-084 does not change the input object" time="0.0008315">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 blank code (empty) -&gt; required message" time="0.0005563">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 blank code (spaces only) -&gt; required message" time="0.0002549">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 blank code (full-width spaces only (U+3000 is whitespace)) -&gt; required message" time="0.0002638">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 blank code (tab and newline only) -&gt; required message" time="0.000255">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 valid code (exactly 10 chars) -&gt; null" time="0.0003602">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 valid code (10 chars with surrounding spaces (length is of the trimmed text)) -&gt; null" time="0.0002319">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 valid code (10 chars with surrounding U+3000) -&gt; null" time="0.0001373">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 valid code (hyphen only) -&gt; null" time="0.000151">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 valid code (hyphens only) -&gt; null" time="0.0001229">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 valid code (digits only) -&gt; null" time="0.0001474">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 valid code (lower case) -&gt; null" time="0.0002271">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 valid code (1 char) -&gt; null" time="0.0002085">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 code longer than 10 after trim (11 chars) -&gt; too-long message" time="0.0001963">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 code longer than 10 after trim (11 chars with spaces around) -&gt; too-long message" time="0.0001781">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 code longer than 10 after trim (11 hyphens) -&gt; too-long message" time="0.0001674">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 code with a character other than half-width alphanumerics/hyphen (inner half-width space) -&gt; charset message" time="0.000407">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 code with a character other than half-width alphanumerics/hyphen (inner full-width space) -&gt; charset message" time="0.0002782">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 code with a character other than half-width alphanumerics/hyphen (underscore) -&gt; charset message" time="0.0001537">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 code with a character other than half-width alphanumerics/hyphen (dot) -&gt; charset message" time="0.0001754">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 code with a character other than half-width alphanumerics/hyphen (at sign) -&gt; charset message" time="0.0001333">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 code with a character other than half-width alphanumerics/hyphen (full-width letters and digit) -&gt; charset message" time="0.0001621">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 code with a character other than half-width alphanumerics/hyphen (Japanese) -&gt; charset message" time="0.000113">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 code with a character other than half-width alphanumerics/hyphen (slash) -&gt; charset message" time="0.000247">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 code with a character other than half-width alphanumerics/hyphen (10 chars with an invalid char (length ok, charset ng)) -&gt; charset message" time="0.0005661">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: contract code (CheckCode, focus keiyakuCd) &gt; RULE-084 length is checked before charset (11 chars containing &apos;@&apos; -&gt; too-long, not charset)" time="0.0003562">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: required names (CheckMojiretsu required=true) &gt; 施工者名 (sekoshaMei) &gt; RULE-084 blank (empty) -&gt; &quot;施工者名を入力してください。&quot;" time="0.0004683">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: required names (CheckMojiretsu required=true) &gt; 施工者名 (sekoshaMei) &gt; RULE-084 blank (spaces only) -&gt; &quot;施工者名を入力してください。&quot;" time="0.0002163">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: required names (CheckMojiretsu required=true) &gt; 施工者名 (sekoshaMei) &gt; RULE-084 blank (U+3000 only) -&gt; &quot;施工者名を入力してください。&quot;" time="0.0002253">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: required names (CheckMojiretsu required=true) &gt; 施工者名 (sekoshaMei) &gt; RULE-084 exactly 50 chars -&gt; null" time="0.000235">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: required names (CheckMojiretsu required=true) &gt; 施工者名 (sekoshaMei) &gt; RULE-084 50 chars padded with spaces (trim boundary) -&gt; null" time="0.000156">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: required names (CheckMojiretsu required=true) &gt; 施工者名 (sekoshaMei) &gt; RULE-084 51 chars -&gt; too-long message with &quot;50&quot;" time="0.0002101">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: required names (CheckMojiretsu required=true) &gt; 施工者名 (sekoshaMei) &gt; RULE-084 inner full-width space and symbols are accepted (no charset rule)" time="0.0001402">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: required names (CheckMojiretsu required=true) &gt; 現場名 (genbaMei) &gt; RULE-084 blank (empty) -&gt; &quot;現場名を入力してください。&quot;" time="0.0001989">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: required names (CheckMojiretsu required=true) &gt; 現場名 (genbaMei) &gt; RULE-084 blank (spaces only) -&gt; &quot;現場名を入力してください。&quot;" time="0.000166">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: required names (CheckMojiretsu required=true) &gt; 現場名 (genbaMei) &gt; RULE-084 blank (U+3000 only) -&gt; &quot;現場名を入力してください。&quot;" time="0.0001423">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: required names (CheckMojiretsu required=true) &gt; 現場名 (genbaMei) &gt; RULE-084 exactly 50 chars -&gt; null" time="0.0001628">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: required names (CheckMojiretsu required=true) &gt; 現場名 (genbaMei) &gt; RULE-084 50 chars padded with spaces (trim boundary) -&gt; null" time="0.0001045">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: required names (CheckMojiretsu required=true) &gt; 現場名 (genbaMei) &gt; RULE-084 51 chars -&gt; too-long message with &quot;50&quot;" time="0.000154">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: required names (CheckMojiretsu required=true) &gt; 現場名 (genbaMei) &gt; RULE-084 inner full-width space and symbols are accepted (no charset rule)" time="0.0003477">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: required names (CheckMojiretsu required=true) &gt; RULE-084 length counts UTF-16 units (NC:33 string.Length): 25 surrogate pairs = 50 ok, 26 = 52 ng" time="0.0002565">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: optional address / remarks (CheckMojiretsu required=false) &gt; 現場住所 (genbaJusho) &gt; RULE-084 blank (empty) -&gt; null (optional)" time="0.0001972">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: optional address / remarks (CheckMojiretsu required=false) &gt; 現場住所 (genbaJusho) &gt; RULE-084 blank (spaces only) -&gt; null (optional)" time="0.0001599">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: optional address / remarks (CheckMojiretsu required=false) &gt; 現場住所 (genbaJusho) &gt; RULE-084 blank (U+3000 only) -&gt; null (optional)" time="0.0001052">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: optional address / remarks (CheckMojiretsu required=false) &gt; 現場住所 (genbaJusho) &gt; RULE-084 exactly 100 chars -&gt; null" time="0.0002753">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: optional address / remarks (CheckMojiretsu required=false) &gt; 現場住所 (genbaJusho) &gt; RULE-084 100 chars padded with spaces -&gt; null" time="0.0001824">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: optional address / remarks (CheckMojiretsu required=false) &gt; 現場住所 (genbaJusho) &gt; RULE-084 101 chars -&gt; too-long message with &quot;100&quot;" time="0.0009557">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: optional address / remarks (CheckMojiretsu required=false) &gt; 備考 (biko) &gt; RULE-084 blank (empty) -&gt; null (optional)" time="0.0002669">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: optional address / remarks (CheckMojiretsu required=false) &gt; 備考 (biko) &gt; RULE-084 blank (spaces only) -&gt; null (optional)" time="0.0001491">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: optional address / remarks (CheckMojiretsu required=false) &gt; 備考 (biko) &gt; RULE-084 blank (U+3000 only) -&gt; null (optional)" time="0.0001727">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: optional address / remarks (CheckMojiretsu required=false) &gt; 備考 (biko) &gt; RULE-084 exactly 200 chars -&gt; null" time="0.0001248">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: optional address / remarks (CheckMojiretsu required=false) &gt; 備考 (biko) &gt; RULE-084 200 chars padded with spaces -&gt; null" time="0.0001887">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: optional address / remarks (CheckMojiretsu required=false) &gt; 備考 (biko) &gt; RULE-084 201 chars -&gt; too-long message with &quot;200&quot;" time="0.0002911">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: phone (CheckTel KC:243-255) &gt; RULE-084 valid phone (empty) -&gt; null" time="0.0003068">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: phone (CheckTel KC:243-255) &gt; RULE-084 valid phone (spaces only (regex skipped when blank)) -&gt; null" time="0.0003798">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: phone (CheckTel KC:243-255) &gt; RULE-084 valid phone (U+3000 only) -&gt; null" time="0.0001529">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: phone (CheckTel KC:243-255) &gt; RULE-084 valid phone (usual form) -&gt; null" time="0.0002247">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: phone (CheckTel KC:243-255) &gt; RULE-084 valid phone (digits only) -&gt; null" time="0.0001306">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: phone (CheckTel KC:243-255) &gt; RULE-084 valid phone (hyphen only) -&gt; null" time="0.0001577">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: phone (CheckTel KC:243-255) &gt; RULE-084 valid phone (padded with spaces (regex runs on the trimmed text)) -&gt; null" time="0.000115">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: phone (CheckTel KC:243-255) &gt; RULE-084 valid phone (exactly 20 digits) -&gt; null" time="0.0001669">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: phone (CheckTel KC:243-255) &gt; RULE-084 valid phone (20 digits padded with 4 spaces (length of trimmed text)) -&gt; null" time="0.0001163">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: phone (CheckTel KC:243-255) &gt; RULE-084 phone longer than 20 (21 digits) -&gt; too-long message" time="0.0003665">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: phone (CheckTel KC:243-255) &gt; RULE-084 phone longer than 20 (21 chars with spaces around the trimmed text) -&gt; too-long message" time="0.0002227">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: phone (CheckTel KC:243-255) &gt; RULE-084 phone with a character other than half-width digits/hyphen (parentheses (RULE-084 example)) -&gt; charset message" time="0.0002034">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: phone (CheckTel KC:243-255) &gt; RULE-084 phone with a character other than half-width digits/hyphen (inner space) -&gt; charset message" time="0.0001702">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: phone (CheckTel KC:243-255) &gt; RULE-084 phone with a character other than half-width digits/hyphen (plus sign) -&gt; charset message" time="0.000131">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: phone (CheckTel KC:243-255) &gt; RULE-084 phone with a character other than half-width digits/hyphen (trailing letter) -&gt; charset message" time="0.0001585">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: phone (CheckTel KC:243-255) &gt; RULE-084 phone with a character other than half-width digits/hyphen (letters only) -&gt; charset message" time="0.0001188">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: phone (CheckTel KC:243-255) &gt; RULE-084 phone with a character other than half-width digits/hyphen (full-width digits) -&gt; charset message" time="0.0005429">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: phone (CheckTel KC:243-255) &gt; RULE-084 phone with a character other than half-width digits/hyphen (full-width hyphen) -&gt; charset message" time="0.0002861">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: phone (CheckTel KC:243-255) &gt; RULE-084 phone with a character other than half-width digits/hyphen (dot) -&gt; charset message" time="0.0001412">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: phone (CheckTel KC:243-255) &gt; RULE-084 phone with a character other than half-width digits/hyphen (20 letters (length ok, charset ng)) -&gt; charset message" time="0.0001653">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: phone (CheckTel KC:243-255) &gt; RULE-084 length is checked before charset (21 letters -&gt; too-long, not charset)" time="0.0001877">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: first error wins (KC:217-222 &amp;&amp; chain) &gt; RULE-084 all six fields bad -&gt; contract code reported" time="0.0003456">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: first error wins (KC:217-222 &amp;&amp; chain) &gt; RULE-084 code fixed -&gt; contractor name next" time="0.0002938">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: first error wins (KC:217-222 &amp;&amp; chain) &gt; RULE-084 code+contractor fixed -&gt; site name next" time="0.0001982">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: first error wins (KC:217-222 &amp;&amp; chain) &gt; RULE-084 first three fixed -&gt; address (too long) next" time="0.0002079">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: first error wins (KC:217-222 &amp;&amp; chain) &gt; RULE-084 first four fixed -&gt; phone (charset) next" time="0.0001691">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: first error wins (KC:217-222 &amp;&amp; chain) &gt; RULE-084 only remarks bad -&gt; remarks reported last" time="0.0002197">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: first error wins (KC:217-222 &amp;&amp; chain) &gt; RULE-084 code too long AND code charset bad AND name empty -&gt; too-long (one error per field, in check order)" time="0.000158">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmKeiyaku/src/test/validateKeiyaku.test.ts" name="validateKeiyaku: first error wins (KC:217-222 &amp;&amp; chain) &gt; RULE-084 phone too long AND biko too long -&gt; phone first" time="0.0002307">
+        </testcase>
+    </testsuite>
+</testsuites>

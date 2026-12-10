@@ -1,0 +1,788 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="387" failures="0" errors="0" time="0.1482128">
+    <testsuite name="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" timestamp="2026-12-09T05:54:00.858Z" hostname="SD186W102024" tests="82" failures="0" errors="0" skipped="0" time="0.0119707">
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: required / optional (RULE-075) &gt; required and &apos;&apos; -&gt; not-entered message" time="0.0019629">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: required / optional (RULE-075) &gt; required and &apos;   &apos; -&gt; not-entered message" time="0.0002919">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: required / optional (RULE-075) &gt; required and &apos;　&apos; -&gt; not-entered message" time="0.0001809">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: required / optional (RULE-075) &gt; required and &apos;	&apos; -&gt; not-entered message" time="0.0001879">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: required / optional (RULE-075) &gt; optional and &apos;&apos; -&gt; null" time="0.0002549">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: required / optional (RULE-075) &gt; optional and &apos;   &apos; -&gt; null" time="0.0001742">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: required / optional (RULE-075) &gt; optional and &apos;　&apos; -&gt; null" time="0.0001595">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: required / optional (RULE-075) &gt; optional but entered and wrong -&gt; the format message" time="0.0004356">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 valid: ordinary date" time="0.0002838">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 valid: year lower bound 2000" time="0.0002774">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 valid: year upper bound 2099" time="0.000128">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 valid: leap day 2024-02-29" time="0.0000867">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 valid: leap day 2000-02-29 (divisible by 400)" time="0.0000688">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 valid: last day of a 30-day month" time="0.000072">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 valid: last day of a 31-day month" time="0.0000657">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 valid: half-width spaces around (trimmed)" time="0.0000614">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 valid: full-width spaces around (trimmed)" time="0.0000716">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 valid: trailing newline (trimmed)" time="0.0000695">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: year 1999 (lower bound - 1) -&gt; format message with the year range" time="0.0001184">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: year 2100 (upper bound + 1) -&gt; format message with the year range" time="0.0000597">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: year 0001 is a real date but out of range -&gt; format message with the year range" time="0.0000552">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: year 0000 (not parseable in .NET) -&gt; format message with the year range" time="0.0000947">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: year 9999 -&gt; format message with the year range" time="0.0000652">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: Feb 30 -&gt; format message with the year range" time="0.0000562">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: Feb 29 of a common year -&gt; format message with the year range" time="0.0000936">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: Feb 29 of 2100 (also out of range) -&gt; format message with the year range" time="0.0000742">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: Apr 31 -&gt; format message with the year range" time="0.0000638">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: month 13 -&gt; format message with the year range" time="0.0000636">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: month 00 -&gt; format message with the year range" time="0.0000585">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: day 00 -&gt; format message with the year range" time="0.0000555">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: day 32 -&gt; format message with the year range" time="0.0000555">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: single-digit month and day -&gt; format message with the year range" time="0.0000489">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: single-digit day -&gt; format message with the year range" time="0.000048">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: slashes -&gt; format message with the year range" time="0.0000763">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: no separators -&gt; format message with the year range" time="0.000053">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: 5-digit year -&gt; format message with the year range" time="0.0000461">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: 2-digit year -&gt; format message with the year range" time="0.0000557">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: full-width digits -&gt; format message with the year range" time="0.0001185">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: full-width hyphen -&gt; format message with the year range" time="0.0000686">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: date and time -&gt; format message with the year range" time="0.000085">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: inner space -&gt; format message with the year range" time="0.0001072">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: letters -&gt; format message with the year range" time="0.0000648">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 invalid: Japanese era text -&gt; format message with the year range" time="0.0000661">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkDate: format, calendar and year range (RULE-077) &gt; RULE-077 the message shows the year range 2000～2099 with the full-width tilde and the ASCII colon in &apos;例: &apos;" time="0.0002488">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; required and &apos;&apos; -&gt; not-entered message" time="0.000203">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; required and &apos;  &apos; -&gt; not-entered message" time="0.000082">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; required and &apos;　&apos; -&gt; not-entered message" time="0.0000853">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 valid: lower bound" time="0.0001823">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 valid: ordinary" time="0.0001189">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 valid: 09:59" time="0.0000655">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 valid: 10:00" time="0.0000482">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 valid: [01][0-9] upper" time="0.0000479">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 valid: 2[0-3] lower" time="0.0000479">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 valid: 23:00" time="0.000045">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 valid: upper bound" time="0.0000422">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 valid: half-width spaces around (trimmed)" time="0.0000487">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 valid: full-width spaces around (trimmed)" time="0.0000667">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 invalid: 24:00" time="0.0000935">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 invalid: 24:01" time="0.0000671">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 invalid: 23:60" time="0.0000483">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 invalid: 08:60" time="0.0000472">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 invalid: 29:00" time="0.00005">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 invalid: 30:00" time="0.0000447">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 invalid: 8:30 (one-digit hour)" time="0.0000449">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 invalid: 08:3 (one-digit minute)" time="0.000043">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 invalid: with seconds" time="0.0000492">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 invalid: no colon" time="0.0000533">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 invalid: hyphen" time="0.0000411">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 invalid: full-width colon" time="0.0000765">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 invalid: full-width digits" time="0.0000409">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 invalid: negative" time="0.0000381">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 invalid: letters in hour" time="0.0000424">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 invalid: am/pm" time="0.0000393">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 invalid: inner space" time="0.00005">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 invalid: date" time="0.0000333">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkTime (RULE-074, RULE-075) &gt; RULE-074 optional but entered and wrong -&gt; the format message" time="0.0000542">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkCombo (RULE-070) &gt; a selected non-empty value -&gt; null" time="0.0001779">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkCombo (RULE-070) &gt; RULE-070 null (SelectedIndex &lt; 0 or SelectedValue null) -&gt; error" time="0.0000637">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkCombo (RULE-070) &gt; RULE-070 undefined -&gt; error" time="0.0000272">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkCombo (RULE-070) &gt; RULE-070 empty string (DbAccess.ToStr(value) == &apos;&apos;) -&gt; error" time="0.0000356">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkCombo (RULE-070) &gt; RULE-070 a whitespace-only value is NOT an error (the legacy compares to &apos;&apos; without Trim)" time="0.0000907">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkFormat.test.ts" name="checkCombo (RULE-070) &gt; the item name is used verbatim" time="0.0000747">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" timestamp="2026-12-09T05:54:00.884Z" hostname="SD186W102024" tests="144" failures="0" errors="0" skipped="0" time="0.0231801">
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: required (RULE-075, RULE-072) &gt; RULE-075 required and empty -&gt; &apos;品名を入力してください。&apos;" time="0.0025811">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: required (RULE-075, RULE-072) &gt; RULE-075 required and half-width spaces only -&gt; &apos;品名を入力してください。&apos;" time="0.0002897">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: required (RULE-075, RULE-072) &gt; RULE-075 required and full-width space only (U+3000) -&gt; &apos;品名を入力してください。&apos;" time="0.0001974">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: required (RULE-075, RULE-072) &gt; RULE-075 required and mixed tab / newline / spaces -&gt; &apos;品名を入力してください。&apos;" time="0.0001989">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: required (RULE-075, RULE-072) &gt; RULE-075 required and NEL U+0085 only (white space in .NET, NyuryokuCheck.cs:27) -&gt; &apos;品名を入力してください。&apos;" time="0.0003652">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: required (RULE-075, RULE-072) &gt; RULE-075 required and no-break space U+00A0 only -&gt; &apos;品名を入力してください。&apos;" time="0.0001899">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: required (RULE-075, RULE-072) &gt; RULE-075 optional and empty -&gt; null (the length check is skipped)" time="0.000258">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: required (RULE-075, RULE-072) &gt; RULE-075 optional and spaces only -&gt; null (the length check is skipped)" time="0.0002009">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: required (RULE-075, RULE-072) &gt; RULE-075 optional and full-width space only -&gt; null (the length check is skipped)" time="0.0002067">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: required (RULE-075, RULE-072) &gt; RULE-075 optional and whitespace-only is null even when maxLength is 0" time="0.0003354">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: required (RULE-075, RULE-072) &gt; the item name is used verbatim, also when it is empty" time="0.0002774">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: required (RULE-075, RULE-072) &gt; U+FEFF is NOT white space in .NET: it counts as entered text of length 1" time="0.0002453">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: required (RULE-075, RULE-072) &gt; U+200B (zero width space) is NOT white space in .NET: it counts as entered text" time="0.0001625">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: length is measured after Trim, in UTF-16 units (RULE-072) &gt; RULE-072 exactly max (3)" time="0.0001737">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: length is measured after Trim, in UTF-16 units (RULE-072) &gt; RULE-072 max + 1 (4)" time="0.000096">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: length is measured after Trim, in UTF-16 units (RULE-072) &gt; RULE-072 max - 1 (2)" time="0.0000822">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: length is measured after Trim, in UTF-16 units (RULE-072) &gt; RULE-072 leading and trailing spaces are not counted" time="0.0000815">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: length is measured after Trim, in UTF-16 units (RULE-072) &gt; RULE-072 full-width spaces around are not counted" time="0.0000958">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: length is measured after Trim, in UTF-16 units (RULE-072) &gt; RULE-072 trailing tab / newline are not counted" time="0.0000836">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: length is measured after Trim, in UTF-16 units (RULE-072) &gt; RULE-072 inner space IS counted (3 chars)" time="0.00011">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: length is measured after Trim, in UTF-16 units (RULE-072) &gt; RULE-072 inner space IS counted (4 chars)" time="0.0002011">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: length is measured after Trim, in UTF-16 units (RULE-072) &gt; RULE-072 inner full-width space IS counted" time="0.0000919">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: length is measured after Trim, in UTF-16 units (RULE-072) &gt; RULE-072 max 1, one char" time="0.0000721">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: length is measured after Trim, in UTF-16 units (RULE-072) &gt; RULE-072 max 1, two chars" time="0.0000607">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: length is measured after Trim, in UTF-16 units (RULE-072) &gt; RULE-072 max 0, any text" time="0.000052">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: length is measured after Trim, in UTF-16 units (RULE-072) &gt; RULE-072 full-width characters count 1 each (3)" time="0.0000474">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: length is measured after Trim, in UTF-16 units (RULE-072) &gt; RULE-072 full-width characters count 1 each (4)" time="0.0000471">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: length is measured after Trim, in UTF-16 units (RULE-072) &gt; RULE-072 max has two digits: message shows &apos;10&apos;" time="0.0000451">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: length is measured after Trim, in UTF-16 units (RULE-072) &gt; RULE-072 10 chars at max 10" time="0.0000461">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: length is measured after Trim, in UTF-16 units (RULE-072) &gt; RULE-072 a surrogate pair counts 2 (string.Length is UTF-16 units; the port must use .length, not code points)" time="0.0001632">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: length is measured after Trim, in UTF-16 units (RULE-072) &gt; RULE-072 an optional field that is entered is still length-checked" time="0.0001116">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkMojiretsu: length is measured after Trim, in UTF-16 units (RULE-072) &gt; RULE-072 the message has a space after &apos;は&apos; and before &apos;文字&apos; (GamenUtil.cs:70)" time="0.0007614">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 empty is always an error (a code is required, GamenUtil.cs:78)" time="0.0001912">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 spaces only is always an error (a code is required, GamenUtil.cs:78)" time="0.0000774">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 full-width space only is always an error (a code is required, GamenUtil.cs:78)" time="0.000051">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 valid code &apos;K001&apos; -&gt; null" time="0.0001575">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 valid code &apos;k001&apos; -&gt; null" time="0.0000987">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 valid code &apos;-&apos; -&gt; null" time="0.0000909">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 valid code &apos;0&apos; -&gt; null" time="0.0000579">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 valid code &apos;A&apos; -&gt; null" time="0.0000497">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 valid code &apos;AZaz09-&apos; -&gt; null" time="0.0000636">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 valid code &apos;A-B-C&apos; -&gt; null" time="0.0000859">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 valid code &apos;--&apos; -&gt; null" time="0.0000686">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 valid code &apos;0123456789&apos; -&gt; null" time="0.0000594">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 the code is trimmed before the format check" time="0.0001534">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 underscore -&gt; charset error" time="0.0001105">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 inner half-width space -&gt; charset error" time="0.0000741">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 inner full-width space -&gt; charset error" time="0.0001258">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 inner newline -&gt; charset error" time="0.0000905">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 exclamation -&gt; charset error" time="0.0000586">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 full-width letter -&gt; charset error" time="0.0000626">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 full-width digit -&gt; charset error" time="0.0000512">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 hiragana -&gt; charset error" time="0.0000544">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 slash U+002F (just below &apos;0&apos;) -&gt; charset error" time="0.0000598">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 colon U+003A (just above &apos;9&apos;) -&gt; charset error" time="0.0000593">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 at U+0040 (just below &apos;A&apos;) -&gt; charset error" time="0.0000693">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 left bracket U+005B (just above &apos;Z&apos;) -&gt; charset error" time="0.0000644">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 backtick U+0060 (just below &apos;a&apos;) -&gt; charset error" time="0.0000691">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 left brace U+007B (just above &apos;z&apos;) -&gt; charset error" time="0.0000511">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 period -&gt; charset error" time="0.0000494">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 plus -&gt; charset error" time="0.0000548">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 full-width hyphen-minus U+FF0D -&gt; charset error" time="0.0000535">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 en dash U+2013 -&gt; charset error" time="0.0000515">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 prolonged sound mark U+30FC -&gt; charset error" time="0.0000437">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 accented letter -&gt; charset error" time="0.0000443">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 length boundary: 10 chars" time="0.0000926">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 length boundary: 11 chars" time="0.0000444">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 length boundary: 9 chars" time="0.000053">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 length boundary: 10 chars with spaces around (trimmed)" time="0.0000612">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 length boundary: 11 chars with spaces around" time="0.0000568">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 the length error wins over the charset error (CheckMojiretsu runs first, GamenUtil.cs:78-84)" time="0.0001067">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkCode (RULE-073) &gt; RULE-073 maxLength 1: one valid char passes, two fail with the length message" time="0.0001025">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: required and optional (RULE-075, RULE-076) &gt; RULE-075 required and empty -&gt; &apos;数量を入力してください。&apos;" time="0.0001372">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: required and optional (RULE-075, RULE-076) &gt; RULE-075 required and spaces -&gt; &apos;数量を入力してください。&apos;" time="0.001063">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: required and optional (RULE-075, RULE-076) &gt; RULE-075 required and full-width space -&gt; &apos;数量を入力してください。&apos;" time="0.0001254">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: required and optional (RULE-075, RULE-076) &gt; RULE-075 optional and empty -&gt; null" time="0.0001485">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: required and optional (RULE-075, RULE-076) &gt; RULE-075 optional and spaces -&gt; null" time="0.0000809">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: required and optional (RULE-075, RULE-076) &gt; RULE-075 optional and full-width space -&gt; null" time="0.0000745">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: required and optional (RULE-075, RULE-076) &gt; RULE-076 an optional value that is entered is still checked" time="0.0004235">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 valid &apos;0&apos; -&gt; null" time="0.0001582">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 valid &apos;5&apos; -&gt; null" time="0.0001134">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 valid &apos;123&apos; -&gt; null" time="0.0001646">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 valid &apos;999&apos; -&gt; null" time="0.0001387">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 valid &apos;12.34&apos; -&gt; null" time="0.0001568">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 valid &apos;123.45&apos; -&gt; null" time="0.0001152">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 valid &apos;0.5&apos; -&gt; null" time="0.0000857">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 valid &apos;0.05&apos; -&gt; null" time="0.0000896">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 valid &apos;0.00&apos; -&gt; null" time="0.0000845">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 valid &apos;5.5&apos; -&gt; null" time="0.0000818">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 valid &apos;007&apos; -&gt; null" time="0.000092">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 valid &apos;007.10&apos; -&gt; null" time="0.0000761">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 the value is trimmed before the check" time="0.0001608">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 integer part 4 digits (seisu + 1) &apos;1234&apos; -&gt; error message" time="0.000121">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 integer part 4 digits with decimals &apos;1234.5&apos; -&gt; error message" time="0.0000787">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 leading zeros make 4 digits &apos;0007&apos; -&gt; error message" time="0.0000704">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 decimal part 3 digits (shosu + 1) &apos;12.345&apos; -&gt; error message" time="0.0001078">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 decimal part 3 digits, trailing zero &apos;1.500&apos; -&gt; error message" time="0.000092">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 trailing decimal point &apos;5.&apos; &apos;5.&apos; -&gt; error message" time="0.0000752">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 leading decimal point &apos;.5&apos; &apos;.5&apos; -&gt; error message" time="0.0000882">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 only a decimal point &apos;.&apos; -&gt; error message" time="0.0000915">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 negative integer &apos;-5&apos; -&gt; error message" time="0.0000754">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 negative decimal &apos;-0.5&apos; -&gt; error message" time="0.0001072">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 explicit plus sign &apos;+5&apos; -&gt; error message" time="0.0000902">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 full-width digits &apos;１２&apos; -&gt; error message" time="0.0001363">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 full-width digit in the decimal part &apos;12.３&apos; -&gt; error message" time="0.0000715">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 full-width decimal point &apos;12．5&apos; -&gt; error message" time="0.0000652">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 thousands separator &apos;1,000&apos; -&gt; error message" time="0.000065">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 exponent &apos;1e3&apos; -&gt; error message" time="0.0000655">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 two decimal points &apos;5.5.5&apos; -&gt; error message" time="0.0000637">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 inner space &apos;5 5&apos; -&gt; error message" time="0.0000692">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 inner space around the point &apos;5. 5&apos; -&gt; error message" time="0.0000858">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 letters &apos;abc&apos; -&gt; error message" time="0.0000687">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 digits with a unit &apos;5kg&apos; -&gt; error message" time="0.0000656">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: integer 3 digits, decimal 2 digits (RULE-076) &gt; RULE-076 half-width percent &apos;5%&apos; -&gt; error message" time="0.0000636">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: no decimal digits (shosuKeta 0) and small limits (RULE-076) &gt; RULE-076 shosuKeta 0: &apos;123&apos; with seisuKeta 3" time="0.0001447">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: no decimal digits (shosuKeta 0) and small limits (RULE-076) &gt; RULE-076 shosuKeta 0: &apos;1234&apos; with seisuKeta 3" time="0.0001021">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: no decimal digits (shosuKeta 0) and small limits (RULE-076) &gt; RULE-076 shosuKeta 0: &apos;0&apos; with seisuKeta 3" time="0.0000672">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: no decimal digits (shosuKeta 0) and small limits (RULE-076) &gt; RULE-076 shosuKeta 0: &apos;5.0&apos; with seisuKeta 3" time="0.0000653">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: no decimal digits (shosuKeta 0) and small limits (RULE-076) &gt; RULE-076 shosuKeta 0: &apos;5.&apos; with seisuKeta 3" time="0.0000666">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: no decimal digits (shosuKeta 0) and small limits (RULE-076) &gt; RULE-076 shosuKeta 0: &apos;5.5&apos; with seisuKeta 3" time="0.0000624">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: no decimal digits (shosuKeta 0) and small limits (RULE-076) &gt; RULE-076 shosuKeta 0: &apos;-1&apos; with seisuKeta 3" time="0.0000645">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: no decimal digits (shosuKeta 0) and small limits (RULE-076) &gt; RULE-076 shosuKeta 0: &apos;９&apos; with seisuKeta 3" time="0.0001959">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: no decimal digits (shosuKeta 0) and small limits (RULE-076) &gt; RULE-076 shosuKeta 0: &apos; 12 &apos; with seisuKeta 3" time="0.0001201">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: no decimal digits (shosuKeta 0) and small limits (RULE-076) &gt; RULE-076 shosuKeta 0: &apos;9&apos; with seisuKeta 1" time="0.0001153">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: no decimal digits (shosuKeta 0) and small limits (RULE-076) &gt; RULE-076 shosuKeta 0: &apos;10&apos; with seisuKeta 1" time="0.0001171">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: no decimal digits (shosuKeta 0) and small limits (RULE-076) &gt; RULE-076 shosuKeta 0: &apos;1234567890&apos; with seisuKeta 10" time="0.0000905">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: no decimal digits (shosuKeta 0) and small limits (RULE-076) &gt; RULE-076 shosuKeta 0: &apos;12345678901&apos; with seisuKeta 10" time="0.0001112">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: no decimal digits (shosuKeta 0) and small limits (RULE-076) &gt; RULE-076 message with no decimals has NO space between &apos;は&apos; and the digit (&apos;は3 桁以内の整数&apos;)" time="0.0002495">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: no decimal digits (shosuKeta 0) and small limits (RULE-076) &gt; RULE-076 a negative shosuKeta behaves as 0 (integer only; NyuryokuCheck.cs:42 `shosuKeta &gt; 0`)" time="0.0001813">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: no decimal digits (shosuKeta 0) and small limits (RULE-076) &gt; RULE-076 seisuKeta 1 and shosuKeta 1: &apos;9.9&apos;" time="0.0001587">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: no decimal digits (shosuKeta 0) and small limits (RULE-076) &gt; RULE-076 seisuKeta 1 and shosuKeta 1: &apos;0.1&apos;" time="0.0001319">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: no decimal digits (shosuKeta 0) and small limits (RULE-076) &gt; RULE-076 seisuKeta 1 and shosuKeta 1: &apos;10&apos;" time="0.0001161">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: no decimal digits (shosuKeta 0) and small limits (RULE-076) &gt; RULE-076 seisuKeta 1 and shosuKeta 1: &apos;9.99&apos;" time="0.0000675">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: no decimal digits (shosuKeta 0) and small limits (RULE-076) &gt; RULE-076 seisuKeta 1 and shosuKeta 1: &apos;9.&apos;" time="0.0000626">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="checkSuchi: no decimal digits (shosuKeta 0) and small limits (RULE-076) &gt; RULE-076 larger limits: 6 integer digits and 3 decimal digits" time="0.0002911">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="suchiKetaSetsumei (RULE-076, GamenUtil.cs:142-148) &gt; seisuKeta 3, shosuKeta 2 -&gt; &apos;整数 3 桁、小数 2 桁以内の数値&apos;" time="0.0001696">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="suchiKetaSetsumei (RULE-076, GamenUtil.cs:142-148) &gt; seisuKeta 10, shosuKeta 1 -&gt; &apos;整数 10 桁、小数 1 桁以内の数値&apos;" time="0.0000704">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="suchiKetaSetsumei (RULE-076, GamenUtil.cs:142-148) &gt; seisuKeta 1, shosuKeta 1 -&gt; &apos;整数 1 桁、小数 1 桁以内の数値&apos;" time="0.0000787">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="suchiKetaSetsumei (RULE-076, GamenUtil.cs:142-148) &gt; seisuKeta 6, shosuKeta 3 -&gt; &apos;整数 6 桁、小数 3 桁以内の数値&apos;" time="0.0000639">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="suchiKetaSetsumei (RULE-076, GamenUtil.cs:142-148) &gt; seisuKeta 0, shosuKeta 2 -&gt; &apos;整数 0 桁、小数 2 桁以内の数値&apos;" time="0.0000545">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="suchiKetaSetsumei (RULE-076, GamenUtil.cs:142-148) &gt; seisuKeta 3, shosuKeta 0 -&gt; &apos;3 桁以内の整数&apos;" time="0.0000376">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="suchiKetaSetsumei (RULE-076, GamenUtil.cs:142-148) &gt; seisuKeta 10, shosuKeta 0 -&gt; &apos;10 桁以内の整数&apos;" time="0.0000355">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="suchiKetaSetsumei (RULE-076, GamenUtil.cs:142-148) &gt; seisuKeta 0, shosuKeta 0 -&gt; &apos;0 桁以内の整数&apos;" time="0.0000346">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/checkText.test.ts" name="suchiKetaSetsumei (RULE-076, GamenUtil.cs:142-148) &gt; seisuKeta 3, shosuKeta -1 -&gt; &apos;3 桁以内の整数&apos;" time="0.0000358">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" timestamp="2026-12-09T05:54:00.914Z" hostname="SD186W102024" tests="81" failures="0" errors="0" skipped="0" time="0.0124053">
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="trimNet is the Trim used by the port (sanity of the import) &gt; removes U+3000 and U+0085 like .NET" time="0.0021004">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 empty text -&gt; -1 (FindIndex :157-160)" time="0.0003897">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 half-width spaces only -&gt; -1 (FindIndex :157-160)" time="0.0001857">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 full-width space only -&gt; -1 (FindIndex :157-160)" time="0.0001461">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 tab and newline only -&gt; -1 (FindIndex :157-160)" time="0.0001326">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 exact match, first item" time="0.0001865">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 exact match, second item" time="0.0002367">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 exact match of a lower-case master code" time="0.0001316">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 exact match with a hyphen" time="0.00019">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 case-insensitive match (lower for upper)" time="0.0002335">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 case-insensitive match (upper for lower)" time="0.0001283">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 case-insensitive, mixed" time="0.0001026">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 leading and trailing spaces are trimmed" time="0.0000956">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 full-width spaces around are trimmed" time="0.000078">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 trailing newline is trimmed" time="0.000082">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 not found: unknown code -&gt; -1" time="0.0001076">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 not found: prefix of a code -&gt; -1" time="0.0000581">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 not found: a code with an extra character -&gt; -1" time="0.0000496">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 not found: inner space -&gt; -1" time="0.0000459">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 not found: the display text instead of the code -&gt; -1" time="0.0000455">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 not found: the name only -&gt; -1" time="0.0000416">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; an empty item list -&gt; -1" time="0.0001173">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; the lookup uses the code, never the display text" time="0.000118">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 exact match wins over an earlier case-insensitive candidate (&apos;ab&apos; before &apos;AB&apos;)" time="0.0001559">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 exact match wins when the upper-case item comes first too" time="0.0001212">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 with no exact match, the FIRST case-insensitive match wins" time="0.0001278">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 identical codes: the first one" time="0.0000684">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 an exact match at the far end beats a case-insensitive hit at the start" time="0.0000505">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 OrdinalIgnoreCase folds full-width letters (&apos;ａ&apos; == &apos;Ａ&apos;)" time="0.0000825">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 OrdinalIgnoreCase does NOT expand &apos;ß&apos; to &apos;SS&apos; (verified in .NET; JS toUpperCase would)" time="0.000103">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 OrdinalIgnoreCase: the Kelvin sign U+212A is not &apos;k&apos; (verified in .NET)" time="0.0000727">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 the master codes are not trimmed: &apos; A&apos; never matches &apos;A&apos;" time="0.0000647">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="findComboIndex (RULE-014) &gt; RULE-014 an item whose code is empty is never found (empty input returns -1 first)" time="0.0000584">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="kakuteiCode (RULE-014, RULE-115) &gt; RULE-014 match: exact" time="0.0007397">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="kakuteiCode (RULE-014, RULE-115) &gt; RULE-014 match: lower-case input is rewritten to the master spelling" time="0.0000961">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="kakuteiCode (RULE-014, RULE-115) &gt; RULE-014 match: upper-case input for a lower-case master code" time="0.0000658">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="kakuteiCode (RULE-014, RULE-115) &gt; RULE-014 match: spaces around" time="0.0001154">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="kakuteiCode (RULE-014, RULE-115) &gt; RULE-014 match: full-width spaces around" time="0.0000871">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="kakuteiCode (RULE-014, RULE-115) &gt; RULE-014 match: hyphenated" time="0.0000964">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="kakuteiCode (RULE-014, RULE-115) &gt; RULE-115 no match: unknown code -&gt; trimmed input kept, selectedIndex -1" time="0.0001502">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="kakuteiCode (RULE-014, RULE-115) &gt; RULE-115 no match: unknown lower-case code keeps its spelling -&gt; trimmed input kept, selectedIndex -1" time="0.0000999">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="kakuteiCode (RULE-014, RULE-115) &gt; RULE-115 no match: spaces around are removed -&gt; trimmed input kept, selectedIndex -1" time="0.0000794">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="kakuteiCode (RULE-014, RULE-115) &gt; RULE-115 no match: full-width spaces around are removed -&gt; trimmed input kept, selectedIndex -1" time="0.0000685">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="kakuteiCode (RULE-014, RULE-115) &gt; RULE-115 no match: inner space is kept -&gt; trimmed input kept, selectedIndex -1" time="0.0000441">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="kakuteiCode (RULE-014, RULE-115) &gt; RULE-115 no match: inner full-width space is kept -&gt; trimmed input kept, selectedIndex -1" time="0.0000356">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="kakuteiCode (RULE-014, RULE-115) &gt; RULE-115 no match: the display text is kept as typed -&gt; trimmed input kept, selectedIndex -1" time="0.0000377">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="kakuteiCode (RULE-014, RULE-115) &gt; RULE-115 &apos;&apos; -&gt; text &apos;&apos; and selectedIndex -1" time="0.0000647">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="kakuteiCode (RULE-014, RULE-115) &gt; RULE-115 &apos;   &apos; -&gt; text &apos;&apos; and selectedIndex -1" time="0.0000418">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="kakuteiCode (RULE-014, RULE-115) &gt; RULE-115 &apos;　&apos; -&gt; text &apos;&apos; and selectedIndex -1" time="0.0000552">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="kakuteiCode (RULE-014, RULE-115) &gt; RULE-115 &apos;	&apos; -&gt; text &apos;&apos; and selectedIndex -1" time="0.000049">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="kakuteiCode (RULE-014, RULE-115) &gt; an empty item list keeps the trimmed input" time="0.0000914">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="kakuteiCode (RULE-014, RULE-115) &gt; the text becomes the master CODE, never the display text" time="0.0000578">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="kakuteiCode (RULE-014, RULE-115) &gt; with &apos;ab&apos; / &apos;AB&apos; the exact spelling decides the selected index" time="0.0001075">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="kakuteiCode (RULE-014, RULE-115) &gt; does not modify the items" time="0.0000892">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="getComboError (RULE-065, RULE-115) &gt; RULE-065 &apos;&apos; -&gt; required message" time="0.0001259">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="getComboError (RULE-065, RULE-115) &gt; RULE-065 &apos;   &apos; -&gt; required message" time="0.0000424">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="getComboError (RULE-065, RULE-115) &gt; RULE-065 &apos;　&apos; -&gt; required message" time="0.0000375">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="getComboError (RULE-065, RULE-115) &gt; RULE-065 &apos;	
+&apos; -&gt; required message" time="0.0000264">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="getComboError (RULE-065, RULE-115) &gt; RULE-065 the required message uses the item name given" time="0.0000429">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="getComboError (RULE-065, RULE-115) &gt; RULE-115 unregistered: unknown code" time="0.0000441">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="getComboError (RULE-065, RULE-115) &gt; RULE-115 unregistered: spaces around are not shown" time="0.0000445">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="getComboError (RULE-065, RULE-115) &gt; RULE-115 unregistered: full-width spaces around are not shown" time="0.0000533">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="getComboError (RULE-065, RULE-115) &gt; RULE-115 unregistered: the input is shown as typed (lower case)" time="0.0000597">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="getComboError (RULE-065, RULE-115) &gt; RULE-115 unregistered: inner space kept" time="0.0000479">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="getComboError (RULE-065, RULE-115) &gt; RULE-115 unregistered: prefix of a registered code" time="0.0000503">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="getComboError (RULE-065, RULE-115) &gt; RULE-115 the unregistered message uses the item name given" time="0.0000648">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="getComboError (RULE-065, RULE-115) &gt; RULE-065 registered: exact -&gt; null" time="0.0000698">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="getComboError (RULE-065, RULE-115) &gt; RULE-065 registered: lower-case -&gt; null" time="0.0000459">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="getComboError (RULE-065, RULE-115) &gt; RULE-065 registered: spaces around -&gt; null" time="0.0000449">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="getComboError (RULE-065, RULE-115) &gt; RULE-065 registered: lower-case master code -&gt; null" time="0.0000462">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="getComboError (RULE-065, RULE-115) &gt; RULE-065 only existence is checked: a code with illegal characters is just &apos;unregistered&apos;" time="0.0000783">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="getComboError (RULE-065, RULE-115) &gt; RULE-065 only existence is checked: a registered code longer than 10 characters passes" time="0.000088">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="getComboError (RULE-065, RULE-115) &gt; RULE-065 an empty item list: any code is unregistered, empty is required" time="0.0000905">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="selectComboItem (RULE-130) &gt; RULE-130 index first -&gt; the code, not the display text" time="0.0001334">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="selectComboItem (RULE-130) &gt; RULE-130 index middle -&gt; the code, not the display text" time="0.0000577">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="selectComboItem (RULE-130) &gt; RULE-130 index last -&gt; the code, not the display text" time="0.0000429">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="selectComboItem (RULE-130) &gt; RULE-130 out of range -1 (not selected, Code :43) -&gt; &apos;&apos;" time="0.0000641">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="selectComboItem (RULE-130) &gt; RULE-130 out of range length (one past the end) -&gt; &apos;&apos;" time="0.0000412">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="selectComboItem (RULE-130) &gt; RULE-130 out of range far beyond -&gt; &apos;&apos;" time="0.0000399">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="selectComboItem (RULE-130) &gt; RULE-130 out of range -2 -&gt; &apos;&apos;" time="0.0000462">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/codeCombo.test.ts" name="selectComboItem (RULE-130) &gt; RULE-130 an empty list -&gt; &apos;&apos;" time="0.0000637">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Common/GamenUtil/src/test/comboList.test.ts" timestamp="2026-12-09T05:54:00.930Z" hostname="SD186W102024" tests="18" failures="0" errors="0" skipped="0" time="0.0849026">
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/comboList.test.ts" name="getKeiyakuList: sample data (RULE-164) &gt; RULE-164 six contracts in code order, hyoji = code + U+3000 + site name" time="0.0342485">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/comboList.test.ts" name="getKeiyakuList: sample data (RULE-164) &gt; RULE-164 the separator is exactly one U+3000, not a half-width space" time="0.0207954">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/comboList.test.ts" name="getKeiyakuList: hand-made rows (RULE-164) &gt; RULE-164 no rows -&gt; empty list" time="0.000845">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/comboList.test.ts" name="getKeiyakuList: hand-made rows (RULE-164) &gt; RULE-164 a NULL site name leaves only the code and the full-width space" time="0.0008472">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/comboList.test.ts" name="getKeiyakuList: hand-made rows (RULE-164) &gt; RULE-164 an empty site name gives the same display as NULL" time="0.0007107">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/comboList.test.ts" name="getKeiyakuList: hand-made rows (RULE-164) &gt; RULE-164 the name is not trimmed" time="0.0007305">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/comboList.test.ts" name="getKeiyakuList: hand-made rows (RULE-164) &gt; RULE-164 BINARY order: digits &lt; upper case &lt; lower case, and &apos;K10&apos; &lt; &apos;K2&apos; (text order, not numeric)" time="0.000829">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/comboList.test.ts" name="getKeiyakuList: hand-made rows (RULE-164) &gt; RULE-164 codes that differ only in case are separate rows, upper case first" time="0.0007605">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/comboList.test.ts" name="getKeiyakuList: hand-made rows (RULE-164) &gt; RULE-164 the list is independent of the insert order" time="0.000845">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/comboList.test.ts" name="getKeiyakuList: hand-made rows (RULE-164) &gt; RULE-164 only code and hyoji are returned (no extra keys)" time="0.0008554">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/comboList.test.ts" name="getHaigoList: sample data (RULE-165) &gt; RULE-165 five mix designs in HAIGO_NO order with yobikata and the default markup &apos;1.015&apos;" time="0.0168494">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/comboList.test.ts" name="getHaigoList: hand-made rows (RULE-165) &gt; RULE-165 no rows -&gt; empty list" time="0.000779">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/comboList.test.ts" name="getHaigoList: hand-made rows (RULE-165) &gt; RULE-165 NULL yobikata: hyoji is code + U+3000, yobikata is &apos;&apos;" time="0.0007032">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/comboList.test.ts" name="getHaigoList: hand-made rows (RULE-165) &gt; RULE-165 NULL YOSEKI_WARIMASHI -&gt; &apos;&apos; (toStr of NULL)" time="0.0006023">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/comboList.test.ts" name="getHaigoList: hand-made rows (RULE-165) &gt; RULE-165 the markup text is returned as stored (trailing zero kept)" time="0.0005504">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/comboList.test.ts" name="getHaigoList: hand-made rows (RULE-165) &gt; RULE-165 empty yobikata gives the same display as NULL" time="0.000645">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/comboList.test.ts" name="getHaigoList: hand-made rows (RULE-165) &gt; RULE-165 BINARY order of HAIGO_NO" time="0.0007436">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/comboList.test.ts" name="getHaigoList: hand-made rows (RULE-165) &gt; RULE-165 returns exactly code, hyoji, yobikata, yosekiWarimashi" time="0.0005883">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" timestamp="2026-12-09T05:54:00.934Z" hostname="SD186W102024" tests="62" failures="0" errors="0" skipped="0" time="0.0157541">
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="getKyoyoShosuKeta (RULE-071, RULE-022) &gt; RULE-071 tag null (never displayed) -&gt; new input limited to the bin keta" time="0.0025999">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="getKyoyoShosuKeta (RULE-071, RULE-022) &gt; RULE-071 tag null, keta smaller than the text&apos;s decimals" time="0.00025">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="getKyoyoShosuKeta (RULE-071, RULE-022) &gt; RULE-071 tag empty string -&gt; `moto != &quot;&quot;` fails" time="0.0002054">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="getKyoyoShosuKeta (RULE-071, RULE-022) &gt; RULE-071 tag empty, text typed" time="0.0001979">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="getKyoyoShosuKeta (RULE-071, RULE-022) &gt; RULE-071 unchanged, bin keta smaller than the actual decimals" time="0.0005038">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="getKyoyoShosuKeta (RULE-071, RULE-022) &gt; RULE-071 unchanged, bin keta equal to the actual decimals" time="0.0002864">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="getKyoyoShosuKeta (RULE-071, RULE-022) &gt; RULE-071 unchanged, bin keta larger than the actual decimals" time="0.0002032">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="getKyoyoShosuKeta (RULE-071, RULE-022) &gt; RULE-071 unchanged, 3 decimals vs keta 2" time="0.0001799">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="getKyoyoShosuKeta (RULE-071, RULE-022) &gt; RULE-071 unchanged integer, keta 0" time="0.0002917">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="getKyoyoShosuKeta (RULE-071, RULE-022) &gt; RULE-071 unchanged integer, keta 2" time="0.0003452">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="getKyoyoShosuKeta (RULE-071, RULE-022) &gt; RULE-071 unchanged with a trailing zero: &apos;6.150&apos; has 2 real decimals" time="0.0002781">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="getKyoyoShosuKeta (RULE-071, RULE-022) &gt; RULE-071 unchanged &apos;0.100&apos; has 1 real decimal" time="0.000127">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="getKyoyoShosuKeta (RULE-071, RULE-022) &gt; RULE-071 unchanged &apos;0.000&apos; has 0 real decimals" time="0.0000928">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="getKyoyoShosuKeta (RULE-071, RULE-022) &gt; RULE-071 unchanged &apos;10&apos; (trailing zero of an integer)" time="0.0000959">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="getKyoyoShosuKeta (RULE-071, RULE-022) &gt; RULE-071 unchanged tiny value 0.0000001 -&gt; 7" time="0.0000739">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="getKyoyoShosuKeta (RULE-071, RULE-022) &gt; RULE-071 unchanged zero" time="0.0000677">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="getKyoyoShosuKeta (RULE-071, RULE-022) &gt; RULE-071 changed text (tag 6.15 -&gt; 6.150) -&gt; keta" time="0.0000529">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="getKyoyoShosuKeta (RULE-071, RULE-022) &gt; RULE-071 changed text (more decimals typed)" time="0.0000503">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="getKyoyoShosuKeta (RULE-071, RULE-022) &gt; RULE-071 changed text, different value" time="0.0000504">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="getKyoyoShosuKeta (RULE-071, RULE-022) &gt; RULE-071 tag with a leading space is not equal to the trimmed text (ordinal compare)" time="0.0000502">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="getKyoyoShosuKeta (RULE-071, RULE-022) &gt; RULE-071 tag differs only in a trailing zero" time="0.000048">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; a valid date is returned as the same text: ordinary" time="0.0003257">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; a valid date is returned as the same text: year below the picker range is still a date (the year range is not checked)" time="0.0001726">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; a valid date is returned as the same text: year 2100" time="0.0000809">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; a valid date is returned as the same text: year 0001 (real date for .NET)" time="0.0000639">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; a valid date is returned as the same text: year 9999" time="0.0000572">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; a valid date is returned as the same text: leap day 2024" time="0.0000508">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; a valid date is returned as the same text: leap day 2000" time="0.0000719">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; a valid date is returned as the same text: last day of April" time="0.0000529">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; null for: Feb 30" time="0.000142">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; null for: Feb 29 of a common year" time="0.0000891">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; null for: Feb 29 of 1900" time="0.0000608">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; null for: Apr 31" time="0.0000581">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; null for: month 13" time="0.0000763">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; null for: day 00" time="0.0000558">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; null for: year 0000 (TryParseExact false, verified)" time="0.000049">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; null for: single-digit month/day" time="0.0000487">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; null for: slashes" time="0.0000514">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; null for: no separators" time="0.0001082">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; null for: full-width digits" time="0.0001449">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; null for: leading space (NOT trimmed, DateTimeStyles.None; verified)" time="0.0000808">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; null for: trailing space" time="0.0000528">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; null for: trailing newline" time="0.0000656">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; null for: date and time" time="0.000046">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; null for: empty" time="0.0000459">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; null for: spaces" time="0.0000441">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; null for: text" time="0.0000431">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; null and undefined -&gt; null (DbAccess.ToStr gives &apos;&apos;)" time="0.0001139">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="toHizuke (RULE-168) &gt; non-string values -&gt; null, even if String(value) would look like a date" time="0.0031885">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="exceptionMessage (RULE-167) &gt; an Error: user message + blank line + &apos;詳細: &apos; + message" time="0.0002346">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="exceptionMessage (RULE-167) &gt; an Error subclass uses its message too" time="0.0001507">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="exceptionMessage (RULE-167) &gt; an Error with an empty message leaves &apos;詳細: &apos; with nothing after it" time="0.0001074">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="exceptionMessage (RULE-167) &gt; an empty user message keeps the separator" time="0.0000882">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="exceptionMessage (RULE-167) &gt; a multi-line user message and message are kept verbatim" time="0.0000802">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="exceptionMessage (RULE-167) &gt; a non-Error (a string) uses String(error)" time="0.0000784">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="exceptionMessage (RULE-167) &gt; a non-Error (null) uses String(error)" time="0.0000588">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="exceptionMessage (RULE-167) &gt; a non-Error (undefined) uses String(error)" time="0.0000481">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="exceptionMessage (RULE-167) &gt; a non-Error (a number) uses String(error)" time="0.0000496">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="exceptionMessage (RULE-167) &gt; a non-Error (a plain object) uses String(error)" time="0.0000482">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="exceptionMessage (RULE-167) &gt; a non-Error (an Error-like object that is not an Error) uses String(error)" time="0.0000454">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="GamenFont constants (RULE-038) &gt; font name, size and row padding" time="0.0002283">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/GamenUtil/src/test/misc.test.ts" name="GamenFont constants (RULE-038) &gt; CSS font-family is fixed (given in the task brief; no counterpart in the C#)" time="0.0000964">
+        </testcase>
+    </testsuite>
+</testsuites>

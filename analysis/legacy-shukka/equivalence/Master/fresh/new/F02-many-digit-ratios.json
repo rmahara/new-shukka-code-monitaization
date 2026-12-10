@@ -1,0 +1,102 @@
+[
+  {
+    "id": "MB0001",
+    "result": {
+      "ok": true,
+      "kekka": [
+        {
+          "binNo": 1,
+          "tanniRyo": "333.33333"
+        },
+        {
+          "binNo": 2,
+          "tanniRyo": "333.33333"
+        },
+        {
+          "binNo": 3,
+          "tanniRyo": "333.33334"
+        }
+      ]
+    }
+  },
+  {
+    "id": "MB0002",
+    "result": {
+      "ok": true,
+      "kekka": [
+        {
+          "binNo": 1,
+          "tanniRyo": "0"
+        },
+        {
+          "binNo": 2,
+          "tanniRyo": "1000"
+        }
+      ]
+    }
+  },
+  {
+    "id": "MB0003",
+    "result": {
+      "ok": true,
+      "kekka": [
+        {
+          "binNo": 1,
+          "tanniRyo": "0.1428571429"
+        },
+        {
+          "binNo": 2,
+          "tanniRyo": "0.8571428571"
+        }
+      ]
+    }
+  },
+  {
+    "id": "MB0004",
+    "result": {
+      "ok": true,
+      "kekka": [
+        {
+          "binNo": 1,
+          "tanniRyo": "1.0472"
+        },
+        {
+          "binNo": 2,
+          "tanniRyo": "2.09439265358979323846264338"
+        }
+      ]
+    }
+  },
+  {
+    "id": "MB0005",
+    "result": {
+      "ok": true,
+      "kekka": [
+        {
+          "binNo": 1,
+          "tanniRyo": "0.08641975230864197523"
+        },
+        {
+          "binNo": 2,
+          "tanniRyo": "0.0370370367037037036712345678"
+        }
+      ]
+    }
+  },
+  {
+    "id": "MB0006",
+    "result": {
+      "ok": true,
+      "kekka": [
+        {
+          "binNo": 1,
+          "tanniRyo": "12345.68"
+        },
+        {
+          "binNo": 2,
+          "tanniRyo": "123444443.44"
+        }
+      ]
+    }
+  }
+]

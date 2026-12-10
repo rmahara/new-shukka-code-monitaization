@@ -1,0 +1,208 @@
+[
+  {
+    "id": "F01",
+    "result": {
+      "yosekiHosho": [
+        "300",
+        null,
+        null,
+        "170",
+        "800",
+        null,
+        null,
+        null,
+        "900",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "hyomensuiHoseiChi": [
+        {
+          "batchNo": 1,
+          "neriRyo": "1",
+          "atai": [
+            null,
+            null,
+            null,
+            "-40",
+            "40",
+            null,
+            null,
+            null,
+            "0",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "hyomensuiHosei": [
+        {
+          "batchNo": 1,
+          "neriRyo": "1",
+          "atai": [
+            null,
+            null,
+            null,
+            "130",
+            "840",
+            null,
+            null,
+            null,
+            "900",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "yoryoHenko": [
+        {
+          "batchNo": 1,
+          "neriRyo": "1",
+          "atai": [
+            "300",
+            null,
+            null,
+            "130",
+            "840",
+            null,
+            null,
+            null,
+            "900",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "setteiTanni": [
+        {
+          "batchNo": 1,
+          "neriRyo": "1",
+          "atai": [
+            "300",
+            null,
+            null,
+            "130",
+            "840",
+            null,
+            null,
+            null,
+            "900",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "gyakuYoryoHenko": [
+        {
+          "batchNo": 1,
+          "neriRyo": "1",
+          "atai": [
+            "300",
+            null,
+            null,
+            "130",
+            "841",
+            null,
+            null,
+            null,
+            "899",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "gyakuHyomensuiHoseiChi": [
+        {
+          "batchNo": 1,
+          "neriRyo": "1",
+          "atai": [
+            null,
+            null,
+            null,
+            "40.047619047619047619047619",
+            "-40.047619047619047619047619",
+            null,
+            null,
+            null,
+            "0",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "gyakuHyomensuiHosei": [
+        {
+          "batchNo": 1,
+          "neriRyo": "1",
+          "atai": [
+            null,
+            null,
+            null,
+            "170.047619047619047619047619",
+            "800.952380952380952380952381",
+            null,
+            null,
+            null,
+            "899",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "gyakuYosekiHosho": [
+        {
+          "batchNo": 1,
+          "neriRyo": "1",
+          "atai": [
+            "300",
+            null,
+            null,
+            "170",
+            "801",
+            null,
+            null,
+            null,
+            "899",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  }
+]

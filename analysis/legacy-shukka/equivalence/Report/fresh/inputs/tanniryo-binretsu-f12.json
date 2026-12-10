@@ -1,0 +1,95 @@
+[
+  {
+    "id": "F12a",
+    "fn": "binRetsu",
+    "bins": [
+      {
+        "binNo": 2,
+        "zairyoKbn": 2,
+        "zairyoMei": "F1",
+        "keiryoKeta": 0,
+        "shiyo": true,
+        "binKigo": "F1"
+      },
+      {
+        "binNo": 3,
+        "zairyoKbn": 2,
+        "zairyoMei": "F2",
+        "keiryoKeta": 0,
+        "shiyo": true,
+        "binKigo": "F2"
+      },
+      {
+        "binNo": 5,
+        "zairyoKbn": 2,
+        "zairyoMei": "F3",
+        "keiryoKeta": 0,
+        "shiyo": true,
+        "binKigo": "F3"
+      },
+      {
+        "binNo": 9,
+        "zairyoKbn": 4,
+        "zairyoMei": "S",
+        "keiryoKeta": 0,
+        "shiyo": false,
+        "binKigo": "S1"
+      }
+    ],
+    "haigo": [
+      5,
+      3,
+      2,
+      9
+    ],
+    "tsuika": [
+      7
+    ]
+  },
+  {
+    "id": "F12b",
+    "fn": "binRetsu",
+    "bins": [
+      {
+        "binNo": 1,
+        "zairyoKbn": 6,
+        "zairyoMei": "A",
+        "keiryoKeta": 2,
+        "shiyo": true,
+        "binKigo": "A1"
+      },
+      {
+        "binNo": 2,
+        "zairyoKbn": 6,
+        "zairyoMei": "B",
+        "keiryoKeta": 2,
+        "shiyo": true,
+        "binKigo": "A2"
+      },
+      {
+        "binNo": 3,
+        "zairyoKbn": 6,
+        "zairyoMei": "C",
+        "keiryoKeta": 2,
+        "shiyo": true,
+        "binKigo": "A3"
+      },
+      {
+        "binNo": 4,
+        "zairyoKbn": 6,
+        "zairyoMei": "D",
+        "keiryoKeta": 2,
+        "shiyo": true,
+        "binKigo": "A4"
+      }
+    ],
+    "haigo": [
+      4,
+      3
+    ],
+    "tsuika": [
+      2,
+      1
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- 検証ハーネス(Framework): .NET の実行時の挙動(decimal の書式・桁、TryParse、DateTimePicker、文字列比較)を実測する。レガシーのソースは読み取り専用で参照する -->
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="Json.cs" />
+    <Compile Include="Inputs.cs" />
+    <Compile Include="Probes.cs" />
+    <Compile Include="Sweeps.cs" />
+    <Compile Include="$(LegacySrc)Common\*.cs" Exclude="$(LegacySrc)Common\*.Designer.cs" />
+    <Compile Include="$(LegacySrc)Report\TanniryoCalc.cs" />
+    <Compile Include="$(LegacySrc)Report\TanniryoCalc.Inji.cs" />
+    <Compile Include="$(LegacySrc)Report\TanniryoCalc.Junsan.cs" />
+    <Compile Include="$(LegacySrc)Report\TanniryoModel.cs" />
+    <Compile Include="$(LegacySrc)Report\TanniryoJokenCheck.cs" />
+    <Compile Include="$(LegacySrc)Report\NonyushoData.cs" />
+  </ItemGroup>
+</Project>

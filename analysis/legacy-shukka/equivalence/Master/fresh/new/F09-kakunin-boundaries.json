@@ -1,0 +1,80 @@
+[
+  {
+    "id": "MI0001",
+    "result": []
+  },
+  {
+    "id": "MI0002",
+    "result": []
+  },
+  {
+    "id": "MI0003",
+    "result": []
+  },
+  {
+    "id": "MI0004",
+    "result": []
+  },
+  {
+    "id": "MI0005",
+    "result": []
+  },
+  {
+    "id": "MI0006",
+    "result": [
+      {
+        "binNo": 1,
+        "mae": "0",
+        "ato": null
+      }
+    ]
+  },
+  {
+    "id": "MI0007",
+    "result": []
+  },
+  {
+    "id": "MI0008",
+    "error": "RangeError"
+  },
+  {
+    "id": "MI0009",
+    "error": "RangeError"
+  },
+  {
+    "id": "MI0010",
+    "result": [
+      {
+        "binNo": 1,
+        "mae": "1",
+        "ato": "2"
+      }
+    ]
+  },
+  {
+    "id": "MI0011",
+    "result": [
+      {
+        "binNo": 1,
+        "mae": "9",
+        "ato": "2"
+      }
+    ]
+  },
+  {
+    "id": "MI0012",
+    "error": "RangeError"
+  },
+  {
+    "id": "MI0013",
+    "error": "RangeError"
+  },
+  {
+    "id": "MI0014",
+    "result": []
+  },
+  {
+    "id": "MI0015",
+    "result": []
+  }
+]

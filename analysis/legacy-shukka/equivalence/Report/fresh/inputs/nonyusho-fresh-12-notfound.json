@@ -1,0 +1,57 @@
+[
+  {
+    "id": "m1",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2027-03-05",
+      "shukkaNo": 12,
+      "edaban": 3,
+      "ruikeiDaisu": 4
+    }
+  },
+  {
+    "id": "m2",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-03-05",
+      "shukkaNo": 7,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "e1",
+    "type": "denpyo",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 3
+    }
+  },
+  {
+    "id": "m3",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-07",
+      "shukkaNo": 3,
+      "edaban": 2,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "m4",
+    "type": "denpyo-msg",
+    "sql": [],
+    "key": {
+      "shukkaBi": "2026-12-04",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 4
+    }
+  }
+]

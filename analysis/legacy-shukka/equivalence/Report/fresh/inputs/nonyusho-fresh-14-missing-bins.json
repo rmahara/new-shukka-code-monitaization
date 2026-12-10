@@ -1,0 +1,54 @@
+[
+  {
+    "id": "no-tanni",
+    "type": "denpyo",
+    "sql": [
+      "DELETE FROM M_HAIGO_TANNI WHERE HAIGO_NO = 'B02418'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "no-bin-master",
+    "type": "denpyo",
+    "sql": [
+      "DELETE FROM M_BIN WHERE BIN_NO IN (4, 5)"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 1,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  },
+  {
+    "id": "only-water",
+    "type": "denpyo",
+    "sql": [
+      "DELETE FROM M_HAIGO_TANNI WHERE HAIGO_NO = 'A01808' AND BIN_NO <> 7"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "only-cement",
+    "type": "denpyo",
+    "sql": [
+      "DELETE FROM M_HAIGO_TANNI WHERE HAIGO_NO = 'A01808' AND BIN_NO <> 8"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  }
+]

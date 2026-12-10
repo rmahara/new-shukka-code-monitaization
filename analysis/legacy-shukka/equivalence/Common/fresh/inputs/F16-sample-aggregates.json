@@ -1,0 +1,12 @@
+{"group": "db", "cases": [
+  {"id": "FP0001", "steps": [{"op": "init"}, {"op": "query", "sql": "SELECT ZAIRYO_KBN, COUNT(*) AS N, MIN(BIN_NO) AS A, MAX(BIN_NO) AS B FROM M_BIN GROUP BY ZAIRYO_KBN ORDER BY ZAIRYO_KBN"}]},
+  {"id": "FP0002", "steps": [{"op": "init"}, {"op": "query", "sql": "SELECT BIN_KIGO FROM M_BIN ORDER BY BIN_NO"}]},
+  {"id": "FP0003", "steps": [{"op": "init"}, {"op": "query", "sql": "SELECT HAIGO_NO, COUNT(*) AS N, SUM(CAST(TANNI_RYO AS NUMERIC)) AS S FROM M_HAIGO_TANNI GROUP BY HAIGO_NO ORDER BY HAIGO_NO"}]},
+  {"id": "FP0004", "steps": [{"op": "init"}, {"op": "query", "sql": "SELECT SHUKKA_BI, SHUKKA_NO, EDABAN, printf('%03d-%02d', SHUKKA_NO, EDABAN) AS B FROM T_YOTEI ORDER BY SHUKKA_BI, SHUKKA_NO, EDABAN"}]},
+  {"id": "FP0005", "steps": [{"op": "init"}, {"op": "query", "sql": "SELECT SHUKKA_BI, MAX(TOJITSU_RUIKEI_DAISU) AS M FROM T_JISSEKI GROUP BY SHUKKA_BI ORDER BY SHUKKA_BI"}]},
+  {"id": "FP0006", "steps": [{"op": "init"}, {"op": "query", "sql": "SELECT COUNT(*) AS N FROM T_DOKAJU D JOIN T_JISSEKI J ON D.SHUKKA_BI = J.SHUKKA_BI AND D.SHUKKA_NO = J.SHUKKA_NO AND D.EDABAN = J.EDABAN AND D.RUIKEI_DAISU = J.RUIKEI_DAISU"}]},
+  {"id": "FP0007", "steps": [{"op": "init"}, {"op": "query", "sql": "SELECT COUNT(*) AS N FROM T_YOTEI_SHIJI S LEFT JOIN T_YOTEI Y ON S.SHUKKA_BI = Y.SHUKKA_BI AND S.SHUKKA_NO = Y.SHUKKA_NO AND S.EDABAN = Y.EDABAN WHERE Y.SHUKKA_BI IS NULL"}]},
+  {"id": "FP0008", "steps": [{"op": "init"}, {"op": "query", "sql": "SELECT HAIGO_NO, YOBIKATA, YOBI_KYODO, SLUMP, SAIDAI_SUNPO, CEMENT_SHURUI, YOSEKI_WARIMASHI, SAIKOTSUZAI_RITSU FROM M_HAIGO ORDER BY HAIGO_NO"}]},
+  {"id": "FP0009", "steps": [{"op": "init"}, {"op": "query", "sql": "SELECT KEIYAKU_CD, length(SEKOSHA_MEI) AS L1, length(GENBA_MEI) AS L2 FROM M_KEIYAKU ORDER BY KEIYAKU_CD"}]},
+  {"id": "FP0010", "steps": [{"op": "init"}, {"op": "query", "sql": "SELECT SETTEI_KEY, BIKO FROM M_SETTEI ORDER BY SETTEI_KEY"}]}
+]}

@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="152" failures="0" errors="0" time="8.137203">
+    <testsuite name="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" timestamp="2026-12-09T05:53:54.095Z" hostname="SD186W102024" tests="61" failures="0" errors="0" skipped="0" time="6.3521715">
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 creates exactly the 9 tables and no other user table" time="0.0068353">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 M_KEIYAKU: ordered column names, types, NOT NULL, defaults and pk position" time="0.0009734">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 M_HAIGO: ordered column names, types, NOT NULL, defaults and pk position" time="0.0007516">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 M_BIN: ordered column names, types, NOT NULL, defaults and pk position" time="0.0007072">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 M_HAIGO_TANNI: ordered column names, types, NOT NULL, defaults and pk position" time="0.0007087">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 T_YOTEI: ordered column names, types, NOT NULL, defaults and pk position" time="0.0006991">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 T_YOTEI_SHIJI: ordered column names, types, NOT NULL, defaults and pk position" time="0.0006727">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 T_JISSEKI: ordered column names, types, NOT NULL, defaults and pk position" time="0.0007016">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 T_DOKAJU: ordered column names, types, NOT NULL, defaults and pk position" time="0.0007368">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 M_SETTEI: ordered column names, types, NOT NULL, defaults and pk position" time="0.0007461">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 M_KEIYAKU: primary key composition and order" time="0.0007016">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 M_HAIGO: primary key composition and order" time="0.0006598">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 M_BIN: primary key composition and order" time="0.0006585">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 M_HAIGO_TANNI: primary key composition and order" time="0.0005978">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 T_YOTEI: primary key composition and order" time="0.0006326">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 T_YOTEI_SHIJI: primary key composition and order" time="0.0005917">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 T_JISSEKI: primary key composition and order" time="0.0005705">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 T_DOKAJU: primary key composition and order" time="0.0007055">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 M_SETTEI: primary key composition and order" time="0.0005966">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 decimal columns are stored as TEXT" time="0.001433">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 number, digit and flag columns are stored as INTEGER" time="0.0013978">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 M_BIN defaults KEIRYO_KETA to 0 and SHIYO_FLG to 1 when omitted" time="0.0006813">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 M_BIN rejects a NULL ZAIRYO_KBN" time="0.0012334">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 composite primary key of T_YOTEI rejects a duplicate and accepts a different EDABAN" time="0.0007525">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 composite primary key of T_DOKAJU (6 columns) rejects a duplicate and accepts a different BIN_NO" time="0.0007621">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-139 createTables: schema of the 9 tables &gt; RULE-139 single-column primary key of M_KEIYAKU rejects a duplicate" time="0.0006662">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-117 createTables: idempotence (&quot;tables are created only when missing&quot;) &gt; RULE-117 running createTables twice does not throw and keeps existing rows" time="0.001071">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-117 createTables: idempotence (&quot;tables are created only when missing&quot;) &gt; RULE-117 running createTables twice leaves exactly one KOJO_MEI row" time="0.0008928">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-117 createTables: idempotence (&quot;tables are created only when missing&quot;) &gt; RULE-117 createTables does not open its own transaction (db.inTransaction is false afterwards)" time="0.0005931">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-166 createTables: default plant name KOJO_MEI &gt; RULE-166 KOJO_MEI_SHOKICHI is the fictional plant name" time="0.0000917">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-166 createTables: default plant name KOJO_MEI &gt; RULE-166 adds KOJO_MEI with the default value and BIKO on a fresh DB" time="0.0014853">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-166 createTables: default plant name KOJO_MEI &gt; RULE-166 re-adds KOJO_MEI when the row is missing and leaves other settings untouched" time="0.0007438">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-166 createTables: default plant name KOJO_MEI &gt; RULE-166 an existing KOJO_MEI with a blank value is not changed (value and BIKO)" time="0.0007936">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-166 createTables: default plant name KOJO_MEI &gt; RULE-166 an existing KOJO_MEI with a custom value is not changed (value and BIKO)" time="0.0007099">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-166 createTables: default plant name KOJO_MEI &gt; RULE-166 an existing KOJO_MEI with a NULL value is not changed" time="0.0008714">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-166 createTables: default plant name KOJO_MEI &gt; RULE-166 a KOJO_MEI row in a pre-existing M_SETTEI table is kept when the other tables are created" time="0.0007979">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-117 initDatabase: brand-new DB file &gt; RULE-117 / D3 creates the nested parent directory and the file, runs the callback once inside a transaction after the tables exist" time="0.0287733">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-117 initDatabase: brand-new DB file &gt; RULE-117 data inserted by the callback is committed and visible after reopening" time="0.034287">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-117 initDatabase: brand-new DB file &gt; RULE-117 a brand-new file in an existing directory also gets the sample data" time="0.0255931">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-117 initDatabase: brand-new DB file &gt; D3 creates a deeply nested missing parent directory" time="0.0350191">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-117 initDatabase: existing DB file &gt; RULE-117 does not call insertSampleData and preserves existing rows" time="0.1055201">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-117 initDatabase: existing DB file &gt; RULE-117 recreates a table that was dropped (&quot;create the tables if missing&quot;)" time="0.1323661">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-117 initDatabase: existing DB file &gt; RULE-117 / RULE-166 re-adds KOJO_MEI when it is missing and does not touch a custom value" time="0.1379415">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-117 initDatabase: existing DB file &gt; RULE-117 / D6 a zero-byte file is a brand-new DB: the sample data goes in and the tables are created" time="0.0213981">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-117 initDatabase: existing DB file &gt; RULE-117 / D6 a DB that already has any user table is not new, even when the file was just created by someone else" time="0.0297816">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-117 initDatabase: all-or-nothing for a brand-new DB &gt; RULE-117 / D6 rethrows the SAME error object; everything is rolled back and the file is NOT deleted" time="0.0188531">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-117 initDatabase: all-or-nothing for a brand-new DB &gt; RULE-117 a second call with a working callback creates the DB and runs the callback again" time="0.0299126">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-117 initDatabase: all-or-nothing for a brand-new DB &gt; RULE-117 a partial insert before the throw leaves nothing behind" time="0.0331174">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-117 initDatabase: all-or-nothing for a brand-new DB &gt; RULE-117 / D6 a failed first run leaves no tables, so the failed run is not mistaken for an existing DB" time="0.0332969">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-117 initDatabase: failure on an existing DB file never deletes it &gt; RULE-117 a file that is not a database: the error propagates, the file stays and its content is unchanged" time="0.015637">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-117 initDatabase: &apos;:memory:&apos; &gt; RULE-117 calls the callback inside a transaction with the tables present, creates no file and does not throw" time="0.0023662">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-117 initDatabase: &apos;:memory:&apos; &gt; RULE-117 a callback failure on :memory: rethrows the same error and deletes nothing" time="0.0031962">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="RULE-117 initDatabase: &apos;:memory:&apos; &gt; D1 the connection is closed after initDatabase returns for :memory:" time="0.0015101">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="D1 initDatabase: connection handling &gt; D1 the connection is closed before returning: the DB file can be deleted right away (new DB)" time="0.0188032">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="D1 initDatabase: connection handling &gt; D1 the connection is closed before returning for an existing DB: reopening and writing works, then the file can be deleted" time="0.0339907">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="D1 initDatabase: connection handling &gt; D1 the connection is closed even when the callback throws (the file can be deleted right away)" time="0.0157269">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="D5 initDatabase: foreign_keys &gt; D5 the connection given to the callback has PRAGMA foreign_keys = 0 (file DB)" time="0.0238664">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="D5 initDatabase: foreign_keys &gt; D5 the connection given to the callback has PRAGMA foreign_keys = 0 (:memory:)" time="0.0009966">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="HIGH-2 a cleanup problem never masks the original error &gt; HIGH-2 the callback closing the handle itself and then throwing still surfaces the original error" time="0.0161119">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="HIGH-3 / D7 the init transaction is IMMEDIATE &gt; HIGH-3 on an existing DB, a concurrent writer makes init wait for the busy timeout instead of failing at once" time="5.5168682">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInit/src/test/dbInit.test.ts" name="HIGH-4 shared defaults &gt; HIGH-4 YOSEKI_WARIMASHI_SHOKICHI is the decimal 1.015 (a Dec, not a JS number)" time="0.0002962">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.guards.test.ts" timestamp="2026-12-09T05:53:54.113Z" hostname="SD186W102024" tests="3" failures="0" errors="0" skipped="0" time="0.0126867">
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.guards.test.ts" name="DbInitSample guards (D2, RULE-141) &gt; insertJisseki throws when no parent schedule exists, and inserts nothing" time="0.0074826">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.guards.test.ts" name="DbInitSample guards (D2, RULE-141) &gt; insertJisseki throws when only one schedule row is missing" time="0.0031576">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.guards.test.ts" name="DbInitSample guards (D2, RULE-141) &gt; denpyoKeyFromText rejects a malformed slip key" time="0.0008508">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" timestamp="2026-12-09T05:53:54.114Z" hostname="SD186W102024" tests="32" failures="0" errors="0" skipped="0" time="0.6297212">
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-141: schedules (T_YOTEI) &gt; RULE-141 every T_YOTEI key (SHUKKA_BI, SHUKKA_NO, EDABAN) is unique" time="0.0360451">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-141: schedules (T_YOTEI) &gt; RULE-141 per day: SHUKKA_NO runs 1..n in order of first appearance, EDABAN 1..m, one contract per SHUKKA_NO, contracts distinct within a day" time="0.0283892">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-141: schedules (T_YOTEI) &gt; RULE-141 every T_YOTEI contract exists in M_KEIYAKU and every mix in M_HAIGO" time="0.0280902">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-141: slips (T_JISSEKI) &gt; RULE-141 every T_JISSEKI key (SHUKKA_BI, SHUKKA_NO, EDABAN) exists in T_YOTEI, with the parent&apos;s contract and mix" time="0.0243109">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-141: slips (T_JISSEKI) &gt; RULE-141 RUIKEI_DAISU of one schedule is 1..k (vehicles of that schedule)" time="0.0167407">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-141: slips (T_JISSEKI) &gt; RULE-141 2026-12-01: TOJITSU_RUIKEI_DAISU is exactly 1..n and follows HATSU_JIKOKU ascending" time="0.0264863">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-141: slips (T_JISSEKI) &gt; RULE-141 2026-12-02: TOJITSU_RUIKEI_DAISU is exactly 1..n and follows HATSU_JIKOKU ascending" time="0.0272482">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-141: slips (T_JISSEKI) &gt; RULE-141 2026-12-03: TOJITSU_RUIKEI_DAISU is exactly 1..n and follows HATSU_JIKOKU ascending" time="0.0159249">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-141: slips (T_JISSEKI) &gt; RULE-141 2026-12-04: TOJITSU_RUIKEI_DAISU is exactly 1..n and follows HATSU_JIKOKU ascending" time="0.0154771">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-141: slips (T_JISSEKI) &gt; RULE-141 2026-12-07: TOJITSU_RUIKEI_DAISU is exactly 1..n and follows HATSU_JIKOKU ascending" time="0.0164529">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-141: slips (T_JISSEKI) &gt; RULE-141 slips per schedule and quantity: the SEIZO_RYO of the slips add up to YOTEI_SURYO of the schedule (in hundredths)" time="0.0181783">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-141: slips (T_JISSEKI) &gt; RULE-141 the first slip of a schedule leaves at the schedule&apos;s start time, except 12/02 002-01 (09:10 vs 09:00) and 12/02 003-01 (10:05 vs 10:00)" time="0.0167198">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-143: batch records (T_DOKAJU) &gt; RULE-143 every T_DOKAJU slip key exists in T_JISSEKI and every slip has at least one batch row" time="0.0167039">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-143: batch records (T_DOKAJU) &gt; RULE-143 within one (slip, BATCH_NO) all bin rows share RUIKEI_BATCH_NO, KEIRYO_JIKOKU and NERI_RYO" time="0.0172997">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-143: batch records (T_DOKAJU) &gt; RULE-143 each slip has batches 1..b (1 or 2) and the NERI_RYO of its batches add up to the slip&apos;s SEIZO_RYO" time="0.0245577">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-143: batch records (T_DOKAJU) &gt; RULE-143 2026-12-01: RUIKEI_BATCH_NO is 1..n consecutive in (slip daily order, BATCH_NO) order and KEIRYO_JIKOKU ascends with it" time="0.0169169">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-143: batch records (T_DOKAJU) &gt; RULE-143 2026-12-02: RUIKEI_BATCH_NO is 1..n consecutive in (slip daily order, BATCH_NO) order and KEIRYO_JIKOKU ascends with it" time="0.0170691">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-143: batch records (T_DOKAJU) &gt; RULE-143 2026-12-03: RUIKEI_BATCH_NO is 1..n consecutive in (slip daily order, BATCH_NO) order and KEIRYO_JIKOKU ascends with it" time="0.0258934">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-143: batch records (T_DOKAJU) &gt; RULE-143 2026-12-04: RUIKEI_BATCH_NO is 1..n consecutive in (slip daily order, BATCH_NO) order and KEIRYO_JIKOKU ascends with it" time="0.0147395">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-143: batch records (T_DOKAJU) &gt; RULE-143 2026-12-07: RUIKEI_BATCH_NO is 1..n consecutive in (slip daily order, BATCH_NO) order and KEIRYO_JIKOKU ascends with it" time="0.0193146">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-143: batch records (T_DOKAJU) &gt; RULE-143 weighing time is before the slip&apos;s departure time on every row" time="0.0181836">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-143: batch records (T_DOKAJU) &gt; RULE-143 each batch has one row per bin of the slip&apos;s mix, in the order of M_HAIGO_TANNI (row count per mix: A04163 9, A05301 7, B02418 7, A02418 9, A01808 7)" time="0.0177773">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-143: batch records (T_DOKAJU) &gt; RULE-143 HYOMENSUI_RITSU is non-NULL exactly on aggregate bins (category 4 and 5)" time="0.0151323">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-144: M_BIN &gt; RULE-144 bins 1..13, all in use, decimals water 1 / chemical admixture 2 / others 0" time="0.0258285">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-144: M_BIN &gt; RULE-144 BIN_KIGO = ZairyoKbn symbol (getKigo) + sequence within the category in bin-number order" time="0.0172707">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-144: M_BIN &gt; RULE-144 the material names of bins 1, 7, 8, 11 (literal)" time="0.0142155">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="M_HAIGO_TANNI / T_YOTEI_SHIJI consistency &gt; D1 every M_HAIGO_TANNI BIN_NO exists in M_BIN and every HAIGO_NO in M_HAIGO" time="0.0157437">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="M_HAIGO_TANNI / T_YOTEI_SHIJI consistency &gt; D1 ratio groups (mix x category): KONGO_HIRITSU sums to 100 and the head bin&apos;s HAIGO_RYO equals the TANNI_RYO total; ratio groups are exactly A04163 cat 4 and 5, A05301 cat 4, B02418 cat 4, A01808 cat 5" time="0.0157779">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="M_HAIGO_TANNI / T_YOTEI_SHIJI consistency &gt; D1 a bin without a ratio carries its input quantity as it is (HAIGO_RYO = TANNI_RYO, same text)" time="0.0177702">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="M_HAIGO_TANNI / T_YOTEI_SHIJI consistency &gt; D1 T_YOTEI_SHIJI belongs to the schedule 12/01 001-01 (mix A04163) and its bins are bins of that mix" time="0.0153085">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-142: tolerances &gt; RULE-142 HANTEI_KIJUN_1..6 = 1,2,1,3,3,3 (cement, admixture, water, fine, coarse, chemical admixture) and GOSA_INJI_KETA 0" time="0.0157958">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.invariants.test.ts" name="RULE-142: tolerances &gt; RULE-142 KAISHA_MEI and KOJO_MEI texts" time="0.0160631">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" timestamp="2026-12-09T05:53:54.118Z" hostname="SD186W102024" tests="56" failures="0" errors="0" skipped="0" time="1.1426236">
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: fixture sanity (the fixture itself is pinned by literals) &gt; RULE-141..144 fixture M_SETTEI has the literal row count" time="0.0014968">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: fixture sanity (the fixture itself is pinned by literals) &gt; RULE-141..144 fixture M_BIN has the literal row count" time="0.0001756">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: fixture sanity (the fixture itself is pinned by literals) &gt; RULE-141..144 fixture M_KEIYAKU has the literal row count" time="0.0001277">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: fixture sanity (the fixture itself is pinned by literals) &gt; RULE-141..144 fixture M_HAIGO has the literal row count" time="0.00013">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: fixture sanity (the fixture itself is pinned by literals) &gt; RULE-141..144 fixture M_HAIGO_TANNI has the literal row count" time="0.0001175">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: fixture sanity (the fixture itself is pinned by literals) &gt; RULE-141..144 fixture T_YOTEI has the literal row count" time="0.0000838">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: fixture sanity (the fixture itself is pinned by literals) &gt; RULE-141..144 fixture T_YOTEI_SHIJI has the literal row count" time="0.0000813">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: fixture sanity (the fixture itself is pinned by literals) &gt; RULE-141..144 fixture T_JISSEKI has the literal row count" time="0.0000596">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: fixture sanity (the fixture itself is pinned by literals) &gt; RULE-141..144 fixture T_DOKAJU has the literal row count" time="0.0001224">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 M_SETTEI has the expected number of rows" time="0.0256475">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 M_BIN has the expected number of rows" time="0.0246693">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 M_KEIYAKU has the expected number of rows" time="0.0225982">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 M_HAIGO has the expected number of rows" time="0.0286932">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 M_HAIGO_TANNI has the expected number of rows" time="0.0222906">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 T_YOTEI has the expected number of rows" time="0.0266314">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 T_YOTEI_SHIJI has the expected number of rows" time="0.0253203">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 T_JISSEKI has the expected number of rows" time="0.019338">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 T_DOKAJU has the expected number of rows" time="0.0168281">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 M_SETTEI rows equal the extracted rows (values, JS types, insertion order)" time="0.0181682">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 M_BIN rows equal the extracted rows (values, JS types, insertion order)" time="0.0163115">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 M_KEIYAKU rows equal the extracted rows (values, JS types, insertion order)" time="0.0175959">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 M_HAIGO rows equal the extracted rows (values, JS types, insertion order)" time="0.0184928">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 M_HAIGO_TANNI rows equal the extracted rows (values, JS types, insertion order)" time="0.0179834">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 T_YOTEI rows equal the extracted rows (values, JS types, insertion order)" time="0.0186352">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 T_YOTEI_SHIJI rows equal the extracted rows (values, JS types, insertion order)" time="0.0169973">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 T_JISSEKI rows equal the extracted rows (values, JS types, insertion order)" time="0.0231572">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 T_DOKAJU rows equal the extracted rows (values, JS types, insertion order)" time="0.0338646">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 M_SETTEI storage classes (typeof) equal the extracted ones (TEXT vs INTEGER vs NULL)" time="0.0226327">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 M_BIN storage classes (typeof) equal the extracted ones (TEXT vs INTEGER vs NULL)" time="0.0195318">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 M_KEIYAKU storage classes (typeof) equal the extracted ones (TEXT vs INTEGER vs NULL)" time="0.0158361">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 M_HAIGO storage classes (typeof) equal the extracted ones (TEXT vs INTEGER vs NULL)" time="0.0166016">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 M_HAIGO_TANNI storage classes (typeof) equal the extracted ones (TEXT vs INTEGER vs NULL)" time="0.0247881">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 T_YOTEI storage classes (typeof) equal the extracted ones (TEXT vs INTEGER vs NULL)" time="0.0168342">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 T_YOTEI_SHIJI storage classes (typeof) equal the extracted ones (TEXT vs INTEGER vs NULL)" time="0.0197572">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 T_JISSEKI storage classes (typeof) equal the extracted ones (TEXT vs INTEGER vs NULL)" time="0.0178375">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 T_DOKAJU storage classes (typeof) equal the extracted ones (TEXT vs INTEGER vs NULL)" time="0.02259">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="DbInitSample: exact content of every table after insertSampleData &gt; RULE-141..144 the nine tables hold nothing else (no extra table has rows)" time="0.0213864">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="D1: decimal text fidelity (the exact C# literal text) &gt; D1 M_HAIGO.YOSEKI_WARIMASHI is &apos;1.015&apos; for all 5 mixes and SAIKOTSUZAI_RITSU keeps its scale" time="0.021907">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="D1: decimal text fidelity (the exact C# literal text) &gt; D1 M_HAIGO_TANNI: A02418 bin 11 is &apos;3.30&apos;/&apos;3.30&apos;, A04163 bin 7 is &apos;172.0&apos;, A01808 bin 7 is &apos;165.0&apos;, A04163 bin 4 is 843/337/40" time="0.0246179">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="D1: decimal text fidelity (the exact C# literal text) &gt; D1 T_YOTEI.YOTEI_SURYO keeps two decimals (&apos;9.50&apos;, &apos;7.00&apos;, &apos;11.25&apos;)" time="0.0244542">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="D1: decimal text fidelity (the exact C# literal text) &gt; D1 T_YOTEI_SHIJI: 173.0 stays &apos;173.0&apos;, 335 stays &apos;335&apos;" time="0.021986">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="D1: decimal text fidelity (the exact C# literal text) &gt; D1 T_DOKAJU 12/01 001-01-01 batch 1: water 273.1/269.7, S1 698/693 with 2.6, G1 hyomensui &apos;0.6&apos;, AE1 &apos;6.14&apos;/&apos;6.08&apos; without hyomensui, NERI &apos;2.00&apos;" time="0.0201807">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="D1: decimal text fidelity (the exact C# literal text) &gt; D1 T_DOKAJU keeps the trailing zero of a one-decimal value (&apos;294.0&apos;) and of &apos;60&apos; (no decimals) in B02418" time="0.015359">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="RULE-142: M_SETTEI rows (literal) &gt; RULE-142 the nine settings, in insertion order, with their notes" time="0.0217907">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="RULE-142: M_SETTEI rows (literal) &gt; RULE-142 the KOJO_MEI sample value is the DbInit default constant (KOJO_MEI_SHOKICHI)" time="0.018344">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="D3: M_SETTEI is INSERT OR REPLACE (the sample wins over pre-existing rows) &gt; D3 a custom pre-existing KOJO_MEI row (from createTables) is replaced by the sample&apos;s value and note" time="0.024094">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="D3: M_SETTEI is INSERT OR REPLACE (the sample wins over pre-existing rows) &gt; D3 a blank pre-existing KOJO_MEI is replaced too (createTables would have kept it blank)" time="0.0218849">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="D3: M_SETTEI is INSERT OR REPLACE (the sample wins over pre-existing rows) &gt; D3 a pre-existing KAISHA_MEI with a custom value is overwritten; an unrelated key survives; no duplicates" time="0.032156">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="D3: M_SETTEI is INSERT OR REPLACE (the sample wins over pre-existing rows) &gt; D3 the other eight tables are filled exactly as on a bare schema (settei pre-state does not matter)" time="0.0328086">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="D4: running the sample insert a second time &gt; D4 a second call on a DB that holds the sample throws (primary key violation) and the transaction rolls back" time="0.0365898">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="D4: running the sample insert a second time &gt; D4 the throw comes from the first plain INSERT table (M_BIN): nothing of the 2nd run is left in any table" time="0.0246708">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="RULE-141 (D2): T_JISSEKI contract and mix come from the T_YOTEI parent &gt; D2 every T_JISSEKI row has a non-NULL KEIYAKU_CD / HAIGO_NO equal to its parent&apos;s" time="0.0187938">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="RULE-141 (D2): T_JISSEKI contract and mix come from the T_YOTEI parent &gt; RULE-141 12/01 001-01 second vehicle: daily sequence 2, departure 08:42, 3.50 m3 (the rule&apos;s own example)" time="0.0159269">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="RULE-117 integration: initDatabase(file, insertSampleData) &gt; RULE-117 a new path gets the 9 tables with the full sample, and the file stays on disk" time="0.0453989">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="RULE-117 integration: initDatabase(file, insertSampleData) &gt; RULE-117 a second initDatabase on the same file adds and changes nothing (the sample is not inserted twice)" time="0.0796438">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbInitSample/src/test/dbInitSample.test.ts" name="RULE-117 integration: initDatabase(file, insertSampleData) &gt; RULE-117 initDatabase with a throwing sample rolls everything back (the sample runs inside the transaction)" time="0.0457554">
+        </testcase>
+    </testsuite>
+</testsuites>

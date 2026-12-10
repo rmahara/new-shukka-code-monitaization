@@ -1,0 +1,288 @@
+[
+  {
+    "id": "msg-ruikei-9",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-01 の出荷No 001-01 の伝票No 9 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "err-ruikei-9",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "msg-ruikei-0",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-01 の出荷No 001-01 の伝票No 0 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "err-ruikei-0",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "msg-ruikei-neg",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-01 の出荷No 001-01 の伝票No -1 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "err-ruikei-neg",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "msg-eda-9",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-01 の出荷No 001-09 の伝票No 1 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "err-eda-9",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "msg-eda-0",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-01 の出荷No 001-00 の伝票No 1 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "err-eda-0",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "msg-eda-neg",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-01 の出荷No 001--1 の伝票No 1 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "err-eda-neg",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "msg-no-999",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-01 の出荷No 999-01 の伝票No 1 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "err-no-999",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "msg-no-1234",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-01 の出荷No 1234-01 の伝票No 1 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "err-no-1234",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "msg-no-0",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-01 の出荷No 000-01 の伝票No 1 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "err-no-0",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "msg-no-neg",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-01 の出荷No 0-5-01 の伝票No 1 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "err-no-neg",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "msg-eda-100",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-01 の出荷No 001-100 の伝票No 1 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "err-eda-100",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "msg-date-other",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-05 の出荷No 001-01 の伝票No 1 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "err-date-other",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "msg-date-empty",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日  の出荷No 001-01 の伝票No 1 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "err-date-empty",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "msg-date-text",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 未定 の出荷No 001-01 の伝票No 1 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "err-date-text",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "msg-date-slash",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026/12/01 の出荷No 001-01 の伝票No 1 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "err-date-slash",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "msg-date-newline",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-01\n の出荷No 001-01 の伝票No 1 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "err-date-newline",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "msg-date-quote",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-01' OR '1'='1 の出荷No 001-01 の伝票No 1 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "err-date-quote",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "msg-ruikei-max",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-01 の出荷No 001-01 の伝票No 2147483647 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "err-ruikei-max",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "msg-ruikei-min",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-01 の出荷No 001-01 の伝票No -2147483648 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "err-ruikei-min",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "msg-ruikei-12",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-01 の出荷No 001-01 の伝票No 12 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "err-ruikei-12",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "msg-no-5-eda-3-r7",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-04 の出荷No 005-03 の伝票No 7 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "err-no-5-eda-3-r7",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "msg-no-12-eda-12-r12",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-04 の出荷No 012-12 の伝票No 12 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "err-no-12-eda-12-r12",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "msg-slip-deleted",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-01 の出荷No 001-01 の伝票No 2 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "msg-found",
+    "result": {
+      "threw": false
+    }
+  },
+  {
+    "id": "msg-table-empty",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-01 の出荷No 001-01 の伝票No 2 の出荷実績がありません。"
+    }
+  }
+]

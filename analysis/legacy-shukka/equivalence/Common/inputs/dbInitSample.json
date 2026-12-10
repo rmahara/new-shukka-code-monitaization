@@ -1,0 +1,13 @@
+{"group": "db", "cases": [
+  {"id": "D0001", "steps": [{"op": "init"}, {"op": "dump", "table": "M_SETTEI"}]},
+  {"id": "D0002", "steps": [{"op": "init"}, {"op": "dump", "table": "M_BIN"}]},
+  {"id": "D0003", "steps": [{"op": "init"}, {"op": "dump", "table": "M_KEIYAKU"}]},
+  {"id": "D0004", "steps": [{"op": "init"}, {"op": "dump", "table": "M_HAIGO"}]},
+  {"id": "D0005", "steps": [{"op": "init"}, {"op": "dump", "table": "M_HAIGO_TANNI"}]},
+  {"id": "D0006", "steps": [{"op": "init"}, {"op": "dump", "table": "T_YOTEI"}]},
+  {"id": "D0007", "steps": [{"op": "init"}, {"op": "dump", "table": "T_YOTEI_SHIJI"}]},
+  {"id": "D0008", "steps": [{"op": "init"}, {"op": "dump", "table": "T_JISSEKI"}]},
+  {"id": "D0009", "steps": [{"op": "init"}, {"op": "dump", "table": "T_DOKAJU"}]},
+  {"id": "D0010", "steps": [{"op": "init"}, {"op": "count", "sql": "SELECT COUNT(*) FROM M_SETTEI"}, {"op": "count", "sql": "SELECT COUNT(*) FROM M_BIN"}, {"op": "count", "sql": "SELECT COUNT(*) FROM M_KEIYAKU"}, {"op": "count", "sql": "SELECT COUNT(*) FROM M_HAIGO"}, {"op": "count", "sql": "SELECT COUNT(*) FROM M_HAIGO_TANNI"}, {"op": "count", "sql": "SELECT COUNT(*) FROM T_YOTEI"}, {"op": "count", "sql": "SELECT COUNT(*) FROM T_YOTEI_SHIJI"}, {"op": "count", "sql": "SELECT COUNT(*) FROM T_JISSEKI"}, {"op": "count", "sql": "SELECT COUNT(*) FROM T_DOKAJU"}]},
+  {"id": "D0011", "steps": [{"op": "init"}, {"op": "query", "sql": "SELECT BIN_NO, TANNI_RYO, HAIGO_RYO, KONGO_HIRITSU FROM M_HAIGO_TANNI WHERE HAIGO_NO = (SELECT MIN(HAIGO_NO) FROM M_HAIGO) ORDER BY BIN_NO"}, {"op": "query", "sql": "SELECT SHUKKA_BI, COUNT(*) AS N, MIN(RUIKEI_DAISU) AS A, MAX(RUIKEI_DAISU) AS B FROM T_JISSEKI GROUP BY SHUKKA_BI ORDER BY SHUKKA_BI"}, {"op": "query", "sql": "SELECT SHUKKA_BI, MAX(RUIKEI_BATCH_NO) AS MX, COUNT(DISTINCT RUIKEI_BATCH_NO) AS CNT FROM T_DOKAJU GROUP BY SHUKKA_BI ORDER BY SHUKKA_BI"}, {"op": "query", "sql": "SELECT typeof(SETTEI_CHI) AS T, COUNT(*) AS N FROM M_SETTEI GROUP BY typeof(SETTEI_CHI) ORDER BY T"}, {"op": "query", "sql": "SELECT typeof(KEIRYO_CHI) AS T, COUNT(*) AS N FROM T_DOKAJU GROUP BY typeof(KEIRYO_CHI) ORDER BY T"}]}
+]}

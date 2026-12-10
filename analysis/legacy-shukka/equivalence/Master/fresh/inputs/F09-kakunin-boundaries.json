@@ -1,0 +1,17 @@
+{"group": "haigoHanei", "cases": [
+  {"id": "MI0001", "fn": "kakunin", "bins": [{"binNo": 1, "kbn": 5, "keta": 1, "hiritsu": "50", "haigoRyo": "100.3"}], "hyoji": ["1.50"], "kekka": [{"binNo": 1, "tanniRyo": "1.5"}]},
+  {"id": "MI0002", "fn": "kakunin", "bins": [{"binNo": 1, "kbn": 5, "keta": 1, "hiritsu": "50", "haigoRyo": "100.3"}], "hyoji": ["1.500000000000000000000000000"], "kekka": [{"binNo": 1, "tanniRyo": "1.5"}]},
+  {"id": "MI0003", "fn": "kakunin", "bins": [{"binNo": 1, "kbn": 5, "keta": 1, "hiritsu": "50", "haigoRyo": "1.5"}], "hyoji": ["2"], "kekka": [{"binNo": 1, "tanniRyo": "1.50"}]},
+  {"id": "MI0004", "fn": "kakunin", "bins": [{"binNo": 1, "kbn": 5, "keta": 1, "hiritsu": "50", "haigoRyo": "1.50"}], "hyoji": ["2"], "kekka": [{"binNo": 1, "tanniRyo": "1.5"}]},
+  {"id": "MI0005", "fn": "kakunin", "bins": [{"binNo": 1, "kbn": 5, "keta": 1, "hiritsu": "50", "haigoRyo": "100"}], "hyoji": ["0"], "kekka": [{"binNo": 1, "tanniRyo": "0.0"}]},
+  {"id": "MI0006", "fn": "kakunin", "bins": [{"binNo": 1, "kbn": 5, "keta": 1, "hiritsu": "50", "haigoRyo": "100"}], "hyoji": ["0"], "kekka": [{"binNo": 1, "tanniRyo": null}]},
+  {"id": "MI0007", "fn": "kakunin", "bins": [{"binNo": 1, "kbn": 5, "keta": 1, "hiritsu": "50", "haigoRyo": null}], "hyoji": ["0"], "kekka": [{"binNo": 1, "tanniRyo": "0"}]},
+  {"id": "MI0008", "fn": "kakunin", "bins": [{"binNo": 1, "kbn": 5, "keta": 1, "hiritsu": "50", "haigoRyo": "7"}, {"binNo": 2, "kbn": 5, "keta": 1, "hiritsu": "50", "haigoRyo": "8"}], "hyoji": ["1"], "kekka": [{"binNo": 1, "tanniRyo": "2"}, {"binNo": 2, "tanniRyo": "3"}]},
+  {"id": "MI0009", "fn": "kakunin", "bins": [{"binNo": 1, "kbn": 5, "keta": 1, "hiritsu": "50", "haigoRyo": "7"}], "hyoji": ["1", "2"], "kekka": [{"binNo": 1, "tanniRyo": "2"}, {"binNo": 2, "tanniRyo": "3"}]},
+  {"id": "MI0010", "fn": "kakunin", "bins": [{"binNo": 1, "kbn": 5, "keta": 1, "hiritsu": "50", "haigoRyo": "7"}], "hyoji": ["1", "2"], "kekka": [{"binNo": 1, "tanniRyo": "2"}]},
+  {"id": "MI0011", "fn": "kakunin", "bins": [{"binNo": 1, "kbn": 5, "keta": 1, "hiritsu": "50", "haigoRyo": "7"}, {"binNo": 2, "kbn": 5, "keta": 1, "hiritsu": "50", "haigoRyo": "7"}], "hyoji": ["9", "9"], "kekka": [{"binNo": 1, "tanniRyo": "2"}]},
+  {"id": "MI0012", "fn": "kakunin", "bins": [], "hyoji": ["9"], "kekka": [{"binNo": 1, "tanniRyo": "2"}]},
+  {"id": "MI0013", "fn": "kakunin", "bins": [], "hyoji": [], "kekka": [{"binNo": 1, "tanniRyo": "2"}]},
+  {"id": "MI0014", "fn": "kakunin", "bins": [{"binNo": 1, "kbn": 5, "keta": 1, "hiritsu": "50", "haigoRyo": "7"}], "hyoji": [], "kekka": []},
+  {"id": "MI0015", "fn": "kakunin", "bins": [{"binNo": 1, "kbn": 5, "keta": 1, "hiritsu": "50", "haigoRyo": "-0"}], "hyoji": ["1"], "kekka": [{"binNo": 1, "tanniRyo": "0"}]}
+]}

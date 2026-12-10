@@ -1,0 +1,289 @@
+{
+  "system": "legacy-shukka",
+  "generated": "2026-12-09T08:05:02Z",
+  "legacy": {
+    "label": "C# .NET 10 (net10.0-windows)",
+    "command": "dotnet run harness/Nonyusho (Report/inputs -> legacy)"
+  },
+  "new": {
+    "label": "TypeScript (vitest)",
+    "command": "npx vitest run --config vitest.equiv.config.ts analysis/legacy-shukka/equivalence/runners/nonyusho.equiv.test.ts"
+  },
+  "selfCheck": {
+    "passed": true,
+    "detail": "each legacy output was compared with a copy changed by one byte and reported as different"
+  },
+  "totals": {
+    "cases": 11,
+    "executed": 11,
+    "same": 8,
+    "differs": 3,
+    "differsApproved": 0,
+    "missing": 0
+  },
+  "cases": [
+    {
+      "id": "nonyusho-db-dates",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf db-dates (38 \u5165\u529b)",
+      "verdict": "same",
+      "reason": "Identical, 136370 bytes.",
+      "legacyPath": "legacy/nonyusho-db-dates.json",
+      "newPath": "new/nonyusho-db-dates.json",
+      "legacySha256": "73a4a763b0075f50999c8de88ec48960d715f5d621e4a15179da09aba4454097",
+      "newSha256": "73a4a763b0075f50999c8de88ec48960d715f5d621e4a15179da09aba4454097",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 136370,
+        "new": 136370
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "nonyusho-db-haigoretsu",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf db-haigoretsu (84 \u5165\u529b)",
+      "verdict": "same",
+      "reason": "Identical, 348226 bytes.",
+      "legacyPath": "legacy/nonyusho-db-haigoretsu.json",
+      "newPath": "new/nonyusho-db-haigoretsu.json",
+      "legacySha256": "f41e32f903a9f3faae2e5d5a974f20ccae9c201ba693538bad0f8a0e9f17f42b",
+      "newSha256": "f41e32f903a9f3faae2e5d5a974f20ccae9c201ba693538bad0f8a0e9f17f42b",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 348226,
+        "new": 348226
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "nonyusho-db-notfound",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf db-notfound (47 \u5165\u529b)",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 67, byte 1695.",
+      "legacyPath": "legacy/nonyusho-db-notfound.json",
+      "newPath": "new/nonyusho-db-notfound.json",
+      "legacySha256": "17ecd77cce161f5cf4230871eccd4ed650c75a843992f28b6003223ade3b8118",
+      "newSha256": "3378a8d46fcb057bf7d0a3702d5bfbeedf061a897d30dc08de9b7a713de34b43",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 7358,
+        "new": 7356
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 1695,
+        "line": 67,
+        "legacy": "\\xb7No 001--01 \\xe3\\x81\\xae\\xe4\\xbc\\x9d\\",
+        "new": "\\xb7No 001--1 \\xe3\\x81\\xae\\xe4\\xbc\\x9d\\x",
+        "at": 12
+      }
+    },
+    {
+      "id": "nonyusho-db-ruikei",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf db-ruikei (66 \u5165\u529b)",
+      "verdict": "same",
+      "reason": "Identical, 381344 bytes.",
+      "legacyPath": "legacy/nonyusho-db-ruikei.json",
+      "newPath": "new/nonyusho-db-ruikei.json",
+      "legacySha256": "9440fbab8a9a1d7a2a875e2cca5620bf1150ded8adf82fab2b3547d95b302280",
+      "newSha256": "9440fbab8a9a1d7a2a875e2cca5620bf1150ded8adf82fab2b3547d95b302280",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 381344,
+        "new": 381344
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "nonyusho-db-values",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf db-values (185 \u5165\u529b)",
+      "verdict": "same",
+      "reason": "Identical, 652817 bytes.",
+      "legacyPath": "legacy/nonyusho-db-values.json",
+      "newPath": "new/nonyusho-db-values.json",
+      "legacySha256": "28685ed8b21e6ae5561ca7225be07318d523a46e1a6ec84a70348cf74e821d63",
+      "newSha256": "28685ed8b21e6ae5561ca7225be07318d523a46e1a6ec84a70348cf74e821d63",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 652817,
+        "new": 652817
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "nonyusho-pure-extreme",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf pure-extreme (31 \u5165\u529b)",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 5, byte 82.",
+      "legacyPath": "legacy/nonyusho-pure-extreme.json",
+      "newPath": "new/nonyusho-pure-extreme.json",
+      "legacySha256": "47d70134aad695e98e6782a0825bff8b2261cee0fc7f0660621df35fad1d3a4a",
+      "newSha256": "51ab7c842d65d19b02ae80c5f1487db5fd06b742276e2b551baaf9e9dd9e72c6",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 4143,
+        "new": 4736
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 82,
+        "line": 5,
+        "legacy": "37593543950335\",\\n      \"text\": \"7922816",
+        "new": "37593543950340\",\\n      \"text\": \"7922816",
+        "at": 12
+      }
+    },
+    {
+      "id": "nonyusho-pure-ketsugozai",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf pure-ketsugozai (404 \u5165\u529b)",
+      "verdict": "same",
+      "reason": "Identical, 41752 bytes.",
+      "legacyPath": "legacy/nonyusho-pure-ketsugozai.json",
+      "newPath": "new/nonyusho-pure-ketsugozai.json",
+      "legacySha256": "b5520670c2a5ec15f4ac58355961c76b3586f797ea4aea9e967c0ce64ce75af6",
+      "newSha256": "b5520670c2a5ec15f4ac58355961c76b3586f797ea4aea9e967c0ce64ce75af6",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 41752,
+        "new": 41752
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "nonyusho-pure-mizucement",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf pure-mizucement (286 \u5165\u529b)",
+      "verdict": "same",
+      "reason": "Identical, 28690 bytes.",
+      "legacyPath": "legacy/nonyusho-pure-mizucement.json",
+      "newPath": "new/nonyusho-pure-mizucement.json",
+      "legacySha256": "ae514f86ecbef58dbf3392545b004b3e2f2ef8da601c0493e066852d6db0401f",
+      "newSha256": "ae514f86ecbef58dbf3392545b004b3e2f2ef8da601c0493e066852d6db0401f",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 28690,
+        "new": 28690
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "nonyusho-pure-parse",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf pure-parse (25 \u5165\u529b)",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 32, byte 438.",
+      "legacyPath": "legacy/nonyusho-pure-parse.json",
+      "newPath": "new/nonyusho-pure-parse.json",
+      "legacySha256": "6d8aa1ab79897856102932bb673e2a2081c86dec1739769905fc2ab453310a43",
+      "newSha256": "7b0663b767a244c99235ee091867b31d6e425c9755e2c085d860e6be2d70e7bd",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 2289,
+        "new": 2076
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 438,
+        "line": 32,
+        "legacy": "dot\",\\n    \"result\": {\\n      \"value\": \"",
+        "new": "dot\",\\n    \"error\": \"FormatException\"\\n ",
+        "at": 12
+      }
+    },
+    {
+      "id": "nonyusho-pure-ruikei",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf pure-ruikei (97 \u5165\u529b)",
+      "verdict": "same",
+      "reason": "Identical, 9396 bytes.",
+      "legacyPath": "legacy/nonyusho-pure-ruikei.json",
+      "newPath": "new/nonyusho-pure-ruikei.json",
+      "legacySha256": "b8bfdcbd7d0382e3508301530821c6a5aac64e4ff58ff85d698e273134b0b903",
+      "newSha256": "b8bfdcbd7d0382e3508301530821c6a5aac64e4ff58ff85d698e273134b0b903",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 9396,
+        "new": 9396
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "nonyusho-sample-all",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf sample-all (1 \u5165\u529b)",
+      "verdict": "same",
+      "reason": "Identical, 67304 bytes.",
+      "legacyPath": "legacy/nonyusho-sample-all.json",
+      "newPath": "new/nonyusho-sample-all.json",
+      "legacySha256": "7e1f77388472839212ad1a92c261aad65f44d728c321eb5393740892c683b409",
+      "newSha256": "7e1f77388472839212ad1a92c261aad65f44d728c321eb5393740892c683b409",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 67304,
+        "new": 67304
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    }
+  ]
+}

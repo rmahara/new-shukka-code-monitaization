@@ -1,0 +1,618 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="302" failures="0" errors="0" time="10.3800514">
+    <testsuite name="modernized/legacy-shukka/Master/FrmBin/src/test/ichiran.test.ts" timestamp="2026-12-09T05:54:39.876Z" hostname="SD186W102024" tests="12" failures="0" errors="0" skipped="0" time="0.6902461">
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/ichiran.test.ts" name="getBinIchiran (BD:51-65) &gt; RULE-121 sample DB -&gt; 13 rows in bin-number order with the derived columns (literal first and last rows)" time="0.0512951">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/ichiran.test.ts" name="getBinIchiran (BD:51-65) &gt; RULE-121 sample DB -&gt; all 13 rows equal the hand-copied sample table (DS:80-92)" time="0.0394375">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/ichiran.test.ts" name="getBinIchiran (BD:51-65) &gt; RULE-110 sample DB: keta is 1 for water (bin 7), 2 for the three 混和剤 bins (11-13), 0 for the other nine" time="0.0483594">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/ichiran.test.ts" name="getBinIchiran (BD:51-65) &gt; RULE-121 empty table -&gt; empty list" time="0.0029532">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/ichiran.test.ts" name="getBinIchiran (BD:51-65) &gt; RULE-121 order is numeric on BIN_NO (INTEGER PRIMARY KEY): 10 comes after 9, not after 1" time="0.0017252">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/ichiran.test.ts" name="getBinIchiran (BD:51-65) &gt; RULE-120 SHIYO_MEI: flag 1 -&gt; 使用; flag 0 -&gt; 未使用; any other value (2) -&gt; 未使用 (BD:62 compares with == 1)" time="0.0031697">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/ichiran.test.ts" name="getBinIchiran (BD:51-65) &gt; RULE-121 ZAIRYO_KBN_MEI is &apos;&apos; outside 1..6 (kinds 0, 7 and 99 stored directly)" time="0.0014067">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/ichiran.test.ts" name="getBinIchiran (BD:51-65) &gt; RULE-121 each kind 1..6 maps to its name (ZairyoKbn.cs:27)" time="0.0030686">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/ichiran.test.ts" name="getBinIchiran (BD:51-65) &gt; RULE-110 NULL ZAIRYO_MEI / BIN_KIGO come back as &apos;&apos; (the screen shows them through DbAccess.ToStr, B:223,225; see report Q4)" time="0.00277">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/ichiran.test.ts" name="getBinIchiran (BD:51-65) &gt; RULE-121 does not write anything" time="0.0475156">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/ichiran.test.ts" name="sample data preconditions (hand-copied from DS:80-92) &gt; RULE-079 the 13 symbols are distinct case-insensitively (G1-3, S1-3, W1, C1, F1-2, AE1-3)" time="0.0003513">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/ichiran.test.ts" name="sample data preconditions (hand-copied from DS:80-92) &gt; RULE-083 bins per kind in the sample: kind 1 -&gt; 1, 2 -&gt; 2, 3 -&gt; 1, 4 -&gt; 3, 5 -&gt; 3, 6 -&gt; 3 (sum 13): every kind is exactly full" time="0.4853774">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" timestamp="2026-12-09T05:54:39.942Z" hostname="SD186W102024" tests="53" failures="0" errors="0" skipped="0" time="1.7350333">
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 1 セメント (limit 1) &gt; RULE-083 0 other bins in the kind -&gt; null (below the limit)" time="0.0092418">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 1 セメント (limit 1) &gt; RULE-083 exactly 1 other bins in the kind -&gt; error with the literal message (hoka &gt;= jogen, BD:138)" time="0.0016106">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 1 セメント (limit 1) &gt; RULE-083 2 other bins (legacy data already over the limit) -&gt; error too (BD:138 is &gt;=, not ==)" time="0.0012655">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 1 セメント (limit 1) &gt; RULE-083 the bin itself is excluded: editing one of the full set of bins -&gt; null" time="0.0012348">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 2 混和材 (limit 2) &gt; RULE-083 1 other bins in the kind -&gt; null (below the limit)" time="0.0011095">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 2 混和材 (limit 2) &gt; RULE-083 exactly 2 other bins in the kind -&gt; error with the literal message (hoka &gt;= jogen, BD:138)" time="0.0010939">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 2 混和材 (limit 2) &gt; RULE-083 3 other bins (legacy data already over the limit) -&gt; error too (BD:138 is &gt;=, not ==)" time="0.0011488">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 2 混和材 (limit 2) &gt; RULE-083 the bin itself is excluded: editing one of the full set of bins -&gt; null" time="0.0010393">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 3 水 (limit 1) &gt; RULE-083 0 other bins in the kind -&gt; null (below the limit)" time="0.001074">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 3 水 (limit 1) &gt; RULE-083 exactly 1 other bins in the kind -&gt; error with the literal message (hoka &gt;= jogen, BD:138)" time="0.0011531">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 3 水 (limit 1) &gt; RULE-083 2 other bins (legacy data already over the limit) -&gt; error too (BD:138 is &gt;=, not ==)" time="0.001076">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 3 水 (limit 1) &gt; RULE-083 the bin itself is excluded: editing one of the full set of bins -&gt; null" time="0.0009528">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 4 細骨材 (limit 3) &gt; RULE-083 2 other bins in the kind -&gt; null (below the limit)" time="0.001009">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 4 細骨材 (limit 3) &gt; RULE-083 exactly 3 other bins in the kind -&gt; error with the literal message (hoka &gt;= jogen, BD:138)" time="0.0010681">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 4 細骨材 (limit 3) &gt; RULE-083 4 other bins (legacy data already over the limit) -&gt; error too (BD:138 is &gt;=, not ==)" time="0.0010946">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 4 細骨材 (limit 3) &gt; RULE-083 the bin itself is excluded: editing one of the full set of bins -&gt; null" time="0.0009997">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 5 粗骨材 (limit 3) &gt; RULE-083 2 other bins in the kind -&gt; null (below the limit)" time="0.0009578">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 5 粗骨材 (limit 3) &gt; RULE-083 exactly 3 other bins in the kind -&gt; error with the literal message (hoka &gt;= jogen, BD:138)" time="0.00102">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 5 粗骨材 (limit 3) &gt; RULE-083 4 other bins (legacy data already over the limit) -&gt; error too (BD:138 is &gt;=, not ==)" time="0.0010471">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 5 粗骨材 (limit 3) &gt; RULE-083 the bin itself is excluded: editing one of the full set of bins -&gt; null" time="0.0010456">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 6 混和剤 (limit 3) &gt; RULE-083 2 other bins in the kind -&gt; null (below the limit)" time="0.0009849">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 6 混和剤 (limit 3) &gt; RULE-083 exactly 3 other bins in the kind -&gt; error with the literal message (hoka &gt;= jogen, BD:138)" time="0.0011916">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 6 混和剤 (limit 3) &gt; RULE-083 4 other bins (legacy data already over the limit) -&gt; error too (BD:138 is &gt;=, not ==)" time="0.0010433">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; kind 6 混和剤 (limit 3) &gt; RULE-083 the bin itself is excluded: editing one of the full set of bins -&gt; null" time="0.0013281">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; RULE-083 empty table -&gt; null for every kind" time="0.0014553">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; RULE-083 bins of OTHER kinds are not counted (kind 4 holds 3 bins, kind 5 gets a new one)" time="0.0025581">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; RULE-083 bins with SHIYO_FLG = 0 are counted (BD:129-132 comment): 1 unused cement bin fills the cement kind" time="0.002319">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; RULE-083 new bin and kind change use the same test: moving registered bin 5 (kind 4) into full kind 5 -&gt; error" time="0.045029">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; RULE-083 ... and a NOT-yet-registered number (bin 4 row deleted first) entering full kind 5 -&gt; the same error" time="0.0482412">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; RULE-083 sample data: every kind is full, so an edit that keeps its own kind passes (bins 8, 10, 7, 6, 3, 13)" time="0.0479275">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; RULE-083 sample data: moving bin 8 (cement) to kind 2 (bins 9 and 10 already there) -&gt; mixture-material limit error" time="0.0576219">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; RULE-083 sample data: moving bin 1 (coarse) to kind 1 (cement, bin 8 already there) -&gt; cement limit error" time="0.1145332">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; RULE-083 sample data: freeing one slot (bin 10 deleted) lets bin 8 move to kind 2 (1 other bin &lt; 2)" time="0.112784">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; RULE-083 the bin number is trimmed before the self-exclusion (&apos; 8 &apos; is bin 8)" time="0.0741551">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKbnJogenError: limit per material kind (BD:133-145, TC:49-57,106-109) &gt; RULE-083 does not write anything" time="0.0727352">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKetaGenshoKakunin: warning when reducing the decimal places of a bin in use (BD:113-127) &gt; RULE-053 literal warning text: used bin 7, keta 1 -&gt; 0 (two lines joined by LF, full-width brackets)" time="0.0591443">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKetaGenshoKakunin: warning when reducing the decimal places of a bin in use (BD:113-127) &gt; RULE-145 reduction on a used bin -&gt; warning (same constant as MSG.ketaWarning)" time="0.0684283">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKetaGenshoKakunin: warning when reducing the decimal places of a bin in use (BD:113-127) &gt; RULE-053 same keta (1 -&gt; 1) -&gt; null (not a reduction)" time="0.0717884">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKetaGenshoKakunin: warning when reducing the decimal places of a bin in use (BD:113-127) &gt; RULE-053 increase (1 -&gt; 2) -&gt; null" time="0.0701557">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKetaGenshoKakunin: warning when reducing the decimal places of a bin in use (BD:113-127) &gt; RULE-053 bin 11 keta 2 -&gt; 1 and 2 -&gt; 0 both reduce -&gt; warning" time="0.1367842">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKetaGenshoKakunin: warning when reducing the decimal places of a bin in use (BD:113-127) &gt; RULE-053 bin 11 keta 2 -&gt; 2 or 3 -&gt; null" time="0.1009929">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKetaGenshoKakunin: warning when reducing the decimal places of a bin in use (BD:113-127) &gt; RULE-053 reduction on an UNUSED bin (bin 13, keta 2 -&gt; 0; sample rows 10 and 13 are in neither table) -&gt; null" time="0.0547046">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKetaGenshoKakunin: warning when reducing the decimal places of a bin in use (BD:113-127) &gt; RULE-053 the bin is not registered (new bin) -&gt; null even if the table holds rows of that number" time="0.0034354">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKetaGenshoKakunin: warning when reducing the decimal places of a bin in use (BD:113-127) &gt; RULE-053 used only by M_HAIGO_TANNI (dynamic-load rows removed) -&gt; warning" time="0.0626139">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKetaGenshoKakunin: warning when reducing the decimal places of a bin in use (BD:113-127) &gt; RULE-053 used only by T_DOKAJU (unit-quantity rows removed) -&gt; warning" time="0.0606067">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKetaGenshoKakunin: warning when reducing the decimal places of a bin in use (BD:113-127) &gt; RULE-053 used by neither table -&gt; null even though the keta is reduced" time="0.0896721">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKetaGenshoKakunin: warning when reducing the decimal places of a bin in use (BD:113-127) &gt; RULE-053 &apos;in use&apos; is row existence only: one tanni row with all quantities NULL on a keta-3 bin -&gt; warning for keta 2" time="0.0056996">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKetaGenshoKakunin: warning when reducing the decimal places of a bin in use (BD:113-127) &gt; RULE-053 one dynamic-load row is enough" time="0.0044212">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKetaGenshoKakunin: warning when reducing the decimal places of a bin in use (BD:113-127) &gt; RULE-053 rows of ANOTHER bin do not make this bin used" time="0.0055745">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKetaGenshoKakunin: warning when reducing the decimal places of a bin in use (BD:113-127) &gt; RULE-053 the use flag of the input does not matter (isShiyo false on a used bin still warns; BD:113-127 never reads it)" time="0.1148028">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKetaGenshoKakunin: warning when reducing the decimal places of a bin in use (BD:113-127) &gt; RULE-053 a stored bin with SHIYO_FLG 0 that is used still warns" time="0.0076139">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKetaGenshoKakunin: warning when reducing the decimal places of a bin in use (BD:113-127) &gt; RULE-053 the bin number is trimmed (&apos; 07 &apos; is bin 7)" time="0.1152986">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/limits.test.ts" name="getKetaGenshoKakunin: warning when reducing the decimal places of a bin in use (BD:113-127) &gt; RULE-053 does not write anything" time="0.085541">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" timestamp="2026-12-09T05:54:40.135Z" hostname="SD186W102024" tests="69" failures="0" errors="0" skipped="0" time="4.1035333">
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="sample data preconditions (hand count above) &gt; RULE-078 the sample DB has the hand-counted rows per bin in M_HAIGO_TANNI (39 rows) and T_DOKAJU (536 rows)" time="0.0470488">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="sample data preconditions (hand count above) &gt; RULE-078 bins 10 and 13 are in neither table" time="0.0430342">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: nothing selected / not registered (B:131-136) &gt; RULE-078 not a 1-2 digit ASCII integer (empty) -&gt; &apos;select from the list&apos;, focus the list" time="0.0461575">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: nothing selected / not registered (B:131-136) &gt; RULE-078 not a 1-2 digit ASCII integer (spaces only) -&gt; &apos;select from the list&apos;, focus the list" time="0.048102">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: nothing selected / not registered (B:131-136) &gt; RULE-078 not a 1-2 digit ASCII integer (U+3000 only) -&gt; &apos;select from the list&apos;, focus the list" time="0.0548226">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: nothing selected / not registered (B:131-136) &gt; RULE-078 not a 1-2 digit ASCII integer (tab / newline only) -&gt; &apos;select from the list&apos;, focus the list" time="0.1061865">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: nothing selected / not registered (B:131-136) &gt; RULE-078 not a 1-2 digit ASCII integer (letters) -&gt; &apos;select from the list&apos;, focus the list" time="0.1059124">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: nothing selected / not registered (B:131-136) &gt; RULE-078 not a 1-2 digit ASCII integer (3 digits (IsSeisu(..., 2) rejects)) -&gt; &apos;select from the list&apos;, focus the list" time="0.0763661">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: nothing selected / not registered (B:131-136) &gt; RULE-078 not a 1-2 digit ASCII integer (3 digits with leading zero &apos;010&apos; (is NOT bin 10)) -&gt; &apos;select from the list&apos;, focus the list" time="0.0663571">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: nothing selected / not registered (B:131-136) &gt; RULE-078 not a 1-2 digit ASCII integer (minus sign) -&gt; &apos;select from the list&apos;, focus the list" time="0.0564428">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: nothing selected / not registered (B:131-136) &gt; RULE-078 not a 1-2 digit ASCII integer (plus sign) -&gt; &apos;select from the list&apos;, focus the list" time="0.0652591">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: nothing selected / not registered (B:131-136) &gt; RULE-078 not a 1-2 digit ASCII integer (decimal point) -&gt; &apos;select from the list&apos;, focus the list" time="0.0668456">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: nothing selected / not registered (B:131-136) &gt; RULE-078 not a 1-2 digit ASCII integer (full-width digit) -&gt; &apos;select from the list&apos;, focus the list" time="0.0657868">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: nothing selected / not registered (B:131-136) &gt; RULE-078 not a 1-2 digit ASCII integer (inner space) -&gt; &apos;select from the list&apos;, focus the list" time="0.0676006">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: nothing selected / not registered (B:131-136) &gt; RULE-078 well-formed but not registered (14 (above the legal range; the range is NOT checked, B:131)) -&gt; same message" time="0.0732336">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: nothing selected / not registered (B:131-136) &gt; RULE-078 well-formed but not registered (0) -&gt; same message" time="0.0663426">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: nothing selected / not registered (B:131-136) &gt; RULE-078 well-formed but not registered (00) -&gt; same message" time="0.0551587">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: nothing selected / not registered (B:131-136) &gt; RULE-078 well-formed but not registered (99) -&gt; same message" time="0.0898613">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: nothing selected / not registered (B:131-136) &gt; RULE-078 empty table -&gt; &apos;select from the list&apos;" time="0.0020772">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: nothing selected / not registered (B:131-136) &gt; RULE-078 the &apos;not registered&apos; test comes before the usage guard (no usage message for a bin nobody owns)" time="0.0547064">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 sample bin 1 is in M_HAIGO_TANNI -&gt; unit-quantity message with its hand-counted number, focus none" time="0.0666449">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 sample bin 2 is in M_HAIGO_TANNI -&gt; unit-quantity message with its hand-counted number, focus none" time="0.0784913">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 sample bin 3 is in M_HAIGO_TANNI -&gt; unit-quantity message with its hand-counted number, focus none" time="0.1096758">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 sample bin 4 is in M_HAIGO_TANNI -&gt; unit-quantity message with its hand-counted number, focus none" time="0.1108472">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 sample bin 5 is in M_HAIGO_TANNI -&gt; unit-quantity message with its hand-counted number, focus none" time="0.0927026">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 sample bin 6 is in M_HAIGO_TANNI -&gt; unit-quantity message with its hand-counted number, focus none" time="0.0887888">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 sample bin 7 is in M_HAIGO_TANNI -&gt; unit-quantity message with its hand-counted number, focus none" time="0.0871257">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 sample bin 8 is in M_HAIGO_TANNI -&gt; unit-quantity message with its hand-counted number, focus none" time="0.073604">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 sample bin 9 is in M_HAIGO_TANNI -&gt; unit-quantity message with its hand-counted number, focus none" time="0.0758086">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 sample bin 11 is in M_HAIGO_TANNI -&gt; unit-quantity message with its hand-counted number, focus none" time="0.0904816">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 sample bin 12 is in M_HAIGO_TANNI -&gt; unit-quantity message with its hand-counted number, focus none" time="0.0928013">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 literal message for bin 7: &apos;…配合表単位量（5 件）…&apos; (full-width brackets, one space before 件, 「」 in line 2)" time="0.0852689">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 bin 7 is also in T_DOKAJU (66 rows) but only the FIRST reason (unit quantities) is reported" time="0.077273">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 sample bin 1 with its unit-quantity rows removed -&gt; dynamic-load message with its hand-counted number" time="0.0760472">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 sample bin 2 with its unit-quantity rows removed -&gt; dynamic-load message with its hand-counted number" time="0.058281">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 sample bin 3 with its unit-quantity rows removed -&gt; dynamic-load message with its hand-counted number" time="0.0543039">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 sample bin 4 with its unit-quantity rows removed -&gt; dynamic-load message with its hand-counted number" time="0.0754002">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 sample bin 5 with its unit-quantity rows removed -&gt; dynamic-load message with its hand-counted number" time="0.0627605">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 sample bin 6 with its unit-quantity rows removed -&gt; dynamic-load message with its hand-counted number" time="0.0662468">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 sample bin 7 with its unit-quantity rows removed -&gt; dynamic-load message with its hand-counted number" time="0.0715762">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 sample bin 8 with its unit-quantity rows removed -&gt; dynamic-load message with its hand-counted number" time="0.0536074">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 sample bin 9 with its unit-quantity rows removed -&gt; dynamic-load message with its hand-counted number" time="0.0504456">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 sample bin 11 with its unit-quantity rows removed -&gt; dynamic-load message with its hand-counted number" time="0.0650865">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 sample bin 12 with its unit-quantity rows removed -&gt; dynamic-load message with its hand-counted number" time="0.0551199">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 literal message for bin 9 without unit quantities: &apos;…動荷重（5 件）…&apos;" time="0.0516468">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 the number is parsed: &apos;09&apos; is bin 9 -&gt; unit-quantity message with 1 件" time="0.0544384">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 the number is trimmed: &apos; 9 &apos; is bin 9" time="0.0473219">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 guard error does not delete or change anything" time="0.0763547">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 results removed from only ONE bin do not free the others (bin 8 still blocked after bin 7&apos;s rows are gone)" time="0.0769094">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 unused sample bin 10 -&gt; ok with the number and the confirm text" time="0.07595">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 unused sample bin 13 -&gt; ok with the number and the confirm text" time="0.0739501">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: usage guard on the sample data (GetSakujoFukaRiyu BD:158-173) &gt; RULE-078 a used bin whose rows are all removed (bin 9: tanni and dokaju) -&gt; deletable" time="0.0774478">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: hand-made cases &gt; RULE-078 the number is trimmed (half- and full-width spaces): &apos; 10　&apos; -&gt; ok, binNo 10, confirm prints 10" time="0.078592">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: hand-made cases &gt; RULE-078 a leading zero is allowed within 2 digits: &apos;05&apos; on an unused bin 5 -&gt; binNo 5, confirm prints 5" time="0.0041293">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: hand-made cases &gt; RULE-078 only dynamic-load rows (2 rows, no unit quantities) -&gt; dynamic-load message with 2" time="0.0043327">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: hand-made cases &gt; RULE-078 only unit-quantity rows (12 mix tables, two-digit count) -&gt; unit-quantity message with 12" time="0.0048546">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: hand-made cases &gt; RULE-078 both tables use the bin -&gt; unit quantities first (1 tanni row, 2 dokaju rows)" time="0.0053134">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: hand-made cases &gt; RULE-078 count has no thousands separator: 1000 dynamic-load rows -&gt; &apos;（1000 件）&apos;" time="0.0695098">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: hand-made cases &gt; RULE-078 &apos;in use&apos; is row existence only: a unit-quantity row with every quantity NULL blocks (BD:160-161 counts rows)" time="0.0040344">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: hand-made cases &gt; RULE-078 the bin&apos;s own SHIYO_FLG is not looked at: an UNUSED (flag 0) bin with unit-quantity rows is still blocked" time="0.0014383">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: hand-made cases &gt; RULE-078 rows of OTHER bins do not count (bin 4 has a unit-quantity row, bin 5 has dynamic-load rows; bin 3 is free)" time="0.0016211">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: hand-made cases &gt; RULE-078 legacy fact (spec U-4): T_YOTEI_SHIJI rows are NOT a guard -&gt; bin with only an instruction row is deletable" time="0.0011407">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="checkSakujoBin: hand-made cases &gt; RULE-121 legacy fact (spec U-3): there is no new/update input; any registered, unused number passes" time="0.0028151">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="deleteBin (DeleteBin BD:175-179: no checks) &gt; RULE-078 removes exactly the row and keeps the other bins" time="0.0550776">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="deleteBin (DeleteBin BD:175-179: no checks) &gt; RULE-078 check -&gt; delete -&gt; list: the list no longer shows the deleted bin" time="0.0631794">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="deleteBin (DeleteBin BD:175-179: no checks) &gt; RULE-078 deleting an unregistered number does nothing and does not throw" time="0.0517689">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="deleteBin (DeleteBin BD:175-179: no checks) &gt; RULE-078 deleteBin itself does NOT consult the guard: bin 1 (3 unit-quantity rows, 49 dynamic-load rows) is removed and those tables keep their rows (no FK)" time="0.0548339">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="deleteBin (DeleteBin BD:175-179: no checks) &gt; RULE-078 after the delete, the number is no longer registered: a second delete says &apos;select from the list&apos;" time="0.0448272">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/sakujo.test.ts" name="deleteBin (DeleteBin BD:175-179: no checks) &gt; RULE-078 deleting one bin leaves the other 12 rows byte-identical" time="0.0425436">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" timestamp="2026-12-09T05:54:40.280Z" hostname="SD186W102024" tests="58" failures="0" errors="0" skipped="1" time="2.5271045">
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="checkShinkiJufuku (B:280-290) &gt; RULE-081 literal message: new + registered number -&gt; 2 lines joined with LF, focus binNo (B:287-289)" time="0.0472642">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="checkShinkiJufuku (B:280-290) &gt; RULE-081 helper agrees with the literal (guards the helper used by other tests)" time="0.0019435">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="checkShinkiJufuku (B:280-290) &gt; RULE-081 new + number not registered (bin 13 row removed) -&gt; null" time="0.0371445">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="checkShinkiJufuku (B:280-290) &gt; RULE-121 update state + registered number -&gt; null (the guard only applies to new entry)" time="0.0443388">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="checkShinkiJufuku (B:280-290) &gt; RULE-121 update state + number not registered -&gt; null" time="0.048766">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="checkShinkiJufuku (B:280-290) &gt; RULE-081 the number is parsed: &apos; 08 &apos; -&gt; bin 8 and the message prints &apos;8&apos; (B:282,288: int, not the typed text)" time="0.0499874">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="checkShinkiJufuku (B:280-290) &gt; RULE-081 empty table + new -&gt; null" time="0.004188">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="checkShinkiJufuku (B:280-290) &gt; RULE-081 a bin with SHIYO_FLG 0 is still &apos;registered&apos;" time="0.0015528">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="kakuninTorokuBin: confirm text (B:92-113) &gt; RULE-121 new + free number -&gt; &apos;追加&apos; confirm text, default button Yes (isDefaultNo false)" time="0.0169274">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="kakuninTorokuBin: confirm text (B:92-113) &gt; RULE-121 update + registered number -&gt; &apos;更新&apos; confirm text, default Yes" time="0.0839746">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="kakuninTorokuBin: confirm text (B:92-113) &gt; RULE-121 update + number NOT in the table -&gt; still &apos;更新&apos; (no existence check in update state)" time="0.0064283">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="kakuninTorokuBin: confirm text (B:92-113) &gt; RULE-081 new + registered number -&gt; duplicate error (not a confirm)" time="0.09783">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="kakuninTorokuBin: confirm text (B:92-113) &gt; RULE-121 the confirm text prints the PARSED number: &apos; 05 &apos; -&gt; &apos;ビン番号 5&apos; (B:313,102)" time="0.0049891">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="kakuninTorokuBin: confirm text (B:92-113) &gt; RULE-121 does not write anything" time="0.0728581">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="kakuninTorokuBin: order of the checks (B:88-99) &gt; RULE-104 field error comes back as is (InputCheck first)" time="0.0822955">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="kakuninTorokuBin: order of the checks (B:88-99) &gt; RULE-104 + RULE-081 field error AND duplicate number -&gt; the field error wins (InputCheck before CheckShinkiJufuku)" time="0.0618981">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="kakuninTorokuBin: order of the checks (B:88-99) &gt; RULE-079 symbol duplicate AND number duplicate (new) -&gt; the symbol error wins (it is part of InputCheck)" time="0.0653009">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="kakuninTorokuBin: order of the checks (B:88-99) &gt; RULE-081 + RULE-083 number duplicate (new) AND kind full -&gt; the number duplicate wins (CheckShinkiJufuku before the limit)" time="0.0666548">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="kakuninTorokuBin: order of the checks (B:88-99) &gt; RULE-083 kind full on update (bin 8 moved to kind 2) -&gt; limit error, focus zairyoKbn" time="0.0843115">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="kakuninTorokuBin: order of the checks (B:88-99) &gt; RULE-083 kind full for a NEW bin (bin 4 row removed, entered again as kind 5) -&gt; limit error" time="0.0670471">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="kakuninTorokuBin: order of the checks (B:88-99) &gt; RULE-083 + RULE-053 limit error AND a reduction warning -&gt; the limit error is returned, no warning (B:94-99 before B:105)" time="0.0586185">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="kakuninTorokuBin: reduction warning and default button (B:104-111, GU:42-47) &gt; RULE-145 used bin 7 keta 1 -&gt; 0 -&gt; message = warning + blank line + &apos;更新&apos; text, default button No" time="0.0590237">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="kakuninTorokuBin: reduction warning and default button (B:104-111, GU:42-47) &gt; RULE-145 same keta (1 -&gt; 1) -&gt; no warning, default button Yes" time="0.053506">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="kakuninTorokuBin: reduction warning and default button (B:104-111, GU:42-47) &gt; RULE-145 increase (1 -&gt; 3) -&gt; no warning, default Yes" time="0.0526203">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="kakuninTorokuBin: reduction warning and default button (B:104-111, GU:42-47) &gt; RULE-145 reduction on an unused bin (13: keta 2 -&gt; 1) -&gt; no warning, default Yes" time="0.0515689">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="kakuninTorokuBin: reduction warning and default button (B:104-111, GU:42-47) &gt; RULE-145 new bin entry never warns (no stored row to compare with)" time="0.0032852">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: new INSERT (BD:95-106) &gt; RULE-110 new + free number -&gt; ok with the number, one row added, all six columns stored" time="0.0598902">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: new INSERT (BD:95-106) &gt; RULE-120 isShiyo false is stored as SHIYO_FLG 0" time="0.0037682">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: new INSERT (BD:95-106) &gt; RULE-120 isShiyo true is stored as SHIYO_FLG 1" time="0.0014693">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: new INSERT (BD:95-106) &gt; RULE-079 + RULE-104 values are stored TRIMMED, number parsed (&apos;07&apos; -&gt; 7), symbol case kept (not upper-cased, B:318, BD:106)" time="0.0065824">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: new INSERT (BD:95-106) &gt; RULE-104 inner spaces of the material name are kept as typed" time="0.0035879">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: new INSERT (BD:95-106) &gt; RULE-079 mixed-case symbol is stored as typed (&apos;aE1&apos;)" time="0.0068984">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: new INSERT (BD:95-106) &gt; RULE-110 after the insert the list shows the bin at its number position" time="0.0070685">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: new INSERT (BD:95-106) &gt; RULE-110 does not change the input object" time="0.0041028">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: new INSERT (BD:95-106) &gt; RULE-083 a new bin takes the last free slot of a kind (kind 4 holds 2 bins) -&gt; ok" time="0.0023749">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: UPDATE (existing number, update state; BD:96-97) &gt; RULE-110 update + registered number -&gt; the five non-key columns are replaced, number unchanged, row count unchanged" time="0.0921063">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: UPDATE (existing number, update state; BD:96-97) &gt; RULE-110 update leaves every other bin untouched" time="0.1026019">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: UPDATE (existing number, update state; BD:96-97) &gt; RULE-079 the bin may change only the case of its own symbol (&apos;G1&apos; -&gt; &apos;g1&apos;) -&gt; ok, stored as typed" time="0.1138773">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: UPDATE (existing number, update state; BD:96-97) &gt; RULE-110 update trims the values and the number used for the lookup" time="0.0714657">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: UPDATE (existing number, update state; BD:96-97) &gt; RULE-110 update state but the row has disappeared -&gt; INSERT (BD:95,98), row count +1" time="0.0854666">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: UPDATE (existing number, update state; BD:96-97) &gt; RULE-120 legacy fact (spec U-2): a USED bin (7, in tanni and dokaju) can be set to unused -&gt; ok, SHIYO_FLG 0" time="0.0903778">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: UPDATE (existing number, update state; BD:96-97) &gt; RULE-120 legacy fact (spec U-2): a USED bin (8, cement) can change its kind when the target has room (bin 10 removed) -&gt; ok" time="0.0713658">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: UPDATE (existing number, update state; BD:96-97) &gt; RULE-053 the keta reduction on a used bin is NOT blocked by the save (only the screen confirms): 1 -&gt; 0 -&gt; ok, stored 0" time="0.073023">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: rejected before writing &gt; RULE-081 new + registered number -&gt; { ok:false, error: duplicate }, DB unchanged (bin 8 keeps its values)" time="0.1142506">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: rejected before writing &gt; RULE-081 new + registered number written with a leading zero and spaces (&apos; 08 &apos;) -&gt; the same duplicate error" time="0.0849024">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: rejected before writing &gt; RULE-104 number blank -&gt; { ok:false, error }, nothing written" time="0.0036139">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: rejected before writing &gt; RULE-104 number 14 -&gt; { ok:false, error }, nothing written" time="0.00115">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: rejected before writing &gt; RULE-104 kind not selected -&gt; { ok:false, error }, nothing written" time="0.0048186">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: rejected before writing &gt; RULE-104 name 21 chars -&gt; { ok:false, error }, nothing written" time="0.0010683">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: rejected before writing &gt; RULE-104 symbol 6 chars -&gt; { ok:false, error }, nothing written" time="0.0056464">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: rejected before writing &gt; RULE-104 keta 5 -&gt; { ok:false, error }, nothing written" time="0.0029326">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: rejected before writing &gt; RULE-079 symbol used by another bin -&gt; { ok:false, error }, nothing written" time="0.053664">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: rejected before writing &gt; RULE-083 update moving bin 8 into the full kind 2 -&gt; limit error, DB unchanged" time="0.0882985">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: rejected before writing &gt; RULE-083 new bin (number 8 free after its row was removed) into the full kind 2 (bins 9 and 10) -&gt; limit error" time="0.0812152">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: rejected before writing &gt; RULE-083 legacy fact (spec U-7): stored data already over the limit (2 cement bins) -&gt; updating either bin in the cement kind is refused" time="0.0042876">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: rejected before writing &gt; RULE-083 bins with SHIYO_FLG 0 count toward the limit when saving (one unused cement bin blocks a second cement bin)" time="0.0013964">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: rejected before writing &gt; RULE-104 + RULE-081 field error AND duplicate number -&gt; the field error is returned" time="0.0533466">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/toroku.test.ts" name="saveBin: rejected before writing &gt; RULE-110 pending Q1: new + registered number INSIDE the transaction -&gt; throws Error(&apos;ビン番号 8 はすでに登録されています。&apos;), DB unchanged" time="0">
+            <skipped/>
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" timestamp="2026-12-09T05:54:40.341Z" hostname="SD186W102024" tests="110" failures="0" errors="0" skipped="0" time="1.3241342">
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="constants (B:15-24, Designer MaxLength, GU:98) &gt; RULE-080 bin number range is 1..13 (B:15-16, report has 13 columns)" time="0.0025758">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="constants (B:15-24, Designer MaxLength, GU:98) &gt; RULE-082 decimal places limit is 4 (B:19)" time="0.0003243">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="constants (B:15-24, Designer MaxLength, GU:98) &gt; RULE-104 max lengths 2 / 20 / 1 / 5 = Designer MaxLength lines 74,120,138,176 = B:22-24 and the literal 1 of CheckKeta (B:295)" time="0.0016011">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="constants (B:15-24, Designer MaxLength, GU:98) &gt; RULE-104 material-kind options: value &apos;1&apos;..&apos;6&apos;, display &apos;&lt;n&gt; &lt;name&gt;&apos; (BD:39-49, ZairyoKbn.cs:27)" time="0.0019147">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: valid input &gt; RULE-104 minimal valid new bin on an empty table -&gt; null" time="0.0112299">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: valid input &gt; RULE-104 the sample bin 1 re-entered as it is (update, own symbol) -&gt; null" time="0.0524771">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: valid input &gt; RULE-104 material kind &apos;1&apos; is accepted" time="0.0019863">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: valid input &gt; RULE-104 material kind &apos;2&apos; is accepted" time="0.0011703">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: valid input &gt; RULE-104 material kind &apos;3&apos; is accepted" time="0.0013441">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: valid input &gt; RULE-104 material kind &apos;4&apos; is accepted" time="0.001151">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: valid input &gt; RULE-104 material kind &apos;5&apos; is accepted" time="0.0010038">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: valid input &gt; RULE-104 material kind &apos;6&apos; is accepted" time="0.0019071">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: valid input &gt; RULE-104 isShiyo is not checked: false is valid (B:232-239 has no use-flag check)" time="0.0012698">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: valid input &gt; RULE-104 does not change the input object" time="0.0016304">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 blank (empty) -&gt; required message" time="0.0010429">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 blank (spaces only) -&gt; required message" time="0.0012438">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 blank (U+3000 only) -&gt; required message" time="0.0008981">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 blank (tab / newline only) -&gt; required message" time="0.0009439">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 not a 1-2 digit ASCII integer (letters) -&gt; &apos;2 桁以内の整数&apos; message (no space before 2, one space before 桁)" time="0.0009745">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 not a 1-2 digit ASCII integer (3 digits) -&gt; &apos;2 桁以内の整数&apos; message (no space before 2, one space before 桁)" time="0.0023025">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 not a 1-2 digit ASCII integer (3 digits with leading zero (010 is not 10: the regex allows 2 digits)) -&gt; &apos;2 桁以内の整数&apos; message (no space before 2, one space before 桁)" time="0.0010343">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 not a 1-2 digit ASCII integer (3 zeros (a format error, not a range error)) -&gt; &apos;2 桁以内の整数&apos; message (no space before 2, one space before 桁)" time="0.0012204">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 not a 1-2 digit ASCII integer (minus sign) -&gt; &apos;2 桁以内の整数&apos; message (no space before 2, one space before 桁)" time="0.0008825">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 not a 1-2 digit ASCII integer (plus sign) -&gt; &apos;2 桁以内の整数&apos; message (no space before 2, one space before 桁)" time="0.001159">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 not a 1-2 digit ASCII integer (decimal point) -&gt; &apos;2 桁以内の整数&apos; message (no space before 2, one space before 桁)" time="0.0013026">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 not a 1-2 digit ASCII integer (full-width digit) -&gt; &apos;2 桁以内の整数&apos; message (no space before 2, one space before 桁)" time="0.0009899">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 not a 1-2 digit ASCII integer (full-width two digits) -&gt; &apos;2 桁以内の整数&apos; message (no space before 2, one space before 桁)" time="0.0017558">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 not a 1-2 digit ASCII integer (inner space) -&gt; &apos;2 桁以内の整数&apos; message (no space before 2, one space before 桁)" time="0.0009525">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 not a 1-2 digit ASCII integer (inner U+3000) -&gt; &apos;2 桁以内の整数&apos; message (no space before 2, one space before 桁)" time="0.0017183">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 out of 1..13 (0) -&gt; range message" time="0.001854">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 out of 1..13 (00) -&gt; range message" time="0.0013036">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 out of 1..13 (14 (first above)) -&gt; range message" time="0.0010718">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 out of 1..13 (99) -&gt; range message" time="0.0015836">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 out of 1..13 (padded 14) -&gt; range message" time="0.000949">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 valid number (1 (lower bound)) -&gt; null" time="0.0025929">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 valid number (01 (leading zero -&gt; 1)) -&gt; null" time="0.0010726">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 valid number (9) -&gt; null" time="0.0022814">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 valid number (10) -&gt; null" time="0.0011197">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 valid number (13 (upper bound)) -&gt; null" time="0.0015726">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 valid number (padded with spaces (trimmed)) -&gt; null" time="0.0009208">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin number (CheckBinNo B:261-274, focus binNo) &gt; RULE-080 valid number (padded with U+3000) -&gt; null" time="0.0009924">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: material kind (GU:132-140 CheckCombo, focus zairyoKbn) &gt; RULE-104 not selected (&apos;&apos;) -&gt; &apos;select&apos; message, focus zairyoKbn" time="0.0009702">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: material name (CheckMojiretsu required, 20 chars; focus zairyoMei) &gt; RULE-104 blank (empty) -&gt; required message" time="0.0011239">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: material name (CheckMojiretsu required, 20 chars; focus zairyoMei) &gt; RULE-104 blank (spaces only) -&gt; required message" time="0.0008966">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: material name (CheckMojiretsu required, 20 chars; focus zairyoMei) &gt; RULE-104 blank (U+3000 only) -&gt; required message" time="0.0008633">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: material name (CheckMojiretsu required, 20 chars; focus zairyoMei) &gt; RULE-104 exactly 20 chars -&gt; null" time="0.0016455">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: material name (CheckMojiretsu required, 20 chars; focus zairyoMei) &gt; RULE-104 20 chars padded with half- and full-width spaces (trim boundary) -&gt; null" time="0.0015373">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: material name (CheckMojiretsu required, 20 chars; focus zairyoMei) &gt; RULE-104 21 chars -&gt; too-long message with &apos;20&apos; (spaces around the number)" time="0.0009796">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: material name (CheckMojiretsu required, 20 chars; focus zairyoMei) &gt; RULE-104 length counts UTF-16 units (NC:33 string.Length): 10 surrogate pairs = 20 ok, 11 = 22 ng" time="0.0031887">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: material name (CheckMojiretsu required, 20 chars; focus zairyoMei) &gt; RULE-104 inner spaces, symbols and digits are accepted (no charset rule)" time="0.0036529">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol format (CheckBinKigo B:245-258 / IsBinKigoOk BD:33-36, focus binKigo) &gt; RULE-079 invalid symbol (empty (NOT the &apos;enter&apos; message: blank fails the regex)) -&gt; format message with &apos;5&apos; and &apos;（例: G1）&apos;" time="0.0010391">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol format (CheckBinKigo B:245-258 / IsBinKigoOk BD:33-36, focus binKigo) &gt; RULE-079 invalid symbol (spaces only) -&gt; format message with &apos;5&apos; and &apos;（例: G1）&apos;" time="0.0028802">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol format (CheckBinKigo B:245-258 / IsBinKigoOk BD:33-36, focus binKigo) &gt; RULE-079 invalid symbol (U+3000 only) -&gt; format message with &apos;5&apos; and &apos;（例: G1）&apos;" time="0.0009743">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol format (CheckBinKigo B:245-258 / IsBinKigoOk BD:33-36, focus binKigo) &gt; RULE-079 invalid symbol (6 chars) -&gt; format message with &apos;5&apos; and &apos;（例: G1）&apos;" time="0.00086">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol format (CheckBinKigo B:245-258 / IsBinKigoOk BD:33-36, focus binKigo) &gt; RULE-079 invalid symbol (6 digits) -&gt; format message with &apos;5&apos; and &apos;（例: G1）&apos;" time="0.0032359">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol format (CheckBinKigo B:245-258 / IsBinKigoOk BD:33-36, focus binKigo) &gt; RULE-079 invalid symbol (hyphen) -&gt; format message with &apos;5&apos; and &apos;（例: G1）&apos;" time="0.0009174">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol format (CheckBinKigo B:245-258 / IsBinKigoOk BD:33-36, focus binKigo) &gt; RULE-079 invalid symbol (underscore) -&gt; format message with &apos;5&apos; and &apos;（例: G1）&apos;" time="0.0023873">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol format (CheckBinKigo B:245-258 / IsBinKigoOk BD:33-36, focus binKigo) &gt; RULE-079 invalid symbol (inner space) -&gt; format message with &apos;5&apos; and &apos;（例: G1）&apos;" time="0.0009807">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol format (CheckBinKigo B:245-258 / IsBinKigoOk BD:33-36, focus binKigo) &gt; RULE-079 invalid symbol (inner U+3000) -&gt; format message with &apos;5&apos; and &apos;（例: G1）&apos;" time="0.0028958">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol format (CheckBinKigo B:245-258 / IsBinKigoOk BD:33-36, focus binKigo) &gt; RULE-079 invalid symbol (full-width letter and digit) -&gt; format message with &apos;5&apos; and &apos;（例: G1）&apos;" time="0.0031545">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol format (CheckBinKigo B:245-258 / IsBinKigoOk BD:33-36, focus binKigo) &gt; RULE-079 invalid symbol (full-width letters only) -&gt; format message with &apos;5&apos; and &apos;（例: G1）&apos;" time="0.0010345">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol format (CheckBinKigo B:245-258 / IsBinKigoOk BD:33-36, focus binKigo) &gt; RULE-079 invalid symbol (Japanese) -&gt; format message with &apos;5&apos; and &apos;（例: G1）&apos;" time="0.0017659">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol format (CheckBinKigo B:245-258 / IsBinKigoOk BD:33-36, focus binKigo) &gt; RULE-079 invalid symbol (trailing full-width period) -&gt; format message with &apos;5&apos; and &apos;（例: G1）&apos;" time="0.0010616">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol format (CheckBinKigo B:245-258 / IsBinKigoOk BD:33-36, focus binKigo) &gt; RULE-079 invalid symbol (6 chars padded with spaces (length of the trimmed text)) -&gt; format message with &apos;5&apos; and &apos;（例: G1）&apos;" time="0.0019735">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol format (CheckBinKigo B:245-258 / IsBinKigoOk BD:33-36, focus binKigo) &gt; RULE-079 valid symbol (1 char) -&gt; null" time="0.0030681">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol format (CheckBinKigo B:245-258 / IsBinKigoOk BD:33-36, focus binKigo) &gt; RULE-079 valid symbol (G1) -&gt; null" time="0.0015954">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol format (CheckBinKigo B:245-258 / IsBinKigoOk BD:33-36, focus binKigo) &gt; RULE-079 valid symbol (lower case) -&gt; null" time="0.0010401">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol format (CheckBinKigo B:245-258 / IsBinKigoOk BD:33-36, focus binKigo) &gt; RULE-079 valid symbol (mixed case, 5 chars) -&gt; null" time="0.0015484">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol format (CheckBinKigo B:245-258 / IsBinKigoOk BD:33-36, focus binKigo) &gt; RULE-079 valid symbol (digits only, 5 chars) -&gt; null" time="0.0009934">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol format (CheckBinKigo B:245-258 / IsBinKigoOk BD:33-36, focus binKigo) &gt; RULE-079 valid symbol (5 chars padded with spaces) -&gt; null" time="0.0008909">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol format (CheckBinKigo B:245-258 / IsBinKigoOk BD:33-36, focus binKigo) &gt; RULE-079 valid symbol (5 chars padded with U+3000) -&gt; null" time="0.002107">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol uniqueness (IsBinKigoJufuku BD:73-78: UPPER(BIN_KIGO) = UPPER(@) AND BIN_NO &lt;&gt; @) &gt; RULE-079 another bin has the same symbol -&gt; duplicate message (bin 2 wants &apos;G1&apos;, bin 1 has it)" time="0.0575307">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol uniqueness (IsBinKigoJufuku BD:73-78: UPPER(BIN_KIGO) = UPPER(@) AND BIN_NO &lt;&gt; @) &gt; RULE-079 case-insensitive: &apos;g1&apos; collides with &apos;G1&apos; (RULE-079 example); the message shows the symbol as typed" time="0.1152042">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol uniqueness (IsBinKigoJufuku BD:73-78: UPPER(BIN_KIGO) = UPPER(@) AND BIN_NO &lt;&gt; @) &gt; RULE-079 the message shows the TRIMMED symbol (&apos;  ae1 &apos; -&gt; &apos;ae1&apos;)" time="0.1243285">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol uniqueness (IsBinKigoJufuku BD:73-78: UPPER(BIN_KIGO) = UPPER(@) AND BIN_NO &lt;&gt; @) &gt; RULE-079 the bin itself is excluded: bin 1 keeps &apos;G1&apos; -&gt; null" time="0.0736572">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol uniqueness (IsBinKigoJufuku BD:73-78: UPPER(BIN_KIGO) = UPPER(@) AND BIN_NO &lt;&gt; @) &gt; RULE-079 the bin itself is excluded: bin 1 may change only the case (&apos;g1&apos;) -&gt; null" time="0.0726699">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol uniqueness (IsBinKigoJufuku BD:73-78: UPPER(BIN_KIGO) = UPPER(@) AND BIN_NO &lt;&gt; @) &gt; RULE-079 bin 1 taking the symbol of bin 2 (&apos;G2&apos;) -&gt; duplicate" time="0.0536522">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol uniqueness (IsBinKigoJufuku BD:73-78: UPPER(BIN_KIGO) = UPPER(@) AND BIN_NO &lt;&gt; @) &gt; RULE-079 the bin number is parsed before the lookup: &apos; 01 &apos; is bin 1, so its own &apos;G1&apos; is excluded" time="0.0748659">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol uniqueness (IsBinKigoJufuku BD:73-78: UPPER(BIN_KIGO) = UPPER(@) AND BIN_NO &lt;&gt; @) &gt; RULE-079 a new bin number not in the table still collides with another bin&apos;s symbol" time="0.0040036">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol uniqueness (IsBinKigoJufuku BD:73-78: UPPER(BIN_KIGO) = UPPER(@) AND BIN_NO &lt;&gt; @) &gt; RULE-079 a bin whose stored symbol is NULL never collides (UPPER(NULL) = ... is NULL); the string &apos;NULL&apos; is a free symbol" time="0.0040873">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol uniqueness (IsBinKigoJufuku BD:73-78: UPPER(BIN_KIGO) = UPPER(@) AND BIN_NO &lt;&gt; @) &gt; RULE-079 a bin with use flag 0 still owns its symbol" time="0.0044515">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol uniqueness (IsBinKigoJufuku BD:73-78: UPPER(BIN_KIGO) = UPPER(@) AND BIN_NO &lt;&gt; @) &gt; RULE-079 empty table -&gt; no collision" time="0.0014791">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: bin symbol uniqueness (IsBinKigoJufuku BD:73-78: UPPER(BIN_KIGO) = UPPER(@) AND BIN_NO &lt;&gt; @) &gt; RULE-079 a symbol that is only a PREFIX of another (&apos;G&apos; vs &apos;G1&apos;) is not a duplicate (exact match, no LIKE)" time="0.0666389">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: decimal places (CheckKeta B:293-304, label &apos;計量値の小数桁&apos;, focus keiryoKeta) &gt; RULE-082 blank (empty) -&gt; required message" time="0.0014885">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: decimal places (CheckKeta B:293-304, label &apos;計量値の小数桁&apos;, focus keiryoKeta) &gt; RULE-082 blank (spaces only) -&gt; required message" time="0.004566">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: decimal places (CheckKeta B:293-304, label &apos;計量値の小数桁&apos;, focus keiryoKeta) &gt; RULE-082 blank (U+3000 only) -&gt; required message" time="0.0033471">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: decimal places (CheckKeta B:293-304, label &apos;計量値の小数桁&apos;, focus keiryoKeta) &gt; RULE-082 not a 1-digit ASCII integer (minus) -&gt; &apos;1 桁以内の整数&apos; message" time="0.0011779">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: decimal places (CheckKeta B:293-304, label &apos;計量値の小数桁&apos;, focus keiryoKeta) &gt; RULE-082 not a 1-digit ASCII integer (letter) -&gt; &apos;1 桁以内の整数&apos; message" time="0.0010053">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: decimal places (CheckKeta B:293-304, label &apos;計量値の小数桁&apos;, focus keiryoKeta) &gt; RULE-082 not a 1-digit ASCII integer (decimal) -&gt; &apos;1 桁以内の整数&apos; message" time="0.0036208">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: decimal places (CheckKeta B:293-304, label &apos;計量値の小数桁&apos;, focus keiryoKeta) &gt; RULE-082 not a 1-digit ASCII integer (2 digits (10)) -&gt; &apos;1 桁以内の整数&apos; message" time="0.0014669">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: decimal places (CheckKeta B:293-304, label &apos;計量値の小数桁&apos;, focus keiryoKeta) &gt; RULE-082 not a 1-digit ASCII integer (2 digits (00)) -&gt; &apos;1 桁以内の整数&apos; message" time="0.0032157">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: decimal places (CheckKeta B:293-304, label &apos;計量値の小数桁&apos;, focus keiryoKeta) &gt; RULE-082 not a 1-digit ASCII integer (full-width digit) -&gt; &apos;1 桁以内の整数&apos; message" time="0.0021275">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: decimal places (CheckKeta B:293-304, label &apos;計量値の小数桁&apos;, focus keiryoKeta) &gt; RULE-082 not a 1-digit ASCII integer (inner space) -&gt; &apos;1 桁以内の整数&apos; message" time="0.0011284">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: decimal places (CheckKeta B:293-304, label &apos;計量値の小数桁&apos;, focus keiryoKeta) &gt; RULE-082 one digit above 4 (5 (first above)) -&gt; &apos;0～4&apos; range message" time="0.0030508">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: decimal places (CheckKeta B:293-304, label &apos;計量値の小数桁&apos;, focus keiryoKeta) &gt; RULE-082 one digit above 4 (9) -&gt; &apos;0～4&apos; range message" time="0.001005">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: decimal places (CheckKeta B:293-304, label &apos;計量値の小数桁&apos;, focus keiryoKeta) &gt; RULE-082 valid (0) -&gt; null" time="0.0038613">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: decimal places (CheckKeta B:293-304, label &apos;計量値の小数桁&apos;, focus keiryoKeta) &gt; RULE-082 valid (1) -&gt; null" time="0.0010628">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: decimal places (CheckKeta B:293-304, label &apos;計量値の小数桁&apos;, focus keiryoKeta) &gt; RULE-082 valid (2) -&gt; null" time="0.0045405">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: decimal places (CheckKeta B:293-304, label &apos;計量値の小数桁&apos;, focus keiryoKeta) &gt; RULE-082 valid (3) -&gt; null" time="0.0010678">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: decimal places (CheckKeta B:293-304, label &apos;計量値の小数桁&apos;, focus keiryoKeta) &gt; RULE-082 valid (4 (upper bound)) -&gt; null" time="0.0009753">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: decimal places (CheckKeta B:293-304, label &apos;計量値の小数桁&apos;, focus keiryoKeta) &gt; RULE-082 valid (4 padded with spaces) -&gt; null" time="0.0038489">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: first error wins (InputCheck &amp;&amp; chain B:234-238) &gt; RULE-080 all bad -&gt; bin number (required)" time="0.0670866">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: first error wins (InputCheck &amp;&amp; chain B:234-238) &gt; RULE-080 bin number out of range AND everything else bad -&gt; range error (bin number first)" time="0.0744836">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: first error wins (InputCheck &amp;&amp; chain B:234-238) &gt; RULE-104 bin number fixed -&gt; material kind next" time="0.0579419">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: first error wins (InputCheck &amp;&amp; chain B:234-238) &gt; RULE-104 + kind fixed -&gt; material name next" time="0.0521551">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: first error wins (InputCheck &amp;&amp; chain B:234-238) &gt; RULE-079 + name fixed -&gt; bin symbol (format) next" time="0.0609871">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: first error wins (InputCheck &amp;&amp; chain B:234-238) &gt; RULE-079 + symbol format fixed but duplicate, decimal places still empty -&gt; DUPLICATE wins over the decimal places" time="0.0574352">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: first error wins (InputCheck &amp;&amp; chain B:234-238) &gt; RULE-082 symbol fixed -&gt; decimal places (required) last" time="0.0774765">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: first error wins (InputCheck &amp;&amp; chain B:234-238) &gt; RULE-079 symbol format bad AND decimal places bad -&gt; symbol first" time="0.0015328">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmBin/src/test/validateBin.test.ts" name="validateBin: first error wins (InputCheck &amp;&amp; chain B:234-238) &gt; RULE-104 name too long AND symbol bad -&gt; name first" time="0.0037942">
+        </testcase>
+    </testsuite>
+</testsuites>

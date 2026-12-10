@@ -1,0 +1,609 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="298" failures="0" errors="0" time="8.5243872">
+    <testsuite name="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" timestamp="2026-12-09T05:55:55.524Z" hostname="SD186W102024" tests="40" failures="0" errors="0" skipped="0" time="0.3834745">
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getYoteiIchiran(db, shukkaBi): one day (Y:398-410) &gt; RULE-013 12/01 -&gt; 3 rows ordered by No, branch; number shown as 001-01; names joined from the masters; quantity with 2 decimals" time="0.0472822">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getYoteiIchiran(db, shukkaBi): one day (Y:398-410) &gt; RULE-013 12/02 -&gt; K006 / K002 / K003, an empty remark stays &apos;&apos;" time="0.0340025">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getYoteiIchiran(db, shukkaBi): one day (Y:398-410) &gt; RULE-013 12/03 -&gt; includes the 002-02 branch" time="0.027963">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getYoteiIchiran(db, shukkaBi): one day (Y:398-410) &gt; RULE-013 12/04 and 12/07 (quantities 10.50, 9.75, 6.50, 6.00, 7.50)" time="0.031443">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getYoteiIchiran(db, shukkaBi): one day (Y:398-410) &gt; RULE-160 a day without plans -&gt; []; the empty string (no date selected) -&gt; [] (WHERE SHUKKA_BI = &apos;&apos;)" time="0.0283086">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getYoteiIchiran(db, shukkaBi): one day (Y:398-410) &gt; RULE-013 the day is matched exactly (no trim): &apos; 2026-12-01&apos; -&gt; []" time="0.0272863">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getYoteiIchiran(db, null): all plans (Y:407, `@SHUKKA_BI IS NULL`) &gt; RULE-013 null -&gt; 15 sample plans ordered by date, No, branch" time="0.0263238">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getYoteiIchiran(db, null): all plans (Y:407, `@SHUKKA_BI IS NULL`) &gt; RULE-013 empty T_YOTEI + null -&gt; []" time="0.0011996">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getYoteiIchiran: LEFT JOIN, ordering and number types on hand-made rows &gt; RULE-013 contract / mix missing from the masters -&gt; genbaMei / yobikata are &apos;&apos; (LEFT JOIN + ToStr(NULL))" time="0.0295377">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getYoteiIchiran: LEFT JOIN, ordering and number types on hand-made rows &gt; RULE-013 NULL columns come back as &apos;&apos; (codes, time, remark) and NULL quantity as &apos;&apos; (FormatSuchi(null) = &apos;&apos;)" time="0.00133">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getYoteiIchiran: LEFT JOIN, ordering and number types on hand-made rows &gt; RULE-013 numbers are real numbers and the order is numeric: No 2 before 10, branch 2 before 10" time="0.0024326">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getYoteiIchiran: LEFT JOIN, ordering and number types on hand-made rows &gt; RULE-047 stored quantity &apos;7&apos; is shown as &apos;7.00&apos; (ToSuchiRetsu then FormatSuchi(.., 2))" time="0.001241">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getYoteiIchiran: LEFT JOIN, ordering and number types on hand-made rows &gt; RULE-047 stored quantity &apos;7.5&apos; is shown as &apos;7.50&apos; (ToSuchiRetsu then FormatSuchi(.., 2))" time="0.0009199">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getYoteiIchiran: LEFT JOIN, ordering and number types on hand-made rows &gt; RULE-047 stored quantity &apos;7.50&apos; is shown as &apos;7.50&apos; (ToSuchiRetsu then FormatSuchi(.., 2))" time="0.0017774">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getYoteiIchiran: LEFT JOIN, ordering and number types on hand-made rows &gt; RULE-047 stored quantity &apos;0.01&apos; is shown as &apos;0.01&apos; (ToSuchiRetsu then FormatSuchi(.., 2))" time="0.0009954">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getYoteiIchiran: LEFT JOIN, ordering and number types on hand-made rows &gt; RULE-047 stored quantity &apos;999.99&apos; is shown as &apos;999.99&apos; (ToSuchiRetsu then FormatSuchi(.., 2))" time="0.0009797">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getYoteiIchiran: LEFT JOIN, ordering and number types on hand-made rows &gt; RULE-047 stored quantity &apos;12&apos; is shown as &apos;12.00&apos; (ToSuchiRetsu then FormatSuchi(.., 2))" time="0.0009014">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getYoteiIchiran: LEFT JOIN, ordering and number types on hand-made rows &gt; RULE-047 stored quantity &apos; 3.5 &apos; is shown as &apos;3.50&apos; (ToSuchiRetsu then FormatSuchi(.., 2))" time="0.001212">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getYoteiIchiran: LEFT JOIN, ordering and number types on hand-made rows &gt; RULE-013 a blank stored quantity (&apos;&apos;) is NULL for the grid -&gt; &apos;&apos;" time="0.0009802">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getShukkaBiList (Y:413-416) &gt; RULE-160 sample -&gt; the 5 plan days, newest first" time="0.0259614">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getShukkaBiList (Y:413-416) &gt; RULE-160 DISTINCT: many plans on one day give one entry; empty table -&gt; []" time="0.0012028">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getShukkaBiList (Y:413-416) &gt; RULE-160 a newly planned later day appears first; an earlier day sorts in place" time="0.026862">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getShokiHyojiBi(list, today) (Y:228-232, RULE-160) &gt; RULE-160 today is in the list (middle)" time="0.0003011">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getShokiHyojiBi(list, today) (Y:228-232, RULE-160) &gt; RULE-160 today is the newest" time="0.0001423">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getShokiHyojiBi(list, today) (Y:228-232, RULE-160) &gt; RULE-160 today is the oldest" time="0.0000931">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getShokiHyojiBi(list, today) (Y:228-232, RULE-160) &gt; RULE-160 today is not in the list but between days -&gt; first (newest)" time="0.0000761">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getShokiHyojiBi(list, today) (Y:228-232, RULE-160) &gt; RULE-160 today is after every day -&gt; first (newest)" time="0.0000669">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getShokiHyojiBi(list, today) (Y:228-232, RULE-160) &gt; RULE-160 today is before every day -&gt; first (newest), NOT the closest" time="0.0000675">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getShokiHyojiBi(list, today) (Y:228-232, RULE-160) &gt; RULE-160 empty list -&gt; &apos;&apos;" time="0.0001064">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getShokiHyojiBi(list, today) (Y:228-232, RULE-160) &gt; RULE-160 single entry that is not today" time="0.0000671">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="getShokiHyojiBi(list, today) (Y:228-232, RULE-160) &gt; RULE-160 first means FIRST of the given list, not the maximum (the list is trusted to be newest first)" time="0.0001156">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="selectHyojiBi(list, wanted, today) (ShowHizukeList Y:190-196: wanted if it is in the list, else the initial day) &gt; RULE-160 null (Load) -&gt; initial day (today in the list)" time="0.0001623">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="selectHyojiBi(list, wanted, today) (ShowHizukeList Y:190-196: wanted if it is in the list, else the initial day) &gt; RULE-160 null (Load) -&gt; initial day (today not in the list: newest)" time="0.0006734">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="selectHyojiBi(list, wanted, today) (ShowHizukeList Y:190-196: wanted if it is in the list, else the initial day) &gt; RULE-160 after a register: that day if present" time="0.000075">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="selectHyojiBi(list, wanted, today) (ShowHizukeList Y:190-196: wanted if it is in the list, else the initial day) &gt; RULE-160 after a delete that emptied the day: wanted day is gone -&gt; initial day" time="0.0000628">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="selectHyojiBi(list, wanted, today) (ShowHizukeList Y:190-196: wanted if it is in the list, else the initial day) &gt; RULE-160 wanted &apos;&apos; (nothing was selected) is not in the list -&gt; initial day" time="0.0000588">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="selectHyojiBi(list, wanted, today) (ShowHizukeList Y:190-196: wanted if it is in the list, else the initial day) &gt; RULE-160 wanted is matched exactly (no trim)" time="0.0000582">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="selectHyojiBi(list, wanted, today) (ShowHizukeList Y:190-196: wanted if it is in the list, else the initial day) &gt; RULE-160 empty list -&gt; &apos;&apos;" time="0.0001241">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="sample plan facts counted by hand (DbInitSample.cs:194-208) &gt; RULE-013 15 plans: 3 per day on 5 days; Nos restart at 1 each day; branches only on 12/01 (K001) and 12/03 (K003)" time="0.0296163">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/ichiran.test.ts" name="sample plan facts counted by hand (DbInitSample.cs:194-208) &gt; RULE-047 the 15 quantities sum to 118.50 (hand sum: 7.25+9.50+7.00+11.25+6.00+4.00+11.00+5.00+7.50+10.50+9.75+6.50+6.00+9.75+7.50)" time="0.0284604">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" timestamp="2026-12-09T05:55:55.607Z" hostname="SD186W102024" tests="44" failures="0" errors="0" skipped="0" time="1.1746904">
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getJufukuKey (Y:425-442) &gt; RULE-046 2026-12-01 K001 A04163 -&gt; key 1-1 (date echoed from the argument)" time="0.044707">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getJufukuKey (Y:425-442) &gt; RULE-046 2026-12-01 K001 A02418 -&gt; key 1-2 (date echoed from the argument)" time="0.0349431">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getJufukuKey (Y:425-442) &gt; RULE-046 2026-12-01 K005 A01808 -&gt; key 2-1 (date echoed from the argument)" time="0.0298407">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getJufukuKey (Y:425-442) &gt; RULE-046 2026-12-03 K003 B02418 -&gt; key 2-1 (date echoed from the argument)" time="0.0300998">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getJufukuKey (Y:425-442) &gt; RULE-046 2026-12-03 K003 A01808 -&gt; key 2-2 (date echoed from the argument)" time="0.0292557">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getJufukuKey (Y:425-442) &gt; RULE-046 2026-12-07 K004 A02418 -&gt; key 2-1 (date echoed from the argument)" time="0.0289097">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getJufukuKey (Y:425-442) &gt; RULE-046 other mix -&gt; null" time="0.0271288">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getJufukuKey (Y:425-442) &gt; RULE-046 other contract -&gt; null" time="0.0289088">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getJufukuKey (Y:425-442) &gt; RULE-046 other day -&gt; null" time="0.0319419">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getJufukuKey (Y:425-442) &gt; RULE-046 lower-case contract (BINARY compare, no COLLATE) -&gt; null" time="0.0261755">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getJufukuKey (Y:425-442) &gt; RULE-046 lower-case mix -&gt; null" time="0.0279587">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getJufukuKey (Y:425-442) &gt; RULE-046 empty strings -&gt; null" time="0.0280345">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getJufukuKey (Y:425-442) &gt; RULE-046 several matches (only possible with migrated data): the smallest (No, branch) is returned" time="0.0016239">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getJufukuKey (Y:425-442) &gt; RULE-046 NULL contract/mix columns never match" time="0.0009532">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getFuriKey on the sample DB (Y:454-479; it only computes, never inserts) &gt; RULE-013 card example: same day+contract K001 -&gt; No 1 (MIN), branch max 2 + 1" time="0.0297099">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getFuriKey on the sample DB (Y:454-479; it only computes, never inserts) &gt; RULE-013 card example: new contract K002 -&gt; No max 2 + 1 = 3, branch 1" time="0.0271732">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getFuriKey on the sample DB (Y:454-479; it only computes, never inserts) &gt; RULE-013 K005 already has No 2 -&gt; branch 2" time="0.0260352">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getFuriKey on the sample DB (Y:454-479; it only computes, never inserts) &gt; RULE-013 12/03 K003 has No 2 with branches 1,2 -&gt; branch 3" time="0.033478">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getFuriKey on the sample DB (Y:454-479; it only computes, never inserts) &gt; RULE-013 12/03 K001 has No 1 branch 1 -&gt; branch 2" time="0.0364338">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getFuriKey on the sample DB (Y:454-479; it only computes, never inserts) &gt; RULE-013 12/02 K001 is new that day (max No 3) -&gt; 4-1" time="0.0339709">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getFuriKey on the sample DB (Y:454-479; it only computes, never inserts) &gt; RULE-013 12/04 K004 has No 2 -&gt; 2-2" time="0.0480777">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getFuriKey on the sample DB (Y:454-479; it only computes, never inserts) &gt; RULE-013 12/07 K006 is new that day (max No 3) -&gt; 4-1" time="0.0350988">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getFuriKey on the sample DB (Y:454-479; it only computes, never inserts) &gt; RULE-013 a day with no plan starts at 1-1" time="0.0339045">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getFuriKey on the sample DB (Y:454-479; it only computes, never inserts) &gt; RULE-013 contract existence in M_KEIYAKU is not checked here" time="0.0319575">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getFuriKey on the sample DB (Y:454-479; it only computes, never inserts) &gt; RULE-013 empty T_YOTEI -&gt; 1-1" time="0.0011992">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getFuriKey on the sample DB (Y:454-479; it only computes, never inserts) &gt; RULE-013 the call does not change the DB" time="0.040123">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getFuriKey on the sample DB (Y:454-479; it only computes, never inserts) &gt; RULE-013 same contract on two Nos (migrated data, U-5): the MIN No is used and the branch is the max of THAT No + 1" time="0.0016513">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getFuriKey on the sample DB (Y:454-479; it only computes, never inserts) &gt; RULE-013 numbers do not fill gaps: max No 5 (No 2..4 missing) -&gt; 6-1; branch max 4 (2,3 missing) -&gt; 5" time="0.0015663">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getFuriKey limits (Y:463-477, SK:17,20) &gt; RULE-013 No 998 in use -&gt; new contract gets 999-1 (999 itself is allowed)" time="0.0011673">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getFuriKey limits (Y:463-477, SK:17,20) &gt; RULE-013 No 999 in use -&gt; a NEW contract is refused with the original message" time="0.0015814">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getFuriKey limits (Y:463-477, SK:17,20) &gt; RULE-013 No 999 in use by the SAME contract still gets the next branch (the limit is only tested for new Nos)" time="0.0012336">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getFuriKey limits (Y:463-477, SK:17,20) &gt; RULE-013 branch 98 in use -&gt; 99 is allowed" time="0.001126">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="getFuriKey limits (Y:463-477, SK:17,20) &gt; RULE-013 branch 99 in use -&gt; refused; the No is written with 3 digits in the message" time="0.001289">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="numbering through saveYotei (RULE-013; assignment happens inside the add transaction) &gt; RULE-013 card example end to end on 12/08 (empty day): 1-1, 1-2, 2-1, then K001 again -&gt; 1-3, new K002 -&gt; 3-1" time="0.0404789">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="numbering through saveYotei (RULE-013; assignment happens inside the add transaction) &gt; RULE-013 adding to an existing sample day continues its numbers (12/01: K002 -&gt; 003-01; K001 + new mix -&gt; 001-03)" time="0.0332743">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="numbering through saveYotei (RULE-013; assignment happens inside the add transaction) &gt; RULE-013 numbers restart per day: the first plan of 12/09 is 1-1 even though 12/08 has 3 Nos" time="0.0340482">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="numbering through saveYotei (RULE-013; assignment happens inside the add transaction) &gt; RULE-013 the date is trimmed before numbering (&apos; 2026-12-08 &apos; joins the same day)" time="0.0319037">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="numbering through saveYotei (RULE-013; assignment happens inside the add transaction) &gt; RULE-013 contract typed as &apos;k002&apos; is numbered as the master &apos;K002&apos; (same No as an existing K002 plan)" time="0.0312251">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="numbering through saveYotei (RULE-013; assignment happens inside the add transaction) &gt; RULE-013 U-3 fact: deleting the LAST No frees it, the next new contract gets the same number again" time="0.032509">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="numbering through saveYotei (RULE-013; assignment happens inside the add transaction) &gt; RULE-013 U-3 fact: deleting a MIDDLE No leaves a gap that is not filled (max + 1)" time="0.0346264">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="numbering through saveYotei (RULE-013; assignment happens inside the add transaction) &gt; RULE-013 U-3 fact: deleting the LAST branch frees it; deleting a middle branch does not" time="0.0548217">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="numbering through saveYotei (RULE-013; assignment happens inside the add transaction) &gt; RULE-013 deleting the first (smallest) No while another contract stays: next new contract is max + 1, not 1" time="0.0346088">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="numbering through saveYotei (RULE-013; assignment happens inside the add transaction) &gt; RULE-013 No 999 in use: a new contract is refused by saveYotei with the original message and nothing is written" time="0.04567">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/numbering.test.ts" name="numbering through saveYotei (RULE-013; assignment happens inside the add transaction) &gt; RULE-013 branch 99 in use: the same contract with another mix is refused by saveYotei; nothing is written" time="0.0396803">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" timestamp="2026-12-09T05:55:55.656Z" hostname="SD186W102024" tests="54" failures="0" errors="0" skipped="0" time="1.7508026">
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="sample preconditions (hand count above) &gt; RULE-041 the hand table sums to 36 and equals the DB, plan by plan" time="0.0581154">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="sample preconditions (hand count above) &gt; RULE-041 T_YOTEI_SHIJI of the sample belongs to 12/01 001-01 only (2 rows)" time="0.0309801">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="isSonzai (Y:419-422) &gt; RULE-041 true for each sample plan, false for an unknown key" time="0.0328094">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (Y:547-561) &gt; RULE-041 sample plan 2026-12-01 1-1 has 2 slips -&gt; refusal text with the count" time="0.0321383">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (Y:547-561) &gt; RULE-041 sample plan 2026-12-01 1-2 has 3 slips -&gt; refusal text with the count" time="0.0268405">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (Y:547-561) &gt; RULE-041 sample plan 2026-12-01 2-1 has 2 slips -&gt; refusal text with the count" time="0.027627">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (Y:547-561) &gt; RULE-041 sample plan 2026-12-02 1-1 has 3 slips -&gt; refusal text with the count" time="0.0285695">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (Y:547-561) &gt; RULE-041 sample plan 2026-12-02 2-1 has 2 slips -&gt; refusal text with the count" time="0.031211">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (Y:547-561) &gt; RULE-041 sample plan 2026-12-02 3-1 has 2 slips -&gt; refusal text with the count" time="0.0262027">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (Y:547-561) &gt; RULE-041 sample plan 2026-12-03 1-1 has 3 slips -&gt; refusal text with the count" time="0.0253874">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (Y:547-561) &gt; RULE-041 sample plan 2026-12-03 2-1 has 2 slips -&gt; refusal text with the count" time="0.0273518">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (Y:547-561) &gt; RULE-041 sample plan 2026-12-03 2-2 has 2 slips -&gt; refusal text with the count" time="0.0314334">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (Y:547-561) &gt; RULE-041 sample plan 2026-12-04 1-1 has 3 slips -&gt; refusal text with the count" time="0.0283317">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (Y:547-561) &gt; RULE-041 sample plan 2026-12-04 2-1 has 3 slips -&gt; refusal text with the count" time="0.025108">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (Y:547-561) &gt; RULE-041 sample plan 2026-12-04 3-1 has 2 slips -&gt; refusal text with the count" time="0.0267511">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (Y:547-561) &gt; RULE-041 sample plan 2026-12-07 1-1 has 2 slips -&gt; refusal text with the count" time="0.0348129">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (Y:547-561) &gt; RULE-041 sample plan 2026-12-07 2-1 has 3 slips -&gt; refusal text with the count" time="0.0345721">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (Y:547-561) &gt; RULE-041 sample plan 2026-12-07 3-1 has 2 slips -&gt; refusal text with the count" time="0.0345753">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (Y:547-561) &gt; RULE-041 no slip -&gt; null" time="0.0375075">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (Y:547-561) &gt; RULE-041 one slip is enough: &apos;（1 件）&apos;" time="0.0373553">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (Y:547-561) &gt; RULE-041 slips are matched by the FULL key: slips of 001-02 do not block 001-01 and vice versa" time="0.0337858">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (Y:547-561) &gt; RULE-041 U-7 fact: only T_JISSEKI is read; weighing records (T_DOKAJU) alone do not block" time="0.032684">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="getSakujoFukaRiyu (Y:547-561) &gt; RULE-041 the count is read from the table, not from the plan row (a key that has no plan but has slips still reports them)" time="0.0302608">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="checkSakujoYotei (Y:140-155) &gt; RULE-041 nothing selected (key null) -&gt; &apos;select from the list&apos;, focus the list" time="0.0353904">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="checkSakujoYotei (Y:140-155) &gt; RULE-041 key not in T_YOTEI (deleted elsewhere) -&gt; the same &apos;select from the list&apos;" time="0.0340022">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="checkSakujoYotei (Y:140-155) &gt; RULE-041 the &apos;not registered&apos; test comes before the guard (orphan slips of a missing plan do not produce the guard text)" time="0.0293511">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="checkSakujoYotei (Y:140-155) &gt; RULE-041 sample plan 2026-12-01 1-1 -&gt; refused with 2 slips, no focus move (field &apos;none&apos;, Y:149)" time="0.028009">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="checkSakujoYotei (Y:140-155) &gt; RULE-041 sample plan 2026-12-01 1-2 -&gt; refused with 3 slips, no focus move (field &apos;none&apos;, Y:149)" time="0.0309758">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="checkSakujoYotei (Y:140-155) &gt; RULE-041 sample plan 2026-12-01 2-1 -&gt; refused with 2 slips, no focus move (field &apos;none&apos;, Y:149)" time="0.0310229">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="checkSakujoYotei (Y:140-155) &gt; RULE-041 sample plan 2026-12-02 1-1 -&gt; refused with 3 slips, no focus move (field &apos;none&apos;, Y:149)" time="0.0296515">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="checkSakujoYotei (Y:140-155) &gt; RULE-041 sample plan 2026-12-02 2-1 -&gt; refused with 2 slips, no focus move (field &apos;none&apos;, Y:149)" time="0.0309038">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="checkSakujoYotei (Y:140-155) &gt; RULE-041 sample plan 2026-12-02 3-1 -&gt; refused with 2 slips, no focus move (field &apos;none&apos;, Y:149)" time="0.0302661">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="checkSakujoYotei (Y:140-155) &gt; RULE-041 sample plan 2026-12-03 1-1 -&gt; refused with 3 slips, no focus move (field &apos;none&apos;, Y:149)" time="0.059666">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="checkSakujoYotei (Y:140-155) &gt; RULE-041 sample plan 2026-12-03 2-1 -&gt; refused with 2 slips, no focus move (field &apos;none&apos;, Y:149)" time="0.0308052">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="checkSakujoYotei (Y:140-155) &gt; RULE-041 sample plan 2026-12-03 2-2 -&gt; refused with 2 slips, no focus move (field &apos;none&apos;, Y:149)" time="0.0317411">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="checkSakujoYotei (Y:140-155) &gt; RULE-041 sample plan 2026-12-04 1-1 -&gt; refused with 3 slips, no focus move (field &apos;none&apos;, Y:149)" time="0.0318368">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="checkSakujoYotei (Y:140-155) &gt; RULE-041 sample plan 2026-12-04 2-1 -&gt; refused with 3 slips, no focus move (field &apos;none&apos;, Y:149)" time="0.0309962">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="checkSakujoYotei (Y:140-155) &gt; RULE-041 sample plan 2026-12-04 3-1 -&gt; refused with 2 slips, no focus move (field &apos;none&apos;, Y:149)" time="0.0314616">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="checkSakujoYotei (Y:140-155) &gt; RULE-041 sample plan 2026-12-07 1-1 -&gt; refused with 2 slips, no focus move (field &apos;none&apos;, Y:149)" time="0.0271815">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="checkSakujoYotei (Y:140-155) &gt; RULE-041 sample plan 2026-12-07 2-1 -&gt; refused with 3 slips, no focus move (field &apos;none&apos;, Y:149)" time="0.0327275">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="checkSakujoYotei (Y:140-155) &gt; RULE-041 sample plan 2026-12-07 3-1 -&gt; refused with 2 slips, no focus move (field &apos;none&apos;, Y:149)" time="0.0397908">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="checkSakujoYotei (Y:140-155) &gt; RULE-041 a plan without slips -&gt; ok with the key and the confirm text (default button No, Y:152)" time="0.0325857">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="checkSakujoYotei (Y:140-155) &gt; RULE-041 the confirm text does not mention T_YOTEI_SHIJI even when the plan has instruction values (Y:152)" time="0.0300333">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="checkSakujoYotei (Y:140-155) &gt; RULE-041 after the slips are removed the same plan becomes deletable" time="0.0294636">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="checkSakujoYotei (Y:140-155) &gt; RULE-041 the check never writes" time="0.0602645">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="deleteYotei (Y:567-579) &gt; RULE-041 deletes the plan row and ALL its T_YOTEI_SHIJI rows; other plans and their instruction values stay" time="0.028604">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="deleteYotei (Y:567-579) &gt; RULE-041 sample plan 12/01 001-01 after its 2 slips are removed: plan and its 2 sample instruction values disappear" time="0.0248727">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="deleteYotei (Y:567-579) &gt; RULE-041 U-7 fact: T_DOKAJU is neither read nor deleted — its rows stay as orphans" time="0.029188">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="deleteYotei (Y:567-579) &gt; RULE-041 a plan with no instruction values deletes fine (T_YOTEI_SHIJI delete affects 0 rows)" time="0.028239">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="deleteYotei (Y:567-579) &gt; RULE-041 a key that is not there: no error, nothing changes (the DELETE statements just match 0 rows)" time="0.0309869">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="deleteYotei (Y:567-579) &gt; RULE-041 the guard is re-checked INSIDE the delete: a slip added after the screen check -&gt; exception with the guard text, nothing deleted" time="0.029343">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="deleteYotei (Y:567-579) &gt; RULE-041 sample plan with slips: deleteYotei itself refuses (the service is not only a UI guard); T_YOTEI_SHIJI of 12/01 001-01 stays" time="0.0352004">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="deleteYotei (Y:567-579) &gt; RULE-116 one transaction: if the T_YOTEI delete fails, the already-executed T_YOTEI_SHIJI delete is rolled back" time="0.0348011">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts" name="deleteYotei (Y:567-579) &gt; RULE-041 deleting by the typed key does not Trim or normalise anything (date compared as given)" time="0.0237624">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" timestamp="2026-12-09T05:55:55.700Z" hostname="SD186W102024" tests="45" failures="0" errors="0" skipped="0" time="1.5108754">
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="kakuninTorokuYotei (Y:117-122, 485-490) &gt; RULE-045 new + valid -&gt; add message WITHOUT a number (Y:481-484)" time="0.0450612">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="kakuninTorokuYotei (Y:117-122, 485-490) &gt; RULE-108 update of { shukkaBi: &apos;2026-12-03&apos;, …(2) } -&gt; &apos;出荷No 002-02 を更新します。よろしいですか？&apos; (number only, no date)" time="0.0361834">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="kakuninTorokuYotei (Y:117-122, 485-490) &gt; RULE-108 update of { shukkaBi: &apos;2026-12-01&apos;, …(2) } -&gt; &apos;出荷No 001-01 を更新します。よろしいですか？&apos; (number only, no date)" time="0.0298562">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="kakuninTorokuYotei (Y:117-122, 485-490) &gt; RULE-108 update of { shukkaBi: &apos;2026-12-08&apos;, …(2) } -&gt; &apos;出荷No 012-05 を更新します。よろしいですか？&apos; (number only, no date)" time="0.0339283">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="kakuninTorokuYotei (Y:117-122, 485-490) &gt; RULE-045 an invalid input returns the first error instead of a message (stage order is pinned in validateYotei.test.ts)" time="0.0275683">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="kakuninTorokuYotei (Y:117-122, 485-490) &gt; RULE-046 a duplicate returns the duplicate error (focus haigoNo)" time="0.0270979">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="kakuninTorokuYotei (Y:117-122, 485-490) &gt; RULE-045 never writes" time="0.0346544">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-013 stores one row with every column in its source-derived form and returns the key and the info text (Y:128)" time="0.0310603">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-013 the info text carries the assigned number (K002 on 12/01 is a NEW contract that day: Nos 1,2 are used -&gt; 003-01)" time="0.0283008">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-045 date, time and remarks are trimmed; contract and mix are stored in the MASTER spelling" time="0.0271554">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-045 remarks &apos;&apos; is stored as &apos;&apos; (not NULL)" time="0.0325201">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-045 remarks &apos;   &apos; is stored as &apos;&apos; (not NULL)" time="0.0282393">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-045 remarks &apos;　&apos; is stored as &apos;&apos; (not NULL)" time="0.0294516">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-045 remarks of exactly 200 characters are stored whole" time="0.029345">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-047 quantity &apos;7.25&apos; is stored as the TEXT &apos;7.25&apos; (scale kept, leading zeros dropped)" time="0.0302585">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-047 quantity &apos;7&apos; is stored as the TEXT &apos;7&apos; (scale kept, leading zeros dropped)" time="0.0387947">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-047 quantity &apos;7.5&apos; is stored as the TEXT &apos;7.5&apos; (scale kept, leading zeros dropped)" time="0.0439853">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-047 quantity &apos;7.50&apos; is stored as the TEXT &apos;7.50&apos; (scale kept, leading zeros dropped)" time="0.0378435">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-047 quantity &apos;007.50&apos; is stored as the TEXT &apos;7.50&apos; (scale kept, leading zeros dropped)" time="0.0339766">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-047 quantity &apos;010&apos; is stored as the TEXT &apos;10&apos; (scale kept, leading zeros dropped)" time="0.0343055">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-047 quantity &apos;0.10&apos; is stored as the TEXT &apos;0.10&apos; (scale kept, leading zeros dropped)" time="0.0362285">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-047 quantity &apos;0.01&apos; is stored as the TEXT &apos;0.01&apos; (scale kept, leading zeros dropped)" time="0.0320875">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-047 quantity &apos;999.99&apos; is stored as the TEXT &apos;999.99&apos; (scale kept, leading zeros dropped)" time="0.0339207">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-047 quantity &apos;999&apos; is stored as the TEXT &apos;999&apos; (scale kept, leading zeros dropped)" time="0.0334292">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-047 quantity &apos;100&apos; is stored as the TEXT &apos;100&apos; (scale kept, leading zeros dropped)" time="0.0370114">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-047 quantity &apos;12.0&apos; is stored as the TEXT &apos;12.0&apos; (scale kept, leading zeros dropped)" time="0.0299262">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-047 quantity &apos; 7.25 &apos; is stored as the TEXT &apos;7.25&apos; (scale kept, leading zeros dropped)" time="0.0321433">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-047 quantity &apos;　8　&apos; is stored as the TEXT &apos;8&apos; (scale kept, leading zeros dropped)" time="0.0310572">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-046 a duplicate is refused as {ok:false}; nothing is written" time="0.0363078">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-045 every check is re-run inside saveYotei (the same first error as the confirm step); nothing is written" time="0.0385132">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-046 registering the same input twice: the second is a duplicate naming 001-01" time="0.0620366">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-045 only T_YOTEI gets a row: T_YOTEI_SHIJI / T_JISSEKI / T_DOKAJU are untouched" time="0.0359184">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-116 an INSERT failure inside the transaction surfaces as an exception (not {ok:false}) and leaves no row" time="0.0386747">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: INSERT (Y:506-523) &gt; RULE-045 works on a DB whose masters were added by hand (no sample data)" time="0.0020387">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: UPDATE (Y:500-503, 527-541, RULE-108) &gt; RULE-108 changes only quantity, time and remarks of the row; returns the same key; no new row" time="0.0348502">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: UPDATE (Y:500-503, 527-541, RULE-108) &gt; RULE-108 other plans, slips and instruction values are untouched" time="0.0336203">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: UPDATE (Y:500-503, 527-541, RULE-108) &gt; RULE-047 quantity text of an update is stored in the same form as an insert (&apos;007.50&apos; -&gt; &apos;7.50&apos;, &apos;7&apos; -&gt; &apos;7&apos;)" time="0.0313249">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: UPDATE (Y:500-503, 527-541, RULE-108) &gt; RULE-108 remarks can be cleared: stored as &apos;&apos;" time="0.0307591">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: UPDATE (Y:500-503, 527-541, RULE-108) &gt; RULE-108 the WHERE is the KEY, not the typed values: typed date/contract/mix that differ are ignored (stored key columns unchanged)" time="0.0409488">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: UPDATE (Y:500-503, 527-541, RULE-108) &gt; RULE-108 U-4 fact: the checks run on update; a refused update changes nothing" time="0.0387062">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: UPDATE (Y:500-503, 527-541, RULE-108) &gt; RULE-046 update state skips the duplicate check: key 001-02 may be saved with the typed values of 001-01 (no error, only its own 3 columns change)" time="0.0315779">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: UPDATE (Y:500-503, 527-541, RULE-108) &gt; RULE-108 the row vanished (deleted elsewhere): exception with the original text, key date and 3-digit No" time="0.0310693">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: UPDATE (Y:500-503, 527-541, RULE-108) &gt; RULE-108 the vanished-row message uses the KEY&apos;s date, not the typed date" time="0.0301133">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: UPDATE (Y:500-503, 527-541, RULE-108) &gt; RULE-116 an UPDATE failure surfaces as an exception and leaves the row as it was" time="0.0340373">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/save.test.ts" name="saveYotei: UPDATE (Y:500-503, 527-541, RULE-108) &gt; RULE-108 a plan inserted by hand with NULL columns can be updated (UPDATE does not read the old values)" time="0.0319751">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" timestamp="2026-12-09T05:55:55.725Z" hostname="SD186W102024" tests="115" failures="0" errors="0" skipped="0" time="3.7045443">
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="constants (Y:17-21, Designer MaxLength) &gt; RULE-047 quantity digits are 3 integer / 2 decimal; RULE-045 text limits" time="0.0041756">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="validateYotei: all valid &gt; RULE-045 a fully valid new plan -&gt; null" time="0.0461495">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="validateYotei: all valid &gt; RULE-045 the check never writes" time="0.0408917">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 1: shukkaBi (GU:106-114, NC:55-65) &gt; RULE-045 blank (empty) -&gt; required message, focus shukkaBi" time="0.0309669">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 1: shukkaBi (GU:106-114, NC:55-65) &gt; RULE-045 blank (spaces) -&gt; required message, focus shukkaBi" time="0.0315617">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 1: shukkaBi (GU:106-114, NC:55-65) &gt; RULE-045 blank (U+3000) -&gt; required message, focus shukkaBi" time="0.0266482">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 1: shukkaBi (GU:106-114, NC:55-65) &gt; RULE-045 blank (tab/LF) -&gt; required message, focus shukkaBi" time="0.0278751">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 1: shukkaBi (GU:106-114, NC:55-65) &gt; RULE-045 slash &apos;2026/12/01&apos; -&gt; format message, focus shukkaBi" time="0.0324385">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 1: shukkaBi (GU:106-114, NC:55-65) &gt; RULE-045 no separators &apos;20261201&apos; -&gt; format message, focus shukkaBi" time="0.028748">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 1: shukkaBi (GU:106-114, NC:55-65) &gt; RULE-045 nonexistent day (Nov 31) &apos;2026-11-31&apos; -&gt; format message, focus shukkaBi" time="0.027327">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 1: shukkaBi (GU:106-114, NC:55-65) &gt; RULE-045 Feb 30 &apos;2026-02-30&apos; -&gt; format message, focus shukkaBi" time="0.0289183">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 1: shukkaBi (GU:106-114, NC:55-65) &gt; RULE-045 Feb 29 in a non-leap year &apos;2026-02-29&apos; -&gt; format message, focus shukkaBi" time="0.0311526">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 1: shukkaBi (GU:106-114, NC:55-65) &gt; RULE-045 month 13 &apos;2026-13-01&apos; -&gt; format message, focus shukkaBi" time="0.0264042">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 1: shukkaBi (GU:106-114, NC:55-65) &gt; RULE-045 month 00 &apos;2026-00-10&apos; -&gt; format message, focus shukkaBi" time="0.0296312">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 1: shukkaBi (GU:106-114, NC:55-65) &gt; RULE-045 day 00 &apos;2026-12-00&apos; -&gt; format message, focus shukkaBi" time="0.0258024">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 1: shukkaBi (GU:106-114, NC:55-65) &gt; RULE-045 year 1999 (below 2000) &apos;1999-12-31&apos; -&gt; format message, focus shukkaBi" time="0.032853">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 1: shukkaBi (GU:106-114, NC:55-65) &gt; RULE-045 year 2100 (above 2099) &apos;2100-01-01&apos; -&gt; format message, focus shukkaBi" time="0.033479">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 1: shukkaBi (GU:106-114, NC:55-65) &gt; RULE-045 letters &apos;abcd-ef-gh&apos; -&gt; format message, focus shukkaBi" time="0.0341272">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 1: shukkaBi (GU:106-114, NC:55-65) &gt; RULE-045 trailing text &apos;2026-12-01x&apos; -&gt; format message, focus shukkaBi" time="0.0385531">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 1: shukkaBi (GU:106-114, NC:55-65) &gt; RULE-045 valid date &apos;2000-01-01&apos; (boundary years, leap day, surrounding blanks are trimmed) -&gt; null" time="0.0401783">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 1: shukkaBi (GU:106-114, NC:55-65) &gt; RULE-045 valid date &apos;2099-12-31&apos; (boundary years, leap day, surrounding blanks are trimmed) -&gt; null" time="0.0325986">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 1: shukkaBi (GU:106-114, NC:55-65) &gt; RULE-045 valid date &apos;2028-02-29&apos; (boundary years, leap day, surrounding blanks are trimmed) -&gt; null" time="0.0322443">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 1: shukkaBi (GU:106-114, NC:55-65) &gt; RULE-045 valid date &apos; 2026-12-08 &apos; (boundary years, leap day, surrounding blanks are trimmed) -&gt; null" time="0.0292274">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 1: shukkaBi (GU:106-114, NC:55-65) &gt; RULE-045 valid date &apos;　2026-12-08　&apos; (boundary years, leap day, surrounding blanks are trimmed) -&gt; null" time="0.0324592">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 2: keiyakuCd (CR:94-141 Kakutei + GetError) &gt; RULE-045 blank (empty) -&gt; &apos;enter or choose&apos;, focus keiyakuCd" time="0.0332952">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 2: keiyakuCd (CR:94-141 Kakutei + GetError) &gt; RULE-045 blank (spaces) -&gt; &apos;enter or choose&apos;, focus keiyakuCd" time="0.0332237">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 2: keiyakuCd (CR:94-141 Kakutei + GetError) &gt; RULE-045 blank (U+3000) -&gt; &apos;enter or choose&apos;, focus keiyakuCd" time="0.029831">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 2: keiyakuCd (CR:94-141 Kakutei + GetError) &gt; RULE-045 code not in M_KEIYAKU -&gt; &apos;未登録の契約コードです（{trimmed input}）。&apos;" time="0.0295499">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 2: keiyakuCd (CR:94-141 Kakutei + GetError) &gt; RULE-045 the unregistered message shows the input as typed after Trim (case kept)" time="0.0361978">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 2: keiyakuCd (CR:94-141 Kakutei + GetError) &gt; RULE-045 &apos;k001&apos; matches K001 (trim, case-insensitive fallback) -&gt; null" time="0.0311772">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 2: keiyakuCd (CR:94-141 Kakutei + GetError) &gt; RULE-045 &apos;K001 &apos; matches K001 (trim, case-insensitive fallback) -&gt; null" time="0.0289622">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 2: keiyakuCd (CR:94-141 Kakutei + GetError) &gt; RULE-045 &apos;　k001&apos; matches K001 (trim, case-insensitive fallback) -&gt; null" time="0.03133">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 2: keiyakuCd (CR:94-141 Kakutei + GetError) &gt; RULE-045 empty master table: every code is unregistered" time="0.0011532">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 3: haigoNo (CR:94-141) &gt; RULE-045 blank (empty) -&gt; &apos;enter or choose&apos;, focus haigoNo" time="0.0550898">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 3: haigoNo (CR:94-141) &gt; RULE-045 blank (spaces) -&gt; &apos;enter or choose&apos;, focus haigoNo" time="0.0308849">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 3: haigoNo (CR:94-141) &gt; RULE-045 code not in M_HAIGO -&gt; &apos;未登録の配合番号です（{trimmed input}）。&apos;" time="0.0318371">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 3: haigoNo (CR:94-141) &gt; RULE-045 &apos;a04163&apos; matches A04163 case-insensitively -&gt; null" time="0.0333402">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 4: duplicate (new only) (Y:343-357, RULE-046) &gt; RULE-046 new 2026-12-01 K001 A04163 -&gt; message names 001-01, focus haigoNo (not the contract)" time="0.0409144">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 4: duplicate (new only) (Y:343-357, RULE-046) &gt; RULE-046 new 2026-12-01 K001 A02418 -&gt; message names 001-02, focus haigoNo (not the contract)" time="0.0331721">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 4: duplicate (new only) (Y:343-357, RULE-046) &gt; RULE-046 new 2026-12-01 K005 A01808 -&gt; message names 002-01, focus haigoNo (not the contract)" time="0.0282102">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 4: duplicate (new only) (Y:343-357, RULE-046) &gt; RULE-046 new 2026-12-03 K003 B02418 -&gt; message names 002-01, focus haigoNo (not the contract)" time="0.0350297">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 4: duplicate (new only) (Y:343-357, RULE-046) &gt; RULE-046 new 2026-12-03 K003 A01808 -&gt; message names 002-02, focus haigoNo (not the contract)" time="0.0318846">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 4: duplicate (new only) (Y:343-357, RULE-046) &gt; RULE-046 new 2026-12-07 K005 A01808 -&gt; message names 003-01, focus haigoNo (not the contract)" time="0.0329659">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 4: duplicate (new only) (Y:343-357, RULE-046) &gt; RULE-046 lookup uses the trimmed date and the master spelling of the codes (&apos;k001&apos;, &apos;a04163&apos;)" time="0.0307974">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 4: duplicate (new only) (Y:343-357, RULE-046) &gt; RULE-046 same day/contract, other mix -&gt; null" time="0.0292998">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 4: duplicate (new only) (Y:343-357, RULE-046) &gt; RULE-046 same day/mix, other contract -&gt; null" time="0.0362727">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 4: duplicate (new only) (Y:343-357, RULE-046) &gt; RULE-046 same contract/mix, other day -&gt; null" time="0.0321009">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 4: duplicate (new only) (Y:343-357, RULE-046) &gt; RULE-046 duplicate is tested BEFORE quantity / time / remarks (first error wins)" time="0.0264673">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 4: duplicate (new only) (Y:343-357, RULE-046) &gt; RULE-046 update state (sentakuKey set): the same three values are NOT a duplicate (check skipped, Y:345-348) -&gt; null" time="0.0243083">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 blank (empty) -&gt; required, focus yoteiSuryo" time="0.0278128">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 blank (spaces) -&gt; required, focus yoteiSuryo" time="0.0284204">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 blank (U+3000) -&gt; required, focus yoteiSuryo" time="0.0276633">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 letters &apos;abc&apos; -&gt; digits message, focus yoteiSuryo" time="0.0260786">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 4 integer digits &apos;1000&apos; -&gt; digits message, focus yoteiSuryo" time="0.034518">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 3 decimals &apos;1.234&apos; -&gt; digits message, focus yoteiSuryo" time="0.0259436">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 negative &apos;-1&apos; -&gt; digits message, focus yoteiSuryo" time="0.0255455">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 trailing dot &apos;1.&apos; -&gt; digits message, focus yoteiSuryo" time="0.0255188">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 leading dot &apos;.5&apos; -&gt; digits message, focus yoteiSuryo" time="0.0259918">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 full-width digits &apos;１２&apos; -&gt; digits message, focus yoteiSuryo" time="0.0283247">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 comma &apos;1,5&apos; -&gt; digits message, focus yoteiSuryo" time="0.0257182">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 exponent &apos;1e2&apos; -&gt; digits message, focus yoteiSuryo" time="0.0256368">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 inner space &apos;7 5&apos; -&gt; digits message, focus yoteiSuryo" time="0.0681423">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 plus sign &apos;+1&apos; -&gt; digits message, focus yoteiSuryo" time="0.0281839">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 two dots &apos;1.2.3&apos; -&gt; digits message, focus yoteiSuryo" time="0.0317278">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 leading zeros 4 digits &apos;0001&apos; -&gt; digits message, focus yoteiSuryo" time="0.0310214">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 negative zero &apos;-0&apos; -&gt; digits message, focus yoteiSuryo" time="0.0286693">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 zero &apos;0&apos; passes the digit test but fails &apos;greater than 0&apos;" time="0.0307068">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 zero &apos;0.0&apos; passes the digit test but fails &apos;greater than 0&apos;" time="0.0276772">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 zero &apos;0.00&apos; passes the digit test but fails &apos;greater than 0&apos;" time="0.0286564">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 zero &apos;000&apos; passes the digit test but fails &apos;greater than 0&apos;" time="0.0320142">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 zero &apos;000.00&apos; passes the digit test but fails &apos;greater than 0&apos;" time="0.0386563">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 zero &apos; 0 &apos; passes the digit test but fails &apos;greater than 0&apos;" time="0.0309488">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 &apos;0.01&apos; (boundaries 0.01 / 999.99, leading zeros, trimmed) -&gt; null" time="0.0336242">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 &apos;0.1&apos; (boundaries 0.01 / 999.99, leading zeros, trimmed) -&gt; null" time="0.0266117">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 &apos;1&apos; (boundaries 0.01 / 999.99, leading zeros, trimmed) -&gt; null" time="0.0270973">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 &apos;999&apos; (boundaries 0.01 / 999.99, leading zeros, trimmed) -&gt; null" time="0.0252905">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 &apos;999.99&apos; (boundaries 0.01 / 999.99, leading zeros, trimmed) -&gt; null" time="0.0266698">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 &apos;100.5&apos; (boundaries 0.01 / 999.99, leading zeros, trimmed) -&gt; null" time="0.0304791">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 &apos;007.50&apos; (boundaries 0.01 / 999.99, leading zeros, trimmed) -&gt; null" time="0.0381987">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 &apos; 7.25 &apos; (boundaries 0.01 / 999.99, leading zeros, trimmed) -&gt; null" time="0.0284759">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 &apos;　7.25　&apos; (boundaries 0.01 / 999.99, leading zeros, trimmed) -&gt; null" time="0.0293046">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 5: yoteiSuryo (Y:360-371, GU:92-99, RULE-047) &gt; RULE-047 &apos;10.00&apos; (boundaries 0.01 / 999.99, leading zeros, trimmed) -&gt; null" time="0.0262404">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 6: kaishiJikoku (GU:119-130, NC:19) &gt; RULE-045 blank (empty) -&gt; required, focus kaishiJikoku" time="0.0282396">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 6: kaishiJikoku (GU:119-130, NC:19) &gt; RULE-045 blank (spaces) -&gt; required, focus kaishiJikoku" time="0.0302918">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 6: kaishiJikoku (GU:119-130, NC:19) &gt; RULE-045 &apos;24:00&apos; -&gt; format message, focus kaishiJikoku" time="0.0301941">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 6: kaishiJikoku (GU:119-130, NC:19) &gt; RULE-045 &apos;12:60&apos; -&gt; format message, focus kaishiJikoku" time="0.0291129">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 6: kaishiJikoku (GU:119-130, NC:19) &gt; RULE-045 &apos;8:30&apos; -&gt; format message, focus kaishiJikoku" time="0.0289855">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 6: kaishiJikoku (GU:119-130, NC:19) &gt; RULE-045 &apos;08:5&apos; -&gt; format message, focus kaishiJikoku" time="0.0290526">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 6: kaishiJikoku (GU:119-130, NC:19) &gt; RULE-045 &apos;0830&apos; -&gt; format message, focus kaishiJikoku" time="0.0268176">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 6: kaishiJikoku (GU:119-130, NC:19) &gt; RULE-045 &apos;08:30:00&apos; -&gt; format message, focus kaishiJikoku" time="0.0264011">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 6: kaishiJikoku (GU:119-130, NC:19) &gt; RULE-045 &apos;08-30&apos; -&gt; format message, focus kaishiJikoku" time="0.0302991">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 6: kaishiJikoku (GU:119-130, NC:19) &gt; RULE-045 &apos;ab:cd&apos; -&gt; format message, focus kaishiJikoku" time="0.0332036">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 6: kaishiJikoku (GU:119-130, NC:19) &gt; RULE-045 &apos;２３:５９&apos; -&gt; format message, focus kaishiJikoku" time="0.0295743">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 6: kaishiJikoku (GU:119-130, NC:19) &gt; RULE-045 &apos;-1:00&apos; -&gt; format message, focus kaishiJikoku" time="0.028502">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 6: kaishiJikoku (GU:119-130, NC:19) &gt; RULE-045 &apos;00:00&apos; -&gt; null" time="0.0281142">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 6: kaishiJikoku (GU:119-130, NC:19) &gt; RULE-045 &apos;23:59&apos; -&gt; null" time="0.0446082">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 6: kaishiJikoku (GU:119-130, NC:19) &gt; RULE-045 &apos;08:30&apos; -&gt; null" time="0.0323042">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 6: kaishiJikoku (GU:119-130, NC:19) &gt; RULE-045 &apos;19:09&apos; -&gt; null" time="0.0317789">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 6: kaishiJikoku (GU:119-130, NC:19) &gt; RULE-045 &apos; 08:30 &apos; -&gt; null" time="0.0327672">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 7: biko (GU:64-71, NC:31-34, Y:21; U-10 / U-14) &gt; RULE-045 optional: empty, spaces and U+3000-only pass" time="0.090918">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 7: biko (GU:64-71, NC:31-34, Y:21; U-10 / U-14) &gt; RULE-045 exactly 200 characters pass; 201 fail -&gt; message, focus biko" time="0.0548576">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 7: biko (GU:64-71, NC:31-34, Y:21; U-10 / U-14) &gt; RULE-045 the length is counted AFTER Trim: 200 chars + 5 surrounding blanks pass" time="0.0518833">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="stage 7: biko (GU:64-71, NC:31-34, Y:21; U-10 / U-14) &gt; RULE-045 length is UTF-16 code units (string.Length): 100 surrogate pairs = 200 pass, 101 = 202 fail" time="0.0646592">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="order of the 7 stages: the first failing stage is reported (Y:331-337) &gt; RULE-045 stripping one error at a time moves down the list" time="0.0300593">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="order of the 7 stages: the first failing stage is reported (Y:331-337) &gt; RULE-045 quantity: &apos;digits&apos; test comes before &apos;greater than 0&apos;; both before time" time="0.0602898">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="order of the 7 stages: the first failing stage is reported (Y:331-337) &gt; RULE-045 contract is tested before mix (both blank -&gt; contract)" time="0.0399278">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="update state: stages 1-3 and 5-7 still run (Y:331-337 has no isShinki test except stage 4; U-4, RULE-108) &gt; RULE-108 an untouched sample row passes in update state" time="0.0310863">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="update state: stages 1-3 and 5-7 still run (Y:331-337 has no isShinki test except stage 4; U-4, RULE-108) &gt; RULE-108 update with date out of range is refused like a new entry" time="0.0280961">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="update state: stages 1-3 and 5-7 still run (Y:331-337 has no isShinki test except stage 4; U-4, RULE-108) &gt; RULE-108 update with date blank is refused like a new entry" time="0.0277173">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="update state: stages 1-3 and 5-7 still run (Y:331-337 has no isShinki test except stage 4; U-4, RULE-108) &gt; RULE-108 update with contract no longer in the master is refused like a new entry" time="0.0279747">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="update state: stages 1-3 and 5-7 still run (Y:331-337 has no isShinki test except stage 4; U-4, RULE-108) &gt; RULE-108 update with mix no longer in the master is refused like a new entry" time="0.0267704">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="update state: stages 1-3 and 5-7 still run (Y:331-337 has no isShinki test except stage 4; U-4, RULE-108) &gt; RULE-108 update with quantity zero is refused like a new entry" time="0.028295">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="update state: stages 1-3 and 5-7 still run (Y:331-337 has no isShinki test except stage 4; U-4, RULE-108) &gt; RULE-108 update with time bad is refused like a new entry" time="0.0290078">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="update state: stages 1-3 and 5-7 still run (Y:331-337 has no isShinki test except stage 4; U-4, RULE-108) &gt; RULE-108 update with remarks too long is refused like a new entry" time="0.0300134">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmYotei/src/test/validateYotei.test.ts" name="update state: stages 1-3 and 5-7 still run (Y:331-337 has no isShinki test except stage 4; U-4, RULE-108) &gt; RULE-108 an existing plan whose contract was removed from the master cannot be updated (U-4 fact)" time="0.0303341">
+        </testcase>
+    </testsuite>
+</testsuites>

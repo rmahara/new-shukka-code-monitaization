@@ -1,0 +1,666 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="322" failures="0" errors="0" time="4.8327993">
+    <testsuite name="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" timestamp="2026-12-09T05:55:41.267Z" hostname="SD186W102024" tests="64" failures="0" errors="0" skipped="0" time="0.0503642">
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V19 no bin has input (checked last, after every row passed) &gt; RULE-057 all rows blank -&gt; V19, focus row 0 settei" time="0.0051542">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V19 no bin has input (checked last, after every row passed) &gt; RULE-057 no rows at all -&gt; V19 with no focus target" time="0.0004744">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V19 no bin has input (checked last, after every row passed) &gt; RULE-057 whitespace-only cells (incl. U+3000) count as blank -&gt; V19" time="0.0005109">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V19 no bin has input (checked last, after every row passed) &gt; RULE-057 one valid row is enough; blank rows before and after it are fine (RULE-162)" time="0.0075706">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V19 no bin has input (checked last, after every row passed) &gt; RULE-057 settei 0 and keiryo 0 are accepted (no minimum; U-12)" time="0.0035258">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V13 surface water without settei/keiryo &gt; RULE-057 blank settei+keiryo, hyomensui filled -&gt; message with the material name, focus settei of that row" time="0.0004024">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V13 surface water without settei/keiryo &gt; RULE-057 V13 is reported even when another row has valid input (the scan is per row, V19 is last)" time="0.003589">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V13 surface water without settei/keiryo &gt; RULE-057 V13 fires for ANY filled hyomensui text, even an invalid one (no format check on that path)" time="0.0002978">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V13 surface water without settei/keiryo &gt; RULE-057 the material name is the cell text as is, not trimmed" time="0.0004983">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V14-V15 settei &gt; RULE-057 V14 settei blank, keiryo filled" time="0.0004891">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V14-V15 settei &gt; RULE-057 bin 4 settei &apos;99999&apos; (keta 0) valid=true" time="0.0039215">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V14-V15 settei &gt; RULE-057 bin 4 settei &apos;0&apos; (keta 0) valid=true" time="0.0002364">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V14-V15 settei &gt; RULE-057 bin 4 settei &apos;100000&apos; (keta 0) valid=false" time="0.0003661">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V14-V15 settei &gt; RULE-057 bin 4 settei &apos;12.5&apos; (keta 0) valid=false" time="0.0001812">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V14-V15 settei &gt; RULE-057 bin 4 settei &apos;1.0&apos; (keta 0) valid=false" time="0.0001514">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V14-V15 settei &gt; RULE-057 bin 4 settei &apos;-1&apos; (keta 0) valid=false" time="0.000164">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V14-V15 settei &gt; RULE-057 bin 4 settei &apos;abc&apos; (keta 0) valid=false" time="0.0001414">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V14-V15 settei &gt; RULE-057 bin 4 settei &apos;1e3&apos; (keta 0) valid=false" time="0.0001344">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V14-V15 settei &gt; RULE-057 bin 4 settei &apos;.5&apos; (keta 0) valid=false" time="0.0001824">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V14-V15 settei &gt; RULE-057 bin 4 settei &apos;5.&apos; (keta 0) valid=false" time="0.0009733">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V14-V15 settei &gt; RULE-057 bin 4 settei &apos;１&apos; (keta 0) valid=false" time="0.0002887">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V14-V15 settei &gt; RULE-057 bin 7 settei &apos;99999.9&apos; (keta 1) valid=true" time="0.0035688">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V14-V15 settei &gt; RULE-057 bin 7 settei &apos;12.34&apos; (keta 1) valid=false" time="0.0002661">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V14-V15 settei &gt; RULE-057 bin 7 settei &apos;0.0&apos; (keta 1) valid=true" time="0.0023944">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V14-V15 settei &gt; RULE-057 bin 7 settei &apos;123456.1&apos; (keta 1) valid=false" time="0.0003824">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V14-V15 settei &gt; RULE-057 bin 11 settei &apos;3.06&apos; (keta 2) valid=true" time="0.0007029">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V14-V15 settei &gt; RULE-057 bin 11 settei &apos;1.234&apos; (keta 2) valid=false" time="0.000973">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V14-V15 settei &gt; RULE-057 bin 11 settei &apos;99999.99&apos; (keta 2) valid=true" time="0.0001332">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V14-V15 settei &gt; RULE-057 settei is checked before keiryo: both bad -&gt; settei" time="0.0002864">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V14-V15 settei &gt; RULE-057 settei is Trim-ed before the check" time="0.0002351">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V16-V17 keiryo &gt; RULE-057 V16 keiryo blank, settei filled -&gt; focus keiryo" time="0.000194">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V16-V17 keiryo &gt; RULE-057 V17 bin 4 keiryo &apos;12.5&apos; invalid -&gt; message with k = 0" time="0.0002207">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V16-V17 keiryo &gt; RULE-057 V17 bin 4 keiryo &apos;100000&apos; invalid -&gt; message with k = 0" time="0.0001621">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V16-V17 keiryo &gt; RULE-057 V17 bin 7 keiryo &apos;1.25&apos; invalid -&gt; message with k = 1" time="0.0001556">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V16-V17 keiryo &gt; RULE-057 V17 bin 11 keiryo &apos;1.234&apos; invalid -&gt; message with k = 2" time="0.000156">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V16-V17 keiryo &gt; RULE-057 V17 bin 11 keiryo &apos;abc&apos; invalid -&gt; message with k = 2" time="0.0001513">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="C5 tolerated decimals of an unchanged stored value (GetKyoyoShosuKeta) &gt; RULE-057 unchanged 3-decimal value on a keta-0 bin is accepted" time="0.0002292">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="C5 tolerated decimals of an unchanged stored value (GetKyoyoShosuKeta) &gt; RULE-057 same text but NO tag (typed new) -&gt; k = keta 0 -&gt; error with k 0" time="0.0001762">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="C5 tolerated decimals of an unchanged stored value (GetKyoyoShosuKeta) &gt; RULE-057 changed text (12.5 -&gt; 12.50: text differs from the tag) -&gt; k = keta" time="0.0001695">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="C5 tolerated decimals of an unchanged stored value (GetKyoyoShosuKeta) &gt; RULE-057 changed text (12.5 -&gt; 12.6) -&gt; k = keta" time="0.000148">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="C5 tolerated decimals of an unchanged stored value (GetKyoyoShosuKeta) &gt; RULE-057 unchanged 1-decimal value on a keta-0 bin is accepted (k becomes 1)" time="0.0001791">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="C5 tolerated decimals of an unchanged stored value (GetKyoyoShosuKeta) &gt; RULE-057 the tolerance of a unchanged value is the tag&apos;s decimals, so a different digit count is not tolerated" time="0.0014894">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="C5 tolerated decimals of an unchanged stored value (GetKyoyoShosuKeta) &gt; RULE-057 keiryo has its own tag: unchanged keiryo tolerated, settei (changed) is not" time="0.0009216">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="C5 tolerated decimals of an unchanged stored value (GetKyoyoShosuKeta) &gt; RULE-057 unchanged keiryo with 2 decimals on a keta-1 bin is tolerated; the message of a different error would show k = 2" time="0.0002234">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="C5 tolerated decimals of an unchanged stored value (GetKyoyoShosuKeta) &gt; RULE-057 an unchanged value that breaks the integer-digit limit still fails; the message uses k = max(keta, decimals)" time="0.0002883">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V18 surface water rate (2 + 1 digits, optional, no tolerance) &gt; RULE-057 &apos;0&apos; passes" time="0.0002733">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V18 surface water rate (2 + 1 digits, optional, no tolerance) &gt; RULE-057 &apos;2.5&apos; passes" time="0.0001305">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V18 surface water rate (2 + 1 digits, optional, no tolerance) &gt; RULE-057 &apos;99.9&apos; passes" time="0.0001199">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V18 surface water rate (2 + 1 digits, optional, no tolerance) &gt; RULE-057 &apos;10&apos; passes" time="0.0001152">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V18 surface water rate (2 + 1 digits, optional, no tolerance) &gt; RULE-057 &apos;05&apos; passes" time="0.0001094">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V18 surface water rate (2 + 1 digits, optional, no tolerance) &gt; RULE-057 &apos;0.0&apos; passes" time="0.0001047">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V18 surface water rate (2 + 1 digits, optional, no tolerance) &gt; RULE-057 &apos;100&apos; -&gt; V18, focus hyomensui" time="0.0013146">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V18 surface water rate (2 + 1 digits, optional, no tolerance) &gt; RULE-057 &apos;2.55&apos; -&gt; V18, focus hyomensui" time="0.0001574">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V18 surface water rate (2 + 1 digits, optional, no tolerance) &gt; RULE-057 &apos;-1&apos; -&gt; V18, focus hyomensui" time="0.0002585">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V18 surface water rate (2 + 1 digits, optional, no tolerance) &gt; RULE-057 &apos;.5&apos; -&gt; V18, focus hyomensui" time="0.0001477">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V18 surface water rate (2 + 1 digits, optional, no tolerance) &gt; RULE-057 &apos;5.&apos; -&gt; V18, focus hyomensui" time="0.0001245">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V18 surface water rate (2 + 1 digits, optional, no tolerance) &gt; RULE-057 &apos;abc&apos; -&gt; V18, focus hyomensui" time="0.000118">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V18 surface water rate (2 + 1 digits, optional, no tolerance) &gt; RULE-057 &apos;1,5&apos; -&gt; V18, focus hyomensui" time="0.0001257">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V18 surface water rate (2 + 1 digits, optional, no tolerance) &gt; RULE-057 &apos;２&apos; -&gt; V18, focus hyomensui" time="0.0001867">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V18 surface water rate (2 + 1 digits, optional, no tolerance) &gt; RULE-057 keiryo error is reported before the hyomensui error" time="0.0001848">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V18 surface water rate (2 + 1 digits, optional, no tolerance) &gt; RULE-134 the check does not look at the material class: a read-only (non-aggregate) row with a valid rate passes (U-9)" time="0.000144">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="V18 surface water rate (2 + 1 digits, optional, no tolerance) &gt; RULE-134 ...and an invalid rate on a non-aggregate row fails like any other" time="0.0001458">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="row order: the first failing row (top to bottom) stops the scan &gt; RULE-057 row 1 OK, row 3 bad (V16), row 6 bad (V14) -&gt; row 3" time="0.0001636">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/checkMeisai.test.ts" name="row order: the first failing row (top to bottom) stops the scan &gt; RULE-057 the inputs are not mutated" time="0.0002744">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" timestamp="2026-12-09T05:55:41.301Z" hostname="SD186W102024" tests="38" failures="0" errors="0" skipped="3" time="0.8568456">
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="state A: a date without batches (RULE-112: &apos;opening a date with no batches clears and disables the inputs&apos;) &gt; RULE-112 date without vouchers or batches (sample 2026-12-05)" time="0.0533133">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="state A: a date without batches (RULE-112: &apos;opening a date with no batches clears and disables the inputs&apos;) &gt; RULE-112 vouchers but no batches: the combo list is filled, the list is empty, inputs are in state A" time="0.0047742">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="state A: a date without batches (RULE-112: &apos;opening a date with no batches clears and disables the inputs&apos;) &gt; U-10 state A leaves the time and amount boxes editable (not read-only); only combo / batch no / cumulative no are locked" time="0.0030911">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="state A: a date without batches (RULE-112: &apos;opening a date with no batches clears and disables the inputs&apos;) &gt; RULE-055 registering from state A stops at V1 (no voucher selected), whatever was typed" time="0.0028029">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="state A: a date without batches (RULE-112: &apos;opening a date with no batches clears and disables the inputs&apos;) &gt; U-16 list has a row but its voucher key cannot be parsed (SHUKKA_NO = 0 -&gt; &apos;000-01-01&apos;) -&gt; state A although the list is not empty" time="0.0043994">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="state C on load / date change: the earliest batch of the date is shown &gt; RULE-112 2026-12-07: first row 001-01-01 batch 1 (08:21, cumulative 1, 1.50 m3) with all 13 bins, voucher text, state C" time="0.0447706">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="state C on load / date change: the earliest batch of the date is shown &gt; RULE-112 2026-12-01: the batch shown is the first row of the list" time="0.0409469">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="state C on load / date change: the earliest batch of the date is shown &gt; RULE-112 2026-12-02: the batch shown is the first row of the list" time="0.0417732">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="state C on load / date change: the earliest batch of the date is shown &gt; RULE-112 2026-12-03: the batch shown is the first row of the list" time="0.0400536">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="state C on load / date change: the earliest batch of the date is shown &gt; RULE-112 2026-12-04: the batch shown is the first row of the list" time="0.0331363">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="state C on load / date change: the earliest batch of the date is shown &gt; RULE-112 2026-12-07: the batch shown is the first row of the list" time="0.0348926">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="state C on load / date change: the earliest batch of the date is shown &gt; RULE-112 the list and the combo are the same data as getBatchIchiran / getShukkaList" time="0.0341742">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="getBatch: state C of one registered batch &gt; RULE-112 every sample batch shows its own rows, values and header (66 batches)" time="0.090862">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="getBatch: state C of one registered batch &gt; RULE-134 the rate cell is editable only for the aggregates (kbn 4, 5); others are read-only" time="0.0314567">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="getBatch: state C of one registered batch &gt; RULE-112 rows carry the bin master data (symbol, material name, class, digits) in bin order" time="0.0345431">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="getBatch: state C of one registered batch &gt; RULE-112 &apos;hyoji&apos; (the shown text, used for the tolerated digits) equals the shown settei / keiryo" time="0.0326156">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="getBatch: state C of one registered batch &gt; bins shown (RULE-188, S4) and display digits (C4/C6) on a custom DB &gt; RULE-188 in-use bins + bins registered in this batch; an unused unregistered bin is hidden; a bin missing from M_BIN is hidden (U-4)" time="0.0028587">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="getBatch: state C of one registered batch &gt; bins shown (RULE-188, S4) and display digits (C4/C6) on a custom DB &gt; RULE-188 a registered bin that is also turned off in M_BIN stays shown; deleting it from M_BIN hides it" time="0.0027398">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="getBatch: state C of one registered batch &gt; bins shown (RULE-188, S4) and display digits (C4/C6) on a custom DB &gt; C4 digits = max(bin keta, real decimals): &apos;12.345&apos; on keta 0 stays; &apos;6.70&apos; -&gt; &apos;6.7&apos; (trailing zero not counted); &apos;5&apos; on keta 2 -&gt; &apos;5.00&apos;; keta-1 &apos;298.0&apos; stays" time="0.002365">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="getBatch: state C of one registered batch &gt; bins shown (RULE-188, S4) and display digits (C4/C6) on a custom DB &gt; U-1 the rate is shown with 1 decimal (rounded: &apos;2.34&apos; -&gt; &apos;2.3&apos;, &apos;2.36&apos; -&gt; &apos;2.4&apos;, &apos;2&apos; -&gt; &apos;2.0&apos;); NULL -&gt; &apos;&apos;" time="0.0037439">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="getBatch: state C of one registered batch &gt; bins shown (RULE-188, S4) and display digits (C4/C6) on a custom DB &gt; U-9 a non-aggregate bin with a stored rate shows the value although its cell is read-only" time="0.0019136">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="getBatch: state C of one registered batch &gt; bins shown (RULE-188, S4) and display digits (C4/C6) on a custom DB &gt; U-2 the kneading amount is shown with 2 decimals (rounded: &apos;1.754&apos; -&gt; &apos;1.75&apos;, &apos;1.756&apos; -&gt; &apos;1.76&apos;, &apos;3&apos; -&gt; &apos;3.00&apos;)" time="0.0068003">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="getBatch: state C of one registered batch &gt; bins shown (RULE-188, S4) and display digits (C4/C6) on a custom DB &gt; RULE-034 rows with different amounts -&gt; the numerically largest (&apos;10.25&apos; not &apos;9.5&apos;); time and number are the MAX of the rows" time="0.0019047">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="getBatch: state C of one registered batch &gt; bins shown (RULE-188, S4) and display digits (C4/C6) on a custom DB &gt; RULE-112 old batch with NULL cumulative number / time / amount -&gt; empty texts; other batches of the voucher are not mixed in" time="0.0019515">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="getBatch: state C of one registered batch &gt; bins shown (RULE-188, S4) and display digits (C4/C6) on a custom DB &gt; RULE-112 a batch that does not exist -&gt; state C with blank values and the in-use bins (reading never fails)" time="0.0016897">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="state B: 「新規」 &gt; RULE-055 V22: a date without vouchers -&gt; error on the date picker, nothing else" time="0.0291673">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="state B: 「新規」 &gt; RULE-055 V22 is judged by the voucher combo, not by batches: vouchers but no batches -&gt; allowed" time="0.0017845">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="state B: 「新規」 &gt; RULE-112 from state C of 001-01-02: same voucher kept, batch no = max + 1 (3), cumulative = day&apos;s max + 1 (14), time / amount empty, all bins blank" time="0.0310098">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="state B: 「新規」 &gt; RULE-033 other voucher: 001-02-03 has only batch 1 -&gt; 2" time="0.0350495">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="state B: 「新規」 &gt; RULE-112 from state A (no voucher selected): batch no stays empty, cumulative no = 1 on an empty day, combo enabled" time="0.0018495">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="state B: 「新規」 &gt; RULE-188 new batch shows only the in-use bins, all blank (bins registered elsewhere are not joined in)" time="0.0312166">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="state B: 「新規」 &gt; RULE-112 reading the new-entry screen writes nothing" time="0.042127">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="changeShinkiShukka: the voucher combo changed by the user &gt; U-8 new state: label of the chosen voucher and batch no overwritten with that voucher&apos;s max + 1" time="0.0654956">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="changeShinkiShukka: the voucher combo changed by the user &gt; RULE-112 not new: only the label is refreshed, batch no is left alone (null)" time="0.0300386">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="changeShinkiShukka: the voucher combo changed by the user &gt; RULE-112 no voucher selected: empty label, batch no left alone" time="0.0310658">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="undecided from the source (see the report; not pinned) &gt; U-1/U-2 display rounding at an exact midpoint (rate &apos;2.25&apos; -&gt; 1 decimal, amount &apos;1.755&apos; -&gt; 2 decimals): .NET custom-format rounding mode is not in the source" time="0">
+            <skipped/>
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="undecided from the source (see the report; not pinned) &gt; RULE-163 latest voucher date outside the DateTimePicker range (MinDate/MaxDate default, not set in the Designer): clamping is framework behaviour" time="0">
+            <skipped/>
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/hyoji.test.ts" name="undecided from the source (see the report; not pinned) &gt; malformed combo value reaching the register path (DenpyoKey.Parse null -&gt; NullReferenceException in the legacy): unreachable from the screen" time="0">
+            <skipped/>
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" timestamp="2026-12-09T05:55:41.306Z" hostname="SD186W102024" tests="25" failures="0" errors="0" skipped="0" time="0.2442159">
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getShokiShukkaBi: the date shown on open &gt; RULE-163 the latest voucher date of the sample data" time="0.0730382">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getShokiShukkaBi: the date shown on open &gt; RULE-163 no vouchers at all -&gt; the given &apos;today&apos;" time="0.0017164">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getShokiShukkaBi: the date shown on open &gt; RULE-163 the latest date comes from T_JISSEKI, not from T_DOKAJU (a later voucher without batches wins)" time="0.0026904">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getShokiShukkaBi: the date shown on open &gt; RULE-163 batches without any voucher do not count" time="0.0020242">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getShokiShukkaBi: the date shown on open &gt; RULE-163 a latest value that is not a date (&apos;2026-13-45&apos;) -&gt; today" time="0.0021343">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getShokiShukkaBi: the date shown on open &gt; RULE-163 a latest value that is not a date (&apos;abc&apos;) -&gt; today" time="0.0011293">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getShokiShukkaBi: the date shown on open &gt; RULE-163 a latest value that is not a date (&apos;2026-02-30&apos;) -&gt; today" time="0.0010955">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getShukkaList (voucher combo, S2) &gt; RULE-112 order: HATSU_JIKOKU (NULL first), SHUKKA_NO, EDABAN, RUIKEI_DAISU; text = HYOJI with U+3000 separators" time="0.0041212">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getShukkaList (voucher combo, S2) &gt; RULE-112 only the chosen date; a date without vouchers -&gt; empty list" time="0.0031447">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getShukkaList (voucher combo, S2) &gt; RULE-112 NULL mix number -&gt; &apos;配合 &apos; with nothing after it" time="0.0016585">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getBatchIchiran (S3) &gt; RULE-112 order: KEIRYO_JIKOKU (&apos;&apos; first for old batches), then cumulative number" time="0.0042322">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getBatchIchiran (S3) &gt; RULE-112 ties on time and number: SHUKKA_NO, EDABAN, RUIKEI_DAISU, BATCH_NO" time="0.0023664">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getBatchIchiran (S3) &gt; RULE-112 valid HH:mm texts sort by the clock (&apos;09:59&apos; before &apos;10:00&apos;)" time="0.0020537">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getBatchIchiran (S3) &gt; RULE-034 one row per (voucher, batch); time = MAX, number = MAX, kneading amount = numerically largest (&apos;10.25&apos;, not the text max &apos;9.5&apos;)" time="0.0031042">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getBatchIchiran (S3) &gt; RULE-112 the kneading amount is shown as 0.00 (2 -&gt; &apos;2.00&apos;, 1.5 -&gt; &apos;1.50&apos;); NULL -&gt; &apos;&apos;" time="0.0018971">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getBatchIchiran (S3) &gt; RULE-112 all numbers/times NULL -&gt; &apos;&apos; time, null cumulative number" time="0.0028048">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getBatchIchiran (S3) &gt; RULE-112 contract unknown / car NULL -&gt; empty text (LEFT JOIN M_KEIYAKU, plain columns of T_JISSEKI)" time="0.0021417">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getBatchIchiran (S3) &gt; RULE-112 only the chosen date is listed" time="0.0026781">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getBatchIchiran (S3) &gt; U-7 a batch whose voucher is missing from T_JISSEKI is NOT listed (inner join) -&gt; it cannot be reached from the screen" time="0.0020568">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getNextRuikeiBatchNo / getNextBatchNo (max + 1) &gt; RULE-033 sample: 2026-12-01 -&gt; 14; 12-02 -&gt; 13; 12-03 -&gt; 14; 12-04 -&gt; 16; 12-07 -&gt; 14" time="0.0388986">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getNextRuikeiBatchNo / getNextBatchNo (max + 1) &gt; RULE-033 a date without batches -&gt; 1" time="0.0409826">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getNextRuikeiBatchNo / getNextBatchNo (max + 1) &gt; RULE-033 gaps are not filled (1, 2, 5 -&gt; 6); cumulative numbers NULL everywhere -&gt; 1" time="0.0037088">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getNextRuikeiBatchNo / getNextBatchNo (max + 1) &gt; RULE-033 cumulative number is compared as a number (9 &lt; 10): 9 and 10 -&gt; 11" time="0.0023015">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getNextRuikeiBatchNo / getNextBatchNo (max + 1) &gt; RULE-033 next batch number is per voucher: 001-01-01 has 1,2 -&gt; 3; 001-02-03 has 1 -&gt; 2; a voucher without batches -&gt; 1" time="0.0357008">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/ichiran.test.ts" name="getNextRuikeiBatchNo / getNextBatchNo (max + 1) &gt; RULE-033 next batch number = max + 1 (1, 3 -&gt; 4), and only within the same date" time="0.0017765">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" timestamp="2026-12-09T05:55:41.309Z" hostname="SD186W102024" tests="30" failures="0" errors="0" skipped="0" time="0.7909756">
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="V20 batch number already used in the voucher (new only) &gt; RULE-099 new, 001-01-01 batch 1 exists -&gt; message with the voucher name and the next number 3" time="0.0538974">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="V20 batch number already used in the voucher (new only) &gt; RULE-099 the number in the message is the parsed int (&apos;02&apos; -&gt; 2)" time="0.041072">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="V20 batch number already used in the voucher (new only) &gt; RULE-099 a free batch number passes" time="0.041874">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="V20 batch number already used in the voucher (new only) &gt; RULE-099 the same batch number on ANOTHER voucher is fine (001-01-02 also has batch 1; 001-02-03 has only batch 1 -&gt; 2 is free)" time="0.0354221">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="V20 batch number already used in the voucher (new only) &gt; RULE-099 update state: never checked, even when the batch exists (it is the batch being edited)" time="0.0389495">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="V20 batch number already used in the voucher (new only) &gt; RULE-033 the &apos;next number&apos; is max + 1, gaps are not filled (batches 1 and 3 -&gt; next 4)" time="0.0027321">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="V21 cumulative batch number already used by another batch of the same date &gt; RULE-100 new batch, number 5 is used by 001-02-01 -&gt; names that voucher, next number 14" time="0.0356648">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="V21 cumulative batch number already used by another batch of the same date &gt; RULE-100 number 11 belongs to 001-02-03 (voucher No 3)" time="0.0361285">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="V21 cumulative batch number already used by another batch of the same date &gt; RULE-100 the number in the message is the parsed int (&apos;005&apos; -&gt; 5)" time="0.0306758">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="V21 cumulative batch number already used by another batch of the same date &gt; RULE-100 a free number (14) passes; 13 (the last used) does not" time="0.0656288">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="V21 cumulative batch number already used by another batch of the same date &gt; RULE-100 the check is per shipment date: 2026-12-02 uses 1..12, so 13 is free there" time="0.0687564">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="V21 cumulative batch number already used by another batch of the same date &gt; old-DB situation: several batches share a number (custom DB) &gt; RULE-100 update, number unchanged (still 7 in the DB) -&gt; not checked although B also uses 7" time="0.0022149">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="V21 cumulative batch number already used by another batch of the same date &gt; old-DB situation: several batches share a number (custom DB) &gt; RULE-100 update, number changed to a free one (8) -&gt; passes" time="0.0018017">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="V21 cumulative batch number already used by another batch of the same date &gt; old-DB situation: several batches share a number (custom DB) &gt; RULE-100 update, number changed to one used by C (9) -&gt; error naming C, next 10" time="0.0016318">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="V21 cumulative batch number already used by another batch of the same date &gt; old-DB situation: several batches share a number (custom DB) &gt; RULE-100 update, &apos;007&apos; equals the stored 7 (compared as int) -&gt; not checked" time="0.0015211">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="V21 cumulative batch number already used by another batch of the same date &gt; old-DB situation: several batches share a number (custom DB) &gt; RULE-100 update, the batch&apos;s stored number is NULL: a typed number is always checked (NULL never equals it)" time="0.0035169">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="V21 cumulative batch number already used by another batch of the same date &gt; old-DB situation: several batches share a number (custom DB) &gt; RULE-100 new: when several batches use the number, the first by (SHUKKA_NO, EDABAN, RUIKEI_DAISU) is named (A, not B)" time="0.0021229">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="V21 cumulative batch number already used by another batch of the same date &gt; old-DB situation: several batches share a number (custom DB) &gt; RULE-100 new: the batch with the same (voucher, batch number) is excluded from the count (it is &apos;myself&apos;), the others are not" time="0.001675">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="V21 cumulative batch number already used by another batch of the same date &gt; old-DB situation: several batches share a number (custom DB) &gt; RULE-100 another date has no conflict with the same number" time="0.0017606">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="V21 cumulative batch number already used by another batch of the same date &gt; old-DB situation: several batches share a number (custom DB) &gt; RULE-033 next cumulative number = max + 1 = 10 (gap 8 not filled); a day without batches -&gt; 1" time="0.0029528">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="kakuninTorokuDokaju: order V1 -&gt; header -&gt; grid -&gt; V20 -&gt; V21 -&gt; confirm text &gt; RULE-112 new batch, everything valid -&gt; confirm text (default button Yes)" time="0.0308651">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="kakuninTorokuDokaju: order V1 -&gt; header -&gt; grid -&gt; V20 -&gt; V21 -&gt; confirm text &gt; RULE-112 update of a registered batch -&gt; &apos;…の…を更新します&apos;" time="0.0333735">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="kakuninTorokuDokaju: order V1 -&gt; header -&gt; grid -&gt; V20 -&gt; V21 -&gt; confirm text &gt; RULE-112 leading zeros are dropped in the message (&apos;03&apos; / &apos;014&apos; -&gt; 3 / 14); spaces are trimmed" time="0.0307657">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="kakuninTorokuDokaju: order V1 -&gt; header -&gt; grid -&gt; V20 -&gt; V21 -&gt; confirm text &gt; RULE-112 update of a batch that is not in the DB passes V20 (not checked) and V21 (current number NULL, 14 is free)" time="0.0303436">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="kakuninTorokuDokaju: order V1 -&gt; header -&gt; grid -&gt; V20 -&gt; V21 -&gt; confirm text &gt; RULE-055 V1 first: no voucher chosen (state A) -&gt; error on the combo even if everything else is wrong" time="0.0297329">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="kakuninTorokuDokaju: order V1 -&gt; header -&gt; grid -&gt; V20 -&gt; V21 -&gt; confirm text &gt; RULE-056 header error beats a grid error" time="0.0311774">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="kakuninTorokuDokaju: order V1 -&gt; header -&gt; grid -&gt; V20 -&gt; V21 -&gt; confirm text &gt; RULE-057 grid error beats V20 and V21 (batch 1 and number 5 are both taken)" time="0.0292776">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="kakuninTorokuDokaju: order V1 -&gt; header -&gt; grid -&gt; V20 -&gt; V21 -&gt; confirm text &gt; RULE-099 V20 beats V21 (both taken)" time="0.0295363">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="kakuninTorokuDokaju: order V1 -&gt; header -&gt; grid -&gt; V20 -&gt; V21 -&gt; confirm text &gt; RULE-100 V21 alone" time="0.0294468">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/jufuku.test.ts" name="kakuninTorokuDokaju: order V1 -&gt; header -&gt; grid -&gt; V20 -&gt; V21 -&gt; confirm text &gt; RULE-112 declined/failed checks write nothing" time="0.0419824">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" timestamp="2026-12-09T05:55:41.315Z" hostname="SD186W102024" tests="34" failures="0" errors="0" skipped="0" time="1.1828447">
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 registered batch in update state -&gt; ok with the confirm text (default button No)" time="0.0731192">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 the batch number is parsed (&apos; 01 &apos; -&gt; 1, trimmed) and printed as an int" time="0.0398067">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 another voucher / batch of the sample: 001-02-03 batch 1, 002-01-02 batch 2" time="0.0815196">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 new-entry state is always refused, even if the batch exists" time="0.0373238">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 voucher key &apos;&apos; empty / malformed -&gt; refused" time="0.0352399">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 voucher key &apos;  &apos; empty / malformed -&gt; refused" time="0.0340359">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 voucher key &apos;xx&apos; empty / malformed -&gt; refused" time="0.0324184">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 voucher key &apos;001-01&apos; empty / malformed -&gt; refused" time="0.0304175">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 voucher key &apos;001-01-01-01&apos; empty / malformed -&gt; refused" time="0.0297417">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 voucher key &apos;000-01-01&apos; empty / malformed -&gt; refused" time="0.0360788">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 voucher key &apos;001-00-01&apos; empty / malformed -&gt; refused" time="0.0296168">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 voucher key &apos;abc-01-01&apos; empty / malformed -&gt; refused" time="0.0313774">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 batch number &apos;&apos; (not 1-2 ASCII digits, 0, or not registered) -&gt; refused" time="0.0311488">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 batch number &apos; &apos; (not 1-2 ASCII digits, 0, or not registered) -&gt; refused" time="0.0331377">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 batch number &apos;abc&apos; (not 1-2 ASCII digits, 0, or not registered) -&gt; refused" time="0.0297337">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 batch number &apos;100&apos; (not 1-2 ASCII digits, 0, or not registered) -&gt; refused" time="0.0297905">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 batch number &apos;-1&apos; (not 1-2 ASCII digits, 0, or not registered) -&gt; refused" time="0.0307216">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 batch number &apos;1.0&apos; (not 1-2 ASCII digits, 0, or not registered) -&gt; refused" time="0.0309468">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 batch number &apos;１&apos; (not 1-2 ASCII digits, 0, or not registered) -&gt; refused" time="0.0299709">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 batch number &apos;1a&apos; (not 1-2 ASCII digits, 0, or not registered) -&gt; refused" time="0.0306253">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 batch number &apos;0&apos; (not 1-2 ASCII digits, 0, or not registered) -&gt; refused" time="0.0294618">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 batch number &apos;00&apos; (not 1-2 ASCII digits, 0, or not registered) -&gt; refused" time="0.0340823">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 batch number &apos;9&apos; (not 1-2 ASCII digits, 0, or not registered) -&gt; refused" time="0.0300141">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 batch number &apos;3&apos; (not 1-2 ASCII digits, 0, or not registered) -&gt; refused" time="0.0322161">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 a voucher without that batch -&gt; refused (001-02-03 has no batch 2)" time="0.0351177">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 existence is per date: the same key and batch on a date without it -&gt; refused" time="0.0381528">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; U-5 existence = T_DOKAJU only: a batch whose voucher is missing from T_JISSEKI is deletable by the service" time="0.0028495">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="checkSakujoDokaju (V23) &gt; RULE-113 the guard writes nothing" time="0.034397">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="deleteDokaju &gt; RULE-128 removes every row of exactly that batch (001-01-01 batch 1 had 9 bins); nothing else changes" time="0.05207">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="deleteDokaju &gt; RULE-113 deleting a batch that does not exist is a no-op (no guard inside the delete, no error)" time="0.0358361">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="deleteDokaju &gt; RULE-113 deletes the batch of the given date only (same voucher key and batch number on 2026-12-02 stays)" time="0.0310549">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="deleteDokaju &gt; RULE-112 afterwards the list has one row less and the screen shows the first remaining batch (state C)" time="0.0455059">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="deleteDokaju &gt; RULE-112 deleting the last batch of the date -&gt; state A (empty inputs), vouchers still in the combo" time="0.0030935">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sakujo.test.ts" name="deleteDokaju &gt; RULE-033 after deleting the day&apos;s last number (13) the next cumulative number is 13 again; the deleted batch can no longer be deleted" time="0.0386479">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" timestamp="2026-12-09T05:55:41.325Z" hostname="SD186W102024" tests="22" failures="0" errors="0" skipped="0" time="0.7587913">
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" name="sample T_DOKAJU as stored (hand count) &gt; RULE-128 66 batches and 536 rows in total" time="0.0658609">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" name="sample T_DOKAJU as stored (hand count) &gt; RULE-128 2026-12-01: 13 batches, 109 rows" time="0.0394161">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" name="sample T_DOKAJU as stored (hand count) &gt; RULE-128 2026-12-02: 12 batches, 96 rows" time="0.0380569">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" name="sample T_DOKAJU as stored (hand count) &gt; RULE-128 2026-12-03: 13 batches, 103 rows" time="0.0396312">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" name="sample T_DOKAJU as stored (hand count) &gt; RULE-128 2026-12-04: 15 batches, 127 rows" time="0.0395829">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" name="sample T_DOKAJU as stored (hand count) &gt; RULE-128 2026-12-07: 13 batches, 101 rows" time="0.0329574">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" name="sample T_DOKAJU as stored (hand count) &gt; RULE-128 rows per bin count of the batch: 9 (A04163, A02418), 7 (A05301, A01808, B02418)" time="0.03277">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" name="sample T_DOKAJU as stored (hand count) &gt; RULE-128 every stored cell equals the literal of the legacy table (TEXT with written scale; cumulative no. INTEGER; time / amount repeated on every row)" time="0.049529">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" name="sample T_DOKAJU as stored (hand count) &gt; RULE-134 284 rows have a surface-water rate and every one of them is on an aggregate bin (class 4 or 5)" time="0.0309356">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" name="sample T_DOKAJU as stored (hand count) &gt; RULE-033 per date the cumulative numbers are 1..n without gaps and the time never goes backwards" time="0.0012869">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" name="sample lists per date &gt; RULE-112 2026-12-01: batch list = expected rows in the legacy order (time, cumulative no.)" time="0.0352885">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" name="sample lists per date &gt; RULE-112 2026-12-02: batch list = expected rows in the legacy order (time, cumulative no.)" time="0.0349954">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" name="sample lists per date &gt; RULE-112 2026-12-03: batch list = expected rows in the legacy order (time, cumulative no.)" time="0.0305327">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" name="sample lists per date &gt; RULE-112 2026-12-04: batch list = expected rows in the legacy order (time, cumulative no.)" time="0.030973">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" name="sample lists per date &gt; RULE-112 2026-12-07: batch list = expected rows in the legacy order (time, cumulative no.)" time="0.034357">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" name="sample lists per date &gt; RULE-112 2026-12-01: voucher combo = expected items in departure-time order" time="0.0296887">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" name="sample lists per date &gt; RULE-112 2026-12-02: voucher combo = expected items in departure-time order" time="0.0284526">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" name="sample lists per date &gt; RULE-112 2026-12-03: voucher combo = expected items in departure-time order" time="0.0336165">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" name="sample lists per date &gt; RULE-112 2026-12-04: voucher combo = expected items in departure-time order" time="0.0316562">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" name="sample lists per date &gt; RULE-112 2026-12-07: voucher combo = expected items in departure-time order" time="0.0287374">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" name="sample lists per date &gt; RULE-112 list sizes: 13 / 12 / 13 / 15 / 13 batches and 7 / 7 / 7 / 8 / 7 vouchers" time="0.0331364">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/sample.test.ts" name="sample lists per date &gt; RULE-112 the very first combo item of 2026-12-01 (hand-read) and one list row (hand-read)" time="0.0332764">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" timestamp="2026-12-09T05:55:41.330Z" hostname="SD186W102024" tests="29" failures="0" errors="0" skipped="0" time="0.9056103">
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: new batch (INSERT of one row per bin with input) &gt; RULE-128 stores the batch-level values on every row, only for bins with settei, and returns the saved key" time="0.0858656">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: new batch (INSERT of one row per bin with input) &gt; RULE-128 other batches and the vouchers are untouched" time="0.0514817">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: new batch (INSERT of one row per bin with input) &gt; RULE-128 storage forms: numbers in their decimal.ToString form (zeros dropped, scale kept), INTEGER numbers, trimmed time, blank rate -&gt; NULL" time="0.0039347">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: new batch (INSERT of one row per bin with input) &gt; RULE-128 amount &apos;2&apos; is stored as &apos;2&apos;" time="0.0031287">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: new batch (INSERT of one row per bin with input) &gt; RULE-128 amount &apos;2.00&apos; is stored as &apos;2.00&apos;" time="0.0028236">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: new batch (INSERT of one row per bin with input) &gt; RULE-128 amount &apos;02.5&apos; is stored as &apos;2.5&apos;" time="0.0025899">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: new batch (INSERT of one row per bin with input) &gt; RULE-128 amount &apos;0.05&apos; is stored as &apos;0.05&apos;" time="0.0021199">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: new batch (INSERT of one row per bin with input) &gt; RULE-128 amount &apos;99.99&apos; is stored as &apos;99.99&apos;" time="0.0026089">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: new batch (INSERT of one row per bin with input) &gt; RULE-162 a row whose settei is blank is not saved even if it holds a rate" time="0.0026616">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: new batch (INSERT of one row per bin with input) &gt; RULE-112 after saving, the batch is in the list at its time position and can be read back" time="0.0472764">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: update = replace all rows of the batch (RULE-128) &gt; RULE-128 rows blanked on the screen disappear; remaining rows get the new batch-level values" time="0.045786">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: update = replace all rows of the batch (RULE-128) &gt; RULE-128 changing the cumulative number rewrites it on every row (3 -&gt; 20)" time="0.0338225">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: update = replace all rows of the batch (RULE-128) &gt; RULE-128 every one of the 66 sample batches survives &apos;load -&gt; save unchanged&apos; byte for byte (display text = stored text)" time="0.169928">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: update = replace all rows of the batch (RULE-128) &gt; U-4 a registered row of a bin that is not in M_BIN is not shown, so saving what is shown deletes it" time="0.0032204">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: update = replace all rows of the batch (RULE-128) &gt; U-1 / U-2 the rounded display text is what is saved: stored rate 2.34 and amount 1.754 become 2.3 and 1.75" time="0.0025233">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: update = replace all rows of the batch (RULE-128) &gt; U-9 a rate stored on a non-aggregate bin (read-only cell) is shown and saved back unchanged" time="0.0024305">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: update = replace all rows of the batch (RULE-128) &gt; RULE-112 &apos;update&apos; of a batch that does not exist inserts it (the delete finds nothing; no existence check in the update path)" time="0.032577">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: update = replace all rows of the batch (RULE-128) &gt; RULE-100 update with the cumulative number unchanged is not re-checked although another batch holds the same number (old DB)" time="0.0022863">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: the transaction re-checks (throw, nothing written) &gt; RULE-099 no voucher in T_JISSEKI for the key -&gt; &apos;…（出荷日 …）の出荷実績がありません。&apos;" time="0.0400724">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: the transaction re-checks (throw, nothing written) &gt; RULE-099 the voucher check also applies to an update (no vouchers on that date)" time="0.0372828">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: the transaction re-checks (throw, nothing written) &gt; RULE-099 new batch whose number is already in the voucher" time="0.0374914">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: the transaction re-checks (throw, nothing written) &gt; RULE-100 cumulative number used by another batch of the date (new)" time="0.0385298">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: the transaction re-checks (throw, nothing written) &gt; RULE-100 cumulative number changed to a used one (update)" time="0.0365429">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: the transaction re-checks (throw, nothing written) &gt; RULE-099 order inside the transaction: voucher missing, then batch number, then cumulative number" time="0.0457952">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: the transaction re-checks (throw, nothing written) &gt; RULE-099 the message uses the parsed numbers (&apos;01&apos; -&gt; 1, &apos;005&apos; -&gt; 5)" time="0.0455518">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: the transaction re-checks (throw, nothing written) &gt; RULE-128 no row with a settei -&gt; &apos;登録するビンがありません。&apos;, raised before the transaction (even for a missing voucher)" time="0.0428424">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: the transaction re-checks (throw, nothing written) &gt; RULE-099 the check at confirm time and the check at save time are separate: a batch registered in between is caught at save" time="0.0374165">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: the transaction re-checks (throw, nothing written) &gt; RULE-128 delete + insert is one transaction: an INSERT failure (same bin twice) rolls back the delete, the old batch stays intact" time="0.041501">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/save.test.ts" name="saveDokaju: the transaction re-checks (throw, nothing written) &gt; RULE-128 a bin without an M_BIN row can be saved (no master check at save; the PK is the only constraint)" time="0.0024893">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" timestamp="2026-12-09T05:55:41.333Z" hostname="SD186W102024" tests="80" failures="0" errors="0" skipped="0" time="0.0431517">
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="constants the screen reads (Designer MaxLength / MaxInputLength) &gt; RULE-056 DOKAJU_MAX_LENGTH = DG:255,276,297,317 (text boxes) and DG:399,409,421 (grid cells)" time="0.0049075">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="validateBatchHeader: a fully valid header &gt; RULE-056 typical -&gt; null" time="0.0015858">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="validateBatchHeader: a fully valid header &gt; RULE-056 smallest numbers -&gt; null" time="0.0004445">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="validateBatchHeader: a fully valid header &gt; RULE-056 largest numbers -&gt; null" time="0.0003448">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="validateBatchHeader: a fully valid header &gt; RULE-056 leading zeros pass the digit check (01 = 1) -&gt; null" time="0.0072621">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="validateBatchHeader: a fully valid header &gt; RULE-056 surrounding spaces are trimmed -&gt; null" time="0.0009081">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="validateBatchHeader: a fully valid header &gt; RULE-056 integer neri -&gt; null" time="0.0006276">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V1 voucher not chosen (checked before everything else) &gt; RULE-055 empty combo value -&gt; field denpyoKey" time="0.0024756">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V1 voucher not chosen (checked before everything else) &gt; RULE-055 V1 wins over every later error" time="0.0031022">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V2-V4 cumulative batch number (3 digits, &gt;= 1) &gt; RULE-056 &apos;&apos; -&gt; ruikeiRequired" time="0.0004427">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V2-V4 cumulative batch number (3 digits, &gt;= 1) &gt; RULE-056 &apos;   &apos; -&gt; ruikeiRequired" time="0.0002026">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V2-V4 cumulative batch number (3 digits, &gt;= 1) &gt; RULE-056 &apos;　&apos; -&gt; ruikeiRequired" time="0.0001482">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V2-V4 cumulative batch number (3 digits, &gt;= 1) &gt; RULE-056 &apos;1234&apos; -&gt; ruikeiFormat" time="0.0001879">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V2-V4 cumulative batch number (3 digits, &gt;= 1) &gt; RULE-056 &apos;0001&apos; -&gt; ruikeiFormat" time="0.0001434">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V2-V4 cumulative batch number (3 digits, &gt;= 1) &gt; RULE-056 &apos;12a&apos; -&gt; ruikeiFormat" time="0.0001264">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V2-V4 cumulative batch number (3 digits, &gt;= 1) &gt; RULE-056 &apos;1.5&apos; -&gt; ruikeiFormat" time="0.0001481">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V2-V4 cumulative batch number (3 digits, &gt;= 1) &gt; RULE-056 &apos;-1&apos; -&gt; ruikeiFormat" time="0.0001333">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V2-V4 cumulative batch number (3 digits, &gt;= 1) &gt; RULE-056 &apos;+1&apos; -&gt; ruikeiFormat" time="0.0001116">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V2-V4 cumulative batch number (3 digits, &gt;= 1) &gt; RULE-056 &apos;１２&apos; -&gt; ruikeiFormat" time="0.0015565">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V2-V4 cumulative batch number (3 digits, &gt;= 1) &gt; RULE-056 &apos;1 2&apos; -&gt; ruikeiFormat" time="0.0001186">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V2-V4 cumulative batch number (3 digits, &gt;= 1) &gt; RULE-056 &apos;0&apos; -&gt; ruikeiMin" time="0.0001112">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V2-V4 cumulative batch number (3 digits, &gt;= 1) &gt; RULE-056 &apos;00&apos; -&gt; ruikeiMin" time="0.0001503">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V2-V4 cumulative batch number (3 digits, &gt;= 1) &gt; RULE-056 &apos;000&apos; -&gt; ruikeiMin" time="0.0001164">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V5-V7 batch number (2 digits, &gt;= 1) &gt; RULE-056 &apos;&apos; -&gt; batchRequired" time="0.0001843">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V5-V7 batch number (2 digits, &gt;= 1) &gt; RULE-056 &apos;  &apos; -&gt; batchRequired" time="0.0001482">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V5-V7 batch number (2 digits, &gt;= 1) &gt; RULE-056 &apos;　&apos; -&gt; batchRequired" time="0.0001084">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V5-V7 batch number (2 digits, &gt;= 1) &gt; RULE-056 &apos;100&apos; -&gt; batchFormat" time="0.0001004">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V5-V7 batch number (2 digits, &gt;= 1) &gt; RULE-056 &apos;001&apos; -&gt; batchFormat" time="0.0001037">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V5-V7 batch number (2 digits, &gt;= 1) &gt; RULE-056 &apos;1a&apos; -&gt; batchFormat" time="0.0000942">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V5-V7 batch number (2 digits, &gt;= 1) &gt; RULE-056 &apos;1.0&apos; -&gt; batchFormat" time="0.0000964">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V5-V7 batch number (2 digits, &gt;= 1) &gt; RULE-056 &apos;-1&apos; -&gt; batchFormat" time="0.0000944">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V5-V7 batch number (2 digits, &gt;= 1) &gt; RULE-056 &apos;９&apos; -&gt; batchFormat" time="0.0001348">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V5-V7 batch number (2 digits, &gt;= 1) &gt; RULE-056 &apos;0&apos; -&gt; batchMin" time="0.0001172">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V5-V7 batch number (2 digits, &gt;= 1) &gt; RULE-056 &apos;00&apos; -&gt; batchMin" time="0.000123">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V8-V9 measuring time (HH:mm, 24 hour) &gt; RULE-056 &apos;&apos; -&gt; jikokuRequired" time="0.0001591">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V8-V9 measuring time (HH:mm, 24 hour) &gt; RULE-056 &apos;  &apos; -&gt; jikokuRequired" time="0.0001259">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V8-V9 measuring time (HH:mm, 24 hour) &gt; RULE-056 &apos;　&apos; -&gt; jikokuRequired" time="0.0000941">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V8-V9 measuring time (HH:mm, 24 hour) &gt; RULE-056 &apos;8:30&apos; -&gt; jikokuFormat" time="0.0017334">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V8-V9 measuring time (HH:mm, 24 hour) &gt; RULE-056 &apos;24:00&apos; -&gt; jikokuFormat" time="0.0013669">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V8-V9 measuring time (HH:mm, 24 hour) &gt; RULE-056 &apos;12:60&apos; -&gt; jikokuFormat" time="0.0003276">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V8-V9 measuring time (HH:mm, 24 hour) &gt; RULE-056 &apos;08:3&apos; -&gt; jikokuFormat" time="0.0003277">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V8-V9 measuring time (HH:mm, 24 hour) &gt; RULE-056 &apos;0830&apos; -&gt; jikokuFormat" time="0.0002198">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V8-V9 measuring time (HH:mm, 24 hour) &gt; RULE-056 &apos;08：30&apos; -&gt; jikokuFormat" time="0.0001639">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V8-V9 measuring time (HH:mm, 24 hour) &gt; RULE-056 &apos;08:30:00&apos; -&gt; jikokuFormat" time="0.0001223">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V8-V9 measuring time (HH:mm, 24 hour) &gt; RULE-056 &apos;ab:cd&apos; -&gt; jikokuFormat" time="0.0002905">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V8-V9 measuring time (HH:mm, 24 hour) &gt; RULE-056 &apos;-1:00&apos; -&gt; jikokuFormat" time="0.0002779">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V8-V9 measuring time (HH:mm, 24 hour) &gt; RULE-056 &apos;00:00&apos; passes" time="0.0002097">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V8-V9 measuring time (HH:mm, 24 hour) &gt; RULE-056 &apos;09:05&apos; passes" time="0.0001144">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V8-V9 measuring time (HH:mm, 24 hour) &gt; RULE-056 &apos;19:59&apos; passes" time="0.0001269">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V8-V9 measuring time (HH:mm, 24 hour) &gt; RULE-056 &apos;23:59&apos; passes" time="0.0001173">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V8-V9 measuring time (HH:mm, 24 hour) &gt; RULE-056 &apos;10:00&apos; passes" time="0.0001018">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;&apos; -&gt; neriRequired" time="0.0001601">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;  &apos; -&gt; neriRequired" time="0.0006138">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;　&apos; -&gt; neriRequired" time="0.000139">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;123&apos; -&gt; neriFormat" time="0.0001354">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;1.234&apos; -&gt; neriFormat" time="0.000172">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;1.&apos; -&gt; neriFormat" time="0.0001811">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;.5&apos; -&gt; neriFormat" time="0.0001582">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;-1&apos; -&gt; neriFormat" time="0.0001072">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;1,5&apos; -&gt; neriFormat" time="0.0001065">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;abc&apos; -&gt; neriFormat" time="0.0001287">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;1.5.1&apos; -&gt; neriFormat" time="0.000101">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;１&apos; -&gt; neriFormat" time="0.0001439">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;100&apos; -&gt; neriFormat" time="0.0004812">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;0&apos; -&gt; neriPositive" time="0.0001357">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;00&apos; -&gt; neriPositive" time="0.0001186">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;0.0&apos; -&gt; neriPositive" time="0.0018231">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;0.00&apos; -&gt; neriPositive" time="0.0001567">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;0.01&apos; passes" time="0.0001916">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;0.1&apos; passes" time="0.0006245">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;9.99&apos; passes" time="0.0001612">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;10&apos; passes" time="0.0001342">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;99.99&apos; passes" time="0.0001188">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;99.9&apos; passes" time="0.0000993">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="V10-V12 kneading amount (2 + 2 digits, &gt; 0) &gt; RULE-056 &apos;1.50&apos; passes" time="0.0001148">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="order of the header checks (not tab order) &gt; RULE-056 all four bad -&gt; ruikei first" time="0.0001604">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="order of the header checks (not tab order) &gt; RULE-056 ruikei ok -&gt; batchNo next" time="0.0001572">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="order of the header checks (not tab order) &gt; RULE-056 ruikei and batch ok -&gt; time next" time="0.0001452">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="order of the header checks (not tab order) &gt; RULE-056 ruikei = 0 (V4) is reported before a blank batch number (V5)" time="0.0001344">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Shukka/FrmDokaju/src/test/validateBatch.test.ts" name="order of the header checks (not tab order) &gt; RULE-056 time ok, neri bad -&gt; neri" time="0.0002084">
+        </testcase>
+    </testsuite>
+</testsuites>

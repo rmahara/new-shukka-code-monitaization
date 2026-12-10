@@ -1,0 +1,1014 @@
+{
+  "system": "legacy-shukka",
+  "generated": "2026-12-09T09:04:48Z",
+  "legacy": {
+    "label": "C# .NET 10 (net10.0-windows)",
+    "command": "dotnet run harness/Nonyusho (Report/fresh/inputs -> fresh/legacy)"
+  },
+  "new": {
+    "label": "TypeScript (vitest)",
+    "command": "npx vitest run --config vitest.equiv.config.ts analysis/legacy-shukka/equivalence/runners/nonyusho.equiv.test.ts"
+  },
+  "selfCheck": {
+    "passed": true,
+    "detail": "each legacy output was compared with a copy changed by one byte and reported as different"
+  },
+  "totals": {
+    "cases": 43,
+    "executed": 43,
+    "same": 37,
+    "differs": 6,
+    "differsApproved": 0,
+    "missing": 0
+  },
+  "cases": [
+    {
+      "id": "nonyusho-fresh-01-ruikei-spec",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf(fresh) fresh-01-ruikei-spec (4 \u5165\u529b)",
+      "verdict": "same",
+      "reason": "Identical, 5551 bytes.",
+      "legacyPath": "fresh/legacy/nonyusho-fresh-01-ruikei-spec.json",
+      "newPath": "fresh/new/nonyusho-fresh-01-ruikei-spec.json",
+      "legacySha256": "114b334d905ea3b96fc1a998092b00a883e3a9f9f63d2ebabd5d799f60c4ce02",
+      "newSha256": "114b334d905ea3b96fc1a998092b00a883e3a9f9f63d2ebabd5d799f60c4ce02",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 5551,
+        "new": 5551
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "nonyusho-fresh-02-ruikei-order",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf(fresh) fresh-02-ruikei-order (5 \u5165\u529b)",
+      "verdict": "same",
+      "reason": "Identical, 9112 bytes.",
+      "legacyPath": "fresh/legacy/nonyusho-fresh-02-ruikei-order.json",
+      "newPath": "fresh/new/nonyusho-fresh-02-ruikei-order.json",
+      "legacySha256": "afd96f37f79a149e437745d80b48872fa77745ee217c076486a730554b9fd172",
+      "newSha256": "afd96f37f79a149e437745d80b48872fa77745ee217c076486a730554b9fd172",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 9112,
+        "new": 9112
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "nonyusho-fresh-03-mizucement",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf(fresh) fresh-03-mizucement (7 \u5165\u529b)",
+      "verdict": "same",
+      "reason": "Identical, 12844 bytes.",
+      "legacyPath": "fresh/legacy/nonyusho-fresh-03-mizucement.json",
+      "newPath": "fresh/new/nonyusho-fresh-03-mizucement.json",
+      "legacySha256": "d80842b538407d07b0244fe43e7a7ec55494278c285544522f58f0dabe1db852",
+      "newSha256": "d80842b538407d07b0244fe43e7a7ec55494278c285544522f58f0dabe1db852",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 12844,
+        "new": 12844
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "nonyusho-fresh-04-mizuketsugo",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf(fresh) fresh-04-mizuketsugo (8 \u5165\u529b)",
+      "verdict": "same",
+      "reason": "Identical, 14756 bytes.",
+      "legacyPath": "fresh/legacy/nonyusho-fresh-04-mizuketsugo.json",
+      "newPath": "fresh/new/nonyusho-fresh-04-mizuketsugo.json",
+      "legacySha256": "76ca9f3e13c8280771a2d80c349f5fa131121fff1ca8260ce7b0339788623f47",
+      "newSha256": "76ca9f3e13c8280771a2d80c349f5fa131121fff1ca8260ce7b0339788623f47",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 14756,
+        "new": 14756
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "nonyusho-fresh-05-yobikata",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf(fresh) fresh-05-yobikata (8 \u5165\u529b)",
+      "verdict": "same",
+      "reason": "Identical, 14627 bytes.",
+      "legacyPath": "fresh/legacy/nonyusho-fresh-05-yobikata.json",
+      "newPath": "fresh/new/nonyusho-fresh-05-yobikata.json",
+      "legacySha256": "06866e23b4efcf83f9878ab09d43a0c1c42a8d774fa15c62efec064ada9504d5",
+      "newSha256": "06866e23b4efcf83f9878ab09d43a0c1c42a8d774fa15c62efec064ada9504d5",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 14627,
+        "new": 14627
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "nonyusho-fresh-06-packing",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf(fresh) fresh-06-packing (5 \u5165\u529b)",
+      "verdict": "same",
+      "reason": "Identical, 9224 bytes.",
+      "legacyPath": "fresh/legacy/nonyusho-fresh-06-packing.json",
+      "newPath": "fresh/new/nonyusho-fresh-06-packing.json",
+      "legacySha256": "6d291a522095e9a4455175384482cc0ee8f67b9bb65f4e8260fb37b115b0270c",
+      "newSha256": "6d291a522095e9a4455175384482cc0ee8f67b9bb65f4e8260fb37b115b0270c",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 9224,
+        "new": 9224
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "nonyusho-fresh-07-header",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf(fresh) fresh-07-header (4 \u5165\u529b)",
+      "verdict": "same",
+      "reason": "Identical, 7343 bytes.",
+      "legacyPath": "fresh/legacy/nonyusho-fresh-07-header.json",
+      "newPath": "fresh/new/nonyusho-fresh-07-header.json",
+      "legacySha256": "8e3400fe068802a7d7808fada7bc5e0640f016a8102b3fe323ae75824a738b69",
+      "newSha256": "8e3400fe068802a7d7808fada7bc5e0640f016a8102b3fe323ae75824a738b69",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 7343,
+        "new": 7343
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "nonyusho-fresh-08-pure-ruikei",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf(fresh) fresh-08-pure-ruikei (25 \u5165\u529b)",
+      "verdict": "same",
+      "reason": "Identical, 2304 bytes.",
+      "legacyPath": "fresh/legacy/nonyusho-fresh-08-pure-ruikei.json",
+      "newPath": "fresh/new/nonyusho-fresh-08-pure-ruikei.json",
+      "legacySha256": "148b0293e20a2f4c036f93060e38c4613f83dbb5fc46b9c7a402976023cdc4ee",
+      "newSha256": "148b0293e20a2f4c036f93060e38c4613f83dbb5fc46b9c7a402976023cdc4ee",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 2304,
+        "new": 2304
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "nonyusho-fresh-09-pure-mizucement",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf(fresh) fresh-09-pure-mizucement (60 \u5165\u529b)",
+      "verdict": "same",
+      "reason": "Identical, 5503 bytes.",
+      "legacyPath": "fresh/legacy/nonyusho-fresh-09-pure-mizucement.json",
+      "newPath": "fresh/new/nonyusho-fresh-09-pure-mizucement.json",
+      "legacySha256": "47f2ca4ee4dde88360d577eff7a9cd1e924603f8e6181d29d0aba04de9c38bc8",
+      "newSha256": "47f2ca4ee4dde88360d577eff7a9cd1e924603f8e6181d29d0aba04de9c38bc8",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 5503,
+        "new": 5503
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "nonyusho-fresh-10-pure-mizuketsugo",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf(fresh) fresh-10-pure-mizuketsugo (50 \u5165\u529b)",
+      "verdict": "same",
+      "reason": "Identical, 4443 bytes.",
+      "legacyPath": "fresh/legacy/nonyusho-fresh-10-pure-mizuketsugo.json",
+      "newPath": "fresh/new/nonyusho-fresh-10-pure-mizuketsugo.json",
+      "legacySha256": "260ebf5e5b48244ad955bd8f4548771b1e4cda34c563073170a876f4cd363349",
+      "newSha256": "260ebf5e5b48244ad955bd8f4548771b1e4cda34c563073170a876f4cd363349",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 4443,
+        "new": 4443
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "nonyusho-fresh-11-all-modified",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf(fresh) fresh-11-all-modified (1 \u5165\u529b)",
+      "verdict": "same",
+      "reason": "Identical, 66692 bytes.",
+      "legacyPath": "fresh/legacy/nonyusho-fresh-11-all-modified.json",
+      "newPath": "fresh/new/nonyusho-fresh-11-all-modified.json",
+      "legacySha256": "c36d0d32a6d31b50c5b593ba5556532a9e7d06bc98ef0e1b0f001337a0a07434",
+      "newSha256": "c36d0d32a6d31b50c5b593ba5556532a9e7d06bc98ef0e1b0f001337a0a07434",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 66692,
+        "new": 66692
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "nonyusho-fresh-12-notfound",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf(fresh) fresh-12-notfound (5 \u5165\u529b)",
+      "verdict": "same",
+      "reason": "Identical, 953 bytes.",
+      "legacyPath": "fresh/legacy/nonyusho-fresh-12-notfound.json",
+      "newPath": "fresh/new/nonyusho-fresh-12-notfound.json",
+      "legacySha256": "7f94feab449f3f11889476dd14caf3f346c9b8de32a5fe535c564e45ffeec575",
+      "newSha256": "7f94feab449f3f11889476dd14caf3f346c9b8de32a5fe535c564e45ffeec575",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 953,
+        "new": 953
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "nonyusho-fresh-13-orphans",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf(fresh) fresh-13-orphans (2 \u5165\u529b)",
+      "verdict": "same",
+      "reason": "Identical, 3545 bytes.",
+      "legacyPath": "fresh/legacy/nonyusho-fresh-13-orphans.json",
+      "newPath": "fresh/new/nonyusho-fresh-13-orphans.json",
+      "legacySha256": "6d86656b62d5066fefbd01dc9f4cf74f965308479dc4b0b29a48db84450e5848",
+      "newSha256": "6d86656b62d5066fefbd01dc9f4cf74f965308479dc4b0b29a48db84450e5848",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 3545,
+        "new": 3545
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "nonyusho-fresh-14-missing-bins",
+      "title": "\u65b0\u65e7\u6bd4\u8f03 \u7d0d\u5165\u66f8\u30c7\u30fc\u30bf(fresh) fresh-14-missing-bins (4 \u5165\u529b)",
+      "verdict": "same",
+      "reason": "Identical, 7327 bytes.",
+      "legacyPath": "fresh/legacy/nonyusho-fresh-14-missing-bins.json",
+      "newPath": "fresh/new/nonyusho-fresh-14-missing-bins.json",
+      "legacySha256": "127e0887ff949e8170ac53a43ac45908b7464b5110a7ec3fdb8eca8987ce9d98",
+      "newSha256": "127e0887ff949e8170ac53a43ac45908b7464b5110a7ec3fdb8eca8987ce9d98",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 7327,
+        "new": 7327
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-binretsu-f12",
+      "title": "fresh tanniryo-binretsu-f12",
+      "verdict": "same",
+      "reason": "Identical, 736 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-binretsu-f12.json",
+      "newPath": "fresh/new/tanniryo-binretsu-f12.json",
+      "legacySha256": "9d81d50f5315d1b093a587d947aa4dbeff07ce2b53ebf83cea8729f79a2d4b8d",
+      "newSha256": "9d81d50f5315d1b093a587d947aa4dbeff07ce2b53ebf83cea8729f79a2d4b8d",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 736,
+        "new": 736
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-format-f15",
+      "title": "fresh tanniryo-format-f15",
+      "verdict": "same",
+      "reason": "Identical, 402 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-format-f15.json",
+      "newPath": "fresh/new/tanniryo-format-f15.json",
+      "legacySha256": "c0358e3e478a84c70bb385e4b787644089dfd5c9a428bfc0ee08517b365ac011",
+      "newSha256": "c0358e3e478a84c70bb385e4b787644089dfd5c9a428bfc0ee08517b365ac011",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 402,
+        "new": 402
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-keisan-f01-raw",
+      "title": "fresh tanniryo-keisan-f01-raw",
+      "verdict": "same",
+      "reason": "Identical, 3677 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-keisan-f01-raw.json",
+      "newPath": "fresh/new/tanniryo-keisan-f01-raw.json",
+      "legacySha256": "9390c12ae7fd569928f2655118c546650a74614c1678fb4349063d0375063f0f",
+      "newSha256": "9390c12ae7fd569928f2655118c546650a74614c1678fb4349063d0375063f0f",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 3677,
+        "new": 3677
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-keisan-f01",
+      "title": "fresh tanniryo-keisan-f01",
+      "verdict": "same",
+      "reason": "Identical, 17306 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-keisan-f01.json",
+      "newPath": "fresh/new/tanniryo-keisan-f01.json",
+      "legacySha256": "9eb26bc7bbef64980b53bd5c8c2e7221bc409cb3c9607802f1812fd1e38d6a78",
+      "newSha256": "9eb26bc7bbef64980b53bd5c8c2e7221bc409cb3c9607802f1812fd1e38d6a78",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 17306,
+        "new": 17306
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-keisan-f02-raw",
+      "title": "fresh tanniryo-keisan-f02-raw",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 96, byte 1669.",
+      "legacyPath": "fresh/legacy/tanniryo-keisan-f02-raw.json",
+      "newPath": "fresh/new/tanniryo-keisan-f02-raw.json",
+      "legacySha256": "e9eeafdc9dad29ba79e76fe9db430614a961a8d8abf182e92077b86ab7219439",
+      "newSha256": "1b48aed1c469897ac3786278000b95d6b6a8817f7bae6910e95f8da26ee08772",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 3808,
+        "new": 3803
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 1669,
+        "line": 96,
+        "legacy": "42364532019704\",\\n            null,\\n   ",
+        "new": "423645320197\",\\n            null,\\n     ",
+        "at": 12
+      }
+    },
+    {
+      "id": "tanniryo-keisan-f02",
+      "title": "fresh tanniryo-keisan-f02",
+      "verdict": "same",
+      "reason": "Identical, 17367 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-keisan-f02.json",
+      "newPath": "fresh/new/tanniryo-keisan-f02.json",
+      "legacySha256": "96a649fffe9af83263791f55ec3b3482570f2efc395a0923aa06d8ae58102b7a",
+      "newSha256": "96a649fffe9af83263791f55ec3b3482570f2efc395a0923aa06d8ae58102b7a",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 17367,
+        "new": 17367
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-keisan-f03-raw",
+      "title": "fresh tanniryo-keisan-f03-raw",
+      "verdict": "same",
+      "reason": "Identical, 6537 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-keisan-f03-raw.json",
+      "newPath": "fresh/new/tanniryo-keisan-f03-raw.json",
+      "legacySha256": "7882ce28d17c97f85d54fd1d1bdbd3c8fbd87d1bc461cb5b477cd511e1ce9426",
+      "newSha256": "7882ce28d17c97f85d54fd1d1bdbd3c8fbd87d1bc461cb5b477cd511e1ce9426",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 6537,
+        "new": 6537
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-keisan-f03",
+      "title": "fresh tanniryo-keisan-f03",
+      "verdict": "same",
+      "reason": "Identical, 21902 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-keisan-f03.json",
+      "newPath": "fresh/new/tanniryo-keisan-f03.json",
+      "legacySha256": "f03c10b544b811ddecb8aa3b52b54cc0dbb54c38b87fa8b0f15707ed90294c4c",
+      "newSha256": "f03c10b544b811ddecb8aa3b52b54cc0dbb54c38b87fa8b0f15707ed90294c4c",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 21902,
+        "new": 21902
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-keisan-f04-raw",
+      "title": "fresh tanniryo-keisan-f04-raw",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 96, byte 1645.",
+      "legacyPath": "fresh/legacy/tanniryo-keisan-f04-raw.json",
+      "newPath": "fresh/new/tanniryo-keisan-f04-raw.json",
+      "legacySha256": "16590c26648be189667cc2a948d9e7f3571f10ecb415e30e3f9d3652e85d5b15",
+      "newSha256": "c4b1d036d3b2be3960575feb8604c354492c4522f3207e579c6c120f1cbf3a1a",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 3612,
+        "new": 3610
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 1645,
+        "line": 96,
+        "legacy": "06286836935167\",\\n            null,\\n   ",
+        "new": "0628683693517\",\\n            null,\\n    ",
+        "at": 12
+      }
+    },
+    {
+      "id": "tanniryo-keisan-f04",
+      "title": "fresh tanniryo-keisan-f04",
+      "verdict": "same",
+      "reason": "Identical, 15528 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-keisan-f04.json",
+      "newPath": "fresh/new/tanniryo-keisan-f04.json",
+      "legacySha256": "be501973be26ef98192f4411971eaa1440eda170eff50f3ec085a0cb8304ef34",
+      "newSha256": "be501973be26ef98192f4411971eaa1440eda170eff50f3ec085a0cb8304ef34",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 15528,
+        "new": 15528
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-keisan-f05-raw",
+      "title": "fresh tanniryo-keisan-f05-raw",
+      "verdict": "same",
+      "reason": "Identical, 6554 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-keisan-f05-raw.json",
+      "newPath": "fresh/new/tanniryo-keisan-f05-raw.json",
+      "legacySha256": "26a7b466b1b3e2c9bf205ac1332b2973d1b593b14d56fb8e2dcc20689338743c",
+      "newSha256": "26a7b466b1b3e2c9bf205ac1332b2973d1b593b14d56fb8e2dcc20689338743c",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 6554,
+        "new": 6554
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-keisan-f05",
+      "title": "fresh tanniryo-keisan-f05",
+      "verdict": "same",
+      "reason": "Identical, 23544 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-keisan-f05.json",
+      "newPath": "fresh/new/tanniryo-keisan-f05.json",
+      "legacySha256": "f566e5f179c1b28bb36771da90635be1cc5de4cffcf47e6891805987fe3c4e20",
+      "newSha256": "f566e5f179c1b28bb36771da90635be1cc5de4cffcf47e6891805987fe3c4e20",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 23544,
+        "new": 23544
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-keisan-f06-raw",
+      "title": "fresh tanniryo-keisan-f06-raw",
+      "verdict": "same",
+      "reason": "Identical, 3575 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-keisan-f06-raw.json",
+      "newPath": "fresh/new/tanniryo-keisan-f06-raw.json",
+      "legacySha256": "7058c7695cb457de7ff19293650772e7301f8679d0cc2dd6a9a1939e78f37d95",
+      "newSha256": "7058c7695cb457de7ff19293650772e7301f8679d0cc2dd6a9a1939e78f37d95",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 3575,
+        "new": 3575
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-keisan-f06",
+      "title": "fresh tanniryo-keisan-f06",
+      "verdict": "same",
+      "reason": "Identical, 17089 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-keisan-f06.json",
+      "newPath": "fresh/new/tanniryo-keisan-f06.json",
+      "legacySha256": "5366e030af5749610d362008a3674a36ee770561bbc0c138eccc635263835ffb",
+      "newSha256": "5366e030af5749610d362008a3674a36ee770561bbc0c138eccc635263835ffb",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 17089,
+        "new": 17089
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-keisan-f07-raw",
+      "title": "fresh tanniryo-keisan-f07-raw",
+      "verdict": "same",
+      "reason": "Identical, 3572 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-keisan-f07-raw.json",
+      "newPath": "fresh/new/tanniryo-keisan-f07-raw.json",
+      "legacySha256": "fa79023ba39d7afd9c5ed43a0c381ab13f11ddad32976ef71a9ec92d1e7a20e2",
+      "newSha256": "fa79023ba39d7afd9c5ed43a0c381ab13f11ddad32976ef71a9ec92d1e7a20e2",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 3572,
+        "new": 3572
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-keisan-f07",
+      "title": "fresh tanniryo-keisan-f07",
+      "verdict": "same",
+      "reason": "Identical, 16650 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-keisan-f07.json",
+      "newPath": "fresh/new/tanniryo-keisan-f07.json",
+      "legacySha256": "c3e4747faf6805fee9f05050387778be2b28d368289526e950f4b8a64c377f6a",
+      "newSha256": "c3e4747faf6805fee9f05050387778be2b28d368289526e950f4b8a64c377f6a",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 16650,
+        "new": 16650
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-keisan-f08-raw",
+      "title": "fresh tanniryo-keisan-f08-raw",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 96, byte 1654.",
+      "legacyPath": "fresh/legacy/tanniryo-keisan-f08-raw.json",
+      "newPath": "fresh/new/tanniryo-keisan-f08-raw.json",
+      "legacySha256": "f363bed60c88232e62447dc5efa0c0921a36af3e5a187d29f2c5afe9ae204904",
+      "newSha256": "bce037a9e75909b95d44a3158eda0d5cd3cf046fc65fc39d260fa4dc45a763e9",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 3677,
+        "new": 3672
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 1654,
+        "line": 96,
+        "legacy": "42364532019704\",\\n            null,\\n   ",
+        "new": "423645320197\",\\n            null,\\n     ",
+        "at": 12
+      }
+    },
+    {
+      "id": "tanniryo-keisan-f08",
+      "title": "fresh tanniryo-keisan-f08",
+      "verdict": "same",
+      "reason": "Identical, 16057 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-keisan-f08.json",
+      "newPath": "fresh/new/tanniryo-keisan-f08.json",
+      "legacySha256": "da8a6fbb80edb7451b169634876f653c18f35b2f8d5d58caa848e00f77662423",
+      "newSha256": "da8a6fbb80edb7451b169634876f653c18f35b2f8d5d58caa848e00f77662423",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 16057,
+        "new": 16057
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-keisan-f09-raw",
+      "title": "fresh tanniryo-keisan-f09-raw",
+      "verdict": "same",
+      "reason": "Identical, 3607 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-keisan-f09-raw.json",
+      "newPath": "fresh/new/tanniryo-keisan-f09-raw.json",
+      "legacySha256": "475522399d676076df4078112d074863fc3ddfdc0b0fe65c14f8cd9b162735f2",
+      "newSha256": "475522399d676076df4078112d074863fc3ddfdc0b0fe65c14f8cd9b162735f2",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 3607,
+        "new": 3607
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-keisan-f09",
+      "title": "fresh tanniryo-keisan-f09",
+      "verdict": "same",
+      "reason": "Identical, 16027 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-keisan-f09.json",
+      "newPath": "fresh/new/tanniryo-keisan-f09.json",
+      "legacySha256": "df63df45556f14277f8d198650757b5a7957a4ee77bae14b23dc1a4356923867",
+      "newSha256": "df63df45556f14277f8d198650757b5a7957a4ee77bae14b23dc1a4356923867",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 16027,
+        "new": 16027
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-keisan-f10-raw",
+      "title": "fresh tanniryo-keisan-f10-raw",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 285, byte 4997.",
+      "legacyPath": "fresh/legacy/tanniryo-keisan-f10-raw.json",
+      "newPath": "fresh/new/tanniryo-keisan-f10-raw.json",
+      "legacySha256": "f48e7006272c2647e8855fd5606de0b383c39a6897512c3cd7e2482d31724f39",
+      "newSha256": "1951ab495c26ef5ddc162b1fca6142e72398b46f45c2be715526756ca5a56218",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 12608,
+        "new": 12602
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 4997,
+        "line": 285,
+        "legacy": "42364532019704\",\\n            null,\\n   ",
+        "new": "423645320197\",\\n            null,\\n     ",
+        "at": 12
+      }
+    },
+    {
+      "id": "tanniryo-keisan-f10",
+      "title": "fresh tanniryo-keisan-f10",
+      "verdict": "same",
+      "reason": "Identical, 34169 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-keisan-f10.json",
+      "newPath": "fresh/new/tanniryo-keisan-f10.json",
+      "legacySha256": "2653033f0f3fd111453f8aebb581c77d9e7ff958fa754d4af766efe038b17bd5",
+      "newSha256": "2653033f0f3fd111453f8aebb581c77d9e7ff958fa754d4af766efe038b17bd5",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 34169,
+        "new": 34169
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-keisan-f11-raw",
+      "title": "fresh tanniryo-keisan-f11-raw",
+      "verdict": "same",
+      "reason": "Identical, 3740 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-keisan-f11-raw.json",
+      "newPath": "fresh/new/tanniryo-keisan-f11-raw.json",
+      "legacySha256": "5c6628cc33b331010c4838670138db4416b924f757a8bf98c7dbed99af1399dc",
+      "newSha256": "5c6628cc33b331010c4838670138db4416b924f757a8bf98c7dbed99af1399dc",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 3740,
+        "new": 3740
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-keisan-f11",
+      "title": "fresh tanniryo-keisan-f11",
+      "verdict": "same",
+      "reason": "Identical, 16843 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-keisan-f11.json",
+      "newPath": "fresh/new/tanniryo-keisan-f11.json",
+      "legacySha256": "3d03780bdd0e863a322de5c8ff3c45555d20656973cef1d87e701cf40c9df3a1",
+      "newSha256": "3d03780bdd0e863a322de5c8ff3c45555d20656973cef1d87e701cf40c9df3a1",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 16843,
+        "new": 16843
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-list-f16",
+      "title": "fresh tanniryo-list-f16",
+      "verdict": "same",
+      "reason": "Identical, 625 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-list-f16.json",
+      "newPath": "fresh/new/tanniryo-list-f16.json",
+      "legacySha256": "88a6304e72cc9b8498699388fcc7b545cabbf1c18167cac47aa8ffb7812ce027",
+      "newSha256": "88a6304e72cc9b8498699388fcc7b545cabbf1c18167cac47aa8ffb7812ce027",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 625,
+        "new": 625
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-sakusei-sql-f13-raw",
+      "title": "fresh tanniryo-sakusei-sql-f13-raw",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 159, byte 2936.",
+      "legacyPath": "fresh/legacy/tanniryo-sakusei-sql-f13-raw.json",
+      "newPath": "fresh/new/tanniryo-sakusei-sql-f13-raw.json",
+      "legacySha256": "6aac9c2e1b6f6fa0b390ba691ab785cf7e96ea788aa9a189d99183a874a8d410",
+      "newSha256": "e52595be59a8d4a4e22b0c00483d42547f29b8643c2c2a9c4d22248e1f1439fb",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 8065,
+        "new": 8022
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 2936,
+        "line": 159,
+        "legacy": "2101806239737\",\\n            null,\\n    ",
+        "new": "210180623973\",\\n            null,\\n     ",
+        "at": 12
+      }
+    },
+    {
+      "id": "tanniryo-sakusei-sql-f13",
+      "title": "fresh tanniryo-sakusei-sql-f13",
+      "verdict": "same",
+      "reason": "Identical, 27204 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-sakusei-sql-f13.json",
+      "newPath": "fresh/new/tanniryo-sakusei-sql-f13.json",
+      "legacySha256": "bf56cb6d3da412a3de4fd05e0959bbba1517f5142c4bbb8cac3f20f32703afd9",
+      "newSha256": "bf56cb6d3da412a3de4fd05e0959bbba1517f5142c4bbb8cac3f20f32703afd9",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 27204,
+        "new": 27204
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-sakusei-sql-f14-raw",
+      "title": "fresh tanniryo-sakusei-sql-f14-raw",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 159, byte 2951.",
+      "legacyPath": "fresh/legacy/tanniryo-sakusei-sql-f14-raw.json",
+      "newPath": "fresh/new/tanniryo-sakusei-sql-f14-raw.json",
+      "legacySha256": "999b2a0ad26a812c10672a6527c5123b5051e960886b175134b697455e4d29e5",
+      "newSha256": "4fc998bfa417cd1f7ee304999aa92118861581fe25a429f8e213d62f0a89d34a",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 8153,
+        "new": 8103
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 2951,
+        "line": 159,
+        "legacy": "1822660098522\",\\n            null,\\n    ",
+        "new": "182266009852\",\\n            null,\\n     ",
+        "at": 12
+      }
+    },
+    {
+      "id": "tanniryo-sakusei-sql-f14",
+      "title": "fresh tanniryo-sakusei-sql-f14",
+      "verdict": "same",
+      "reason": "Identical, 28126 bytes.",
+      "legacyPath": "fresh/legacy/tanniryo-sakusei-sql-f14.json",
+      "newPath": "fresh/new/tanniryo-sakusei-sql-f14.json",
+      "legacySha256": "94139a1716384d9e8f62855d2be07c88b154fd40a3ca6eb97839d46b3a12d5d4",
+      "newSha256": "94139a1716384d9e8f62855d2be07c88b154fd40a3ca6eb97839d46b3a12d5d4",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 28126,
+        "new": 28126
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    }
+  ]
+}

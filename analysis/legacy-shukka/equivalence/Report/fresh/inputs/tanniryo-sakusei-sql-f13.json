@@ -1,0 +1,17 @@
+[
+  {
+    "id": "F13",
+    "sql": [
+      "UPDATE M_SETTEI SET SETTEI_CHI='2' WHERE SETTEI_KEY='GOSA_INJI_KETA'",
+      "UPDATE M_SETTEI SET SETTEI_CHI='0.05' WHERE SETTEI_KEY='HANTEI_KIJUN_1'",
+      "INSERT INTO T_YOTEI_SHIJI (SHUKKA_BI, SHUKKA_NO, EDABAN, BIN_NO, SHIJI_RYO) VALUES ('2026-12-04', 3, 1, 8, '355.5')",
+      "INSERT INTO T_YOTEI_SHIJI (SHUKKA_BI, SHUKKA_NO, EDABAN, BIN_NO, SHIJI_RYO) VALUES ('2026-12-04', 3, 1, 7, '172.25')"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-04",
+      "shukkaNo": 3,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  }
+]

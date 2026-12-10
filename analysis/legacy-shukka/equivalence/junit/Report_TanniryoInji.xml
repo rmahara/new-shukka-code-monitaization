@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="214" failures="0" errors="0" time="0.1849856">
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" timestamp="2026-12-09T05:55:19.891Z" hostname="SD186W102024" tests="26" failures="0" errors="0" skipped="0" time="0.0089421">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) 1 -&gt; ±1%" time="0.002477">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) 2 -&gt; ±2%" time="0.0002227">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) 3 -&gt; ±3%" time="0.0001808">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) 2.5 -&gt; ±2.5%" time="0.000205">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) 0.1 -&gt; ±0.1%" time="0.0002234">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) 10 -&gt; ±10%" time="0.0001513">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) 35 -&gt; ±35%" time="0.0001508">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) trailing zeros are not printed: 2.50 -&gt; ±2.5%" time="0.000195">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) trailing zeros are not printed: 1.0 -&gt; ±1%" time="0.0003869">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) trailing zeros are not printed: 1.000 -&gt; ±1%" time="0.0004292">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) trailing zeros are not printed: 0.10 -&gt; ±0.1%" time="0.0001461">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) trailing zeros are not printed: 100 -&gt; ±100%" time="0.0001067">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) trailing zeros are not printed: 1.250 -&gt; ±1.25%" time="0.0000874">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) edge: 0 -&gt; ±0% (leading zero kept, no group separator, -0 is 0)" time="0.0001131">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) edge: 0.0 -&gt; ±0% (leading zero kept, no group separator, -0 is 0)" time="0.0000934">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) edge: -0 -&gt; ±0% (leading zero kept, no group separator, -0 is 0)" time="0.0000934">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) edge: 0.5 -&gt; ±0.5% (leading zero kept, no group separator, -0 is 0)" time="0.0000777">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) edge: 0.25 -&gt; ±0.25% (leading zero kept, no group separator, -0 is 0)" time="0.0005823">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) edge: 0.123456789012 -&gt; ±0.123456789012% (leading zero kept, no group separator, -0 is 0)" time="0.0001224">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) edge: 1234.5 -&gt; ±1234.5% (leading zero kept, no group separator, -0 is 0)" time="0.0000896">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) edge: 1000 -&gt; ±1000% (leading zero kept, no group separator, -0 is 0)" time="0.0000788">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) a negative criterion keeps its sign after the plus-minus mark: -1 -&gt; ±-1%" time="0.0001858">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatKijun &gt; RULE-なし(印字) null gives null" time="0.0001156">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatGohi &gt; RULE-なし(印字) true -&gt; 合格" time="0.000145">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatGohi &gt; RULE-なし(印字) false -&gt; 不合格" time="0.0001037">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatKijunGohi.test.ts" name="formatGohi &gt; RULE-なし(印字) null -&gt; null" time="0.0001038">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" timestamp="2026-12-09T05:55:19.916Z" hostname="SD186W102024" tests="23" failures="0" errors="0" skipped="0" time="0.0127562">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) positive 1 with 0 digits -&gt; +1%" time="0.0038123">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) positive 3 with 0 digits -&gt; +3%" time="0.0003396">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) positive 0.5 with 1 digits -&gt; +0.5%" time="0.0002992">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) positive 2.9686 with 0 digits -&gt; +3%" time="0.0002389">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) positive 2.9686 with 2 digits -&gt; +2.97%" time="0.000226">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) positive 12.5 with 0 digits -&gt; +13%" time="0.0009965">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) zero 0 with 0 digits -&gt; 0%" time="0.0002591">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) zero 0 with 1 digits -&gt; 0.0%" time="0.0005239">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) zero 0 with 3 digits -&gt; 0.000%" time="0.0002788">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) negative -1 with 0 digits -&gt; -1%" time="0.0003472">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) negative -0.5 with 1 digits -&gt; -0.5%" time="0.0001764">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) negative -2.9686 with 0 digits -&gt; -3%" time="0.0001261">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) negative -0.165 with 1 digits -&gt; -0.2%" time="0.0004934">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) negative -0.5 with 0 digits -&gt; -1%" time="0.0001702">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) never prints -0% -0.4: 0 with 0 digits -&gt; undefined" time="0.0001385">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) never prints -0% -0.04: 1 with 0 digits -&gt; undefined" time="0.0001227">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) never prints -0% -0.0004: 3 with 0 digits -&gt; undefined" time="0.0000818">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) never prints -0% -0: 0 with 0 digits -&gt; undefined" time="0.0000766">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) quirk as read: positive 0.4 that rounds to zero with 0 digits -&gt; +0%" time="0.0001353">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) quirk as read: positive 0.04 that rounds to zero with 1 digits -&gt; +0.0%" time="0.0000924">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) quirk as read: positive 0.0004 that rounds to zero with 3 digits -&gt; +0.000%" time="0.0000835">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) null gives null, also with an invalid keta" time="0.000204">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSa.test.ts" name="formatSa &gt; RULE-なし(印字) invalid keta with a value throws RangeError (same check as formatSuchi)" time="0.0005413">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" timestamp="2026-12-09T05:55:19.925Z" hostname="SD186W102024" tests="47" failures="0" errors="0" skipped="0" time="0.013118">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: digits &gt; RULE-なし(印字) 12 with 0 digits -&gt; 12" time="0.0025058">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: digits &gt; RULE-なし(印字) 12 with 1 digits -&gt; 12.0" time="0.0002772">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: digits &gt; RULE-なし(印字) 12 with 4 digits -&gt; 12.0000" time="0.0001803">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: digits &gt; RULE-なし(印字) 0 with 0 digits -&gt; 0" time="0.0002043">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: digits &gt; RULE-なし(印字) 0 with 2 digits -&gt; 0.00" time="0.0001833">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: digits &gt; RULE-なし(印字) 12.3456 with 4 digits -&gt; 12.3456" time="0.0002791">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: digits &gt; RULE-なし(印字) 12.3 with 4 digits -&gt; 12.3000" time="0.0002466">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: digits &gt; RULE-なし(印字) 3.0653 with 2 digits -&gt; 3.07" time="0.0001796">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: digits &gt; RULE-なし(印字) 0.000049 with 4 digits -&gt; 0.0000" time="0.0002628">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: digits &gt; RULE-なし(印字) 7.1 with 0 digits -&gt; 7" time="0.0002732">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: rounding is half away from zero &gt; RULE-なし(印字) 0.5 with 0 digits -&gt; 1" time="0.0001709">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: rounding is half away from zero &gt; RULE-なし(印字) 1.5 with 0 digits -&gt; 2" time="0.0000974">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: rounding is half away from zero &gt; RULE-なし(印字) 2.5 with 0 digits -&gt; 3" time="0.0000903">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: rounding is half away from zero &gt; RULE-なし(印字) -0.5 with 0 digits -&gt; -1" time="0.0000949">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: rounding is half away from zero &gt; RULE-なし(印字) -1.5 with 0 digits -&gt; -2" time="0.0000883">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: rounding is half away from zero &gt; RULE-なし(印字) -2.5 with 0 digits -&gt; -3" time="0.0000989">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: rounding is half away from zero &gt; RULE-なし(印字) 1.005 with 2 digits -&gt; 1.01" time="0.0001137">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: rounding is half away from zero &gt; RULE-なし(印字) -1.005 with 2 digits -&gt; -1.01" time="0.0006776">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: rounding is half away from zero &gt; RULE-なし(印字) 1.004 with 2 digits -&gt; 1.00" time="0.0001656">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: rounding is half away from zero &gt; RULE-なし(印字) 1.2345 with 3 digits -&gt; 1.235" time="0.0000964">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: rounding is half away from zero &gt; RULE-なし(印字) -1.2345 with 3 digits -&gt; -1.235" time="0.000073">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: rounding is half away from zero &gt; RULE-なし(印字) 2.25 with 1 digits -&gt; 2.3" time="0.0001288">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: rounding is half away from zero &gt; RULE-なし(印字) 0.95 with 1 digits -&gt; 1.0" time="0.0000791">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: rounding is half away from zero &gt; RULE-なし(印字) 99.995 with 2 digits -&gt; 100.00" time="0.000122">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: rounding is half away from zero &gt; RULE-なし(印字) 0.49999 with 0 digits -&gt; 0" time="0.0000742">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: rounding is half away from zero &gt; RULE-なし(印字) 175.59505 with 4 digits -&gt; 175.5951" time="0.0000679">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: a value that rounds to zero is printed without a minus sign &gt; RULE-なし(印字) -0.4 with 0 digits -&gt; 0" time="0.0001168">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: a value that rounds to zero is printed without a minus sign &gt; RULE-なし(印字) -0.04 with 1 digits -&gt; 0.0" time="0.0000977">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: a value that rounds to zero is printed without a minus sign &gt; RULE-なし(印字) -0.00004 with 4 digits -&gt; 0.0000" time="0.0000721">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: a value that rounds to zero is printed without a minus sign &gt; RULE-なし(印字) -0 with 0 digits -&gt; 0" time="0.0000627">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: a value that rounds to zero is printed without a minus sign &gt; RULE-なし(印字) -0 with 2 digits -&gt; 0.00" time="0.0000659">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: a value that rounds to zero is printed without a minus sign &gt; RULE-なし(印字) -0.001 with 2 digits -&gt; 0.00" time="0.0000622">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: a value that rounds to zero is printed without a minus sign &gt; RULE-なし(印字) a value that is just not zero keeps its sign: -0.5 with 0 digits is -1 and -0.05 with 1 digit is -0.1" time="0.0001471">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: null, no group separator, negative numbers &gt; RULE-なし(印字) null gives null" time="0.0001409">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: null, no group separator, negative numbers &gt; RULE-なし(印字) null is returned before keta is checked (legacy tests null first)" time="0.000133">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: null, no group separator, negative numbers &gt; RULE-なし(印字) no thousands separator: 1234567.5 with 0 digits -&gt; 1234568" time="0.0006675">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: null, no group separator, negative numbers &gt; RULE-なし(印字) no thousands separator: 1234567.891 with 2 digits -&gt; 1234567.89" time="0.000309">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: null, no group separator, negative numbers &gt; RULE-なし(印字) no thousands separator: 1000 with 0 digits -&gt; 1000" time="0.000096">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: null, no group separator, negative numbers &gt; RULE-なし(印字) no thousands separator: 1000000 with 1 digits -&gt; 1000000.0" time="0.0000846">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: null, no group separator, negative numbers &gt; RULE-なし(印字) negative numbers: -306.53 with 4 digits -&gt; -306.5300" time="0.0001389">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: invalid keta throws like Marume.round &gt; RULE-なし(印字) keta -1 with a non-null value throws RangeError" time="0.0002889">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: invalid keta throws like Marume.round &gt; RULE-なし(印字) keta -5 with a non-null value throws RangeError" time="0.0000857">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: invalid keta throws like Marume.round &gt; RULE-なし(印字) keta 1.5 with a non-null value throws RangeError" time="0.0009169">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: invalid keta throws like Marume.round &gt; RULE-なし(印字) keta 0.1 with a non-null value throws RangeError" time="0.000139">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: invalid keta throws like Marume.round &gt; RULE-なし(印字) keta 29 with a non-null value throws RangeError" time="0.0000916">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: invalid keta throws like Marume.round &gt; RULE-なし(印字) keta 100 with a non-null value throws RangeError" time="0.0000794">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/formatSuchi.test.ts" name="formatSuchi: invalid keta throws like Marume.round &gt; RULE-なし(印字) keta NaN with a non-null value throws RangeError" time="0.0000762">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" timestamp="2026-12-09T05:55:19.940Z" hostname="SD186W102024" tests="25" failures="0" errors="0" skipped="0" time="0.0112581">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) has exactly 22 lines" time="0.0020681">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) line 0 is pinned verbatim: c 配合計画値：配合情報の単位量" time="0.0002269">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) line 1 is pinned verbatim: d 出荷指示配合値：出荷予定の指示（ない材料は c）" time="0.0001659">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) line 2 is pinned verbatim: e 容積保証 ＝ d × 容積割増" time="0.0001599">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) line 3 is pinned verbatim: f 丸め ＝ e を計量値の桁に四捨五入" time="0.0001618">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) line 4 is pinned verbatim: g 表面水補正（%）：骨材の表面水率" time="0.0001436">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) line 5 is pinned verbatim: h 表面水補正値 ＝ f × g ÷ 100（水は骨材の h の計×−1）" time="0.0001522">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) line 6 is pinned verbatim: i 表面水補正 ＝ f ＋ h" time="0.0001487">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) line 7 is pinned verbatim: j 容量変更 ＝ i（空欄の材料は f）× 練量" time="0.0002192">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) line 8 is pinned verbatim: k 設定値 ＝ j を四捨五入" time="0.0002155">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) line 9 is pinned verbatim: m 設定値単位量 ＝ k ÷ 練量 ÷ 容積割増" time="0.0010381">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) line 10 is pinned verbatim: 〔A〕＝ 動荷重の設定値の計 ÷ 製造量 ÷ 容積割増" time="0.0002878">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) line 11 is pinned verbatim: n 計量値：動荷重の計量値" time="0.0000877">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) line 12 is pinned verbatim: p 計量値計 ＝ n の計" time="0.0000828">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) line 13 is pinned verbatim: 〔B〕＝ p ÷ 製造量 ÷ 容積割増" time="0.0000871">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) line 14 is pinned verbatim: 差 ＝（B − A）÷ A × 100（骨材は区分の計）" time="0.0000699">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) line 15 is pinned verbatim: q 容量変更 ＝ n ÷ 練量" time="0.0000654">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) line 16 is pinned verbatim: r 表面水補正値 ＝ q ÷（1＋g÷100）− q（水は骨材の r の計×−1）" time="0.0000845">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) line 17 is pinned verbatim: s 表面水補正 ＝ q ＋ r" time="0.0000727">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) line 18 is pinned verbatim: t 丸め ＝ s（空欄の材料は q）を四捨五入" time="0.0003077">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) line 19 is pinned verbatim: u 容積保証 ＝ t ÷ 容積割増" time="0.0000693">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) line 20 is pinned verbatim: v 丸め ＝ u を四捨五入" time="0.0001255">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) line 21 is pinned verbatim: w 逆算した配合値 ＝ v を練量で重み付けした平均を四捨五入" time="0.0000626">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) the whole list equals the pinned list (order and count)" time="0.0009199">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/keisanShiki.test.ts" name="KEISAN_SHIKI &gt; RULE-なし(印字) the first character of each line: c d e f g h i j k m, then 〔A〕, n p, 〔B〕, 差, then q r s t u v w (no l, no o)" time="0.0013764">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.table.test.ts" timestamp="2026-12-09T05:55:19.949Z" hostname="SD186W102024" tests="9" failures="0" errors="0" skipped="0" time="0.0301384">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.table.test.ts" name="makeInjiGyo hand case A (both aggregates, 2 batches) &gt; RULE-なし(印字) row count = 9 single rows + 15 per-batch kinds x 2 batches = 39" time="0.0081161">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.table.test.ts" name="makeInjiGyo hand case A (both aggregates, 2 batches) &gt; RULE-なし(印字) row order, kind, batch number of every row (forward 10 kinds, judgement 7, reverse 7)" time="0.0035332">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.table.test.ts" name="makeInjiGyo hand case A (both aggregates, 2 batches) &gt; RULE-なし(印字) heading (symbol c..w), unit and isKetsugo of every row" time="0.0023994">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.table.test.ts" name="makeInjiGyo hand case A (both aggregates, 2 batches) &gt; RULE-なし(印字) sub-heading (neri) of every row: only 容量変更 j and q carry &quot;(2.00m3)&quot; / &quot;(1.75m3)&quot;" time="0.0017527">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.table.test.ts" name="makeInjiGyo hand case A (both aggregates, 2 batches) &gt; RULE-なし(印字) printed strings of every row (digits per column, middle values 4 digits, surface water 1 digit, +1 for [A] [B] and 設定値単位量)" time="0.0028913">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.table.test.ts" name="makeInjiGyo hand case A (both aggregates, 2 batches) &gt; RULE-なし(印字) the whole result equals the table (strict, including the absence of extra fields)" time="0.0017952">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.table.test.ts" name="makeInjiGyo hand case A (both aggregates, 2 batches) &gt; RULE-なし(印字) every atai has one entry per printed column (6), decoys of columns 1, 7, 11 never appear" time="0.0016265">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.table.test.ts" name="makeInjiGyo hand case A (both aggregates, 2 batches) &gt; RULE-なし(印字) -0 never appears in the output (r row of batch 2: -0.00004 -&gt; 0.0000)" time="0.0012377">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.table.test.ts" name="makeInjiGyo hand case A (both aggregates, 2 batches) &gt; RULE-なし(印字) the input is not changed (deep-frozen input does not throw, snapshot is equal) and the call is repeatable" time="0.003757">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" timestamp="2026-12-09T05:55:19.952Z" hostname="SD186W102024" tests="31" failures="0" errors="0" skipped="0" time="0.0234729">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="aggregate rows: no aggregate (cement, water, admixture only) &gt; RULE-なし(印字) every printed column carries its own value; the total columns 7 / 11 are not used" time="0.0049488">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="aggregate rows: no aggregate (cement, water, admixture only) &gt; RULE-なし(印字) the five aggregate rows have isKetsugo true, all other rows false" time="0.0014828">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="aggregate rows: no aggregate (cement, water, admixture only) &gt; RULE-なし(印字) one batch: 9 single rows + 15 per-batch kinds = 24 rows" time="0.0003433">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="aggregate rows: no aggregate (cement, water, admixture only) &gt; RULE-なし(印字) the difference uses GosaInjiKeta (2 digits): -0.004 -&gt; 0.00%, 2.9686 -&gt; +2.97%, 0.5 -&gt; +0.50%" time="0.0006508">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="aggregate rows: fine aggregate only &gt; RULE-なし(印字) printed [cement, S1, S2]: the value of total column 7 sits in S1 (the first column of the range), S2 is null" time="0.0006451">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="aggregate rows: coarse aggregate only &gt; RULE-なし(印字) printed [water, G1, G2, G3]: total column 11 sits in G1, G2 and G3 are null even though they hold values" time="0.0004769">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="aggregate rows: the total column&apos;s own KEIRYO_KETA decides the digits &gt; RULE-なし(印字) total column 7 has keta 2 while S1 has keta 0: [A] is printed with 2 + 1 = 3 digits (read from the code: Retsu[7].KeiryoKeta + 1)" time="0.0005243">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="aggregate rows: both aggregates are in hand case A (see makeInjiGyo.table.test.ts) - here one more layout with 3 + 3 columns &gt; RULE-なし(印字) printed [S1 S2 S3 G1 G2 G3]: S total in position 0, G total in position 3, the rest null" time="0.0004963">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="null values stay null &gt; RULE-なし(印字) an all-null result gives 39 rows whose every atai entry is null (6 entries each), no &quot;null&quot; or &quot;0&quot; text" time="0.0025826">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="null values stay null &gt; RULE-なし(印字) markup null: headings are 容積保証 without a number, in rows e and u" time="0.0004154">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="null values stay null &gt; RULE-なし(印字) neri null: sub-heading is an empty string on j and q (not null, not &quot;(m3)&quot;)" time="0.0003111">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="null values stay null &gt; RULE-なし(印字) a value in one column only: the other printed columns stay null" time="0.0003526">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="headings &gt; RULE-なし(印字) markup 1.015 -&gt; headings e and u read 容積保証（1.015） (3 digits, half away from zero; null has no brackets)" time="0.0002969">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="headings &gt; RULE-なし(印字) markup 1.018 -&gt; headings e and u read 容積保証（1.018） (3 digits, half away from zero; null has no brackets)" time="0.0002005">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="headings &gt; RULE-なし(印字) markup 1 -&gt; headings e and u read 容積保証（1.000） (3 digits, half away from zero; null has no brackets)" time="0.0001642">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="headings &gt; RULE-なし(印字) markup 1.2 -&gt; headings e and u read 容積保証（1.200） (3 digits, half away from zero; null has no brackets)" time="0.0001736">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="headings &gt; RULE-なし(印字) markup 1.0154 -&gt; headings e and u read 容積保証（1.015） (3 digits, half away from zero; null has no brackets)" time="0.0003023">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="headings &gt; RULE-なし(印字) markup 1.0155 -&gt; headings e and u read 容積保証（1.016） (3 digits, half away from zero; null has no brackets)" time="0.0002726">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="headings &gt; RULE-なし(印字) markup 0 -&gt; headings e and u read 容積保証（0.000） (3 digits, half away from zero; null has no brackets)" time="0.0002905">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="headings &gt; RULE-なし(印字) markup null -&gt; headings e and u read 容積保証 (3 digits, half away from zero; null has no brackets)" time="0.0004402">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="headings &gt; RULE-なし(印字) neri sub-heading: 2 digits, half away from zero, &quot;m3&quot; ASCII: 2 -&gt; (2.00m3), 0.125 -&gt; (0.13m3), 0 -&gt; (0.00m3), 10 -&gt; (10.00m3), 1.754 -&gt; (1.75m3)" time="0.0005534">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="headings &gt; RULE-なし(印字) only j (YoryoHenko) and q (GyakuYoryoHenko) carry a sub-heading; every other row has an empty one" time="0.0003392">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="headings &gt; RULE-なし(印字) batchNo is null on the 9 single rows and set on the 15 per-batch kinds" time="0.0002303">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="batches &gt; RULE-なし(印字) 3 batches: 9 + 15 x 3 = 54 rows" time="0.0000836">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="batches &gt; RULE-なし(印字) every per-batch kind lists batch 1, 2, 3 in ascending order even if hyomensuiRitsu is given as 3, 1, 2" time="0.0004724">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="batches &gt; RULE-なし(印字) rows of one kind are consecutive and the kinds keep the legacy order (forward, judgement, reverse)" time="0.0001686">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="batches &gt; RULE-なし(印字) values are looked up by batch NUMBER, not by list position (the property lists are in other orders)" time="0.0004705">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="batches &gt; RULE-なし(印字) neri sub-heading follows the batch number order: (2.00m3) (1.50m3) (0.13m3)" time="0.0001069">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="batches &gt; RULE-なし(印字) no batch at all (hyomensuiRitsu is empty): only the 9 single rows remain" time="0.0004587">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="batches &gt; RULE-なし(印字) a batch missing from one property list makes the call throw (legacy: First() on the batch list)" time="0.0011165">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeInjiGyo.variants.test.ts" name="digits per column &gt; RULE-なし(印字) each column uses its own KEIRYO_KETA (0, 1, 2) in the 丸め row, +1 in 設定値単位量, 4 digits in 容積保証, 1 digit in 表面水補正（%）" time="0.0014343">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeKetsugoHani.test.ts" timestamp="2026-12-09T05:55:19.963Z" hostname="SD186W102024" tests="10" failures="0" errors="0" skipped="0" time="0.0114269">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeKetsugoHani.test.ts" name="makeKetsugoHani &gt; RULE-なし(印字) neither class: cement, water, admixture only -&gt; []" time="0.0043969">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeKetsugoHani.test.ts" name="makeKetsugoHani &gt; RULE-なし(印字) empty printed list -&gt; []" time="0.0003923">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeKetsugoHani.test.ts" name="makeKetsugoHani &gt; RULE-なし(印字) fine aggregate only (S at columns 4,5,6 after cement): kaishi 1, su 3, total column 7" time="0.0004097">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeKetsugoHani.test.ts" name="makeKetsugoHani &gt; RULE-なし(印字) coarse aggregate only (G at columns 8,9 after water): kaishi 1, su 2, total column 11" time="0.0007798">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeKetsugoHani.test.ts" name="makeKetsugoHani &gt; RULE-なし(印字) one column of a class: su 1" time="0.0003046">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeKetsugoHani.test.ts" name="makeKetsugoHani &gt; RULE-なし(印字) both: fine aggregate first (total 7), then coarse (total 11); kaishi counts printed columns, not the 15 positions" time="0.0002513">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeKetsugoHani.test.ts" name="makeKetsugoHani &gt; RULE-なし(印字) both, starting at position 0 (no cement/water/admixture): kaishi 0 and 2" time="0.0002904">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeKetsugoHani.test.ts" name="makeKetsugoHani &gt; RULE-なし(印字) the result order is always fine aggregate, then coarse (the order of the loop), even if the input lists coarse first" time="0.0002715">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeKetsugoHani.test.ts" name="makeKetsugoHani &gt; RULE-なし(印字) su is the COUNT of the class&apos;s columns (not the span): S, cement, S -&gt; kaishi 0, su 2 (read from the code; the legacy assumes packed columns)" time="0.0002731">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/makeKetsugoHani.test.ts" name="makeKetsugoHani &gt; RULE-なし(印字) the input is not changed and a new list is returned each time" time="0.0017614">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" timestamp="2026-12-09T05:55:19.967Z" hostname="SD186W102024" tests="43" failures="0" errors="0" skipped="0" time="0.073873">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: fixtures &gt; RULE-なし(印字) both fixtures are present, hold the same 36 slips in the same order, and the Calc fixture is the one the Inji fixture was made from" time="0.0059214">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: fixtures &gt; RULE-なし(印字) the Inji fixture holds 1314 rows in total (5 dates 7+7+7+8+7 = 36 slips; 66 batches)" time="0.0005759">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-01 001-01-01: every print row equals the fixture" time="0.0045264">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-01 001-01-02: every print row equals the fixture" time="0.0023361">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-01 001-02-01: every print row equals the fixture" time="0.0017509">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-01 001-02-02: every print row equals the fixture" time="0.0017329">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-01 002-01-01: every print row equals the fixture" time="0.0011487">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-01 001-02-03: every print row equals the fixture" time="0.0011496">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-01 002-01-02: every print row equals the fixture" time="0.0013528">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-02 001-01-01: every print row equals the fixture" time="0.0011067">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-02 001-01-02: every print row equals the fixture" time="0.0010487">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-02 002-01-01: every print row equals the fixture" time="0.0009142">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-02 001-01-03: every print row equals the fixture" time="0.000876">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-02 002-01-02: every print row equals the fixture" time="0.0006892">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-02 003-01-01: every print row equals the fixture" time="0.0005059">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-02 003-01-02: every print row equals the fixture" time="0.0004293">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-03 001-01-01: every print row equals the fixture" time="0.0007288">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-03 002-01-01: every print row equals the fixture" time="0.0004722">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-03 001-01-02: every print row equals the fixture" time="0.0007216">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-03 002-01-02: every print row equals the fixture" time="0.000598">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-03 001-01-03: every print row equals the fixture" time="0.0018855">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-03 002-02-01: every print row equals the fixture" time="0.0006345">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-03 002-02-02: every print row equals the fixture" time="0.0007385">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-04 001-01-01: every print row equals the fixture" time="0.0008341">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-04 001-01-02: every print row equals the fixture" time="0.0007239">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-04 001-01-03: every print row equals the fixture" time="0.0009645">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-04 002-01-01: every print row equals the fixture" time="0.0009775">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-04 002-01-02: every print row equals the fixture" time="0.0008281">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-04 002-01-03: every print row equals the fixture" time="0.0007277">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-04 003-01-01: every print row equals the fixture" time="0.0006971">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-04 003-01-02: every print row equals the fixture" time="0.0006351">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-07 001-01-01: every print row equals the fixture" time="0.000679">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-07 002-01-01: every print row equals the fixture" time="0.0010098">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-07 001-01-02: every print row equals the fixture" time="0.0010542">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-07 002-01-02: every print row equals the fixture" time="0.0011401">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-07 003-01-01: every print row equals the fixture" time="0.0008002">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-07 002-01-03: every print row equals the fixture" time="0.0005987">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; RULE-なし(印字) slip 2026-12-07 003-01-02: every print row equals the fixture" time="0.0006983">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: makeInjiGyo reproduces the print rows &gt; equivalence cases executed: 36 slips, 1314 print rows compared (shubetsu, daimidashi, shomidashi, batchNo, atai, tanni, isKetsugo)" time="0.0236166">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: hand-calculated spot checks (independent of the fixture values) &gt; RULE-なし(印字) slip 2026-12-01 001-01-01 (9 printed columns, 2 batches): 39 rows; the markup heading is 容積保証（1.015）" time="0.0013442">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: hand-calculated spot checks (independent of the fixture values) &gt; RULE-なし(印字) slip 2026-12-01 001-01-01: water plan 172.0 vs instructed 173.0 (keta 1) in rows c and d; 173 * 1.015 = 175.595 prints as 175.5950 in e and 175.6 in f" time="0.0007235">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: hand-calculated spot checks (independent of the fixture values) &gt; RULE-なし(印字) slip 2026-12-01 001-01-01 (printed: C W S1 S2 S3 G1 G2 AE1 AE2): fine total in position 2, coarse total in position 5, others null" time="0.0007376">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoInji/src/test/tanniryoInji.sample.test.ts" name="sample golden master: hand-calculated spot checks (independent of the fixture values) &gt; RULE-なし(印字) slip 2026-12-01 001-01-01 cement: [A] 302.4, difference 0 -&gt; 0%, criterion ±1%, 合格 (Calc fixture: A = 302.4, Sa = 0)" time="0.0007935">
+        </testcase>
+    </testsuite>
+</testsuites>

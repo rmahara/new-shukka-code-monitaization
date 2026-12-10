@@ -1,0 +1,342 @@
+{
+  "source": "Common/DbInitSample.cs (InsertHaigo tanni + InsertBin rows), extracted mechanically",
+  "mixes": [
+    {
+      "haigoNo": "A04163",
+      "bins": [
+        {
+          "binNo": 8,
+          "zairyoKbn": 1,
+          "keta": 0,
+          "hiritsu": null,
+          "haigoRyo": "302",
+          "tanniRyo": "302"
+        },
+        {
+          "binNo": 7,
+          "zairyoKbn": 3,
+          "keta": 1,
+          "hiritsu": null,
+          "haigoRyo": "172.0",
+          "tanniRyo": "172.0"
+        },
+        {
+          "binNo": 4,
+          "zairyoKbn": 4,
+          "keta": 0,
+          "hiritsu": "40",
+          "haigoRyo": "843",
+          "tanniRyo": "337"
+        },
+        {
+          "binNo": 5,
+          "zairyoKbn": 4,
+          "keta": 0,
+          "hiritsu": "35",
+          "haigoRyo": null,
+          "tanniRyo": "295"
+        },
+        {
+          "binNo": 6,
+          "zairyoKbn": 4,
+          "keta": 0,
+          "hiritsu": "25",
+          "haigoRyo": null,
+          "tanniRyo": "211"
+        },
+        {
+          "binNo": 1,
+          "zairyoKbn": 5,
+          "keta": 0,
+          "hiritsu": "55",
+          "haigoRyo": "984",
+          "tanniRyo": "541"
+        },
+        {
+          "binNo": 2,
+          "zairyoKbn": 5,
+          "keta": 0,
+          "hiritsu": "45",
+          "haigoRyo": null,
+          "tanniRyo": "443"
+        },
+        {
+          "binNo": 11,
+          "zairyoKbn": 6,
+          "keta": 2,
+          "hiritsu": null,
+          "haigoRyo": "3.02",
+          "tanniRyo": "3.02"
+        },
+        {
+          "binNo": 12,
+          "zairyoKbn": 6,
+          "keta": 2,
+          "hiritsu": null,
+          "haigoRyo": "1.51",
+          "tanniRyo": "1.51"
+        }
+      ]
+    },
+    {
+      "haigoNo": "A05301",
+      "bins": [
+        {
+          "binNo": 8,
+          "zairyoKbn": 1,
+          "keta": 0,
+          "hiritsu": null,
+          "haigoRyo": "360",
+          "tanniRyo": "360"
+        },
+        {
+          "binNo": 7,
+          "zairyoKbn": 3,
+          "keta": 1,
+          "hiritsu": null,
+          "haigoRyo": "171.5",
+          "tanniRyo": "171.5"
+        },
+        {
+          "binNo": 4,
+          "zairyoKbn": 4,
+          "keta": 0,
+          "hiritsu": "60",
+          "haigoRyo": "840",
+          "tanniRyo": "504"
+        },
+        {
+          "binNo": 6,
+          "zairyoKbn": 4,
+          "keta": 0,
+          "hiritsu": "40",
+          "haigoRyo": null,
+          "tanniRyo": "336"
+        },
+        {
+          "binNo": 1,
+          "zairyoKbn": 5,
+          "keta": 0,
+          "hiritsu": null,
+          "haigoRyo": "940",
+          "tanniRyo": "940"
+        },
+        {
+          "binNo": 11,
+          "zairyoKbn": 6,
+          "keta": 2,
+          "hiritsu": null,
+          "haigoRyo": "3.24",
+          "tanniRyo": "3.24"
+        },
+        {
+          "binNo": 12,
+          "zairyoKbn": 6,
+          "keta": 2,
+          "hiritsu": null,
+          "haigoRyo": "2.16",
+          "tanniRyo": "2.16"
+        }
+      ]
+    },
+    {
+      "haigoNo": "B02418",
+      "bins": [
+        {
+          "binNo": 8,
+          "zairyoKbn": 1,
+          "keta": 0,
+          "hiritsu": null,
+          "haigoRyo": "380",
+          "tanniRyo": "380"
+        },
+        {
+          "binNo": 9,
+          "zairyoKbn": 2,
+          "keta": 0,
+          "hiritsu": null,
+          "haigoRyo": "30",
+          "tanniRyo": "30"
+        },
+        {
+          "binNo": 7,
+          "zairyoKbn": 3,
+          "keta": 1,
+          "hiritsu": null,
+          "haigoRyo": "175.0",
+          "tanniRyo": "175.0"
+        },
+        {
+          "binNo": 4,
+          "zairyoKbn": 4,
+          "keta": 0,
+          "hiritsu": "55",
+          "haigoRyo": "780",
+          "tanniRyo": "429"
+        },
+        {
+          "binNo": 5,
+          "zairyoKbn": 4,
+          "keta": 0,
+          "hiritsu": "45",
+          "haigoRyo": null,
+          "tanniRyo": "351"
+        },
+        {
+          "binNo": 2,
+          "zairyoKbn": 5,
+          "keta": 0,
+          "hiritsu": null,
+          "haigoRyo": "960",
+          "tanniRyo": "960"
+        },
+        {
+          "binNo": 11,
+          "zairyoKbn": 6,
+          "keta": 2,
+          "hiritsu": null,
+          "haigoRyo": "3.80",
+          "tanniRyo": "3.80"
+        }
+      ]
+    },
+    {
+      "haigoNo": "A02418",
+      "bins": [
+        {
+          "binNo": 8,
+          "zairyoKbn": 1,
+          "keta": 0,
+          "hiritsu": null,
+          "haigoRyo": "330",
+          "tanniRyo": "330"
+        },
+        {
+          "binNo": 7,
+          "zairyoKbn": 3,
+          "keta": 1,
+          "hiritsu": null,
+          "haigoRyo": "180.5",
+          "tanniRyo": "180.5"
+        },
+        {
+          "binNo": 4,
+          "zairyoKbn": 4,
+          "keta": 0,
+          "hiritsu": null,
+          "haigoRyo": "330",
+          "tanniRyo": "330"
+        },
+        {
+          "binNo": 5,
+          "zairyoKbn": 4,
+          "keta": 0,
+          "hiritsu": null,
+          "haigoRyo": "290",
+          "tanniRyo": "290"
+        },
+        {
+          "binNo": 6,
+          "zairyoKbn": 4,
+          "keta": 0,
+          "hiritsu": null,
+          "haigoRyo": "200",
+          "tanniRyo": "200"
+        },
+        {
+          "binNo": 1,
+          "zairyoKbn": 5,
+          "keta": 0,
+          "hiritsu": null,
+          "haigoRyo": "600",
+          "tanniRyo": "600"
+        },
+        {
+          "binNo": 3,
+          "zairyoKbn": 5,
+          "keta": 0,
+          "hiritsu": null,
+          "haigoRyo": "320",
+          "tanniRyo": "320"
+        },
+        {
+          "binNo": 11,
+          "zairyoKbn": 6,
+          "keta": 2,
+          "hiritsu": null,
+          "haigoRyo": "3.30",
+          "tanniRyo": "3.30"
+        },
+        {
+          "binNo": 12,
+          "zairyoKbn": 6,
+          "keta": 2,
+          "hiritsu": null,
+          "haigoRyo": "1.65",
+          "tanniRyo": "1.65"
+        }
+      ]
+    },
+    {
+      "haigoNo": "A01808",
+      "bins": [
+        {
+          "binNo": 8,
+          "zairyoKbn": 1,
+          "keta": 0,
+          "hiritsu": null,
+          "haigoRyo": "270",
+          "tanniRyo": "270"
+        },
+        {
+          "binNo": 7,
+          "zairyoKbn": 3,
+          "keta": 1,
+          "hiritsu": null,
+          "haigoRyo": "165.0",
+          "tanniRyo": "165.0"
+        },
+        {
+          "binNo": 5,
+          "zairyoKbn": 4,
+          "keta": 0,
+          "hiritsu": null,
+          "haigoRyo": "500",
+          "tanniRyo": "500"
+        },
+        {
+          "binNo": 6,
+          "zairyoKbn": 4,
+          "keta": 0,
+          "hiritsu": null,
+          "haigoRyo": "380",
+          "tanniRyo": "380"
+        },
+        {
+          "binNo": 2,
+          "zairyoKbn": 5,
+          "keta": 0,
+          "hiritsu": "60",
+          "haigoRyo": "1010",
+          "tanniRyo": "606"
+        },
+        {
+          "binNo": 3,
+          "zairyoKbn": 5,
+          "keta": 0,
+          "hiritsu": "40",
+          "haigoRyo": null,
+          "tanniRyo": "404"
+        },
+        {
+          "binNo": 11,
+          "zairyoKbn": 6,
+          "keta": 2,
+          "hiritsu": null,
+          "haigoRyo": "2.70",
+          "tanniRyo": "2.70"
+        }
+      ]
+    }
+  ]
+}

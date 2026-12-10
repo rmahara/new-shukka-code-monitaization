@@ -1,0 +1,114 @@
+[
+  {
+    "id": "Z0001",
+    "result": {
+      "mei": "",
+      "kigo": "",
+      "isKotsuzai": false
+    }
+  },
+  {
+    "id": "Z0002",
+    "result": {
+      "mei": "",
+      "kigo": "",
+      "isKotsuzai": false
+    }
+  },
+  {
+    "id": "Z0003",
+    "result": {
+      "mei": "セメント",
+      "kigo": "C",
+      "isKotsuzai": false
+    }
+  },
+  {
+    "id": "Z0004",
+    "result": {
+      "mei": "混和材",
+      "kigo": "F",
+      "isKotsuzai": false
+    }
+  },
+  {
+    "id": "Z0005",
+    "result": {
+      "mei": "水",
+      "kigo": "W",
+      "isKotsuzai": false
+    }
+  },
+  {
+    "id": "Z0006",
+    "result": {
+      "mei": "細骨材",
+      "kigo": "S",
+      "isKotsuzai": true
+    }
+  },
+  {
+    "id": "Z0007",
+    "result": {
+      "mei": "粗骨材",
+      "kigo": "G",
+      "isKotsuzai": true
+    }
+  },
+  {
+    "id": "Z0008",
+    "result": {
+      "mei": "混和剤",
+      "kigo": "AE",
+      "isKotsuzai": false
+    }
+  },
+  {
+    "id": "Z0009",
+    "result": {
+      "mei": "",
+      "kigo": "",
+      "isKotsuzai": false
+    }
+  },
+  {
+    "id": "Z0010",
+    "result": {
+      "mei": "",
+      "kigo": "",
+      "isKotsuzai": false
+    }
+  },
+  {
+    "id": "Z0011",
+    "result": {
+      "mei": "",
+      "kigo": "",
+      "isKotsuzai": false
+    }
+  },
+  {
+    "id": "Z0012",
+    "result": {
+      "mei": "",
+      "kigo": "",
+      "isKotsuzai": false
+    }
+  },
+  {
+    "id": "Z0013",
+    "result": {
+      "mei": "",
+      "kigo": "",
+      "isKotsuzai": false
+    }
+  },
+  {
+    "id": "Z0014",
+    "result": {
+      "max": 6,
+      "min": 1,
+      "settMax": 6
+    }
+  }
+]

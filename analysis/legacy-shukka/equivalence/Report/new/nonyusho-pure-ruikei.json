@@ -1,0 +1,681 @@
+[
+  {
+    "id": "empty",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "single",
+    "result": {
+      "value": "3.5",
+      "text": "3.50"
+    }
+  },
+  {
+    "id": "single-null-ryo",
+    "result": {
+      "value": "0",
+      "text": "0.00"
+    }
+  },
+  {
+    "id": "single-zero",
+    "result": {
+      "value": "0",
+      "text": "0.00"
+    }
+  },
+  {
+    "id": "single-neg",
+    "result": {
+      "value": "-3.5",
+      "text": "-3.50"
+    }
+  },
+  {
+    "id": "not-found",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "not-found-zero",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "daisu-zero-present",
+    "result": {
+      "value": "1.25",
+      "text": "1.25"
+    }
+  },
+  {
+    "id": "daisu-negative",
+    "result": {
+      "value": "1.25",
+      "text": "1.25"
+    }
+  },
+  {
+    "id": "same-time-asc",
+    "result": {
+      "value": "7",
+      "text": "7.00"
+    }
+  },
+  {
+    "id": "same-time-mid",
+    "result": {
+      "value": "3",
+      "text": "3.00"
+    }
+  },
+  {
+    "id": "time-ordinal-9-30-vs-10-15-a",
+    "result": {
+      "value": "3",
+      "text": "3.00"
+    }
+  },
+  {
+    "id": "time-ordinal-9-30-vs-10-15-b",
+    "result": {
+      "value": "7",
+      "text": "7.00"
+    }
+  },
+  {
+    "id": "time-pad",
+    "result": {
+      "value": "7",
+      "text": "7.00"
+    }
+  },
+  {
+    "id": "time-empty-first",
+    "result": {
+      "value": "7",
+      "text": "7.00"
+    }
+  },
+  {
+    "id": "time-empty-first-b",
+    "result": {
+      "value": "4",
+      "text": "4.00"
+    }
+  },
+  {
+    "id": "time-uppercase-lower",
+    "result": {
+      "value": "7",
+      "text": "7.00"
+    }
+  },
+  {
+    "id": "time-fullwidth",
+    "result": {
+      "value": "3",
+      "text": "3.00"
+    }
+  },
+  {
+    "id": "time-kana",
+    "result": {
+      "value": "4",
+      "text": "4.00"
+    }
+  },
+  {
+    "id": "time-surrogate",
+    "result": {
+      "value": "1",
+      "text": "1.00"
+    }
+  },
+  {
+    "id": "time-surrogate-b",
+    "result": {
+      "value": "3",
+      "text": "3.00"
+    }
+  },
+  {
+    "id": "null-between",
+    "result": {
+      "value": "3.75",
+      "text": "3.75"
+    }
+  },
+  {
+    "id": "null-self",
+    "result": {
+      "value": "1.5",
+      "text": "1.50"
+    }
+  },
+  {
+    "id": "trailing-zeros",
+    "result": {
+      "value": "4",
+      "text": "4.00"
+    }
+  },
+  {
+    "id": "rounding-2dp-half",
+    "result": {
+      "value": "0.005",
+      "text": "0.01"
+    }
+  },
+  {
+    "id": "rounding-2dp-half-b",
+    "result": {
+      "value": "2.005",
+      "text": "2.01"
+    }
+  },
+  {
+    "id": "rounding-2dp-neg-half",
+    "result": {
+      "value": "-0.005",
+      "text": "-0.01"
+    }
+  },
+  {
+    "id": "rounding-2dp-neg-0004",
+    "result": {
+      "value": "-0.004",
+      "text": "0.00"
+    }
+  },
+  {
+    "id": "rounding-sum-small",
+    "result": {
+      "value": "0.003",
+      "text": "0.00"
+    }
+  },
+  {
+    "id": "rounding-sum-0.004x",
+    "result": {
+      "value": "0.004",
+      "text": "0.00"
+    }
+  },
+  {
+    "id": "zero-sum-after-neg",
+    "result": {
+      "value": "0",
+      "text": "0.00"
+    }
+  },
+  {
+    "id": "dup-daisu-first",
+    "result": {
+      "value": "1",
+      "text": "1.00"
+    }
+  },
+  {
+    "id": "dup-daisu-order",
+    "result": {
+      "value": "1",
+      "text": "1.00"
+    }
+  },
+  {
+    "id": "dup-daisu-same-time",
+    "result": {
+      "value": "5",
+      "text": "5.00"
+    }
+  },
+  {
+    "id": "int-ryo",
+    "result": {
+      "value": "10",
+      "text": "10.00"
+    }
+  },
+  {
+    "id": "int-max-daisu",
+    "result": {
+      "value": "1",
+      "text": "1.00"
+    }
+  },
+  {
+    "id": "int-min-daisu",
+    "result": {
+      "value": "1",
+      "text": "1.00"
+    }
+  },
+  {
+    "id": "rnd-00",
+    "result": {
+      "value": "20.565",
+      "text": "20.57"
+    }
+  },
+  {
+    "id": "rnd-01",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "rnd-02",
+    "result": {
+      "value": "1.52",
+      "text": "1.52"
+    }
+  },
+  {
+    "id": "rnd-03",
+    "result": {
+      "value": "1.5",
+      "text": "1.50"
+    }
+  },
+  {
+    "id": "rnd-04",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "rnd-05",
+    "result": {
+      "value": "0.395",
+      "text": "0.40"
+    }
+  },
+  {
+    "id": "rnd-06",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "rnd-07",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "rnd-08",
+    "result": {
+      "value": "14.19",
+      "text": "14.19"
+    }
+  },
+  {
+    "id": "rnd-09",
+    "result": {
+      "value": "1.525",
+      "text": "1.53"
+    }
+  },
+  {
+    "id": "rnd-10",
+    "result": {
+      "value": "9.125",
+      "text": "9.13"
+    }
+  },
+  {
+    "id": "rnd-11",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "rnd-12",
+    "result": {
+      "value": "3.17",
+      "text": "3.17"
+    }
+  },
+  {
+    "id": "rnd-13",
+    "result": {
+      "value": "12.365",
+      "text": "12.37"
+    }
+  },
+  {
+    "id": "rnd-14",
+    "result": {
+      "value": "10.555",
+      "text": "10.56"
+    }
+  },
+  {
+    "id": "rnd-15",
+    "result": {
+      "value": "1.14",
+      "text": "1.14"
+    }
+  },
+  {
+    "id": "rnd-16",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "rnd-17",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "rnd-18",
+    "result": {
+      "value": "0.02",
+      "text": "0.02"
+    }
+  },
+  {
+    "id": "rnd-19",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "rnd-20",
+    "result": {
+      "value": "5.57",
+      "text": "5.57"
+    }
+  },
+  {
+    "id": "rnd-21",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "rnd-22",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "rnd-23",
+    "result": {
+      "value": "20.665",
+      "text": "20.67"
+    }
+  },
+  {
+    "id": "rnd-24",
+    "result": {
+      "value": "10.225",
+      "text": "10.23"
+    }
+  },
+  {
+    "id": "rnd-25",
+    "result": {
+      "value": "4.56",
+      "text": "4.56"
+    }
+  },
+  {
+    "id": "rnd-26",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "rnd-27",
+    "result": {
+      "value": "22.975",
+      "text": "22.98"
+    }
+  },
+  {
+    "id": "rnd-28",
+    "result": {
+      "value": "18.17",
+      "text": "18.17"
+    }
+  },
+  {
+    "id": "rnd-29",
+    "result": {
+      "value": "0.41",
+      "text": "0.41"
+    }
+  },
+  {
+    "id": "rnd-30",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "rnd-31",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "rnd-32",
+    "result": {
+      "value": "9.705",
+      "text": "9.71"
+    }
+  },
+  {
+    "id": "rnd-33",
+    "result": {
+      "value": "6.3",
+      "text": "6.30"
+    }
+  },
+  {
+    "id": "rnd-34",
+    "result": {
+      "value": "11.165",
+      "text": "11.17"
+    }
+  },
+  {
+    "id": "rnd-35",
+    "result": {
+      "value": "17.47",
+      "text": "17.47"
+    }
+  },
+  {
+    "id": "rnd-36",
+    "result": {
+      "value": "28.82",
+      "text": "28.82"
+    }
+  },
+  {
+    "id": "rnd-37",
+    "result": {
+      "value": "14.91",
+      "text": "14.91"
+    }
+  },
+  {
+    "id": "rnd-38",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "rnd-39",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "rnd-40",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "rnd-41",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "rnd-42",
+    "result": {
+      "value": "16.33",
+      "text": "16.33"
+    }
+  },
+  {
+    "id": "rnd-43",
+    "result": {
+      "value": "0.015",
+      "text": "0.02"
+    }
+  },
+  {
+    "id": "rnd-44",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "rnd-45",
+    "result": {
+      "value": "17.41",
+      "text": "17.41"
+    }
+  },
+  {
+    "id": "rnd-46",
+    "result": {
+      "value": "8.405",
+      "text": "8.41"
+    }
+  },
+  {
+    "id": "rnd-47",
+    "result": {
+      "value": "11.11",
+      "text": "11.11"
+    }
+  },
+  {
+    "id": "rnd-48",
+    "result": {
+      "value": "0.645",
+      "text": "0.65"
+    }
+  },
+  {
+    "id": "rnd-49",
+    "result": {
+      "value": "6.015",
+      "text": "6.02"
+    }
+  },
+  {
+    "id": "rnd-50",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "rnd-51",
+    "result": {
+      "value": "4.55",
+      "text": "4.55"
+    }
+  },
+  {
+    "id": "rnd-52",
+    "result": {
+      "value": "1.98",
+      "text": "1.98"
+    }
+  },
+  {
+    "id": "rnd-53",
+    "result": {
+      "value": "11.66",
+      "text": "11.66"
+    }
+  },
+  {
+    "id": "rnd-54",
+    "result": {
+      "value": "12.31",
+      "text": "12.31"
+    }
+  },
+  {
+    "id": "rnd-55",
+    "result": {
+      "value": "32.95",
+      "text": "32.95"
+    }
+  },
+  {
+    "id": "rnd-56",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "rnd-57",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "rnd-58",
+    "result": {
+      "value": "12.26",
+      "text": "12.26"
+    }
+  },
+  {
+    "id": "rnd-59",
+    "result": {
+      "value": "0.26",
+      "text": "0.26"
+    }
+  }
+]

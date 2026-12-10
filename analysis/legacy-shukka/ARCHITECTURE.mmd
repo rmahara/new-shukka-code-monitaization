@@ -1,0 +1,65 @@
+graph TD
+  subgraph APP["アプリ起動"]
+    D1["D1 Program / FrmMenu"]
+  end
+  subgraph BIZ["業務画面"]
+    D6["D6 マスタ保守<br/>FrmKeiyaku/FrmHaigo/FrmBin/HaigoHanei"]
+    D7["D7 出荷業務<br/>FrmYotei/FrmJisseki/FrmDokaju"]
+  end
+  subgraph RPT["帳票(任意サブシステム)"]
+    D9["D9 納入書<br/>NonyushoData/Layout/Print/Preview"]
+    D10["D10 単位量一覧<br/>TanniryoCalc/Joken/Layout/Print/Preview"]
+    D8["D8 ChohyoHojo"]
+  end
+  subgraph CORE["共通基盤 Common/"]
+    D2["D2 DbAccess / DbHojo"]
+    D3["D3 DbInit(+Iko/IkoKey/Sample)"]
+    D4["D4 画面共通<br/>GamenFont/GamenUtil/NyuryokuCheck/ComboList/CodeComboRendo"]
+    D5["D5 ShukkaKey/ZairyoKbn/Marume/Settei"]
+  end
+  subgraph DATA["SQLite shukka.db"]
+    M[("M_KEIYAKU / M_HAIGO / M_BIN / M_HAIGO_TANNI")]
+    T[("T_YOTEI / T_YOTEI_SHIJI / T_JISSEKI / T_DOKAJU")]
+    S[("M_SETTEI")]
+  end
+
+  D1 -->|"DbInit.Init"| D3
+  D1 -->|"OpenForm 3画面"| D6
+  D1 -->|"OpenForm 3画面"| D7
+  D1 -->|"OpenForm FrmTanniryoJoken"| D10
+  D1 --> D4
+  D7 -->|"FrmJisseki: FrmNonyushoPreview"| D9
+  D10 -->|"FrmTanniryoJoken: FrmTanniryoPreview"| D10
+  D9 --> D8
+  D10 --> D8
+  D9 -->|"TanniryoPrint.FONT_MEI 参照"| D10
+  D6 -->|"TanniryoCalc の静的メソッド呼び出し"| D10
+  D6 --> D4
+  D7 --> D4
+  D10 --> D4
+  D6 --> D2
+  D7 --> D2
+  D9 --> D2
+  D10 --> D2
+  D3 --> D2
+  D4 --> D2
+  D5 --> D2
+  D6 --> D5
+  D7 --> D5
+  D9 --> D5
+  D10 --> D5
+  D3 --> D5
+  D6 -->|"DbInit.YOSEKI_WARIMASHI_SHOKICHI 参照"| D3
+
+  D3 -.->|"DDL・移行・サンプル"| M
+  D3 -.-> T
+  D3 -.-> S
+  D6 -.->|"CRUD"| M
+  D7 -.->|"CRUD"| T
+  D7 -.->|"参照"| M
+  D9 -.->|"参照"| T
+  D9 -.->|"参照"| M
+  D10 -.->|"参照"| T
+  D10 -.->|"参照"| M
+  D5 -.->|"Settei"| S
+  D10 -.->|"判定基準 R/W"| S

@@ -1,0 +1,803 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="393" failures="0" errors="0" time="7.0505062">
+    <testsuite name="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" timestamp="2026-12-09T05:54:48.921Z" hostname="SD186W102024" tests="72" failures="0" errors="0" skipped="0" time="0.0446071">
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: nothing to complain about &gt; RULE-051 a blank grid and an empty list pass" time="0.0046568">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: nothing to complain about &gt; RULE-051 the tanni-ryo (配合表単位量) column is never checked, even with a long or odd-digit value" time="0.0009963">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 accepts ratio empty" time="0.000412">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 accepts ratio spaces only (IsHissu false)" time="0.0004364">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 accepts ratio 100 (upper bound inclusive)" time="0.0011869">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 accepts ratio 100.0" time="0.000577">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 accepts ratio 99.9" time="0.0003687">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 accepts ratio 0.1 (smallest with 1 decimal)" time="0.0056061">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 accepts ratio 1" time="0.0028071">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 accepts ratio 050 (3 integer digits with leading zero)" time="0.0004071">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 accepts ratio surrounding spaces" time="0.0002363">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 rejects ratio 0 with the material name of that row" time="0.0010118">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 rejects ratio 0.0 with the material name of that row" time="0.0002059">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 rejects ratio 100.1 with the material name of that row" time="0.0002601">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 rejects ratio 101 with the material name of that row" time="0.0014789">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 rejects ratio 1000 (4 integer digits) with the material name of that row" time="0.0002386">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 rejects ratio 2 decimals 10.25 with the material name of that row" time="0.0001769">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 rejects ratio minus with the material name of that row" time="0.0001459">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 rejects ratio letters with the material name of that row" time="0.0001392">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 rejects ratio full-width digits with the material name of that row" time="0.0002983">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 rejects ratio .5 with the material name of that row" time="0.0002532">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 rejects ratio 5. with the material name of that row" time="0.0001984">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 rejects ratio exponent with the material name of that row" time="0.000136">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 rejects ratio comma with the material name of that row" time="0.0002167">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; RULE-051 the message names the row&apos;s own material (ZAIRYO_MEI as shown)" time="0.000426">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; unchanged stored value is tolerated up to the digits it was shown with (GU:229-236) &gt; RULE-051 12.34 shown as 12.34 -&gt; ok (2 decimals tolerated)" time="0.000547">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; unchanged stored value is tolerated up to the digits it was shown with (GU:229-236) &gt; RULE-051 12.345 shown as 12.345 -&gt; ok (3 decimals tolerated)" time="0.0002399">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; unchanged stored value is tolerated up to the digits it was shown with (GU:229-236) &gt; RULE-051 12.3456 shown as 12.3456 -&gt; ok" time="0.0001886">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; unchanged stored value is tolerated up to the digits it was shown with (GU:229-236) &gt; RULE-051 the same text with surrounding spaces still equals the shown text (compared Trim-ed)" time="0.0002197">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; unchanged stored value is tolerated up to the digits it was shown with (GU:229-236) &gt; RULE-051 12.34 but shown as 12.3 -&gt; changed, 1 decimal only" time="0.0013455">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; unchanged stored value is tolerated up to the digits it was shown with (GU:229-236) &gt; RULE-051 12.34 but shown as &apos;&apos; -&gt; changed (empty Tag is never &apos;unchanged&apos;)" time="0.0001492">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; unchanged stored value is tolerated up to the digits it was shown with (GU:229-236) &gt; RULE-051 12.340 vs shown 12.34 -&gt; the TEXT differs, so not tolerated" time="0.0001474">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; unchanged stored value is tolerated up to the digits it was shown with (GU:229-236) &gt; RULE-051 1234.5 shown as 1234.5 -&gt; integer digits are never relaxed" time="0.0002252">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; unchanged stored value is tolerated up to the digits it was shown with (GU:229-236) &gt; RULE-051 150.5 shown as 150.5 -&gt; tolerated digits but still above 100" time="0.0003506">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: ratio (F:565-577, ratio digits: 3 integer, 1 decimal, 0 &lt; v &lt;= 100) &gt; unchanged stored value is tolerated up to the digits it was shown with (GU:229-236) &gt; RULE-051 0.00 shown as 0.00 -&gt; tolerated digits but not &gt; 0" time="0.0001952">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 accepts quantity empty" time="0.0002078">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 accepts quantity spaces only" time="0.0001081">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 accepts quantity 0" time="0.0002253">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 accepts quantity 99999 (5 digits)" time="0.0002763">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 accepts quantity 00001 (5 digits with zeros)" time="0.0002181">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 accepts quantity surrounding spaces" time="0.0002282">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 accepts quantity keta 1: 172.5" time="0.0003547">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 accepts quantity keta 1: 99999.9" time="0.0002856">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 accepts quantity keta 1: whole number 172" time="0.0006065">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 accepts quantity keta 2: 1.25" time="0.000247">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 accepts quantity keta 2: 1.5" time="0.0002351">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 rejects quantity keta 0: 6 digits" time="0.0004116">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 rejects quantity keta 0: a decimal point is not allowed" time="0.0001461">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 rejects quantity keta 0: trailing point" time="0.0001268">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 rejects quantity keta 0: minus" time="0.0022526">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 rejects quantity keta 0: thousands comma" time="0.0002059">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 rejects quantity keta 0: full-width" time="0.0001933">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 rejects quantity keta 1: 2 decimals" time="0.0001371">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 rejects quantity keta 1: 6 integer digits" time="0.0001234">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 rejects quantity keta 1: no integer part" time="0.0002412">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 rejects quantity keta 2: 3 decimals" time="0.0001823">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 rejects quantity keta 2: letters" time="0.0001555">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 message wording: keta 0 -&gt; &apos;…の単位量は5 桁以内の整数で入力してください。&apos; (no space before 5, one before 桁)" time="0.0003297">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; RULE-051 message wording: keta 1 -&gt; &apos;…の単位量は整数 5 桁、小数 1 桁以内の数値で入力してください。&apos;" time="0.0001769">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; unchanged stored value is tolerated up to the digits it was shown with &gt; RULE-051 keta 1 bin, 172.55 shown as 172.55 -&gt; ok" time="0.0002236">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; unchanged stored value is tolerated up to the digits it was shown with &gt; RULE-051 keta 1 bin, 172.55 shown as 172.5 -&gt; changed, error" time="0.0001435">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; unchanged stored value is tolerated up to the digits it was shown with &gt; RULE-051 keta 0 bin, 12.5 shown as 12.5 -&gt; ok" time="0.0001876">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; unchanged stored value is tolerated up to the digits it was shown with &gt; RULE-051 keta 0 bin, 12.5 shown as 12 -&gt; changed, error" time="0.0017122">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; unchanged stored value is tolerated up to the digits it was shown with &gt; RULE-051 keta 2 bin, 1.255 shown as 1.255 -&gt; ok" time="0.0002307">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; unchanged stored value is tolerated up to the digits it was shown with &gt; RULE-051 keta 0 bin, 123456 shown as 123456 -&gt; integer digits are never relaxed" time="0.0001584">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; unchanged stored value is tolerated up to the digits it was shown with &gt; RULE-051 keta 1 bin, 172.55 shown as &apos;&apos; -&gt; changed (empty shown text)" time="0.0001401">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: quantity (F:548-558, 5 integer digits, decimals = bin KEIRYO_KETA) &gt; unchanged stored value is tolerated up to the digits it was shown with &gt; RULE-051 keta 1 bin, &apos; 172.55 &apos; vs shown 172.55 -&gt; equal after Trim, ok" time="0.0001512">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: order and first error (F:520-529, F:543-558) &gt; RULE-051 within a row the ratio is checked before the quantity" time="0.0002658">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: order and first error (F:520-529, F:543-558) &gt; RULE-051 rows are checked from the first; an earlier row&apos;s quantity error beats a later row&apos;s ratio error" time="0.0004883">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: order and first error (F:520-529, F:543-558) &gt; RULE-051 the scan stops at the first error: bin 4&apos;s quantity is reported, not bin 5&apos;s ratio nor bin 13&apos;s quantity" time="0.0002504">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: order and first error (F:520-529, F:543-558) &gt; RULE-051 `row` is the position in the array, not the bin number" time="0.0001988">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/checkMeisai.test.ts" name="checkMeisai: order and first error (F:520-529, F:543-558) &gt; RULE-051 the check does not mutate the rows it is given" time="0.0002454">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" timestamp="2026-12-09T05:54:48.945Z" hostname="SD186W102024" tests="45" failures="0" errors="0" skipped="0" time="1.5786553">
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: result rows (F:636-645, HH:55-129 as used by F:616-630) &gt; RULE-003 full A04163-like input: tanni and retsu names for every filled bin, everything else untouched" time="0.0659527">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: result rows (F:636-645, HH:55-129 as used by F:616-630) &gt; RULE-003 101 split 50/50 -&gt; 50.5 rounds UP to 51, last bin takes the rest 50" time="0.0450835">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: result rows (F:636-645, HH:55-129 as used by F:616-630) &gt; RULE-003 5 split 50/50 -&gt; 2.5 rounds to 3 (away from zero, not banker&apos;s), last bin 2" time="0.0364233">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: result rows (F:636-645, HH:55-129 as used by F:616-630) &gt; RULE-003 100 split 33.3/33.3/33.4 -&gt; 33, 33 and the remainder 34" time="0.040335">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: result rows (F:636-645, HH:55-129 as used by F:616-630) &gt; RULE-003 a single ratio bin of 100 gets the whole total" time="0.0408859">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: result rows (F:636-645, HH:55-129 as used by F:616-630) &gt; RULE-003 a ratio-less bin&apos;s quantity counts in the total but gets no tanni itself (total 100: 50 / 50 / blank)" time="0.0343161">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: result rows (F:636-645, HH:55-129 as used by F:616-630) &gt; RULE-003 a kind without any ratio copies the entered quantities" time="0.032871">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: result rows (F:636-645, HH:55-129 as used by F:616-630) &gt; RULE-003 a zero quantity is a value, not blank: copied as &apos;0&apos;" time="0.0440126">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: result rows (F:636-645, HH:55-129 as used by F:616-630) &gt; RULE-003 water keta 1: &apos;172&apos; -&gt; &apos;172.0&apos;" time="0.0530984">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: result rows (F:636-645, HH:55-129 as used by F:616-630) &gt; RULE-003 AE keta 2: &apos;3.2&apos; -&gt; &apos;3.20&apos;" time="0.0408446">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: result rows (F:636-645, HH:55-129 as used by F:616-630) &gt; RULE-003 a tolerated stored value keeps its extra decimals: water 172.55 (hyoji = same text) -&gt; &apos;172.55&apos;, not rounded" time="0.0306592">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: result rows (F:636-645, HH:55-129 as used by F:616-630) &gt; RULE-003 every quantity blank -&gt; every tanni blank, even when ratios or old tanni values are present (HH:57-61)" time="0.0287846">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: result rows (F:636-645, HH:55-129 as used by F:616-630) &gt; RULE-003 a kind with ratios but no quantities is blanked while another kind has quantities; its ratio sum is not looked at (HH:91-99)" time="0.0327">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: result rows (F:636-645, HH:55-129 as used by F:616-630) &gt; RULE-003 digits come from each row&apos;s own bin: bin 1 (keta 1) and bin 2 (keta 0) in one kind, total 100.3 split 50/50 -&gt; &apos;50.2&apos; and &apos;50.1&apos;" time="0.0018231">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: result rows (F:636-645, HH:55-129 as used by F:616-630) &gt; RULE-003 hiritsu, haigoRyo, hyoji and the order / number of rows are returned unchanged; the input array is not mutated" time="0.0273391">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: result rows (F:636-645, HH:55-129 as used by F:616-630) &gt; RULE-003 an empty row list gives an empty result without error" time="0.029736">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: result rows (F:636-645, HH:55-129 as used by F:616-630) &gt; RULE-003 the DB is never written (M_BIN, M_HAIGO, M_HAIGO_TANNI, T_JISSEKI, T_YOTEI identical before and after)" time="0.0337457">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: 配合表の列 names are recomputed from M_BIN and the NEW tanni values (F:474-490, 636-645, TC:122-149) &gt; RULE-003 names that the input rows carry are ignored and replaced (stale names disappear, bins without a result get &apos;&apos;)" time="0.026704">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: 配合表の列 names are recomputed from M_BIN and the NEW tanni values (F:474-490, 636-645, TC:122-149) &gt; RULE-003 a bin with SHIYO_FLG = 0 in M_BIN takes no column: bins 4, 5(unused), 6 -&gt; 細骨材①, &apos;&apos;, 細骨材②" time="0.0255831">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: 配合表の列 names are recomputed from M_BIN and the NEW tanni values (F:474-490, 636-645, TC:122-149) &gt; RULE-003 a bin number that M_BIN does not have gets no column name but still gets its tanni" time="0.0280377">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: 配合表の列 names are recomputed from M_BIN and the NEW tanni values (F:474-490, 636-645, TC:122-149) &gt; RULE-003 a second cement bin overflows the single cement column: 8 -&gt; セメント, 14 -&gt; &apos;&apos;" time="0.0305587">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: 配合表の列 names are recomputed from M_BIN and the NEW tanni values (F:474-490, 636-645, TC:122-149) &gt; RULE-003 a row whose result is blank (ratio-only bin in a kind with a total) gets no column name" time="0.0269003">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: errors (F:520-529 via KeisanHanei F:620-629, HH:101-106) -&gt; { ok: false, error: { message, field: &apos;meisai&apos; } } &gt; RULE-051 a row error is returned as is, with the material name of that row" time="0.055071">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: errors (F:520-529 via KeisanHanei F:620-629, HH:101-106) -&gt; { ok: false, error: { message, field: &apos;meisai&apos; } } &gt; RULE-051 all rows are checked before any calculation: a bad LAST row beats a ratio-sum error of an earlier kind" time="0.0279832">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: errors (F:520-529 via KeisanHanei F:620-629, HH:101-106) -&gt; { ok: false, error: { message, field: &apos;meisai&apos; } } &gt; RULE-051 unchanged stored values with extra decimals pass the row check on the reflect path as well" time="0.0314859">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: errors (F:520-529 via KeisanHanei F:620-629, HH:101-106) -&gt; { ok: false, error: { message, field: &apos;meisai&apos; } } &gt; RULE-003 ratio total is not 100: 40 + 35 = 75" time="0.0319886">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: errors (F:520-529 via KeisanHanei F:620-629, HH:101-106) -&gt; { ok: false, error: { message, field: &apos;meisai&apos; } } &gt; RULE-003 ratio total is not 100: 60.5 + 40 = 100.5 (printed with &apos;0.#&apos;)" time="0.0345438">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: errors (F:520-529 via KeisanHanei F:620-629, HH:101-106) -&gt; { ok: false, error: { message, field: &apos;meisai&apos; } } &gt; RULE-003 ratio total is not 100: 50 + 49.9 = 99.9" time="0.0337721">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: errors (F:520-529 via KeisanHanei F:620-629, HH:101-106) -&gt; { ok: false, error: { message, field: &apos;meisai&apos; } } &gt; RULE-003 ratio total is not 100: a lone ratio of 40 (the kind has a quantity)" time="0.0375308">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: errors (F:520-529 via KeisanHanei F:620-629, HH:101-106) -&gt; { ok: false, error: { message, field: &apos;meisai&apos; } } &gt; RULE-003 ratio total is not 100: coarse aggregate 10 -&gt; 粗骨材" time="0.0318097">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: errors (F:520-529 via KeisanHanei F:620-629, HH:101-106) -&gt; { ok: false, error: { message, field: &apos;meisai&apos; } } &gt; RULE-003 ratio total is not 100: admixture 50 + 40 -&gt; 混和剤" time="0.0326302">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: errors (F:520-529 via KeisanHanei F:620-629, HH:101-106) -&gt; { ok: false, error: { message, field: &apos;meisai&apos; } } &gt; RULE-003 kinds are examined in ascending kind number: 細骨材(4) is reported before 粗骨材(5) although bin 1 (粗骨材) is the first row" time="0.0320723">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: confirmation message (RULE-052; F:662-685, HH:34-48) &gt; RULE-052 two flagged rows are listed with the grid&apos;s 配合表の列 names, joined by &apos;、&apos;; the result is still returned" time="0.0328548">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: confirmation message (RULE-052; F:662-685, HH:34-48) &gt; RULE-052 a row without a 配合表の列 name is listed by its material name" time="0.0363398">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: confirmation message (RULE-052; F:662-685, HH:34-48) &gt; RULE-052 the name is the one the grid shows NOW (F:673), not the one recomputed for the new result" time="0.0378588">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: confirmation message (RULE-052; F:662-685, HH:34-48) &gt; RULE-052 nothing is flagged when the shown tanni already equals the result (51 / 50)" time="0.0367537">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: confirmation message (RULE-052; F:662-685, HH:34-48) &gt; RULE-052 not flagged when the result equals the entered quantity even though it differs from the shown tanni (302 vs shown 300)" time="0.04601">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: confirmation message (RULE-052; F:662-685, HH:34-48) &gt; RULE-052 not flagged when the shown tanni is blank (a new mix)" time="0.0319423">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: confirmation message (RULE-052; F:662-685, HH:34-48) &gt; RULE-052 numeric comparison, not text: shown &apos;337.0&apos; equals the result 337 -&gt; not flagged" time="0.0306818">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: confirmation message (RULE-052; F:662-685, HH:34-48) &gt; RULE-052 a result that becomes blank is written &apos;空欄&apos; (bin 6 has a quantity but no ratio in a kind that has ratios; shown 40)" time="0.0285994">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: confirmation message (RULE-052; F:662-685, HH:34-48) &gt; RULE-052 numbers use the bin&apos;s decimals (AE keta 2: 1.5 -&gt; &apos;1.50&apos;), and more decimals when the shown value has them (1.505 stays &apos;1.505&apos;)" time="0.0582328">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: confirmation message (RULE-052; F:662-685, HH:34-48) &gt; at most 3 rows are listed; &apos; など&apos; (leading space) only when there are MORE than 3 (F:648, 677) &gt; RULE-052 exactly 3 flagged rows -&gt; no &apos;など&apos;" time="0.0306861">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: confirmation message (RULE-052; F:662-685, HH:34-48) &gt; at most 3 rows are listed; &apos; など&apos; (leading space) only when there are MORE than 3 (F:648, 677) &gt; RULE-052 4 flagged rows -&gt; the first 3 in row order plus &apos; など&apos;" time="0.0387326">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: confirmation message (RULE-052; F:662-685, HH:34-48) &gt; at most 3 rows are listed; &apos; など&apos; (leading space) only when there are MORE than 3 (F:648, 677) &gt; RULE-052 5 flagged rows -&gt; still the first 3 plus &apos; など&apos;" time="0.0318906">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts" name="haneiTekiyo: confirmation message (RULE-052; F:662-685, HH:34-48) &gt; RULE-052 the whole text, once: &apos;配合表単位量が変わる行があります（…）。反映しますか？&apos; with full-width parentheses and &apos;？&apos;" time="0.0293064">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" timestamp="2026-12-09T05:54:48.956Z" hostname="SD186W102024" tests="31" failures="0" errors="0" skipped="0" time="0.5762633">
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getHaigoIchiran (FD:38-44, F:299-308) &gt; RULE-111 sample data: five mixes, ordered by HAIGO_NO, numbers as text, warimashi 0.000, saikotsuzai 0.0" time="0.0598769">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getHaigoIchiran (FD:38-44, F:299-308) &gt; RULE-111 an empty M_HAIGO gives an empty list" time="0.0046504">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getHaigoIchiran (FD:38-44, F:299-308) &gt; RULE-111 order is plain TEXT ascending (binary): &apos;-1&apos; &lt; &apos;10&apos; &lt; &apos;2&apos; &lt; &apos;A1&apos; &lt; &apos;B&apos; &lt; &apos;a1&apos; (no collation in the SQL, FD:43)" time="0.0047597">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getHaigoIchiran (FD:38-44, F:299-308) &gt; RULE-111 NULL integers / decimals / strings are shown as empty text (ToStr, ToDecimal -&gt; null -&gt; &apos;&apos;, F:301-308)" time="0.0025345">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getHaigoIchiran (FD:38-44, F:299-308) &gt; RULE-111 stored &apos;&apos; for the decimal columns is also empty (ToDecimal treats &apos;&apos; as null, DA:219)" time="0.0019554">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getHaigoIchiran (FD:38-44, F:299-308) &gt; RULE-111 stored yosekiWarimashi &apos;1.5&apos; is shown with 3 decimals &apos;1.500&apos; (NC:140-143, keta 3)" time="0.0029167">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getHaigoIchiran (FD:38-44, F:299-308) &gt; RULE-111 stored yosekiWarimashi &apos;1&apos; is shown with 3 decimals &apos;1.000&apos; (NC:140-143, keta 3)" time="0.001542">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getHaigoIchiran (FD:38-44, F:299-308) &gt; RULE-111 stored yosekiWarimashi &apos;0.5&apos; is shown with 3 decimals &apos;0.500&apos; (NC:140-143, keta 3)" time="0.0011874">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getHaigoIchiran (FD:38-44, F:299-308) &gt; RULE-111 stored yosekiWarimashi &apos;1.015&apos; is shown with 3 decimals &apos;1.015&apos; (NC:140-143, keta 3)" time="0.0020304">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getHaigoIchiran (FD:38-44, F:299-308) &gt; RULE-111 stored yosekiWarimashi &apos;9.999&apos; is shown with 3 decimals &apos;9.999&apos; (NC:140-143, keta 3)" time="0.0014336">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getHaigoIchiran (FD:38-44, F:299-308) &gt; RULE-111 stored saikotsuzai &apos;47&apos; is shown with 1 decimal &apos;47.0&apos;" time="0.0013593">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getHaigoIchiran (FD:38-44, F:299-308) &gt; RULE-111 stored saikotsuzai &apos;47.5&apos; is shown with 1 decimal &apos;47.5&apos;" time="0.0011013">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getHaigoIchiran (FD:38-44, F:299-308) &gt; RULE-111 stored saikotsuzai &apos;0&apos; is shown with 1 decimal &apos;0.0&apos;" time="0.0012223">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getHaigoIchiran (FD:38-44, F:299-308) &gt; RULE-111 stored saikotsuzai &apos;100&apos; is shown with 1 decimal &apos;100.0&apos;" time="0.0010836">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getHaigoIchiran (FD:38-44, F:299-308) &gt; RULE-111 stored saikotsuzai &apos;46.50&apos; is shown with 1 decimal &apos;46.5&apos;" time="0.0013412">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getHaigoIchiran (FD:38-44, F:299-308) &gt; RULE-111 stored integers 0 and 007 are shown as &apos;0&apos; and &apos;7&apos; (INTEGER columns)" time="0.0016583">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getHaigoIchiran (FD:38-44, F:299-308) &gt; RULE-111 free text is returned as stored (no trimming on read)" time="0.0012728">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getMeisai on the sample data (FD:56-66, F:459-513) &gt; RULE-109 A04163: all 13 in-use bins in bin order with the hand-derived display strings, retsu names and hyoji = shown values" time="0.0401248">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getMeisai on the sample data (FD:56-66, F:459-513) &gt; RULE-109 A05301 (spot rows): ratio-less G1 940 is the only coarse bin -&gt; 粗骨材①; S1/S3 60/40 -&gt; 細骨材①/②; bin 5 stays blank" time="0.0393908">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getMeisai on the sample data (FD:56-66, F:459-513) &gt; RULE-109 A01808 (spot rows): fine aggregate S2/S3 by hand (no ratio), coarse G2/G3 by ratio 60/40 -&gt; 粗骨材①/②, G1 blank" time="0.0369168">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getMeisai on the sample data (FD:56-66, F:459-513) &gt; RULE-109 &apos;&apos; (new mix) gives the 13 in-use bins with every value, retsu name and hyoji empty" time="0.0396874">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getMeisai on the sample data (FD:56-66, F:459-513) &gt; RULE-109 an unregistered mix number behaves like &apos;&apos; (LEFT JOIN finds nothing)" time="0.0698231">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getMeisai on the sample data (FD:56-66, F:459-513) &gt; RULE-109 no bins in M_BIN -&gt; no rows" time="0.0015819">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getMeisai: which bins and which digits (FD:58-64, AddGyo F:496-513, GU:215-220) &gt; RULE-109 bins with SHIYO_FLG = 0 are not listed, even when the mix has a row for them (the row is only removed at save)" time="0.0460722">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getMeisai: which bins and which digits (FD:58-64, AddGyo F:496-513, GU:215-220) &gt; RULE-109 rows come in BIN_NO order whatever the insertion order, and NULL BIN_KIGO / ZAIRYO_MEI are shown as &apos;&apos;" time="0.002858">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getMeisai: which bins and which digits (FD:58-64, AddGyo F:496-513, GU:215-220) &gt; RULE-051 a stored quantity with more decimals than the bin&apos;s KEIRYO_KETA keeps them (water keta 1, stored 12.345 -&gt; &apos;12.345&apos;, not rounded)" time="0.0513501">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getMeisai: which bins and which digits (FD:58-64, AddGyo F:496-513, GU:215-220) &gt; RULE-051 trailing zeros do not count as real decimals: stored &apos;172.50&apos; on keta 1 -&gt; &apos;172.5&apos;; stored &apos;5&apos; on keta 2 -&gt; &apos;5.00&apos;" time="0.0314854">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getMeisai: which bins and which digits (FD:58-64, AddGyo F:496-513, GU:215-220) &gt; RULE-051 ratio: stored &apos;55&apos; -&gt; &apos;55.0&apos;; &apos;33.30&apos; -&gt; &apos;33.3&apos;; &apos;12.34&apos; (more than 1 decimal) -&gt; &apos;12.34&apos;; &apos;0.5&apos; -&gt; &apos;0.5&apos;" time="0.0313956">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getMeisai: which bins and which digits (FD:58-64, AddGyo F:496-513, GU:215-220) &gt; RULE-109 a stored &apos;&apos; (empty text, not NULL) is shown as empty and does not count as a tanni value for the retsu name" time="0.0301902">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getMeisai: which bins and which digits (FD:58-64, AddGyo F:496-513, GU:215-220) &gt; RULE-109 retsu names only for bins that have a tanni value: a row with only HAIGO_RYO or only a ratio gets no name" time="0.0316191">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/ichiran.test.ts" name="getMeisai: which bins and which digits (FD:58-64, AddGyo F:496-513, GU:215-220) &gt; RULE-109 retsu names: a second cement bin beyond the single cement column gets no name (overflow, TC:140-143)" time="0.0282643">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" timestamp="2026-12-09T05:54:48.964Z" hostname="SD186W102024" tests="41" failures="0" errors="0" skipped="0" time="1.4438719">
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="sample data preconditions (hand count above) &gt; RULE-107 the sample DB has the hand-counted rows per mix in M_HAIGO_TANNI (39), T_YOTEI (15) and T_JISSEKI (36)" time="0.0632096">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: nothing selected / not registered (F:194-199) &gt; RULE-107 empty -&gt; &apos;削除する配合を一覧から選んでください。&apos; focused on the list" time="0.0404585">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: nothing selected / not registered (F:194-199) &gt; RULE-107 spaces only -&gt; &apos;削除する配合を一覧から選んでください。&apos; focused on the list" time="0.035392">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: nothing selected / not registered (F:194-199) &gt; RULE-107 U+3000 only -&gt; &apos;削除する配合を一覧から選んでください。&apos; focused on the list" time="0.0415024">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: nothing selected / not registered (F:194-199) &gt; RULE-107 tab / newline only -&gt; &apos;削除する配合を一覧から選んでください。&apos; focused on the list" time="0.0380622">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: nothing selected / not registered (F:194-199) &gt; RULE-107 a number nobody owns -&gt; &apos;削除する配合を一覧から選んでください。&apos; focused on the list" time="0.033863">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: nothing selected / not registered (F:194-199) &gt; RULE-107 wrong case of an existing number (exact match) -&gt; &apos;削除する配合を一覧から選んでください。&apos; focused on the list" time="0.0363284">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: nothing selected / not registered (F:194-199) &gt; RULE-107 a prefix of an existing number -&gt; &apos;削除する配合を一覧から選んでください。&apos; focused on the list" time="0.0394068">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: nothing selected / not registered (F:194-199) &gt; RULE-107 the select test comes before the usage guard: a mix that is only referenced (no M_HAIGO row) gets the select message" time="0.0462935">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: usage guard on the sample data (FD:205-219) &gt; RULE-042 sample mix A01808 is used by results -&gt; refused with its hand-counted result count, focus none" time="0.0489333">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: usage guard on the sample data (FD:205-219) &gt; RULE-042 sample mix A02418 is used by results -&gt; refused with its hand-counted result count, focus none" time="0.0343963">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: usage guard on the sample data (FD:205-219) &gt; RULE-042 sample mix A04163 is used by results -&gt; refused with its hand-counted result count, focus none" time="0.0301265">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: usage guard on the sample data (FD:205-219) &gt; RULE-042 sample mix A05301 is used by results -&gt; refused with its hand-counted result count, focus none" time="0.0284476">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: usage guard on the sample data (FD:205-219) &gt; RULE-042 sample mix B02418 is used by results -&gt; refused with its hand-counted result count, focus none" time="0.0282349">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: usage guard on the sample data (FD:205-219) &gt; RULE-042 literal text for A04163: &apos;この配合は出荷実績（8 件）で使われているため、削除できません。&apos; (full-width brackets, one space before 件)" time="0.0326907">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: usage guard on the sample data (FD:205-219) &gt; RULE-042 A04163 is also in 3 plans, but only the FIRST reason (results) is reported" time="0.0403005">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: usage guard on the sample data (FD:205-219) &gt; RULE-042 sample mix A01808 with its results removed -&gt; refused by its hand-counted plans" time="0.0278076">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: usage guard on the sample data (FD:205-219) &gt; RULE-042 sample mix A02418 with its results removed -&gt; refused by its hand-counted plans" time="0.0270805">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: usage guard on the sample data (FD:205-219) &gt; RULE-042 sample mix A04163 with its results removed -&gt; refused by its hand-counted plans" time="0.0274378">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: usage guard on the sample data (FD:205-219) &gt; RULE-042 sample mix A05301 with its results removed -&gt; refused by its hand-counted plans" time="0.0290972">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: usage guard on the sample data (FD:205-219) &gt; RULE-042 sample mix B02418 with its results removed -&gt; refused by its hand-counted plans" time="0.0280091">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: usage guard on the sample data (FD:205-219) &gt; RULE-042 literal text for B02418 after removing its results: &apos;この配合は出荷予定（2 件）で使われているため、削除できません。&apos;" time="0.0270223">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: usage guard on the sample data (FD:205-219) &gt; RULE-042 results of OTHER mixes do not block: removing the results of A04163 only does not help A02418" time="0.0303378">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: usage guard on the sample data (FD:205-219) &gt; RULE-042 the number is Trim-ed: &apos; A04163 &apos; is A04163" time="0.0316768">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: usage guard on the sample data (FD:205-219) &gt; RULE-042 a single result or a single plan is enough (&gt;= 1): counts print as 1" time="0.0386899">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: deletable mixes and the confirmation text (F:206, 441-450) &gt; RULE-107 sample mix A01808 once it has neither results nor plans -&gt; ok with its hand-counted tanni count in the text" time="0.0340555">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: deletable mixes and the confirmation text (F:206, 441-450) &gt; RULE-107 sample mix A02418 once it has neither results nor plans -&gt; ok with its hand-counted tanni count in the text" time="0.0330983">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: deletable mixes and the confirmation text (F:206, 441-450) &gt; RULE-107 sample mix A04163 once it has neither results nor plans -&gt; ok with its hand-counted tanni count in the text" time="0.03361">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: deletable mixes and the confirmation text (F:206, 441-450) &gt; RULE-107 sample mix A05301 once it has neither results nor plans -&gt; ok with its hand-counted tanni count in the text" time="0.0299649">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: deletable mixes and the confirmation text (F:206, 441-450) &gt; RULE-107 sample mix B02418 once it has neither results nor plans -&gt; ok with its hand-counted tanni count in the text" time="0.0342804">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: deletable mixes and the confirmation text (F:206, 441-450) &gt; RULE-107 literal text with the tanni line (A04163, 9 rows after clearing the guards)" time="0.0343537">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: deletable mixes and the confirmation text (F:206, 441-450) &gt; RULE-107 a mix without unit-quantity rows: the middle line is left out" time="0.0324322">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: deletable mixes and the confirmation text (F:206, 441-450) &gt; RULE-107 the count is every M_HAIGO_TANNI row of the mix, including rows of unused bins and of bins M_BIN does not have" time="0.0421343">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: deletable mixes and the confirmation text (F:206, 441-450) &gt; RULE-107 the returned haigoNo is the trimmed number, and the existing-number test does not depend on any &apos;new state&apos; (the API has none: F:195 ignores _isShinki)" time="0.0302907">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="checkSakujoHaigo: deletable mixes and the confirmation text (F:206, 441-450) &gt; RULE-107 checking never writes" time="0.0397181">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="deleteHaigo (RULE-042 / RULE-107; FD:225-232) &gt; RULE-107 deletes the M_HAIGO row and ALL its M_HAIGO_TANNI rows; other mixes, results and plans are untouched" time="0.0462088">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="deleteHaigo (RULE-042 / RULE-107; FD:225-232) &gt; RULE-042 the match is exact: deleting &apos;N001&apos; leaves &apos;N0010&apos; alone" time="0.0347052">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="deleteHaigo (RULE-042 / RULE-107; FD:225-232) &gt; RULE-042 the delete does not re-check the guard: A04163 (8 results, 3 plans) is removed with its 9 tanni rows when called directly; results and plans stay" time="0.0313988">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="deleteHaigo (RULE-042 / RULE-107; FD:225-232) &gt; RULE-042 deleting a number that does not exist changes nothing and does not throw" time="0.0326309">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="deleteHaigo (RULE-042 / RULE-107; FD:225-232) &gt; RULE-107 after a full delete the list no longer shows the mix and a second check says &apos;select from the list&apos;" time="0.0351471">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts" name="deleteHaigo (RULE-042 / RULE-107; FD:225-232) &gt; RULE-107 end to end on the sample: clear guards of A01808, check, delete -&gt; 4 mixes and 32 tanni rows remain" time="0.0318534">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" timestamp="2026-12-09T05:54:48.973Z" hostname="SD186W102024" tests="48" failures="0" errors="0" skipped="0" time="1.7456233">
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 stores every field in its source-derived form and returns the trimmed number" time="0.0686121">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 blank optional boxes: integers and the decimal ratio become NULL; the two free-text boxes become &apos;&apos; (not NULL)" time="0.0420188">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 yosekiWarimashi &apos;1.015&apos; is stored as the text &apos;1.015&apos; (scale kept)" time="0.0390907">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 yosekiWarimashi &apos;1&apos; is stored as the text &apos;1&apos; (scale kept)" time="0.0415929">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 yosekiWarimashi &apos;1.100&apos; is stored as the text &apos;1.100&apos; (scale kept)" time="0.0375451">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 yosekiWarimashi &apos; 0.5 &apos; is stored as the text &apos;0.5&apos; (scale kept)" time="0.0334305">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 yosekiWarimashi &apos;9.999&apos; is stored as the text &apos;9.999&apos; (scale kept)" time="0.0357238">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 yosekiWarimashi &apos;1.0&apos; is stored as the text &apos;1.0&apos; (scale kept)" time="0.0526655">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 yosekiWarimashi &apos;0.001&apos; is stored as the text &apos;0.001&apos; (scale kept)" time="0.0601212">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 saikotsuzaiRitsu &apos;47.0&apos; is stored as &quot;47.0&quot; (leading zeros dropped, scale kept, blank -&gt; NULL)" time="0.0325741">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 saikotsuzaiRitsu &apos;047&apos; is stored as &quot;47&quot; (leading zeros dropped, scale kept, blank -&gt; NULL)" time="0.0320003">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 saikotsuzaiRitsu &apos;050.5&apos; is stored as &quot;50.5&quot; (leading zeros dropped, scale kept, blank -&gt; NULL)" time="0.0304587">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 saikotsuzaiRitsu &apos;0&apos; is stored as &quot;0&quot; (leading zeros dropped, scale kept, blank -&gt; NULL)" time="0.0330813">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 saikotsuzaiRitsu &apos;0.0&apos; is stored as &quot;0.0&quot; (leading zeros dropped, scale kept, blank -&gt; NULL)" time="0.0292312">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 saikotsuzaiRitsu &apos;100&apos; is stored as &quot;100&quot; (leading zeros dropped, scale kept, blank -&gt; NULL)" time="0.0303588">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 saikotsuzaiRitsu &apos;100.0&apos; is stored as &quot;100.0&quot; (leading zeros dropped, scale kept, blank -&gt; NULL)" time="0.0309524">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 saikotsuzaiRitsu &apos;  12.3 &apos; is stored as &quot;12.3&quot; (leading zeros dropped, scale kept, blank -&gt; NULL)" time="0.0319292">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 saikotsuzaiRitsu &apos;&apos; is stored as null (leading zeros dropped, scale kept, blank -&gt; NULL)" time="0.0281622">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 saikotsuzaiRitsu &apos;   &apos; is stored as null (leading zeros dropped, scale kept, blank -&gt; NULL)" time="0.0284815">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 integer boxes: &apos;007&apos; is stored as the INTEGER 7" time="0.0337259">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 integer boxes: &apos;0&apos; is stored as the INTEGER 0" time="0.0284527">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 integer boxes: &apos;999&apos; is stored as the INTEGER 999" time="0.0307162">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 integer boxes: &apos;000&apos; is stored as the INTEGER 0" time="0.0338505">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 integer boxes: &apos; 12 &apos; is stored as the INTEGER 12" time="0.0330066">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 integer boxes: &apos;&apos; is stored as the INTEGER null" time="0.0350212">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 integer boxes: &apos;  &apos; is stored as the INTEGER null" time="0.0367501">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO row, new mix (INSERT; FD:121-136) &gt; RULE-111 a new mix with an all-blank grid stores no M_HAIGO_TANNI rows" time="0.0357792">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: new versus update (RULE-111, RULE-050; FD:115-127) &gt; RULE-050 new state + an existing number -&gt; { ok: false } on haigoNo and NOTHING changes (header and unit quantities)" time="0.0432628">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: new versus update (RULE-111, RULE-050; FD:115-127) &gt; RULE-111 update state on an existing mix -&gt; UPDATE of every header column; other mixes and their quantities are untouched" time="0.038093">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: new versus update (RULE-111, RULE-050; FD:115-127) &gt; RULE-111 update state with a number that is not registered inserts it (the state decides, not the existence)" time="0.0347888">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: new versus update (RULE-111, RULE-050; FD:115-127) &gt; RULE-111 update state with &apos; A04163 &apos; updates A04163 and keeps the key trimmed" time="0.0345612">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: refusals change nothing (checks re-run in the order of F:157-172; RULE-116) &gt; RULE-049 invalid header (update state) -&gt; its error, nothing written (header change and the grid are both discarded)" time="0.0368988">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: refusals change nothing (checks re-run in the order of F:157-172; RULE-116) &gt; RULE-050 header error beats the duplicate error" time="0.0358854">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: refusals change nothing (checks re-run in the order of F:157-172; RULE-116) &gt; RULE-051 a bad grid row -&gt; field &apos;meisai&apos;, the header change is not applied either" time="0.0517842">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: refusals change nothing (checks re-run in the order of F:157-172; RULE-116) &gt; RULE-043 entered quantity not reflected -&gt; &apos;hanei&apos; error, nothing written" time="0.0639231">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: refusals change nothing (checks re-run in the order of F:157-172; RULE-116) &gt; RULE-048 blanking a stored tanni of a mix with results -&gt; &apos;hanei&apos; error with the count, nothing written" time="0.0322514">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO_TANNI rows (RULE-109; SaveTanni FD:149-169) &gt; RULE-109 saving the rows exactly as displayed rewrites A04163&apos;s 9 rows; ratios gain their &apos;.0&apos; (grid text &apos;55.0&apos; is stored &apos;55.0&apos;); other mixes untouched" time="0.0321601">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO_TANNI rows (RULE-109; SaveTanni FD:149-169) &gt; RULE-109 rows of a bin that is no longer in use (SHIYO_FLG = 0) are deleted for THIS mix only" time="0.0315713">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO_TANNI rows (RULE-109; SaveTanni FD:149-169) &gt; RULE-109 a stored row for a bin that M_BIN does not have is NOT removed (the cleanup only looks at M_BIN rows with SHIYO_FLG = 0)" time="0.0329279">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO_TANNI rows (RULE-109; SaveTanni FD:149-169) &gt; RULE-109 a grid row with quantity, tanni and ratio all blank deletes the bin&apos;s stored row (no INSERT)" time="0.0337988">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO_TANNI rows (RULE-109; SaveTanni FD:149-169) &gt; RULE-109 a ratio-only row IS stored (HAIGO_RYO and TANNI_RYO NULL, KONGO_HIRITSU = the typed text)" time="0.0370786">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO_TANNI rows (RULE-109; SaveTanni FD:149-169) &gt; RULE-109 the same ratio-only row when the grid changed since display (re-check passes: nothing but a ratio) is stored the same" time="0.0382371">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO_TANNI rows (RULE-109; SaveTanni FD:149-169) &gt; RULE-109 a tanni-only row is stored (HAIGO_RYO NULL)" time="0.032649">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO_TANNI rows (RULE-109; SaveTanni FD:149-169) &gt; RULE-109 an existing row is replaced by the grid&apos;s values (DELETE then INSERT per bin)" time="0.0337593">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO_TANNI rows (RULE-109; SaveTanni FD:149-169) &gt; RULE-109 grid text is stored as parsed decimals: leading zeros dropped, scale kept, spaces trimmed" time="0.0297808">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO_TANNI rows (RULE-109; SaveTanni FD:149-169) &gt; RULE-109 a reflected, changed grid is saved with the reflected tanni (sum-to-total split 101 -&gt; 51 / 50)" time="0.0299893">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO_TANNI rows (RULE-109; SaveTanni FD:149-169) &gt; RULE-048 with results present, a row whose stored tanni is kept (not blanked) saves fine" time="0.0276687">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/save.test.ts" name="saveHaigo: M_HAIGO_TANNI rows (RULE-109; SaveTanni FD:149-169) &gt; RULE-116 a refused update (6-digit quantity) leaves the old unit-quantity rows exactly as they were" time="0.0255881">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" timestamp="2026-12-09T05:54:48.982Z" hostname="SD186W102024" tests="45" failures="0" errors="0" skipped="0" time="1.6108974">
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="checkShinkiJufuku (RULE-050; F:331-341) &gt; RULE-050 new state and the number exists -&gt; error on haigoNo with the two-line text" time="0.0637519">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="checkShinkiJufuku (RULE-050; F:331-341) &gt; RULE-050 literal text (no newline other than the one between the sentences)" time="0.0434552">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="checkShinkiJufuku (RULE-050; F:331-341) &gt; RULE-050 update state (a list row is shown) never complains, even though the number exists" time="0.0377974">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="checkShinkiJufuku (RULE-050; F:331-341) &gt; RULE-050 new state and a free number -&gt; null" time="0.0383341">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="checkShinkiJufuku (RULE-050; F:331-341) &gt; RULE-050 the number is Trim-ed first: &apos; A04163 &apos; is the existing mix and the message prints it trimmed" time="0.0417694">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="checkShinkiJufuku (RULE-050; F:331-341) &gt; RULE-050 the lookup is exact and case-sensitive (SQLite &apos;=&apos; on TEXT): &apos;a04163&apos; is a free number" time="0.0345738">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="checkShinkiJufuku (RULE-050; F:331-341) &gt; RULE-050 empty number is simply &apos;not registered&apos; here (the required check belongs to validateHaigoHeader)" time="0.0346168">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: confirm text and the order of checks (F:157-180) &gt; RULE-111 new mix with a blank grid -&gt; ok, text &apos;配合番号 N001 を追加します。よろしいですか？&apos;" time="0.0460769">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: confirm text and the order of checks (F:157-180) &gt; RULE-111 existing mix shown from the list -&gt; ok, text &apos;配合番号 A04163 を更新します。よろしいですか？&apos;" time="0.0648511">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: confirm text and the order of checks (F:157-180) &gt; RULE-111 add / update follows the SCREEN STATE, not the DB: update state with a number nobody owns still says 更新" time="0.035823">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: confirm text and the order of checks (F:157-180) &gt; RULE-111 the number in the text is Trim-ed" time="0.0311683">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: confirm text and the order of checks (F:157-180) &gt; RULE-049 a header error is returned with its field (any state)" time="0.0604494">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: confirm text and the order of checks (F:157-180) &gt; RULE-050 new state + existing number -&gt; duplicate error on haigoNo" time="0.0272775">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: confirm text and the order of checks (F:157-180) &gt; RULE-050 order: header error beats duplicate (InputCheck &amp;&amp; CheckShinkiJufuku, F:157)" time="0.0277248">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: confirm text and the order of checks (F:157-180) &gt; RULE-051 order: duplicate beats a grid row error (F:157 before F:162)" time="0.0288664">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: confirm text and the order of checks (F:157-180) &gt; RULE-051 a grid row error is returned with field &apos;meisai&apos; and the row&apos;s message" time="0.0309856">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: confirm text and the order of checks (F:157-180) &gt; RULE-051 order: a grid row error beats the reflect check even when the reflect check would also fail" time="0.0266192">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: confirm text and the order of checks (F:157-180) &gt; RULE-043 the DB is not written by the check (snapshot identical)" time="0.0302044">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: reflect-consistency guard (RULE-043; F:414-419, FD:78-97) &gt; RULE-043 entered quantity changed but tanni not reflected (still blank) -&gt; &apos;配合表単位量に反映してから登録してください。&apos; on &apos;hanei&apos;" time="0.0275151">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: reflect-consistency guard (RULE-043; F:414-419, FD:78-97) &gt; RULE-043 the same after reflecting (tanni 100) -&gt; ok" time="0.0307233">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: reflect-consistency guard (RULE-043; F:414-419, FD:78-97) &gt; RULE-043 tanni &apos;100.0&apos; equals the reflect result 100 numerically -&gt; ok" time="0.0278983">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: reflect-consistency guard (RULE-043; F:414-419, FD:78-97) &gt; RULE-043 a wrong tanni (99 instead of 100) -&gt; reflect message" time="0.0296958">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: reflect-consistency guard (RULE-043; F:414-419, FD:78-97) &gt; RULE-043 a tanni on a bin whose result is blank (ratio, no quantity anywhere in the kind) -&gt; reflect message" time="0.0310663">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: reflect-consistency guard (RULE-043; F:414-419, FD:78-97) &gt; RULE-043 a changed grid whose quantities AND tanni are all blank passes, even with ratios (FD:80-83; ratio-only rows)" time="0.0319393">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: reflect-consistency guard (RULE-043; F:414-419, FD:78-97) &gt; RULE-043 a changed grid with a quantity but no tanni is NOT all-blank -&gt; it goes through the calculation and fails the comparison" time="0.0329297">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: reflect-consistency guard (RULE-043; F:414-419, FD:78-97) &gt; RULE-043 the calculation&apos;s own error is returned instead of the reflect message (ratios 40 + 35 on a kind with a quantity)" time="0.0352551">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: reflect-consistency guard (RULE-043; F:414-419, FD:78-97) &gt; unchanged since display: the re-check is skipped (a mix migrated from the older system may disagree with Hanei) &gt; RULE-043 grid equals what was shown -&gt; ok although Hanei would give 51 / 50" time="0.0343654">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: reflect-consistency guard (RULE-043; F:414-419, FD:78-97) &gt; unchanged since display: the re-check is skipped (a mix migrated from the older system may disagree with Hanei) &gt; RULE-043 the SAME values but a changed shown ratio -&gt; the grid counts as changed, the re-check runs and fails" time="0.0368705">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: reflect-consistency guard (RULE-043; F:414-419, FD:78-97) &gt; unchanged since display: the re-check is skipped (a mix migrated from the older system may disagree with Hanei) &gt; RULE-043 ... or a changed shown quantity" time="0.0326307">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: reflect-consistency guard (RULE-043; F:414-419, FD:78-97) &gt; unchanged since display: the re-check is skipped (a mix migrated from the older system may disagree with Hanei) &gt; RULE-043 ... or a changed shown tanni" time="0.0333059">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: reflect-consistency guard (RULE-043; F:414-419, FD:78-97) &gt; unchanged since display: the re-check is skipped (a mix migrated from the older system may disagree with Hanei) &gt; RULE-043 &apos;unchanged&apos; is numeric: shown &apos;101.0&apos; / &apos; 101 &apos; / &apos;50.0&apos; equal the grid&apos;s &apos;101&apos; / &apos;101&apos; / &apos;50&apos; -&gt; still skipped" time="0.0338719">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: reflect-consistency guard (RULE-043; F:414-419, FD:78-97) &gt; unchanged since display: the re-check is skipped (a mix migrated from the older system may disagree with Hanei) &gt; RULE-043 skipping also skips Hanei&apos;s own error (stored ratios 40 with a quantity, unchanged)" time="0.0358173">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: reflect-consistency guard (RULE-043; F:414-419, FD:78-97) &gt; unchanged since display: the re-check is skipped (a mix migrated from the older system may disagree with Hanei) &gt; RULE-043 the same grid after the user edits an unrelated bin changes the verdict (edit bin 8 -&gt; everything is re-checked)" time="0.0355061">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: no blanking of a stored tanni on a mix with results (RULE-048, RULE-054; FD:176-193) &gt; RULE-054 A04163 has 8 results and a stored tanni for bin 8 -&gt; refused with the 3-line text and count 8, on &apos;hanei&apos;" time="0.0397777">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: no blanking of a stored tanni on a mix with results (RULE-048, RULE-054; FD:176-193) &gt; RULE-054 literal text" time="0.0471604">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: no blanking of a stored tanni on a mix with results (RULE-048, RULE-054; FD:176-193) &gt; RULE-054 the count is the mix&apos;s own: A01808 has 6 results (hand count)" time="0.0398612">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: no blanking of a stored tanni on a mix with results (RULE-048, RULE-054; FD:176-193) &gt; RULE-054 the mix number is Trim-ed for the lookup" time="0.0319238">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: no blanking of a stored tanni on a mix with results (RULE-048, RULE-054; FD:176-193) &gt; RULE-048 without any result of that mix the same blanking is allowed" time="0.0297439">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: no blanking of a stored tanni on a mix with results (RULE-048, RULE-054; FD:176-193) &gt; RULE-048 results of OTHER mixes do not matter" time="0.0292938">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: no blanking of a stored tanni on a mix with results (RULE-048, RULE-054; FD:176-193) &gt; RULE-048 only a STORED non-null tanni counts: with TANNI_RYO NULL in the DB for bin 8 the blanking is allowed even with results" time="0.0289276">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: no blanking of a stored tanni on a mix with results (RULE-048, RULE-054; FD:176-193) &gt; RULE-048 blanking a bin that has no stored row (bin 3) is allowed even with results" time="0.0303767">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: no blanking of a stored tanni on a mix with results (RULE-048, RULE-054; FD:176-193) &gt; RULE-048 the guard looks at the DB, not at the shown values: a stale grid (shown blank) over a stored tanni still refuses" time="0.0352678">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: no blanking of a stored tanni on a mix with results (RULE-048, RULE-054; FD:176-193) &gt; RULE-043 precedence: when the reflect check fails first (quantity typed, tanni blank) its message wins over the blanking message" time="0.0320592">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: no blanking of a stored tanni on a mix with results (RULE-048, RULE-054; FD:176-193) &gt; RULE-048 a mix without stored rows has nothing to protect: blanking cement is allowed" time="0.0365481">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/toroku.test.ts" name="kakuninTorokuHaigo: no blanking of a stored tanni on a mix with results (RULE-048, RULE-054; FD:176-193) &gt; RULE-054 custom data: stored tanni at bins 8 and 4, one result; blanking bin 4 is refused with count 1 (any bin with a stored value counts)" time="0.0319183">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" timestamp="2026-12-09T05:54:48.991Z" hostname="SD186W102024" tests="111" failures="0" errors="0" skipped="0" time="0.0505879">
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="constants read by the screen (RULE-049) &gt; RULE-049 HAIGO_MAX_LENGTH equals the Designer MaxLength of the nine text boxes" time="0.0049645">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="constants read by the screen (RULE-049) &gt; RULE-049 HAIGO_LABELS are the item names used in the check messages (F:317-325)" time="0.0008046">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 the default valid() header passes" time="0.002488">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 only the three required fields (haigoNo, yobikata, yosekiWarimashi) are enough" time="0.0005662">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: optional fields that are only spaces / U+3000 / tab are &apos;empty&apos; (IsHissu false, NC:25-28)" time="0.0054368">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: haigoNo of exactly 10 characters" time="0.0030473">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: haigoNo of 10 characters plus surrounding spaces (length is measured after Trim, NC:31-34)" time="0.0003309">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: haigoNo with hyphens and lower case" time="0.0003275">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: haigoNo that is a single hyphen (the pattern is [0-9A-Za-z\-]+)" time="0.0003337">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: yobikata of exactly 30 characters" time="0.0004153">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: yobikata of 30 characters plus surrounding spaces" time="0.000251">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: yobiKyodo / slump / saidaiSunpo 0" time="0.0005986">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: yobiKyodo / slump / saidaiSunpo 999 (3 digits)" time="0.0002456">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: integers with leading zeros &apos;007&apos; / &apos;000&apos; (3 digits)" time="0.0018321">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: integer with surrounding spaces" time="0.0001892">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: cementShurui of exactly 30 characters" time="0.0004427">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: yosekiWarimashi &apos;9.999&apos; (1 integer digit, 3 decimals)" time="0.0001373">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: yosekiWarimashi &apos;1&apos; (no decimals)" time="0.0001276">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: yosekiWarimashi &apos;0.001&apos; (smallest positive)" time="0.000119">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: yosekiWarimashi &apos;0.5&apos;" time="0.0001212">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: yosekiWarimashi &apos;1.0&apos; (a value of 1 with a decimal point)" time="0.0001102">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: yosekiWarimashi &apos;0.100&apos;" time="0.0009287">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: yosekiWarimashi &apos;9&apos;" time="0.0001725">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: yosekiWarimashi with surrounding spaces" time="0.0001539">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: saikotsuzai &apos;0&apos; (lower bound is inclusive, F:386)" time="0.0001345">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: saikotsuzai &apos;0.0&apos;" time="0.0001142">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: saikotsuzai &apos;100&apos; (upper bound is inclusive)" time="0.0001119">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: saikotsuzai &apos;100.0&apos;" time="0.0001002">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: saikotsuzai &apos;99.9&apos;" time="0.0001175">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: saikotsuzai &apos;050.5&apos; (3 integer digits, leading zero)" time="0.0001151">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: saikotsuzai &apos;0.1&apos;" time="0.0001083">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: saikotsuzai with surrounding spaces" time="0.0000951">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: biko of exactly 200 characters" time="0.0001307">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: accepted input (RULE-049) &gt; RULE-049 accepts: biko of 200 characters plus surrounding spaces" time="0.0002187">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: haigoNo (F:317, GU:62-87) &gt; RULE-049 required, blank (empty)" time="0.0040672">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: haigoNo (F:317, GU:62-87) &gt; RULE-049 required, blank (spaces)" time="0.0001852">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: haigoNo (F:317, GU:62-87) &gt; RULE-049 required, blank (U+3000)" time="0.000154">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: haigoNo (F:317, GU:62-87) &gt; RULE-049 required, blank (tab / newline)" time="0.0001254">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: haigoNo (F:317, GU:62-87) &gt; RULE-049 too long: 11 characters" time="0.0001675">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: haigoNo (F:317, GU:62-87) &gt; RULE-049 too long: 11 characters after Trim, with spaces around" time="0.0001208">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: haigoNo (F:317, GU:62-87) &gt; RULE-049 too long: 11 characters that are also not a code (length is checked BEFORE the character set, GU:78-85)" time="0.0001164">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: haigoNo (F:317, GU:62-87) &gt; RULE-049 not a code: inner space" time="0.0001718">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: haigoNo (F:317, GU:62-87) &gt; RULE-049 not a code: underscore" time="0.0001245">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: haigoNo (F:317, GU:62-87) &gt; RULE-049 not a code: dot" time="0.0001408">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: haigoNo (F:317, GU:62-87) &gt; RULE-049 not a code: slash" time="0.0001115">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: haigoNo (F:317, GU:62-87) &gt; RULE-049 not a code: full-width letters and digit" time="0.000855">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: haigoNo (F:317, GU:62-87) &gt; RULE-049 not a code: Japanese" time="0.0001436">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: haigoNo (F:317, GU:62-87) &gt; RULE-049 not a code: plus" time="0.0001085">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: yobikata (F:318) &gt; RULE-049 required (empty)" time="0.0001715">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: yobikata (F:318) &gt; RULE-049 required (spaces)" time="0.0001066">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: yobikata (F:318) &gt; RULE-049 required (U+3000)" time="0.0001136">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: yobikata (F:318) &gt; RULE-049 31 characters -&gt; too long" time="0.0001657">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 yobiKyodo not a 3-digit integer (4 digits)" time="0.0002247">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 yobiKyodo not a 3-digit integer (minus)" time="0.0001163">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 yobiKyodo not a 3-digit integer (plus)" time="0.0000956">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 yobiKyodo not a 3-digit integer (decimal point)" time="0.0000949">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 yobiKyodo not a 3-digit integer (full-width digits)" time="0.0001389">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 yobiKyodo not a 3-digit integer (letters)" time="0.0001174">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 yobiKyodo not a 3-digit integer (inner space)" time="0.0001075">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 yobiKyodo not a 3-digit integer (comma)" time="0.0001081">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 slump not a 3-digit integer (4 digits)" time="0.0001086">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 slump not a 3-digit integer (minus)" time="0.0001803">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 slump not a 3-digit integer (plus)" time="0.0001345">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 slump not a 3-digit integer (decimal point)" time="0.0001958">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 slump not a 3-digit integer (full-width digits)" time="0.0002388">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 slump not a 3-digit integer (letters)" time="0.000143">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 slump not a 3-digit integer (inner space)" time="0.0001106">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 slump not a 3-digit integer (comma)" time="0.0001106">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 saidaiSunpo not a 3-digit integer (4 digits)" time="0.0001062">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 saidaiSunpo not a 3-digit integer (minus)" time="0.0001198">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 saidaiSunpo not a 3-digit integer (plus)" time="0.0000987">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 saidaiSunpo not a 3-digit integer (decimal point)" time="0.0001113">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 saidaiSunpo not a 3-digit integer (full-width digits)" time="0.0001271">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 saidaiSunpo not a 3-digit integer (letters)" time="0.0000938">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 saidaiSunpo not a 3-digit integer (inner space)" time="0.0000983">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: 3-digit integers yobiKyodo / slump / saidaiSunpo (F:319-321) &gt; RULE-049 saidaiSunpo not a 3-digit integer (comma)" time="0.000093">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: cementShurui (F:322) &gt; RULE-049 31 characters -&gt; too long (optional field, no required message)" time="0.0001828">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: yosekiWarimashi (F:346-357) &gt; RULE-049 required (empty)" time="0.0001577">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: yosekiWarimashi (F:346-357) &gt; RULE-049 required (spaces)" time="0.0011908">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: yosekiWarimashi (F:346-357) &gt; RULE-049 required (U+3000)" time="0.0001548">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: yosekiWarimashi (F:346-357) &gt; RULE-049 wrong format: two integer digits &apos;10&apos;" time="0.0002085">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: yosekiWarimashi (F:346-357) &gt; RULE-049 wrong format: four decimals &apos;1.0155&apos;" time="0.0001882">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: yosekiWarimashi (F:346-357) &gt; RULE-049 wrong format: four decimals &apos;0.0001&apos;" time="0.000149">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: yosekiWarimashi (F:346-357) &gt; RULE-049 wrong format: no integer part &apos;.5&apos;" time="0.0001211">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: yosekiWarimashi (F:346-357) &gt; RULE-049 wrong format: no decimals after the point &apos;5.&apos;" time="0.0001022">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: yosekiWarimashi (F:346-357) &gt; RULE-049 wrong format: full-width &apos;１.０１５&apos;" time="0.0001545">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: yosekiWarimashi (F:346-357) &gt; RULE-049 wrong format: minus" time="0.0001601">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: yosekiWarimashi (F:346-357) &gt; RULE-049 wrong format: letters" time="0.0001454">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: yosekiWarimashi (F:346-357) &gt; RULE-049 wrong format: comma" time="0.0001217">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: yosekiWarimashi (F:346-357) &gt; RULE-049 wrong format: leading zero makes 2 integer digits &apos;00.5&apos;" time="0.0001373">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: yosekiWarimashi (F:346-357) &gt; RULE-049 wrong format: exponent &apos;1e1&apos;" time="0.0001125">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: yosekiWarimashi (F:346-357) &gt; RULE-049 zero &apos;0&apos; is well-formed but not &gt; 0 -&gt; &apos;must be larger than 0&apos;" time="0.0001716">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: yosekiWarimashi (F:346-357) &gt; RULE-049 zero &apos;0.000&apos; is well-formed but not &gt; 0 -&gt; &apos;must be larger than 0&apos;" time="0.0001161">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: yosekiWarimashi (F:346-357) &gt; RULE-049 zero &apos;0.0&apos; is well-formed but not &gt; 0 -&gt; &apos;must be larger than 0&apos;" time="0.0001047">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: yosekiWarimashi (F:346-357) &gt; RULE-049 zero &apos;0.00&apos; is well-formed but not &gt; 0 -&gt; &apos;must be larger than 0&apos;" time="0.0001007">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: saikotsuzaiRitsu (F:362-387) &gt; RULE-049 rejects 100.1 (just above 100)" time="0.000164">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: saikotsuzaiRitsu (F:362-387) &gt; RULE-049 rejects 101" time="0.0001345">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: saikotsuzaiRitsu (F:362-387) &gt; RULE-049 rejects 999.9 (well-formed but above 100)" time="0.0001098">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: saikotsuzaiRitsu (F:362-387) &gt; RULE-049 rejects 4 integer digits" time="0.0016871">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: saikotsuzaiRitsu (F:362-387) &gt; RULE-049 rejects two decimals" time="0.000236">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: saikotsuzaiRitsu (F:362-387) &gt; RULE-049 rejects minus" time="0.000129">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: saikotsuzaiRitsu (F:362-387) &gt; RULE-049 rejects letters" time="0.0001916">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: saikotsuzaiRitsu (F:362-387) &gt; RULE-049 rejects no integer part" time="0.0001448">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: saikotsuzaiRitsu (F:362-387) &gt; RULE-049 rejects no decimals after the point" time="0.0001191">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: saikotsuzaiRitsu (F:362-387) &gt; RULE-049 rejects full-width digits" time="0.0001945">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: saikotsuzaiRitsu (F:362-387) &gt; RULE-049 rejects exponent" time="0.0001167">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: biko (F:325) &gt; RULE-049 201 characters -&gt; too long" time="0.0001858">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: order of checks, only the first error is returned (F:317-325, &apos;&amp;&amp;&apos; chain) &gt; RULE-049 with every field wrong, errors appear in the order haigoNo, yobikata, yobiKyodo, slump, saidaiSunpo, cementShurui, yosekiWarimashi, saikotsuzaiRitsu, biko" time="0.0032053">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: order of checks, only the first error is returned (F:317-325, &apos;&amp;&amp;&apos; chain) &gt; RULE-049 yosekiWarimashi (7th) is checked before saikotsuzaiRitsu (8th): its format error beats the other&apos;s range error" time="0.000194">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: order of checks, only the first error is returned (F:317-325, &apos;&amp;&amp;&apos; chain) &gt; RULE-049 cementShurui (6th) is checked before yosekiWarimashi (7th), although the tab order puts yosekiWarimashi 2nd (spec 1.1)" time="0.0002049">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/FrmHaigo/src/test/validateHaigo.test.ts" name="validateHaigoHeader: order of checks, only the first error is returned (F:317-325, &apos;&amp;&amp;&apos; chain) &gt; RULE-049 haigoNo length (before charset) beats every later field" time="0.0001656">
+        </testcase>
+    </testsuite>
+</testsuites>

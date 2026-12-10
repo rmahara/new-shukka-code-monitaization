@@ -1,0 +1,30 @@
+[
+  {
+    "id": "no-master",
+    "type": "denpyo",
+    "sql": [
+      "INSERT INTO T_JISSEKI (SHUKKA_BI, SHUKKA_NO, EDABAN, RUIKEI_DAISU, KEIYAKU_CD, HAIGO_NO, SHA_BAN, SEIZO_RYO, HATSU_JIKOKU, TOJITSU_RUIKEI_DAISU) VALUES ('2026-03-05', 8, 1, 1, NULL, NULL, NULL, NULL, NULL, 1)",
+      "INSERT INTO T_JISSEKI (SHUKKA_BI, SHUKKA_NO, EDABAN, RUIKEI_DAISU, KEIYAKU_CD, HAIGO_NO, SHA_BAN, SEIZO_RYO, HATSU_JIKOKU, TOJITSU_RUIKEI_DAISU) VALUES ('2026-03-05', 8, 1, 2, 'K404', 'A04163', '111', '1.5', '09:00', 1)"
+    ],
+    "key": {
+      "shukkaBi": "2026-03-05",
+      "shukkaNo": 8,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "unknown-keiyaku",
+    "type": "denpyo",
+    "sql": [
+      "INSERT INTO T_JISSEKI (SHUKKA_BI, SHUKKA_NO, EDABAN, RUIKEI_DAISU, KEIYAKU_CD, HAIGO_NO, SHA_BAN, SEIZO_RYO, HATSU_JIKOKU, TOJITSU_RUIKEI_DAISU) VALUES ('2026-03-05', 8, 1, 1, NULL, NULL, NULL, NULL, NULL, 1)",
+      "INSERT INTO T_JISSEKI (SHUKKA_BI, SHUKKA_NO, EDABAN, RUIKEI_DAISU, KEIYAKU_CD, HAIGO_NO, SHA_BAN, SEIZO_RYO, HATSU_JIKOKU, TOJITSU_RUIKEI_DAISU) VALUES ('2026-03-05', 8, 1, 2, 'K404', 'A04163', '111', '1.5', '09:00', 1)"
+    ],
+    "key": {
+      "shukkaBi": "2026-03-05",
+      "shukkaNo": 8,
+      "edaban": 1,
+      "ruikeiDaisu": 2
+    }
+  }
+]

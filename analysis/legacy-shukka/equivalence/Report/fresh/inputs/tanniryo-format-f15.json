@@ -1,0 +1,47 @@
+[
+  {
+    "id": "F15a",
+    "fn": "suchi",
+    "value": "2.675",
+    "keta": 2
+  },
+  {
+    "id": "F15b",
+    "fn": "suchi",
+    "value": "-0.45",
+    "keta": 1
+  },
+  {
+    "id": "F15c",
+    "fn": "sa",
+    "value": "0.0049",
+    "keta": 2
+  },
+  {
+    "id": "F15d",
+    "fn": "sa",
+    "value": "-0.0049",
+    "keta": 2
+  },
+  {
+    "id": "F15e",
+    "fn": "sa",
+    "value": "0.4999",
+    "keta": 0
+  },
+  {
+    "id": "F15f",
+    "fn": "kijun",
+    "value": "0.35"
+  },
+  {
+    "id": "F15g",
+    "fn": "kijun",
+    "value": "12.3450"
+  },
+  {
+    "id": "F15h",
+    "fn": "gohi",
+    "value": false
+  }
+]

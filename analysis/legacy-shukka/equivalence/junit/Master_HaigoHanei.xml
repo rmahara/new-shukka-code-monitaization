@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="79" failures="0" errors="0" time="0.0693632">
+    <testsuite name="modernized/legacy-shukka/Master/HaigoHanei/src/test/getKakuninGyo.test.ts" timestamp="2026-12-09T05:54:58.439Z" hostname="SD186W102024" tests="17" failures="0" errors="0" skipped="0" time="0.0103572">
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/getKakuninGyo.test.ts" name="getKakuninGyo: which rows need confirmation (RULE-003) &gt; RULE-003 nothing changes -&gt; []" time="0.0031238">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/getKakuninGyo.test.ts" name="getKakuninGyo: which rows need confirmation (RULE-003) &gt; RULE-003 empty kekka -&gt; []" time="0.000362">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/getKakuninGyo.test.ts" name="getKakuninGyo: which rows need confirmation (RULE-003) &gt; RULE-003 one changed row: shown 40, result 50, typed 100 -&gt; (binNo, 40, 50)" time="0.0005823">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/getKakuninGyo.test.ts" name="getKakuninGyo: which rows need confirmation (RULE-003) &gt; RULE-003 result equal to the typed value is never listed even if the display differs" time="0.0003257">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/getKakuninGyo.test.ts" name="getKakuninGyo: which rows need confirmation (RULE-003) &gt; RULE-003 blank display (new blend) is never listed even if the result differs" time="0.0003039">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/getKakuninGyo.test.ts" name="getKakuninGyo: which rows need confirmation (RULE-003) &gt; RULE-003 several rows: only changed ones, in index order, binNo taken from kekka" time="0.0003987">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/getKakuninGyo.test.ts" name="getKakuninGyo: which rows need confirmation (RULE-003) &gt; RULE-003 numerically equal values with different text are equal (&apos;3.30&apos; vs &apos;3.3&apos;, typed &apos;3.300&apos;)" time="0.0003258">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/getKakuninGyo.test.ts" name="getKakuninGyo: which rows need confirmation (RULE-003) &gt; RULE-003 blank result with a displayed value and a typed value -&gt; listed with ato null" time="0.0003251">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/getKakuninGyo.test.ts" name="getKakuninGyo: which rows need confirmation (RULE-003) &gt; RULE-003 blank result and blank typed value -&gt; NOT listed (null == null)" time="0.0002645">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/getKakuninGyo.test.ts" name="getKakuninGyo: which rows need confirmation (RULE-003) &gt; RULE-003 result present but typed value blank (sample-like: 295 from a bin typed null) vs shown 300 -&gt; listed" time="0.0003649">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/getKakuninGyo.test.ts" name="getKakuninGyo: which rows need confirmation (RULE-003) &gt; RULE-003 ratio-less class copy never appears (result == typed)" time="0.0002049">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/getKakuninGyo.test.ts" name="getKakuninGyo: list lengths (RULE-003) &gt; RULE-003 hyojiTanniRyo shorter than kekka -&gt; RangeError" time="0.0003408">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/getKakuninGyo.test.ts" name="getKakuninGyo: list lengths (RULE-003) &gt; RULE-003 hyojiTanniRyo shorter throws even when the earlier rows are fine and the missing index is the first" time="0.0001418">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/getKakuninGyo.test.ts" name="getKakuninGyo: list lengths (RULE-003) &gt; RULE-003 nyuryoku shorter and the missing index reaches the typed-value comparison -&gt; RangeError" time="0.0001913">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/getKakuninGyo.test.ts" name="getKakuninGyo: list lengths (RULE-003) &gt; RULE-003 nyuryoku shorter but the missing index short-circuits (mae null / ato == mae) -&gt; no error (legacy)" time="0.0001888">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/getKakuninGyo.test.ts" name="getKakuninGyo: list lengths (RULE-003) &gt; RULE-003 longer hyoji / nyuryoku are ignored beyond kekka.length" time="0.0001647">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/getKakuninGyo.test.ts" name="getKakuninGyo: inputs not mutated (RULE-003) &gt; RULE-003 frozen inputs stay unchanged and the returned list is a new array" time="0.0007728">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Master/HaigoHanei/src/test/haigoHanei.sample.test.ts" timestamp="2026-12-09T05:54:58.451Z" hostname="SD186W102024" tests="13" failures="0" errors="0" skipped="0" time="0.0305828">
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haigoHanei.sample.test.ts" name="sample data golden master: fixture shape (RULE-003) &gt; RULE-003 fixture holds exactly 5 mixes in legacy order with 39 bins in total" time="0.0038413">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haigoHanei.sample.test.ts" name="sample data golden master: Hanei reproduces TANNI_RYO (RULE-003) &gt; RULE-003 mix A04163: every bin equals the legacy TANNI_RYO, in input order" time="0.003977">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haigoHanei.sample.test.ts" name="sample data golden master: Hanei reproduces TANNI_RYO (RULE-003) &gt; RULE-003 mix A05301: every bin equals the legacy TANNI_RYO, in input order" time="0.0017279">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haigoHanei.sample.test.ts" name="sample data golden master: Hanei reproduces TANNI_RYO (RULE-003) &gt; RULE-003 mix B02418: every bin equals the legacy TANNI_RYO, in input order" time="0.0014589">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haigoHanei.sample.test.ts" name="sample data golden master: Hanei reproduces TANNI_RYO (RULE-003) &gt; RULE-003 mix A02418: every bin equals the legacy TANNI_RYO, in input order" time="0.0013246">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haigoHanei.sample.test.ts" name="sample data golden master: Hanei reproduces TANNI_RYO (RULE-003) &gt; RULE-003 mix A01808: every bin equals the legacy TANNI_RYO, in input order" time="0.0012265">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haigoHanei.sample.test.ts" name="sample data golden master: Hanei reproduces TANNI_RYO (RULE-003) &gt; equivalence cases executed: 39 TANNI_RYO values compared across 5 mixes" time="0.0020709">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haigoHanei.sample.test.ts" name="sample data golden master: Hanei reproduces TANNI_RYO (RULE-003) &gt; RULE-003 hand-calculated spot checks (A04163 classes 4 and 5, A05301, B02418, A01808)" time="0.0079519">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haigoHanei.sample.test.ts" name="sample data golden master: stable round trip (RULE-003) &gt; RULE-003 mix A04163: displaying the expected TANNI_RYO then re-reflecting needs no confirmation" time="0.0012459">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haigoHanei.sample.test.ts" name="sample data golden master: stable round trip (RULE-003) &gt; RULE-003 mix A05301: displaying the expected TANNI_RYO then re-reflecting needs no confirmation" time="0.0009932">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haigoHanei.sample.test.ts" name="sample data golden master: stable round trip (RULE-003) &gt; RULE-003 mix B02418: displaying the expected TANNI_RYO then re-reflecting needs no confirmation" time="0.000916">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haigoHanei.sample.test.ts" name="sample data golden master: stable round trip (RULE-003) &gt; RULE-003 mix A02418: displaying the expected TANNI_RYO then re-reflecting needs no confirmation" time="0.0009517">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haigoHanei.sample.test.ts" name="sample data golden master: stable round trip (RULE-003) &gt; RULE-003 mix A01808: displaying the expected TANNI_RYO then re-reflecting needs no confirmation" time="0.0008235">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiDistribution.test.ts" timestamp="2026-12-09T05:54:58.453Z" hostname="SD186W102024" tests="15" failures="0" errors="0" skipped="0" time="0.0130365">
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiDistribution.test.ts" name="Hanei distribution: rounding and remainder (RULE-003) &gt; RULE-003 card example: 100.3 split 50/50, bin1 keta 1, bin2 keta 0 -&gt; 50.2 and 50.1" time="0.0049266">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiDistribution.test.ts" name="Hanei distribution: rounding and remainder (RULE-003) &gt; RULE-003 exact .5 rounds up: 101 x 50% keta 0 -&gt; 51 and 50" time="0.0005156">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiDistribution.test.ts" name="Hanei distribution: rounding and remainder (RULE-003) &gt; RULE-003 three ratio bins: first two rounded, last is the remainder (33.3/33.3/33.4 of 100, keta 0)" time="0.0004376">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiDistribution.test.ts" name="Hanei distribution: rounding and remainder (RULE-003) &gt; RULE-003 each non-last bin uses its OWN keta; the last bin is not rounded (keta 2/1/0 of 10)" time="0.0005799">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiDistribution.test.ts" name="Hanei distribution: rounding and remainder (RULE-003) &gt; RULE-003 keta 2 water-like bins: 172.45 split 50/50 -&gt; 86.23 and 86.22" time="0.0005539">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiDistribution.test.ts" name="Hanei distribution: rounding and remainder (RULE-003) &gt; RULE-003 single ratio bin (100) gets the whole total, unrounded" time="0.0003671">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiDistribution.test.ts" name="Hanei distribution: rounding and remainder (RULE-003) &gt; RULE-003 values typed in several ratio bins are summed: 50.5 + 49.5, ratios 40/60 -&gt; 40 and 60" time="0.0007923">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiDistribution.test.ts" name="Hanei distribution: rounding and remainder (RULE-003) &gt; RULE-003 PINNED by sample: 843 split 40/35/25 keta 0 -&gt; 337, 295, 211" time="0.0005018">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiDistribution.test.ts" name="Hanei distribution: bins without a ratio (RULE-003) &gt; RULE-003 a no-ratio bin&apos;s typed value joins the total and is then blanked (200 + 100 = 300; 60/40 -&gt; 180/120)" time="0.0006036">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiDistribution.test.ts" name="Hanei distribution: bins without a ratio (RULE-003) &gt; RULE-003 the remainder goes to the last RATIO bin even if a no-ratio bin has a higher binNo" time="0.0004306">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiDistribution.test.ts" name="Hanei distribution: bins without a ratio (RULE-003) &gt; RULE-003 ratio 100 + a no-ratio bin holding 20 of the total: ratio bin gets 80 + 20 = 100, other is null" time="0.0003411">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiDistribution.test.ts" name="Hanei distribution: zero and negative values the code clearly defines (RULE-003) &gt; RULE-003 typed 0 (not null) with ratios 50/50 -&gt; 0 and 0, not null" time="0.0002068">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiDistribution.test.ts" name="Hanei distribution: zero and negative values the code clearly defines (RULE-003) &gt; RULE-003 ratio 0 bin first: 0 for it, whole total to the last bin (0/100 of 10)" time="0.0002003">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiDistribution.test.ts" name="Hanei distribution: zero and negative values the code clearly defines (RULE-003) &gt; RULE-003 ratio 0 bin last: first takes everything, last = 10 - 10 = 0" time="0.000219">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiDistribution.test.ts" name="Hanei distribution: zero and negative values the code clearly defines (RULE-003) &gt; RULE-003 negative total rounds away from zero: -101 x 50% -&gt; -51 and -50" time="0.0002001">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" timestamp="2026-12-09T05:54:58.455Z" hostname="SD186W102024" tests="34" failures="0" errors="0" skipped="0" time="0.0153867">
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: all bins blank (RULE-003) &gt; RULE-003 empty input -&gt; ok with an empty result" time="0.0025281">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: all bins blank (RULE-003) &gt; RULE-003 every haigoRyo null -&gt; every tanniRyo null even with ratios summing to 75" time="0.000526">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: all bins blank (RULE-003) &gt; RULE-003 all blank with a copy-class value null stays null, result keeps input order" time="0.0003557">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: class without any ratio copies HaigoRyo (RULE-003) &gt; RULE-003 copies typed values as is, null stays null, trailing zeros are not kept (Dec)" time="0.0007868">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: class without any ratio copies HaigoRyo (RULE-003) &gt; RULE-003 copy is NOT rounded to the bin&apos;s keta (3.456 with keta 1 stays 3.456)" time="0.0002877">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: class without any ratio copies HaigoRyo (RULE-003) &gt; RULE-003 a ratio-less class is not sum-checked even when another class is distributed" time="0.0009037">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratios present but every haigoRyo of the class blank (RULE-003) &gt; RULE-003 class 4 ratios 50+40 = 90 and all blank -&gt; all null, sum not checked" time="0.0002898">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratios present but every haigoRyo of the class blank (RULE-003) &gt; RULE-003 ratio 0 (not null) still counts as &apos;has a ratio&apos;: all blank -&gt; null and no error" time="0.0003353">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratio total must be 100 (RULE-003) &gt; RULE-003 class 4 ratios [&quot;50&quot;,&quot;49&quot;] -&gt; error with sum 99" time="0.0006785">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratio total must be 100 (RULE-003) &gt; RULE-003 class 4 ratios [&quot;50&quot;,&quot;49.5&quot;] -&gt; error with sum 99.5" time="0.0003557">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratio total must be 100 (RULE-003) &gt; RULE-003 class 4 ratios [&quot;50&quot;,&quot;40&quot;] -&gt; error with sum 90" time="0.0001794">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratio total must be 100 (RULE-003) &gt; RULE-003 class 4 ratios [&quot;50.02&quot;,&quot;50.02&quot;] -&gt; error with sum 100" time="0.0001451">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratio total must be 100 (RULE-003) &gt; RULE-003 class 4 ratios [&quot;49.77&quot;,&quot;49.77&quot;] -&gt; error with sum 99.5" time="0.000164">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratio total must be 100 (RULE-003) &gt; RULE-003 class 4 ratios [&quot;49.78&quot;,&quot;49.78&quot;] -&gt; error with sum 99.6" time="0.0001771">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratio total must be 100 (RULE-003) &gt; RULE-003 class 4 ratios [&quot;60&quot;,&quot;60&quot;] -&gt; error with sum 120" time="0.000185">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratio total must be 100 (RULE-003) &gt; RULE-003 class 4 ratios [&quot;0&quot;] -&gt; error with sum 0" time="0.000149">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratio total must be 100 (RULE-003) &gt; RULE-003 class 4 ratios [&quot;60&quot;,null] -&gt; error with sum 60" time="0.0001694">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratio total must be 100 (RULE-003) &gt; RULE-003 class 1 is named &apos;セメント&apos; in the error" time="0.0003133">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratio total must be 100 (RULE-003) &gt; RULE-003 class 2 is named &apos;混和材&apos; in the error" time="0.0001482">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratio total must be 100 (RULE-003) &gt; RULE-003 class 3 is named &apos;水&apos; in the error" time="0.0001766">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratio total must be 100 (RULE-003) &gt; RULE-003 class 4 is named &apos;細骨材&apos; in the error" time="0.000149">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratio total must be 100 (RULE-003) &gt; RULE-003 class 5 is named &apos;粗骨材&apos; in the error" time="0.000149">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratio total must be 100 (RULE-003) &gt; RULE-003 class 6 is named &apos;混和剤&apos; in the error" time="0.0001182">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratio total must be 100 (RULE-003) &gt; RULE-003 class 0 is named &apos;&apos; in the error" time="0.0001028">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratio total must be 100 (RULE-003) &gt; RULE-003 class 7 is named &apos;&apos; in the error" time="0.0000999">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratio total must be 100 (RULE-003) &gt; RULE-003 the error result carries no kekka at all (earlier classes&apos; results are discarded)" time="0.0002418">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratio total must be 100 (RULE-003) &gt; RULE-003 lowest failing class is reported first even if it comes last in the input" time="0.0001722">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratio total must be 100 (RULE-003) &gt; RULE-003 a bad class that comes before a good one by class number still fails the call" time="0.0001869">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ratio total must be 100 (RULE-003) &gt; RULE-003 sum 100 reached with a null-ratio bin (null = 0) passes" time="0.0002983">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ordering and duplicate bin numbers (RULE-003) &gt; RULE-003 results come back in input order; classes/bins are processed ascending (shuffled input)" time="0.000636">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ordering and duplicate bin numbers (RULE-003) &gt; RULE-003 duplicate binNo in one class: both rows processed, the last assignment wins, both rows return it" time="0.0003069">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: ordering and duplicate bin numbers (RULE-003) &gt; RULE-003 same binNo in two classes: the higher class (processed later) overwrites the lookup" time="0.0001725">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: inputs are not mutated (RULE-003) &gt; RULE-003 frozen inputs are accepted, stay unchanged, and the result array is new" time="0.0009731">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Master/HaigoHanei/src/test/haneiGuards.test.ts" name="Hanei: inputs are not mutated (RULE-003) &gt; RULE-003 the all-blank shortcut also returns a new array and leaves the input alone" time="0.0002097">
+        </testcase>
+    </testsuite>
+</testsuites>

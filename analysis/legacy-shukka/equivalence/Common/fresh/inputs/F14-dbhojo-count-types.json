@@ -1,0 +1,23 @@
+{"group": "db", "cases": [
+  {"id": "FN0001", "steps": [{"op": "count", "sql": "SELECT '3'"}, {"op": "exists", "sql": "SELECT '3'"}]},
+  {"id": "FN0002", "steps": [{"op": "count", "sql": "SELECT '3.5'"}, {"op": "exists", "sql": "SELECT '3.5'"}]},
+  {"id": "FN0003", "steps": [{"op": "count", "sql": "SELECT 'abc'"}, {"op": "exists", "sql": "SELECT 'abc'"}]},
+  {"id": "FN0004", "steps": [{"op": "count", "sql": "SELECT ''"}, {"op": "exists", "sql": "SELECT ''"}]},
+  {"id": "FN0005", "steps": [{"op": "count", "sql": "SELECT 2.5"}, {"op": "exists", "sql": "SELECT 2.5"}]},
+  {"id": "FN0006", "steps": [{"op": "count", "sql": "SELECT 3.5"}, {"op": "exists", "sql": "SELECT 3.5"}]},
+  {"id": "FN0007", "steps": [{"op": "count", "sql": "SELECT -2.5"}, {"op": "exists", "sql": "SELECT -2.5"}]},
+  {"id": "FN0008", "steps": [{"op": "count", "sql": "SELECT 3.0"}, {"op": "exists", "sql": "SELECT 3.0"}]},
+  {"id": "FN0009", "steps": [{"op": "count", "sql": "SELECT 1e18"}, {"op": "exists", "sql": "SELECT 1e18"}]},
+  {"id": "FN0010", "steps": [{"op": "count", "sql": "SELECT 9007199254740993"}, {"op": "exists", "sql": "SELECT 9007199254740993"}]},
+  {"id": "FN0011", "steps": [{"op": "count", "sql": "SELECT 9223372036854775807"}, {"op": "exists", "sql": "SELECT 9223372036854775807"}]},
+  {"id": "FN0012", "steps": [{"op": "count", "sql": "SELECT -9223372036854775808"}, {"op": "exists", "sql": "SELECT -9223372036854775808"}]},
+  {"id": "FN0013", "steps": [{"op": "count", "sql": "SELECT x'01'"}, {"op": "exists", "sql": "SELECT x'01'"}]},
+  {"id": "FN0014", "steps": [{"op": "count", "sql": "SELECT 0.5"}, {"op": "exists", "sql": "SELECT 0.5"}]},
+  {"id": "FN0015", "steps": [{"op": "count", "sql": "SELECT 1.5"}, {"op": "exists", "sql": "SELECT 1.5"}]},
+  {"id": "FN0016", "steps": [{"op": "count", "sql": "SELECT -0.0"}, {"op": "exists", "sql": "SELECT -0.0"}]},
+  {"id": "FN0017", "steps": [{"op": "count", "sql": "SELECT 1 AS A, 2 AS B"}, {"op": "exists", "sql": "SELECT 1 AS A, 2 AS B"}]},
+  {"id": "FN0018", "steps": [{"op": "count", "sql": "SELECT 3 WHERE 1"}, {"op": "exists", "sql": "SELECT 3 WHERE 1"}]},
+  {"id": "FN0019", "steps": [{"op": "count", "sql": "SELECT NULL"}, {"op": "exists", "sql": "SELECT NULL"}]},
+  {"id": "FN0020", "steps": [{"op": "count", "sql": "SELECT 0"}, {"op": "exists", "sql": "SELECT 0"}]},
+  {"id": "FN0021", "steps": [{"op": "count", "sql": "SELECT 1e19"}, {"op": "exists", "sql": "SELECT 1e19"}]}
+]}

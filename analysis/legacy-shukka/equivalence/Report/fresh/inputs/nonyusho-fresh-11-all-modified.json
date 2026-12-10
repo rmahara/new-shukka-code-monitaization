@@ -1,0 +1,12 @@
+[
+  {
+    "id": "all-new-settei",
+    "type": "denpyo-all",
+    "sql": [
+      "UPDATE M_SETTEI SET SETTEI_CHI = '新旧比較生コン(株)' WHERE SETTEI_KEY = 'KAISHA_MEI'",
+      "UPDATE M_SETTEI SET SETTEI_CHI = '' WHERE SETTEI_KEY = 'KOJO_MEI'",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '168.5' WHERE BIN_NO = 7",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '321' WHERE BIN_NO = 8"
+    ]
+  }
+]

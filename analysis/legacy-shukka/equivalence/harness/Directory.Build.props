@@ -1,0 +1,16 @@
+<Project>
+  <!-- 検証ハーネス共通の設定。各ハーネス(Common / Nonyusho / Tanniryo)の csproj は、レガシーのソースを Compile Include で読み取り専用に参照する。
+       レガシー側には何も書かない(obj / bin は各ハーネスのフォルダ)。.NET を実行してよい(ユーザー許可 2026-12-09)のは、この検証ハーネスの中だけ。 -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <LegacySrc>$(MSBuildThisFileDirectory)..\..\..\..\legacy\legacy-shukka\src\LegacyShukka\</LegacySrc>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.15" />
+  </ItemGroup>
+</Project>

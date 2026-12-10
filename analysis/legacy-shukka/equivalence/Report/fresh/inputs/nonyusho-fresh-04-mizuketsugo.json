@@ -1,0 +1,122 @@
+[
+  {
+    "id": "spec-165-300-30",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '300' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '165' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 7",
+      "INSERT INTO M_HAIGO_TANNI (HAIGO_NO, BIN_NO, HAIGO_RYO, TANNI_RYO, KONGO_HIRITSU) VALUES ('A05301', 9, NULL, '30', NULL)"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "two-admixtures",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '300' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '165' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 7",
+      "INSERT INTO M_HAIGO_TANNI (HAIGO_NO, BIN_NO, HAIGO_RYO, TANNI_RYO, KONGO_HIRITSU) VALUES ('A05301', 9, NULL, '30', NULL)",
+      "INSERT INTO M_HAIGO_TANNI (HAIGO_NO, BIN_NO, HAIGO_RYO, TANNI_RYO, KONGO_HIRITSU) VALUES ('A05301', 10, NULL, '40', NULL)"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "admixture-null-cement-exists",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '300' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '165' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 7",
+      "INSERT INTO M_HAIGO_TANNI (HAIGO_NO, BIN_NO, HAIGO_RYO, TANNI_RYO, KONGO_HIRITSU) VALUES ('A05301', 9, NULL, NULL, NULL)"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "admixture-zero",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '300' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '165' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 7",
+      "INSERT INTO M_HAIGO_TANNI (HAIGO_NO, BIN_NO, HAIGO_RYO, TANNI_RYO, KONGO_HIRITSU) VALUES ('A05301', 9, NULL, '0', NULL)"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "cement-null-admixture-only",
+    "type": "denpyo",
+    "sql": [
+      "DELETE FROM M_HAIGO_TANNI WHERE HAIGO_NO = 'A05301' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '165' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 7",
+      "INSERT INTO M_HAIGO_TANNI (HAIGO_NO, BIN_NO, HAIGO_RYO, TANNI_RYO, KONGO_HIRITSU) VALUES ('A05301', 9, NULL, '55', NULL)"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "water-null",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = NULL WHERE HAIGO_NO = 'A05301' AND BIN_NO = 7",
+      "INSERT INTO M_HAIGO_TANNI (HAIGO_NO, BIN_NO, HAIGO_RYO, TANNI_RYO, KONGO_HIRITSU) VALUES ('A05301', 9, NULL, '30', NULL)"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "divisor-zero",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '-30' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 8",
+      "INSERT INTO M_HAIGO_TANNI (HAIGO_NO, BIN_NO, HAIGO_RYO, TANNI_RYO, KONGO_HIRITSU) VALUES ('A05301', 9, NULL, '30', NULL)",
+      "INSERT INTO M_HAIGO_TANNI (HAIGO_NO, BIN_NO, HAIGO_RYO, TANNI_RYO, KONGO_HIRITSU) VALUES ('A05301', 10, NULL, '0', NULL)"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "rounding-half",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '1100' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 8",
+      "UPDATE M_HAIGO_TANNI SET TANNI_RYO = '661.65' WHERE HAIGO_NO = 'A05301' AND BIN_NO = 7",
+      "INSERT INTO M_HAIGO_TANNI (HAIGO_NO, BIN_NO, HAIGO_RYO, TANNI_RYO, KONGO_HIRITSU) VALUES ('A05301', 9, NULL, '400', NULL)"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  }
+]

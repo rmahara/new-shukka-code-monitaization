@@ -1,0 +1,61 @@
+[
+  {
+    "id": "abc-0305",
+    "type": "denpyo",
+    "sql": [
+      "INSERT INTO M_KEIYAKU (KEIYAKU_CD, SEKOSHA_MEI, GENBA_MEI, GENBA_JUSHO, TEL, BIKO) VALUES ('K901', 'ABC建設', '第２工区\"北\"側', 'x', 'x', '')",
+      "INSERT INTO T_JISSEKI (SHUKKA_BI, SHUKKA_NO, EDABAN, RUIKEI_DAISU, KEIYAKU_CD, HAIGO_NO, SHA_BAN, SEIZO_RYO, HATSU_JIKOKU, TOJITSU_RUIKEI_DAISU) VALUES ('2026-03-05', 6, 1, 1, 'K901', 'A04163', '111', '4.5', '08:00', 1)"
+    ],
+    "key": {
+      "shukkaBi": "2026-03-05",
+      "shukkaNo": 6,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "abc-0229-invalid",
+    "type": "denpyo",
+    "sql": [
+      "INSERT INTO M_KEIYAKU (KEIYAKU_CD, SEKOSHA_MEI, GENBA_MEI, GENBA_JUSHO, TEL, BIKO) VALUES ('K901', 'ABC建設', '第２工区\"北\"側', 'x', 'x', '')",
+      "INSERT INTO T_JISSEKI (SHUKKA_BI, SHUKKA_NO, EDABAN, RUIKEI_DAISU, KEIYAKU_CD, HAIGO_NO, SHA_BAN, SEIZO_RYO, HATSU_JIKOKU, TOJITSU_RUIKEI_DAISU) VALUES ('2026-02-29', 6, 1, 1, 'K901', 'A04163', '111', '4.5', '08:00', 1)"
+    ],
+    "key": {
+      "shukkaBi": "2026-02-29",
+      "shukkaNo": 6,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "abc-2027-1-5",
+    "type": "denpyo",
+    "sql": [
+      "INSERT INTO M_KEIYAKU (KEIYAKU_CD, SEKOSHA_MEI, GENBA_MEI, GENBA_JUSHO, TEL, BIKO) VALUES ('K901', 'ABC建設', '第２工区\"北\"側', 'x', 'x', '')",
+      "INSERT INTO T_JISSEKI (SHUKKA_BI, SHUKKA_NO, EDABAN, RUIKEI_DAISU, KEIYAKU_CD, HAIGO_NO, SHA_BAN, SEIZO_RYO, HATSU_JIKOKU, TOJITSU_RUIKEI_DAISU) VALUES ('2027-01-05', 6, 1, 1, 'K901', 'A04163', '111', '4.5', '08:00', 1)"
+    ],
+    "key": {
+      "shukkaBi": "2027-01-05",
+      "shukkaNo": 6,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "abc-biko-settei",
+    "type": "denpyo",
+    "sql": [
+      "INSERT INTO M_KEIYAKU (KEIYAKU_CD, SEKOSHA_MEI, GENBA_MEI, GENBA_JUSHO, TEL, BIKO) VALUES ('K901', 'ABC建設', '第２工区\"北\"側', 'x', 'x', '')",
+      "INSERT INTO T_JISSEKI (SHUKKA_BI, SHUKKA_NO, EDABAN, RUIKEI_DAISU, KEIYAKU_CD, HAIGO_NO, SHA_BAN, SEIZO_RYO, HATSU_JIKOKU, TOJITSU_RUIKEI_DAISU) VALUES ('2026-03-05', 6, 1, 1, 'K901', 'A04163', '111', '4.5', '08:00', 1)",
+      "UPDATE M_HAIGO SET BIKO = '高温時は遅延剤' WHERE HAIGO_NO = 'A04163'",
+      "UPDATE M_SETTEI SET SETTEI_CHI = '新旧比較生コン(株)' WHERE SETTEI_KEY = 'KAISHA_MEI'",
+      "UPDATE M_SETTEI SET SETTEI_CHI = '第2工場' WHERE SETTEI_KEY = 'KOJO_MEI'"
+    ],
+    "key": {
+      "shukkaBi": "2026-03-05",
+      "shukkaNo": 6,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  }
+]

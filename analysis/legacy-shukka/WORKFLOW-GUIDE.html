@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>code-modernization の作業の流れ</title>
+<style>
+  :root { --bg:#1e1e1e; --fg:#d4d4d4; --acc:#cc785c; --ok:#6a9955; --mut:#8a8a8a; --card:#262626; --line:#3a3a3a; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:system-ui,"Yu Gothic UI",sans-serif; line-height:1.7; }
+  main { max-width:960px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-size:26px; margin:0 0 4px; }
+  h2 { font-size:19px; margin:40px 0 12px; border-left:4px solid var(--acc); padding-left:10px; }
+  .sub { color:var(--mut); margin-bottom:24px; }
+  .steps { display:flex; flex-direction:column; gap:0; }
+  .step { display:grid; grid-template-columns:44px 1fr; gap:12px; }
+  .rail { display:flex; flex-direction:column; align-items:center; }
+  .dot { width:30px; height:30px; border-radius:50%; background:var(--card); border:2px solid var(--line); display:flex; align-items:center; justify-content:center; font-weight:700; font-size:13px; flex:none; }
+  .bar { width:2px; flex:1; background:var(--line); min-height:12px; }
+  .step:last-child .bar { display:none; }
+  .body { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:10px 14px; margin-bottom:12px; }
+  .body h3 { margin:0; font-size:15px; }
+  .body h3 code { color:var(--acc); }
+  .body p { margin:4px 0 0; font-size:14px; }
+  .tag { display:inline-block; font-size:12px; padding:1px 8px; border-radius:10px; margin-left:8px; vertical-align:middle; }
+  .done .dot { background:var(--ok); border-color:var(--ok); color:#111; }
+  .done .tag { background:#2d3b2a; color:#9cc98a; }
+  .now .dot { background:var(--acc); border-color:var(--acc); color:#111; box-shadow:0 0 0 4px rgba(204,120,92,.25); }
+  .now .body { border-color:var(--acc); }
+  .now .tag { background:#4a2f26; color:#f0a58c; }
+  .todo .tag { background:#333; color:var(--mut); }
+  .hitl { color:#e0b25a; font-size:13px; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  @media (max-width:700px){ .grid { grid-template-columns:1fr; } }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px 14px; }
+  .card h3 { margin:0 0 6px; font-size:15px; }
+  .card ul { margin:6px 0 0; padding-left:18px; font-size:14px; }
+  .flow { display:flex; align-items:center; gap:8px; flex-wrap:wrap; font-size:14px; margin:8px 0; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:6px; padding:6px 10px; }
+  .box.acc { border-color:var(--acc); }
+  .arrow { color:var(--acc); }
+  table { width:100%; border-collapse:collapse; font-size:14px; background:var(--card); border-radius:8px; overflow:hidden; }
+  th,td { padding:8px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+  th { background:#2d2d2d; }
+  .note { background:#2b2620; border:1px solid #5a4630; border-radius:8px; padding:10px 14px; font-size:14px; margin-top:14px; }
+  code { background:#2d2d2d; padding:1px 5px; border-radius:4px; font-size:.92em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>code-modernization の作業の流れ</h1>
+  <div class="sub">legacy-shukka(C# WinForms)を、Next.js + SQLite の Web システムへ移す作業の全体像。実装コードを書くのは⑦からで、①〜⑥は調査と計画です。</div>
+
+  <h2>全体の順番</h2>
+  <div class="steps">
+    <div class="step done"><div class="rail"><div class="dot">1</div><div class="bar"></div></div>
+      <div class="body"><h3><code>preflight</code><span class="tag">完了</span></h3><p>環境と前提の確認。人への 5 つの質問(規模・ビルド・過去の試行など)。</p></div></div>
+    <div class="step done"><div class="rail"><div class="dot">2</div><div class="bar"></div></div>
+      <div class="body"><h3><code>assess</code><span class="tag">完了</span></h3><p>規模・技術・負債・セキュリティの現状把握。コード 10,590 行、テストなし、重大な脆弱性なし。</p></div></div>
+    <div class="step done"><div class="rail"><div class="dot">3</div><div class="bar"></div></div>
+      <div class="body"><h3><code>map</code><span class="tag">完了</span></h3><p>ファイル同士の依存関係と、DB テーブルの読み書きの地図(<code>TOPOLOGY.html</code>)。</p></div></div>
+    <div class="step now"><div class="rail"><div class="dot">4</div><div class="bar"></div></div>
+      <div class="body"><h3><code>extract-rules</code><span class="tag">← 今ここ</span></h3><p>コードから業務ルール(計算式・採番・入力チェックなど)を取り出し、Given/When/Then のカード(<code>RULE-001</code>…)にする。</p><p class="hitl">▶ 人の確認: 抽出の深さと、使ってよいエージェント数の上限を決める(いまの質問)</p></div></div>
+    <div class="step todo"><div class="rail"><div class="dot">5</div><div class="bar"></div></div>
+      <div class="body"><h3><code>review</code><span class="tag">これから</span></h3><p>自信が低いルールや、バグに見えるルールを、あなたが確認・訂正する。</p><p class="hitl">▶ 人の確認: 該当ルールの質問に答える</p></div></div>
+    <div class="step todo"><div class="rail"><div class="dot">6</div><div class="bar"></div></div>
+      <div class="body"><h3><code>brief</code><span class="tag">これから</span></h3><p>移行計画書。画面・テーブル・計算・帳票の一覧と、移行の方針をまとめる。</p><p class="hitl">▶ 人の確認: 実装に入る前に、一覧と方針を承認する</p></div></div>
+    <div class="step todo"><div class="rail"><div class="dot">7</div><div class="bar"></div></div>
+      <div class="body"><h3><code>reimagine</code> または <code>transform</code><span class="tag">これから</span></h3><p>新システム(Next.js + SQLite)の実装。ルールをテストにして、計算結果を固定しながら作る。</p><p class="hitl">▶ 人の確認: アーキテクチャの承認など(プラグインが求める箇所)</p></div></div>
+    <div class="step todo"><div class="rail"><div class="dot">8</div><div class="bar"></div></div>
+      <div class="body"><h3><code>verify</code><span class="tag">これから</span></h3><p>レガシーと同じ結果になるかを検証する。最後に <code>docs/phase2-notes.md</code> に記録して push。</p></div></div>
+  </div>
+
+  <h2>いま④でやろうとしていること</h2>
+  <div class="flow">
+    <div class="box">ソースを 30 個の塊(shard)に分ける</div><span class="arrow">→</span>
+    <div class="box acc">塊ごとに「抽出担当」エージェントがルールを書く</div><span class="arrow">→</span>
+    <div class="box acc">別の「検証担当」が、引用した行にそのコードが本当にあるか確かめる</div><span class="arrow">→</span>
+    <div class="box">重要ルール(P0)は 2 人の審査で再確認</div><span class="arrow">→</span>
+    <div class="box">BUSINESS_RULES.md を作る</div>
+  </div>
+  <p>検証があるので、コメントだけを根拠にした「それっぽい」ルールや、でっちあげは弾かれます。そのぶん、エージェントを多く使います。</p>
+
+  <h2>いまの質問の意味(深さと上限)</h2>
+  <div class="grid">
+    <div class="card"><h3>Standard(標準)</h3><ul>
+      <li>判断をまとめて、1 ページ程度のルール集にする</li>
+      <li>見積り: 170〜1,180 エージェント(約 2.7M〜18.9M トークン)</li></ul></div>
+    <div class="card"><h3>Thorough(徹底)</h3><ul>
+      <li>判断 1 つにつき 1 カード。全カードに検証が付く</li>
+      <li>見積り: 230〜2,470 エージェント(約 3.7M〜39.5M トークン)</li></ul></div>
+  </div>
+  <div class="note">
+    <b>上限は費用の歯止め</b>です。上限に達すると止まり、足りない部分は「追加実行するか」をあらためて聞きます。<br>
+    見積りの幅が広いのは、画面コードは配管が多くルールが少なく、計算コード(単位量・採番・丸め)は密度が高いためです。WinForms は前者が多いので、実際は下の方に寄る見込みです。画面レイアウト(Designer.cs)は対象外にしてあります。
+  </div>
+
+  <h2>選択肢のちがい</h2>
+  <table>
+    <tr><th>選択肢</th><th>中身</th><th>向いている場合</th></tr>
+    <tr><td>Standard、上限 400(推奨)</td><td>全 shard を標準の細かさで。400 本で止まる(約 6M トークン)</td><td>まず全体像を安く押さえたい</td></tr>
+    <tr><td>Standard、上限 1,180</td><td>見積りの上限まで承認。1,000 超なので 2 回に分けて実行</td><td>取りこぼしを避けたい</td></tr>
+    <tr><td>一部だけ</td><td>計算・検証の中核(TanniryoCalc、HaigoHanei、ShukkaKey、Marume など)に絞る</td><td>費用を抑え、重要ロジックだけ先に固めたい</td></tr>
+    <tr><td>中止</td><td>ルール抽出をしない</td><td>—</td></tr>
+  </table>
+
+  <h2>この比較で見たいこと</h2>
+  <p>フェーズ 1(素の指示)との比較です。プラグイン版は「調査 → ルール化 → 計画 → 実装 → 検証」を段階ごとに成果物へ残し、人の確認を挟みます。そのぶん手間と費用は増えますが、計算ロジックの根拠(<code>file:line</code> 付き)と検証の記録が残ります。</p>
+</main>
+</body>
+</html>

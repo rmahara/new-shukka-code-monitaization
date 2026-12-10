@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="175" failures="0" errors="0" time="0.0177012">
+    <testsuite name="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" timestamp="2026-12-09T05:54:11.617Z" hostname="SD186W102024" tests="175" failures="0" errors="0" skipped="0" time="0.0177012">
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 / RULE-133 key constants &gt; RULE-062 KEY_KAISHA_MEI is KAISHA_MEI" time="0.0014149">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 / RULE-133 key constants &gt; RULE-062 KEY_KOJO_MEI is KOJO_MEI" time="0.0001484">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 / RULE-133 key constants &gt; RULE-062 KEY_HANTEI_KIJUN is HANTEI_KIJUN_" time="0.000109">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 / RULE-133 key constants &gt; RULE-062 KEY_GOSA_INJI_KETA is GOSA_INJI_KETA" time="0.0000978">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getString (Settei.GetString) &gt; RULE-062 absent key gives empty string by default" time="0.0002062">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getString (Settei.GetString) &gt; RULE-062 absent key gives the supplied default" time="0.0001232">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getString (Settei.GetString) &gt; RULE-062 DB NULL value gives the supplied default" time="0.0001108">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getString (Settei.GetString) &gt; RULE-062 stored value is returned" time="0.0001109">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getString (Settei.GetString) &gt; RULE-062 stored empty string is returned, not replaced by a non-empty default (only null means default)" time="0.0001383">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getString (Settei.GetString) &gt; RULE-062 stored whitespace is returned untouched" time="0.0001778">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getString (Settei.GetString) &gt; RULE-062 key is passed to store.get unchanged (no trim, no case change)" time="0.0006077">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot;0&quot; parses to 0" time="0.0002028">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot;1&quot; parses to 1" time="0.0001178">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot;-1&quot; parses to -1" time="0.0000528">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot;+1&quot; parses to 1" time="0.0000479">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot; 2 &quot; parses to 2" time="0.0000327">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot;\t3\n&quot; parses to 3" time="0.0000271">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot;\u000b4\f&quot; parses to 4" time="0.0000265">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot;\r5\r&quot; parses to 5" time="0.0000262">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot;007&quot; parses to 7" time="0.0000272">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot;2147483647&quot; parses to 2147483647" time="0.0000333">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot;-2147483648&quot; parses to -2147483648" time="0.0000595">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot;&quot; is not an integer, gives the default 99" time="0.0000652">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot; &quot; is not an integer, gives the default 99" time="0.0000275">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot;abc&quot; is not an integer, gives the default 99" time="0.0000284">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot;1.5&quot; is not an integer, gives the default 99" time="0.0000405">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot;1.0&quot; is not an integer, gives the default 99" time="0.0000259">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot;1e1&quot; is not an integer, gives the default 99" time="0.0000352">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot;1,000&quot; is not an integer, gives the default 99" time="0.0000258">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot;--1&quot; is not an integer, gives the default 99" time="0.0000259">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot;1-&quot; is not an integer, gives the default 99" time="0.0000253">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot;1 2&quot; is not an integer, gives the default 99" time="0.0000272">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot;２&quot; is not an integer, gives the default 99" time="0.0000607">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot;2147483648&quot; is not an integer, gives the default 99" time="0.0000453">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 stored &quot;-2147483649&quot; is not an integer, gives the default 99" time="0.0000283">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 absent key gives the default" time="0.0000522">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 DB NULL value gives the default" time="0.0000393">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getInt (Settei.GetInt, int.TryParse NumberStyles.Integer, Invariant) &gt; RULE-133 reads the given key" time="0.0000841">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot;0&quot; parses to 0" time="0.0005626">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot;1.5&quot; parses to 1.5" time="0.0001345">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot;-1.5&quot; parses to -1.5" time="0.0000967">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot;+1.5&quot; parses to 1.5" time="0.000065">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot; 1.5 &quot; parses to 1.5" time="0.0000896">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot;\t2.25\n&quot; parses to 2.25" time="0.0000577">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot;15&quot; parses to 15" time="0.0000401">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot;1.50&quot; parses to 1.5" time="0.0000392">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot;100&quot; parses to 100" time="0.0000734">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot;0.0000001&quot; parses to 0.0000001" time="0.0000576">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot;79228162514264337593543950335&quot; parses to 79228162514264337593543950335" time="0.0000529">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot;&quot; is not a decimal, gives the default 99" time="0.0000725">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot; &quot; is not a decimal, gives the default 99" time="0.0000352">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot;abc&quot; is not a decimal, gives the default 99" time="0.0000326">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot;1e2&quot; is not a decimal, gives the default 99" time="0.0000452">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot;1.2.3&quot; is not a decimal, gives the default 99" time="0.0000317">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot;--1&quot; is not a decimal, gives the default 99" time="0.0000314">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot;1 2&quot; is not a decimal, gives the default 99" time="0.0000586">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot;１.５&quot; is not a decimal, gives the default 99" time="0.0000766">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot;NaN&quot; is not a decimal, gives the default 99" time="0.0000445">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot;Infinity&quot; is not a decimal, gives the default 99" time="0.000048">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot;0x10&quot; is not a decimal, gives the default 99" time="0.0000456">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot;79228162514264337593543950336&quot; is not a decimal, gives the default 99" time="0.0000524">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 stored &quot;-79228162514264337593543950336&quot; is not a decimal, gives the default 99" time="0.0000416">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 D3 decimal max is accepted but one above it falls back" time="0.0000918">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 absent key gives the default" time="0.0000522">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 DB NULL value gives the default" time="0.0000466">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getDecimal (Settei.GetDecimal, decimal.TryParse NumberStyles.Number, Invariant) &gt; RULE-062 reads the given key" time="0.000088">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setValue (Settei.SetValue) &gt; RULE-062 calls store.set once with the same key and value" time="0.0001273">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setValue (Settei.SetValue) &gt; RULE-062 second call overwrites the first" time="0.0000489">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setValue (Settei.SetValue) &gt; RULE-062 round trip through getString keeps &quot;abc&quot;" time="0.000062">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setValue (Settei.SetValue) &gt; RULE-062 round trip through getString keeps &quot;&quot;" time="0.0000281">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setValue (Settei.SetValue) &gt; RULE-062 round trip through getString keeps &quot;日本語&quot;" time="0.000025">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setValue (Settei.SetValue) &gt; RULE-062 round trip through getString keeps &quot;1.50&quot;" time="0.0000326">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getKaishaMei / getKojoMei &gt; RULE-062 getKaishaMei reads the key KAISHA_MEI" time="0.0001369">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getKaishaMei / getKojoMei &gt; RULE-062 getKojoMei reads the key KOJO_MEI" time="0.0001368">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getKaishaMei / getKojoMei &gt; RULE-062 both default to empty string when absent" time="0.0000543">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getKaishaMei / getKojoMei &gt; RULE-062 both default to empty string when DB NULL" time="0.0000533">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getKaishaMei / getKojoMei &gt; RULE-062 the two names do not read each other" time="0.000045">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getGosaInjiKeta (Settei.GosaInjiKeta =&gt; GetInt(&quot;GOSA_INJI_KETA&quot;, 0)) &gt; RULE-133 stored undefined gives 0" time="0.0000722">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getGosaInjiKeta (Settei.GosaInjiKeta =&gt; GetInt(&quot;GOSA_INJI_KETA&quot;, 0)) &gt; RULE-133 stored null gives 0" time="0.0000307">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getGosaInjiKeta (Settei.GosaInjiKeta =&gt; GetInt(&quot;GOSA_INJI_KETA&quot;, 0)) &gt; RULE-133 stored &quot;0&quot; gives 0" time="0.0000291">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getGosaInjiKeta (Settei.GosaInjiKeta =&gt; GetInt(&quot;GOSA_INJI_KETA&quot;, 0)) &gt; RULE-133 stored &quot;1&quot; gives 1" time="0.0000301">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getGosaInjiKeta (Settei.GosaInjiKeta =&gt; GetInt(&quot;GOSA_INJI_KETA&quot;, 0)) &gt; RULE-133 stored &quot;3&quot; gives 3" time="0.0000473">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getGosaInjiKeta (Settei.GosaInjiKeta =&gt; GetInt(&quot;GOSA_INJI_KETA&quot;, 0)) &gt; RULE-133 stored &quot;-1&quot; gives -1" time="0.000026">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getGosaInjiKeta (Settei.GosaInjiKeta =&gt; GetInt(&quot;GOSA_INJI_KETA&quot;, 0)) &gt; RULE-133 stored &quot;1.5&quot; gives 0" time="0.0000361">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getGosaInjiKeta (Settei.GosaInjiKeta =&gt; GetInt(&quot;GOSA_INJI_KETA&quot;, 0)) &gt; RULE-133 stored &quot;abc&quot; gives 0" time="0.0000379">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getGosaInjiKeta (Settei.GosaInjiKeta =&gt; GetInt(&quot;GOSA_INJI_KETA&quot;, 0)) &gt; RULE-133 stored &quot;&quot; gives 0" time="0.0000282">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-133 getGosaInjiKeta (Settei.GosaInjiKeta =&gt; GetInt(&quot;GOSA_INJI_KETA&quot;, 0)) &gt; RULE-133 reads the key GOSA_INJI_KETA" time="0.0000916">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 category 1 reads key HANTEI_KIJUN_NaN" time="0.0001836">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 category 2 reads key HANTEI_KIJUN_NaN" time="0.0000923">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 category 3 reads key HANTEI_KIJUN_NaN" time="0.0000853">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 category 4 reads key HANTEI_KIJUN_NaN" time="0.0000665">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 category 5 reads key HANTEI_KIJUN_NaN" time="0.0000524">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 category 6 reads key HANTEI_KIJUN_NaN" time="0.0000522">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 spec example: HANTEI_KIJUN_3 = 1.5 and no HANTEI_KIJUN_1 gives 3 -&gt; 1.5 and 1 -&gt; 0" time="0.0001112">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 category 1 absent gives 0" time="0.0000628">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 category 2 absent gives 0" time="0.0000451">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 category 3 absent gives 0" time="0.0000337">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 category 4 absent gives 0" time="0.0000355">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 category 5 absent gives 0" time="0.0000547">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 category 6 absent gives 0" time="0.0000401">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 DB NULL value gives 0" time="0.0000759">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 non-numeric stored &quot;abc&quot; gives 0" time="0.0000634">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 non-numeric stored &quot;&quot; gives 0" time="0.0000541">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 non-numeric stored &quot; &quot; gives 0" time="0.000039">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 non-numeric stored &quot;1e2&quot; gives 0" time="0.0000452">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 non-numeric stored &quot;１.５&quot; gives 0" time="0.0000386">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 stored &quot;0.5&quot; gives 0.5" time="0.0000729">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 stored &quot;1&quot; gives 1" time="0.0000395">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 stored &quot;10&quot; gives 10" time="0.0000358">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 stored &quot;-2.5&quot; gives -2.5" time="0.0000483">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 stored &quot; 3.25 &quot; gives 3.25" time="0.0000453">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 each category reads its own key only" time="0.0001059">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 D1 category 0 throws RangeError with the legacy message" time="0.0006609">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 D1 category 7 throws RangeError with the legacy message" time="0.0001261">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 D1 category -1 throws RangeError with the legacy message" time="0.0000793">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 D1 category 100 throws RangeError with the legacy message" time="0.0000761">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 D1 non-integer 1.5 throws RangeError" time="0.0001351">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 D1 non-integer NaN throws RangeError" time="0.0000723">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 D1 non-integer Infinity throws RangeError" time="0.0001178">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 D1 non-integer -Infinity throws RangeError" time="0.000077">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 D1 non-integer 0.5 throws RangeError" time="0.0001054">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 D1 non-integer 6.5 throws RangeError" time="0.0001039">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 D1 category 0 is rejected before any store access" time="0.0001339">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 D1 category 7 is rejected before any store access" time="0.0000462">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 D1 category -1 is rejected before any store access" time="0.0000482">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 D1 category 100 is rejected before any store access" time="0.000056">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 D1 category 1.5 is rejected before any store access" time="0.000046">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 D1 category NaN is rejected before any store access" time="0.0000687">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijun (Settei.GetHanteiKijun) &gt; RULE-062 D1 category Infinity is rejected before any store access" time="0.0000408">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 Dec(1.5) is written as &quot;1.5&quot;" time="0.0001837">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 Dec(1) is written as &quot;1&quot;" time="0.0000842">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 Dec(-2.5) is written as &quot;-2.5&quot;" time="0.0000735">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 Dec(100) is written as &quot;100&quot;" time="0.0000563">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 Dec(0.0000001) is written as &quot;0.0000001&quot;" time="0.0000361">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 Dec(0) is written as &quot;0&quot;" time="0.0000319">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 Dec(1000000000000000000000) is written as &quot;1000000000000000000000&quot;" time="0.0000328">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 D2 trailing zeros are not preserved: Dec(1.50) is written as 1.5 (C# decimal gives &quot;1.50&quot;)" time="0.0000737">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 category 1 writes key HANTEI_KIJUN_NaN exactly once" time="0.0000709">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 category 2 writes key HANTEI_KIJUN_NaN exactly once" time="0.0000644">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 category 3 writes key HANTEI_KIJUN_NaN exactly once" time="0.0000526">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 category 4 writes key HANTEI_KIJUN_NaN exactly once" time="0.0000344">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 category 5 writes key HANTEI_KIJUN_NaN exactly once" time="0.0000338">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 category 6 writes key HANTEI_KIJUN_NaN exactly once" time="0.0000316">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 D1 category 0 throws RangeError and store.set is not called" time="0.000171">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 D1 category 7 throws RangeError and store.set is not called" time="0.0001263">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 D1 category -1 throws RangeError and store.set is not called" time="0.0000897">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 D1 category 100 throws RangeError and store.set is not called" time="0.0000795">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 D1 category 1.5 throws RangeError and store.set is not called" time="0.0000727">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 D1 category NaN throws RangeError and store.set is not called" time="0.0000849">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 D1 category Infinity throws RangeError and store.set is not called" time="0.0000888">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 round trip: set then get returns an equal Dec for 1.5" time="0.0000869">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 round trip: set then get returns an equal Dec for 0" time="0.0000338">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 round trip: set then get returns an equal Dec for -2.5" time="0.000036">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 round trip: set then get returns an equal Dec for 100" time="0.0000436">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 round trip: set then get returns an equal Dec for 0.0000001" time="0.000051">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 round trip: set then get returns an equal Dec for 3.25" time="0.0000372">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun (Settei.SetHanteiKijun, kijun.ToString(Invariant)) &gt; RULE-062 overwriting replaces the stored value" time="0.0000765">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijunAll (Settei.GetHanteiKijunAll) &gt; RULE-062 has exactly the keys 1..6 in ascending order" time="0.0001321">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijunAll (Settei.GetHanteiKijunAll) &gt; RULE-062 empty store gives 0 for every category" time="0.0000813">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijunAll (Settei.GetHanteiKijunAll) &gt; RULE-062 a stored value for category 1 shows up at that key only" time="0.0001616">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijunAll (Settei.GetHanteiKijunAll) &gt; RULE-062 a stored value for category 2 shows up at that key only" time="0.0001179">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijunAll (Settei.GetHanteiKijunAll) &gt; RULE-062 a stored value for category 3 shows up at that key only" time="0.0001198">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijunAll (Settei.GetHanteiKijunAll) &gt; RULE-062 a stored value for category 4 shows up at that key only" time="0.0001137">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijunAll (Settei.GetHanteiKijunAll) &gt; RULE-062 a stored value for category 5 shows up at that key only" time="0.0001158">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijunAll (Settei.GetHanteiKijunAll) &gt; RULE-062 a stored value for category 6 shows up at that key only" time="0.00013">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijunAll (Settei.GetHanteiKijunAll) &gt; RULE-062 spec example: HANTEI_KIJUN_3 = 1.5 gives {1:0, 2:0, 3:1.5, 4:0, 5:0, 6:0}" time="0.0001592">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijunAll (Settei.GetHanteiKijunAll) &gt; RULE-062 reads keys HANTEI_KIJUN_1..6 in order, once each" time="0.0000776">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 getHanteiKijunAll (Settei.GetHanteiKijunAll) &gt; RULE-062 non-numeric stored values count as 0 without affecting other categories" time="0.0001218">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun refuses values C# decimal cannot hold (D5) &gt; RULE-062 D5 kijun NaN throws RangeError and store.set is not called" time="0.0001754">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun refuses values C# decimal cannot hold (D5) &gt; RULE-062 D5 kijun Infinity throws RangeError and store.set is not called" time="0.0000481">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun refuses values C# decimal cannot hold (D5) &gt; RULE-062 D5 kijun -Infinity throws RangeError and store.set is not called" time="0.0000529">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun refuses values C# decimal cannot hold (D5) &gt; RULE-062 D5 kijun decimal max + 1 throws RangeError and store.set is not called" time="0.0000615">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun refuses values C# decimal cannot hold (D5) &gt; RULE-062 D5 kijun -(decimal max + 1) throws RangeError and store.set is not called" time="0.0000441">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 setHanteiKijun refuses values C# decimal cannot hold (D5) &gt; RULE-062 D5 decimal max itself is stored and reads back" time="0.0001352">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Settei/src/test/settei.test.ts" name="RULE-062 RangeError message names the offending category &gt; RULE-062 message keeps the legacy text and adds the value" time="0.000133">
+        </testcase>
+    </testsuite>
+</testsuites>

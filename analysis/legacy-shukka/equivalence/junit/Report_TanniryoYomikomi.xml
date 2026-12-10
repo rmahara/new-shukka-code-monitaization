@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="150" failures="0" errors="0" time="5.4451126">
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" timestamp="2026-12-09T05:55:35.622Z" hostname="SD186W102024" tests="45" failures="0" errors="0" skipped="0" time="2.2914262">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: date range (RULE-なし(読込)) &gt; whole period 2026-12-01..2026-12-07 without a No condition: all 36 slips in key order" time="0.0640435">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: date range (RULE-なし(読込)) &gt; the keys are plain objects {shukkaBi, shukkaNo, edaban, ruikeiDaisu} with numbers" time="0.0450361">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: date range (RULE-なし(読込)) &gt; a single day 2026-12-01 (from = to, both ends included) gives its 7 slips" time="0.0446302">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: date range (RULE-なし(読込)) &gt; a single day 2026-12-02 (from = to, both ends included) gives its 7 slips" time="0.0479889">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: date range (RULE-なし(読込)) &gt; a single day 2026-12-03 (from = to, both ends included) gives its 7 slips" time="0.0447222">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: date range (RULE-なし(読込)) &gt; a single day 2026-12-04 (from = to, both ends included) gives its 8 slips" time="0.0420165">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: date range (RULE-なし(読込)) &gt; a single day 2026-12-07 (from = to, both ends included) gives its 7 slips" time="0.0418371">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: date range (RULE-なし(読込)) &gt; both ends are included and the day between is too: 12-02..12-04 = 7+7+8 = 22" time="0.0447559">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: date range (RULE-なし(読込)) &gt; the start end is included: 12-03..12-07 = 7+8+7 = 22 (12-05 and 12-06 have no slips)" time="0.0486678">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: date range (RULE-なし(読込)) &gt; the end is included: 12-01..12-03 = 21 (12-04 is not)" time="0.0489976">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: date range (RULE-なし(読込)) &gt; days without slips give an empty list (12-05..12-06)" time="0.04579">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: date range (RULE-なし(読込)) &gt; a period outside the data gives an empty list (before and after)" time="0.0892233">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: date range (RULE-なし(読込)) &gt; from later than to gives an empty list (BETWEEN with reversed bounds)" time="0.0417425">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: Shipping No prefix condition (RULE-098, RULE-063) &gt; from &apos;002&apos; and to &apos;002&apos;: every slip of Shipping No 002 (14 slips: 002-xx-xx, 003 and 001 are out)" time="0.046766">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: Shipping No prefix condition (RULE-098, RULE-063) &gt; from &apos;001&apos; and to &apos;001&apos;: 16 slips" time="0.1123707">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: Shipping No prefix condition (RULE-098, RULE-063) &gt; from &apos;003&apos; and to &apos;003&apos;: 6 slips (12-02, 12-04, 12-07 x2)" time="0.0508199">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: Shipping No prefix condition (RULE-098, RULE-063) &gt; from only &apos;002&apos; (to blank): 002 and 003 = 20 slips" time="0.0495627">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: Shipping No prefix condition (RULE-098, RULE-063) &gt; to only &apos;001&apos; (from blank): 16 slips" time="0.0509263">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: Shipping No prefix condition (RULE-098, RULE-063) &gt; to only &apos;002&apos;: 001 and 002 = 30 slips" time="0.0464888">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: Shipping No prefix condition (RULE-098, RULE-063) &gt; from &apos;002-01&apos; and to &apos;002-01&apos;: only 002-01-xx = 2+2+2+3+3 = 12 slips (002-02-xx of 12-03 is out)" time="0.048215">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: Shipping No prefix condition (RULE-098, RULE-063) &gt; from &apos;002-02&apos; and to &apos;002-02&apos;: only 12-03 002-02-01 and 002-02-02" time="0.0486149">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: Shipping No prefix condition (RULE-098, RULE-063) &gt; from &apos;001-02&apos; and to &apos;001-02&apos;: only 12-01 001-02-01..03" time="0.0515362">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: Shipping No prefix condition (RULE-098, RULE-063) &gt; from &apos;001-02&apos; only: everything except 001-01-xx (36 - 13 = 23 slips)" time="0.0493805">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: Shipping No prefix condition (RULE-098, RULE-063) &gt; different lengths: from &apos;002-01&apos; to &apos;003&apos; over 12-04..12-07 = 5 + 5 = 10 slips" time="0.0434375">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: Shipping No prefix condition (RULE-098, RULE-063) &gt; a full slip key &apos;001-01-02&apos; as both ends: exactly one slip per day (5 over the whole period)" time="0.0455181">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: Shipping No prefix condition (RULE-098, RULE-063) &gt; a full slip key as both ends together with a single day: one slip" time="0.0528985">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: Shipping No prefix condition (RULE-098, RULE-063) &gt; from &apos;001-01-02&apos; to &apos;002-01&apos;: a range across lengths (12-02: 001-01-02, 001-01-03, 002-01-01, 002-01-02)" time="0.0501551">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: Shipping No prefix condition (RULE-098, RULE-063) &gt; from &gt; to by prefix (&apos;002&apos; to &apos;001&apos;) gives an empty list" time="0.0399438">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: Shipping No prefix condition (RULE-098, RULE-063) &gt; a condition longer than the key: from &apos;001-01-02-9&apos; on 12-02 excludes 001-01-01 and 001-01-02 (a shorter prefix sorts before) and keeps 001-01-03 on" time="0.0375902">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: Shipping No prefix condition (RULE-098, RULE-063) &gt; the comparison is a character-code string comparison, not numeric: from &apos;2&apos; gives nothing (&apos;0&apos; &lt; &apos;2&apos;), to &apos;1&apos; gives everything" time="0.0903459">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList on the sample data: Shipping No prefix condition (RULE-098, RULE-063) &gt; letters sort after digits: to &apos;abc&apos; gives everything, from &apos;abc&apos; gives nothing" time="0.0802082">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList: trimming and blank conditions (RULE-098) &gt; surrounding spaces are trimmed: &apos; 002 &apos; to &apos; 002 &apos; = the 14 slips of Shipping No 002" time="0.0460783">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList: trimming and blank conditions (RULE-098) &gt; tabs and newlines around the value are trimmed too (&apos;\t002-01\n&apos;)" time="0.0388824">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList: trimming and blank conditions (RULE-098) &gt; without the trim the text would not match: the same result as the unpadded condition" time="0.0804127">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList: trimming and blank conditions (RULE-098) &gt; an empty string means no condition (36 slips)" time="0.0401048">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList: trimming and blank conditions (RULE-098) &gt; a whitespace-only string means no condition (36 slips)" time="0.0372561">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList: trimming and blank conditions (RULE-098) &gt; null means no condition (36 slips), and so does an omitted argument" time="0.1312753">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList: trimming and blank conditions (RULE-098) &gt; blank on one side only: from blank and to &apos;001-01&apos; gives the 13 slips 001-01-xx (the to side still works)" time="0.1161797">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList: order and types on a hand-made DB (RULE-なし(読込), RULE-063) &gt; ordered by date, then Shipping No, then branch, then slip number, each NUMERICALLY (2 &lt; 10 &lt; 100; not as text)" time="0.0216394">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList: order and types on a hand-made DB (RULE-なし(読込), RULE-063) &gt; Shipping No is compared before branch: (1,2,1) comes before (2,1,1); branch before slip number" time="0.0192327">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList: order and types on a hand-made DB (RULE-なし(読込), RULE-063) &gt; the prefix condition uses the padded text: &apos;010&apos; matches Shipping No 10; &apos;10&apos; (unpadded) matches only a key text that starts with &apos;10&apos; = Shipping No 100" time="0.034162">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList: order and types on a hand-made DB (RULE-なし(読込), RULE-063) &gt; an overflowing Shipping No keeps its full width in the key text: No 100 is &apos;100-01-01&apos; and matches the prefix &apos;100&apos;" time="0.0171501">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList: order and types on a hand-made DB (RULE-なし(読込), RULE-063) &gt; an empty T_JISSEKI gives an empty list" time="0.019649">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList: order and types on a hand-made DB (RULE-なし(読込), RULE-063) &gt; slips are listed from T_JISSEKI only (a plan without slips is not listed)" time="0.0201643">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/getDenpyoList.test.ts" name="getDenpyoList: order and types on a hand-made DB (RULE-なし(読込), RULE-063) &gt; the result does not change the DB (two calls give equal lists)" time="0.019871">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" timestamp="2026-12-09T05:55:35.641Z" hostname="SD186W102024" tests="41" failures="0" errors="0" skipped="0" time="2.0813097">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: the fixture and the sample DB &gt; RULE-なし(読込) the fixture is present and holds 36 slips with distinct keys (5 days: 7+7+7+8+7)" time="0.0043106">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-01 001-01-01: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0632358">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-01 001-01-02: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0451652">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-01 001-02-01: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0462736">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-01 001-02-02: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0453661">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-01 002-01-01: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0447109">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-01 001-02-03: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0439328">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-01 002-01-02: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0486534">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-02 001-01-01: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0440376">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-02 001-01-02: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0486817">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-02 002-01-01: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0492362">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-02 001-01-03: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0453901">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-02 002-01-02: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0441293">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-02 003-01-01: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0441579">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-02 003-01-02: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0469466">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-03 001-01-01: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0494411">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-03 002-01-01: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0576494">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-03 001-01-02: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0498594">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-03 002-01-02: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0554273">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-03 001-01-03: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0488813">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-03 002-02-01: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0467567">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-03 002-02-02: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0509406">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-04 001-01-01: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0513059">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-04 001-01-02: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0521608">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-04 001-01-03: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0537883">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-04 002-01-01: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.052486">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-04 002-01-02: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0462255">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-04 002-01-03: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0484437">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-04 003-01-01: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0508405">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-04 003-01-02: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0439482">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-07 001-01-01: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0421081">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-07 002-01-01: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0383283">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-07 001-01-02: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0535431">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-07 002-01-02: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0400692">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-07 003-01-01: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0367252">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-07 002-01-03: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0416745">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 slip 2026-12-07 003-01-02: header, bins, haigoTanni, dokaju, hanteiKijun, gosaInjiKeta equal the fixture input" time="0.0416806">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-010 RULE-011 sakusei equals the fixture expected on every TanniryoKekka property, and equals keisan(yomikomi); prints the case count" time="0.202065">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; the 36 slips read are exactly the keys of the fixture, in the same order (hand check of the order of the fixture keys)" time="0.0010501">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-154 the instructed values appear only where the sample has T_YOTEI_SHIJI rows (the plan 2026-12-01 001-01: slips 01 and 02)" time="0.0733444">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/tanniryoYomikomi.sample.test.ts" name="sample golden master: yomikomi equals the fixture input on every field (RULE-010 RULE-011 RULE-154 RULE-135 RULE-143 RULE-144) &gt; RULE-135 every slip of the sample has a contract and a mix: no empty sekoshaMei / yobikata, and a markup of 1.015" time="0.0854494">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" timestamp="2026-12-09T05:55:35.658Z" hostname="SD186W102024" tests="24" failures="0" errors="0" skipped="0" time="0.41582">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="yomikomi: header, every field (RULE-135, RULE-010, RULE-011) &gt; RULE-135 all 11 header fields of a complete slip" time="0.0298747">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="yomikomi: header, every field (RULE-135, RULE-010, RULE-011) &gt; RULE-063 header.shukkaNo is the plan key text &apos;NNN-EE&apos; of the KEY (not the slip key): No 1 edaban 1 -&gt; &apos;001-01&apos;" time="0.0143394">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="yomikomi: header, every field (RULE-135, RULE-010, RULE-011) &gt; RULE-063 an overflowing Shipping No keeps its width: No 1000 edaban 100 -&gt; &apos;1000-100&apos;" time="0.0157694">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="yomikomi: header, every field (RULE-135, RULE-010, RULE-011) &gt; RULE-015 NULL texts are &apos;&apos; and NULL decimals are null (a slip row with nothing but the key)" time="0.0165289">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="yomikomi: header, every field (RULE-135, RULE-010, RULE-011) &gt; RULE-015 an empty / blank decimal text is null (not 0); &apos;3.50&apos; keeps the value 3.5" time="0.0295235">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="yomikomi: header, every field (RULE-135, RULE-010, RULE-011) &gt; RULE-010 zero and negative volumes are read as they are (no clamping at the reading stage)" time="0.0157769">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="yomikomi: a missing slip is an error (RULE-090) &gt; an empty DB: Error with the exact message &apos;出荷日 {日} の出荷No {NNN-EE} の伝票No {n} の出荷実績がありません。&apos;" time="0.0144065">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="yomikomi: a missing slip is an error (RULE-090) &gt; the slip number in the message is the plain number (no zero padding): slip 12 -&gt; &apos;伝票No 12&apos;, No 1 edaban 2 -&gt; &apos;001-02&apos;" time="0.0147927">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="yomikomi: a missing slip is an error (RULE-090) &gt; other slips exist, but not this one: another slip number of the same plan" time="0.0149867">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="yomikomi: a missing slip is an error (RULE-090) &gt; other slips exist, but not this one: another day, another No, another branch" time="0.0157808">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="yomikomi: a missing slip is an error (RULE-090) &gt; a plan (T_YOTEI) without a slip is still an error" time="0.0142068">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="yomikomi: a missing slip is an error (RULE-090) &gt; sakusei of a missing slip throws the same error" time="0.0141857">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="yomikomi: LEFT JOIN of contract and mix (RULE-135) &gt; the contract is not in M_KEIYAKU: still read, sekoshaMei and genbaMei are &apos;&apos;; the mix part is intact" time="0.0140189">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="yomikomi: LEFT JOIN of contract and mix (RULE-135) &gt; the slip has no contract code (NULL): same" time="0.0157803">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="yomikomi: LEFT JOIN of contract and mix (RULE-135) &gt; the mix is not in M_HAIGO: still read, yobikata &apos;&apos; and yosekiWarimashi null, haigoNo is the slip&apos;s; the contract part is intact" time="0.0154598">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="yomikomi: LEFT JOIN of contract and mix (RULE-135) &gt; neither contract nor mix exist: still read" time="0.0148186">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="yomikomi: LEFT JOIN of contract and mix (RULE-135) &gt; a contract with NULL names gives &apos;&apos; (not &apos;null&apos;)" time="0.0161032">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="yomikomi: LEFT JOIN of contract and mix (RULE-135) &gt; the header is read from THIS slip only: two slips of one plan with different vehicle numbers" time="0.0160486">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="yomikomi: assembling the whole input (RULE-なし(読込)) &gt; the five parts together: bins by BIN_NO, mix rows with the instructed value only where one exists, dynamic load, criteria, decimals" time="0.0176058">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="yomikomi: assembling the whole input (RULE-なし(読込)) &gt; the instructed value comes from the PLAN key: a second slip of the same plan sees the same instruction" time="0.016339">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="yomikomi: assembling the whole input (RULE-なし(読込)) &gt; the input is not changed: a frozen key stays equal, the DB is unchanged, and two reads give equal results" time="0.0197757">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="yomikomi: assembling the whole input (RULE-なし(読込)) &gt; the result of yomikomi has exactly the six properties of TanniryoNyuryoku" time="0.0156728">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="sakusei = keisan(yomikomi(...)) &gt; RULE-010 RULE-011 sakusei equals keisan applied to the yomikomi result (text snapshot)" time="0.0224432">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomi.test.ts" name="sakusei = keisan(yomikomi(...)) &gt; RULE-010 sakusei of a slip without bins / mix / dynamic load still calculates (blank report, header kept)" time="0.0183652">
+        </testcase>
+    </testsuite>
+    <testsuite name="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" timestamp="2026-12-09T05:55:35.664Z" hostname="SD186W102024" tests="40" failures="0" errors="0" skipped="0" time="0.6565567">
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomiShukkaShiji (RULE-154) &gt; RULE-154 a null plan gives an empty map" time="0.0260912">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomiShukkaShiji (RULE-154) &gt; RULE-154 bin number -&gt; instructed value of that plan; bins without a row are not in the map" time="0.0166852">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomiShukkaShiji (RULE-154) &gt; RULE-154 rows of other plans are not read (another branch, another No, another day)" time="0.0160133">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomiShukkaShiji (RULE-154) &gt; RULE-154 a row with SHIJI_RYO NULL is ignored (the bin is not in the map)" time="0.0165319">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomiShukkaShiji (RULE-154) &gt; RULE-154 a zero instruction is a value (kept), not &apos;no instruction&apos;" time="0.0146166">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomiShukkaShiji (RULE-154) &gt; RULE-015 a blank-text instruction (&apos;&apos;) is NOT NULL in SQL, so the bin IS in the map, with the value null (C# ToDecimal of blank is null)" time="0.0142207">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomiShukkaShiji (RULE-154) &gt; the values are Dec (value equality, scale is not kept)" time="0.0139175">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomiBin (RULE-144, estimated) &gt; an empty M_BIN gives an empty list" time="0.0134836">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomiBin (RULE-144, estimated) &gt; RULE-144 all six fields are mapped" time="0.0143532">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomiBin (RULE-144, estimated) &gt; RULE-144 ordered by BIN_NO numerically (insert order 10, 2, 13, 1 -&gt; 1, 2, 10, 13)" time="0.0141376">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomiBin (RULE-144, estimated) &gt; SHIYO_FLG: only 1 is &apos;in use&apos;; 0 and 2 are not" time="0.0148614">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomiBin (RULE-144, estimated) &gt; SHIYO_FLG NULL is &apos;not in use&apos; (reached with a relaxed M_BIN)" time="0.0148257">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomiBin (RULE-144, estimated) &gt; KEIRYO_KETA is read as it is (0, 1, 2)" time="0.0151944">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomiBin (RULE-144, estimated) &gt; KEIRYO_KETA NULL becomes 0 (DEFAULT_KEIRYO_KETA; reached with a relaxed M_BIN); a stored 2 stays 2" time="0.0144672">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomiBin (RULE-144, estimated) &gt; ZAIRYO_KBN NULL becomes 0 (reached with a relaxed M_BIN)" time="0.0149414">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomiBin (RULE-144, estimated) &gt; ZAIRYO_MEI and BIN_KIGO NULL become &apos;&apos;" time="0.0132309">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomiBin (RULE-144, estimated) &gt; ZAIRYO_KBN is read as given, also outside 1..6 (no validation at the reading stage)" time="0.0131965">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomiHaigoTanni (RULE-003 / RULE-154, estimated) &gt; an unknown mix gives an empty list" time="0.0141198">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomiHaigoTanni (RULE-003 / RULE-154, estimated) &gt; only the rows of the given mix, ordered by BIN_NO numerically (insert 10, 2, 1), with shijiRyo = null" time="0.014614">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomiHaigoTanni (RULE-003 / RULE-154, estimated) &gt; shijiRyo stays null even when T_YOTEI_SHIJI has rows (the merge is done by yomikomi, not here)" time="0.0133788">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomiHaigoTanni (RULE-003 / RULE-154, estimated) &gt; TANNI_RYO NULL and blank are null (the row is kept)" time="0.0145706">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomiHaigoTanni (RULE-003 / RULE-154, estimated) &gt; the mix number is compared exactly (case and spaces count): &apos;h1&apos; and &apos;H1 &apos; are other mixes" time="0.0152179">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomi: instruction values replace the plan values per bin (RULE-154) &gt; RULE-154 no instruction rows: shijiRyo is null for every mix row (the plan value is used later by keisan)" time="0.019769">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomi: instruction values replace the plan values per bin (RULE-154) &gt; RULE-154 instructions on two bins: those bins carry the instructed value, the plan value stays in tanniRyo; the third bin has none" time="0.0171543">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomi: instruction values replace the plan values per bin (RULE-154) &gt; RULE-154 an instruction for a bin that is not in the mix is dropped (no extra row appears)" time="0.0159106">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomi: instruction values replace the plan values per bin (RULE-154) &gt; RULE-154 an instruction row with SHIJI_RYO NULL is ignored: shijiRyo stays null" time="0.0197736">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomi: instruction values replace the plan values per bin (RULE-154) &gt; RULE-154 instructions of another plan (another branch / day) are not applied" time="0.0208285">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomi: instruction values replace the plan values per bin (RULE-154) &gt; RULE-154 the instructed value is not the plan value even if equal text differs (&apos;173.0&apos; -&gt; value 173)" time="0.0186474">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomi: instruction values replace the plan values per bin (RULE-154) &gt; RULE-135 a slip without a mix number (NULL) reads the mix rows whose HAIGO_NO is &apos;&apos; (the C# turns NULL into &apos;&apos; and queries with it)" time="0.0195255">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomi: instruction values replace the plan values per bin (RULE-154) &gt; RULE-135 a slip without a mix number and no &apos;&apos; rows has an empty mix" time="0.0191219">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomi: dynamic load rows (RULE-143, RULE-029, estimated) &gt; a slip without dynamic load has an empty list" time="0.0164428">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomi: dynamic load rows (RULE-143, RULE-029, estimated) &gt; RULE-143 ordered by BATCH_NO then BIN_NO, both numerically (insert (2,1) (1,3) (1,2) (10,1) (2,10))" time="0.0196919">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomi: dynamic load rows (RULE-143, RULE-029, estimated) &gt; RULE-143 only the rows of this slip: other slip numbers, branches, Nos and days are not read" time="0.0169582">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomi: dynamic load rows (RULE-143, RULE-029, estimated) &gt; RULE-143 all seven fields are mapped (decimals as values, time as text)" time="0.0200131">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomi: dynamic load rows (RULE-143, RULE-029, estimated) &gt; RULE-015 NULL decimals are null and a NULL time is &apos;&apos; (the row is kept)" time="0.0166825">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomi: dynamic load rows (RULE-143, RULE-029, estimated) &gt; RULE-015 negative and zero values are read as they are" time="0.015031">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomi: criteria and difference digits from M_SETTEI (RULE-062, RULE-133, RULE-142, estimated) &gt; RULE-062 no settings: all six classes are 0 and the digits are 0" time="0.0153315">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomi: criteria and difference digits from M_SETTEI (RULE-062, RULE-133, RULE-142, estimated) &gt; RULE-062 RULE-142 HANTEI_KIJUN_1..6 = 1,2,1,3,3,3 (the sample values) are read per class" time="0.0169217">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomi: criteria and difference digits from M_SETTEI (RULE-062, RULE-133, RULE-142, estimated) &gt; RULE-062 a decimal criterion (&apos;1.5&apos;) is read as a value; a class without a setting stays 0" time="0.0159816">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts" name="yomikomi: criteria and difference digits from M_SETTEI (RULE-062, RULE-133, RULE-142, estimated) &gt; RULE-133 GOSA_INJI_KETA &apos;2&apos; is 2 and &apos;1&apos; is 1" time="0.0157941">
+        </testcase>
+    </testsuite>
+</testsuites>

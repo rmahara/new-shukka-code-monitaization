@@ -1,0 +1,68 @@
+[
+  {
+    "id": "0001-01-01",
+    "result": {
+      "shokiShukkaBi": "0001-01-01"
+    }
+  },
+  {
+    "id": "1752-12-31",
+    "result": {
+      "shokiShukkaBi": "1752-12-31"
+    }
+  },
+  {
+    "id": "1753-01-01",
+    "result": {
+      "shokiShukkaBi": "1753-01-01"
+    }
+  },
+  {
+    "id": "1753-01-02",
+    "result": {
+      "shokiShukkaBi": "1753-01-02"
+    }
+  },
+  {
+    "id": "2000-01-01",
+    "result": {
+      "shokiShukkaBi": "2000-01-01"
+    }
+  },
+  {
+    "id": "2026-12-09",
+    "result": {
+      "shokiShukkaBi": "2026-12-09"
+    }
+  },
+  {
+    "id": "2099-12-31",
+    "result": {
+      "shokiShukkaBi": "2099-12-31"
+    }
+  },
+  {
+    "id": "9998-12-30",
+    "result": {
+      "shokiShukkaBi": "9998-12-30"
+    }
+  },
+  {
+    "id": "9998-12-31",
+    "result": {
+      "shokiShukkaBi": "9998-12-31"
+    }
+  },
+  {
+    "id": "9999-01-01",
+    "result": {
+      "shokiShukkaBi": "9999-01-01"
+    }
+  },
+  {
+    "id": "9999-12-31",
+    "result": {
+      "shokiShukkaBi": "9999-12-31"
+    }
+  }
+]

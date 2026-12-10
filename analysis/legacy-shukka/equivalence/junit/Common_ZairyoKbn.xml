@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="104" failures="0" errors="0" time="0.014278">
+    <testsuite name="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" timestamp="2026-12-09T05:54:29.593Z" hostname="SD186W102024" tests="104" failures="0" errors="0" skipped="0" time="0.014278">
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 constants &gt; RULE-136 ZAIRYO_KBN.CEMENT is 1" time="0.0018085">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 constants &gt; RULE-136 ZAIRYO_KBN.KONWAZAI is 2" time="0.0001475">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 constants &gt; RULE-136 ZAIRYO_KBN.MIZU is 3" time="0.0001021">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 constants &gt; RULE-136 ZAIRYO_KBN.SAIKOTSUZAI is 4" time="0.0000935">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 constants &gt; RULE-136 ZAIRYO_KBN.SOKOTSUZAI is 5" time="0.0000912">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 constants &gt; RULE-136 ZAIRYO_KBN.KONWAZAI_EKI is 6" time="0.0000786">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 constants &gt; RULE-136 ZAIRYO_KBN_MAX is 6 and ZAIRYO_KBN_MIN is 1 (Settei.ZAIRYO_KBN_MIN/MAX in the legacy)" time="0.0001433">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getMei (ZairyoKbn.GetMei) &gt; RULE-136 getMei(1) is セメント" time="0.0001764">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getMei (ZairyoKbn.GetMei) &gt; RULE-136 getMei(2) is 混和材" time="0.0001508">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getMei (ZairyoKbn.GetMei) &gt; RULE-136 getMei(3) is 水" time="0.000137">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getMei (ZairyoKbn.GetMei) &gt; RULE-136 getMei(4) is 細骨材" time="0.0000774">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getMei (ZairyoKbn.GetMei) &gt; RULE-136 getMei(5) is 粗骨材" time="0.0000523">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getMei (ZairyoKbn.GetMei) &gt; RULE-136 getMei(6) is 混和剤" time="0.0000468">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getMei (ZairyoKbn.GetMei) &gt; RULE-136 code 2 (混和材) and code 6 (混和剤) have different names" time="0.000541">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getMei (ZairyoKbn.GetMei) &gt; RULE-136 getMei(0) out of range is empty string" time="0.0001064">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getMei (ZairyoKbn.GetMei) &gt; RULE-136 getMei(-1) out of range is empty string" time="0.00005">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getMei (ZairyoKbn.GetMei) &gt; RULE-136 getMei(7) out of range is empty string" time="0.0000406">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getMei (ZairyoKbn.GetMei) &gt; RULE-136 getMei(100) out of range is empty string" time="0.0000305">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getMei (ZairyoKbn.GetMei) &gt; RULE-136 getMei(-2147483648) out of range is empty string" time="0.0000688">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getMei (ZairyoKbn.GetMei) &gt; RULE-136 getMei(2147483647) out of range is empty string" time="0.0000404">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getKigo (ZairyoKbn.GetKigo) &gt; RULE-136 getKigo(1) is C" time="0.000097">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getKigo (ZairyoKbn.GetKigo) &gt; RULE-136 getKigo(2) is F" time="0.0000298">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getKigo (ZairyoKbn.GetKigo) &gt; RULE-136 getKigo(3) is W" time="0.0000256">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getKigo (ZairyoKbn.GetKigo) &gt; RULE-136 getKigo(4) is S" time="0.0000304">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getKigo (ZairyoKbn.GetKigo) &gt; RULE-136 getKigo(5) is G" time="0.0000297">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getKigo (ZairyoKbn.GetKigo) &gt; RULE-136 getKigo(6) is AE" time="0.0000307">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getKigo (ZairyoKbn.GetKigo) &gt; RULE-136 getKigo(0) out of range is empty string" time="0.0000375">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getKigo (ZairyoKbn.GetKigo) &gt; RULE-136 getKigo(-1) out of range is empty string" time="0.0000255">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getKigo (ZairyoKbn.GetKigo) &gt; RULE-136 getKigo(7) out of range is empty string" time="0.0000259">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getKigo (ZairyoKbn.GetKigo) &gt; RULE-136 getKigo(100) out of range is empty string" time="0.0000254">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getKigo (ZairyoKbn.GetKigo) &gt; RULE-136 getKigo(-2147483648) out of range is empty string" time="0.0000437">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 getKigo (ZairyoKbn.GetKigo) &gt; RULE-136 getKigo(2147483647) out of range is empty string" time="0.0000287">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 table integrity &gt; RULE-136 code 1 has a non-empty name and symbol" time="0.000129">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 table integrity &gt; RULE-136 code 2 has a non-empty name and symbol" time="0.0000634">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 table integrity &gt; RULE-136 code 3 has a non-empty name and symbol" time="0.0000651">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 table integrity &gt; RULE-136 code 4 has a non-empty name and symbol" time="0.0000709">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 table integrity &gt; RULE-136 code 5 has a non-empty name and symbol" time="0.0000465">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 table integrity &gt; RULE-136 code 6 has a non-empty name and symbol" time="0.0000624">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 table integrity &gt; RULE-136 all six names are distinct" time="0.0000691">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 table integrity &gt; RULE-136 all six symbols are distinct" time="0.0000518">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 table integrity &gt; RULE-136 the constants cover exactly codes 1..ZAIRYO_KBN_MAX" time="0.0002114">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-064 isKotsuzai (ZairyoKbn.IsKotsuzai: surface water rate only for aggregates 4, 5) &gt; RULE-064 isKotsuzai(1) is false" time="0.0000877">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-064 isKotsuzai (ZairyoKbn.IsKotsuzai: surface water rate only for aggregates 4, 5) &gt; RULE-064 isKotsuzai(2) is false" time="0.0000342">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-064 isKotsuzai (ZairyoKbn.IsKotsuzai: surface water rate only for aggregates 4, 5) &gt; RULE-064 isKotsuzai(3) is false" time="0.0000307">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-064 isKotsuzai (ZairyoKbn.IsKotsuzai: surface water rate only for aggregates 4, 5) &gt; RULE-064 isKotsuzai(4) is true" time="0.0000259">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-064 isKotsuzai (ZairyoKbn.IsKotsuzai: surface water rate only for aggregates 4, 5) &gt; RULE-064 isKotsuzai(5) is true" time="0.0000259">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-064 isKotsuzai (ZairyoKbn.IsKotsuzai: surface water rate only for aggregates 4, 5) &gt; RULE-064 isKotsuzai(6) is false" time="0.0000394">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-064 isKotsuzai (ZairyoKbn.IsKotsuzai: surface water rate only for aggregates 4, 5) &gt; RULE-064 isKotsuzai(0) is false" time="0.0000433">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-064 isKotsuzai (ZairyoKbn.IsKotsuzai: surface water rate only for aggregates 4, 5) &gt; RULE-064 isKotsuzai(7) is false" time="0.0000386">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-064 isKotsuzai (ZairyoKbn.IsKotsuzai: surface water rate only for aggregates 4, 5) &gt; RULE-064 isKotsuzai(-1) is false" time="0.0000354">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-064 isKotsuzai (ZairyoKbn.IsKotsuzai: surface water rate only for aggregates 4, 5) &gt; RULE-064 isKotsuzai(100) is false" time="0.0000356">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-064 isKotsuzai (ZairyoKbn.IsKotsuzai: surface water rate only for aggregates 4, 5) &gt; RULE-064 isKotsuzai(-2147483648) is false" time="0.0000263">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-064 isKotsuzai (ZairyoKbn.IsKotsuzai: surface water rate only for aggregates 4, 5) &gt; RULE-064 isKotsuzai(2147483647) is false" time="0.0000252">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-064 isKotsuzai (ZairyoKbn.IsKotsuzai: surface water rate only for aggregates 4, 5) &gt; RULE-064 only SAIKOTSUZAI and SOKOTSUZAI are aggregates" time="0.0001042">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 / RULE-064 D1 non-integer inputs (TS-only guard, C# int cannot receive these) &gt; RULE-136 D1 getMei(1.5) is empty string and does not throw" time="0.0006068">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 / RULE-064 D1 non-integer inputs (TS-only guard, C# int cannot receive these) &gt; RULE-136 D1 getMei(0.5) is empty string and does not throw" time="0.000219">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 / RULE-064 D1 non-integer inputs (TS-only guard, C# int cannot receive these) &gt; RULE-136 D1 getMei(5.9) is empty string and does not throw" time="0.0001658">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 / RULE-064 D1 non-integer inputs (TS-only guard, C# int cannot receive these) &gt; RULE-136 D1 getMei(4.5) is empty string and does not throw" time="0.0001232">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 / RULE-064 D1 non-integer inputs (TS-only guard, C# int cannot receive these) &gt; RULE-136 D1 getMei(NaN) is empty string and does not throw" time="0.0001008">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 / RULE-064 D1 non-integer inputs (TS-only guard, C# int cannot receive these) &gt; RULE-136 D1 getMei(Infinity) is empty string and does not throw" time="0.0001215">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 / RULE-064 D1 non-integer inputs (TS-only guard, C# int cannot receive these) &gt; RULE-136 D1 getMei(-Infinity) is empty string and does not throw" time="0.0000965">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 / RULE-064 D1 non-integer inputs (TS-only guard, C# int cannot receive these) &gt; RULE-136 D1 getKigo(1.5) is empty string and does not throw" time="0.0002177">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 / RULE-064 D1 non-integer inputs (TS-only guard, C# int cannot receive these) &gt; RULE-136 D1 getKigo(0.5) is empty string and does not throw" time="0.0002229">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 / RULE-064 D1 non-integer inputs (TS-only guard, C# int cannot receive these) &gt; RULE-136 D1 getKigo(5.9) is empty string and does not throw" time="0.0001537">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 / RULE-064 D1 non-integer inputs (TS-only guard, C# int cannot receive these) &gt; RULE-136 D1 getKigo(4.5) is empty string and does not throw" time="0.0000993">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 / RULE-064 D1 non-integer inputs (TS-only guard, C# int cannot receive these) &gt; RULE-136 D1 getKigo(NaN) is empty string and does not throw" time="0.000104">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 / RULE-064 D1 non-integer inputs (TS-only guard, C# int cannot receive these) &gt; RULE-136 D1 getKigo(Infinity) is empty string and does not throw" time="0.0001133">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 / RULE-064 D1 non-integer inputs (TS-only guard, C# int cannot receive these) &gt; RULE-136 D1 getKigo(-Infinity) is empty string and does not throw" time="0.0014926">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 / RULE-064 D1 non-integer inputs (TS-only guard, C# int cannot receive these) &gt; RULE-064 D1 isKotsuzai(1.5) is false and does not throw" time="0.0004045">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 / RULE-064 D1 non-integer inputs (TS-only guard, C# int cannot receive these) &gt; RULE-064 D1 isKotsuzai(0.5) is false and does not throw" time="0.0001451">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 / RULE-064 D1 non-integer inputs (TS-only guard, C# int cannot receive these) &gt; RULE-064 D1 isKotsuzai(5.9) is false and does not throw" time="0.0001031">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 / RULE-064 D1 non-integer inputs (TS-only guard, C# int cannot receive these) &gt; RULE-064 D1 isKotsuzai(4.5) is false and does not throw" time="0.0001371">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 / RULE-064 D1 non-integer inputs (TS-only guard, C# int cannot receive these) &gt; RULE-064 D1 isKotsuzai(NaN) is false and does not throw" time="0.0001031">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 / RULE-064 D1 non-integer inputs (TS-only guard, C# int cannot receive these) &gt; RULE-064 D1 isKotsuzai(Infinity) is false and does not throw" time="0.0001261">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 / RULE-064 D1 non-integer inputs (TS-only guard, C# int cannot receive these) &gt; RULE-064 D1 isKotsuzai(-Infinity) is false and does not throw" time="0.0000874">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 / RULE-064 D1 non-integer inputs (TS-only guard, C# int cannot receive these) &gt; RULE-064 D1 isKotsuzai(4.5) does not truncate to 4" time="0.0000992">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 isZairyoKbn(1) is true" time="0.0001075">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 isZairyoKbn(2) is true" time="0.0000484">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 isZairyoKbn(3) is true" time="0.0000375">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 isZairyoKbn(4) is true" time="0.0000345">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 isZairyoKbn(5) is true" time="0.0000328">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 isZairyoKbn(6) is true" time="0.0000629">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 D1 isZairyoKbn(0) is false" time="0.0000646">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 D1 isZairyoKbn(7) is false" time="0.0000392">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 D1 isZairyoKbn(-1) is false" time="0.0000346">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 D1 isZairyoKbn(1.5) is false" time="0.000051">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 D1 isZairyoKbn(6.000001) is false" time="0.0000628">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 D1 isZairyoKbn(0.999999) is false" time="0.0000563">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 D1 isZairyoKbn(NaN) is false" time="0.0000353">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 D1 isZairyoKbn(Infinity) is false" time="0.0000344">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 D1 isZairyoKbn(-0) is false" time="0.0000351">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 D1 isZairyoKbn(2) is false" time="0.0000392">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 D1 isZairyoKbn(null) is false" time="0.0000355">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 D1 isZairyoKbn(undefined) is false" time="0.0000336">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 D1 isZairyoKbn(4n) is false" time="0.0000393">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 D1 isZairyoKbn(true) is false" time="0.0000547">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 D1 isZairyoKbn({}) is false" time="0.0000387">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 D1 isZairyoKbn(2) is false" time="0.0000326">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 D1 getMei / getKigo / isKotsuzai(2) give empty string / false, never coerce" time="0.0001099">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 D1 getMei / getKigo / isKotsuzai(null) give empty string / false, never coerce" time="0.0000572">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 D1 getMei / getKigo / isKotsuzai(undefined) give empty string / false, never coerce" time="0.000052">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 D1 getMei / getKigo / isKotsuzai(4n) give empty string / false, never coerce" time="0.0000682">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 D1 getMei / getKigo / isKotsuzai(true) give empty string / false, never coerce" time="0.0000543">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/ZairyoKbn/src/test/zairyoKbn.test.ts" name="RULE-136 D1 isZairyoKbn and non-number inputs &gt; RULE-136 D1 getMei / getKigo / isKotsuzai(2) give empty string / false, never coerce" time="0.0000779">
+        </testcase>
+    </testsuite>
+</testsuites>

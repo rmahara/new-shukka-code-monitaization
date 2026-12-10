@@ -1,0 +1,1253 @@
+{
+  "v": 1,
+  "system": "legacy-shukka",
+  "generated": "2026-12-09 09:05 UTC",
+  "asked": "",
+  "rules": [
+    "PROVEN needs every check to pass: the six below, and for an uplift three more (7 to 9). NOT PROVEN when any check fails. PARTLY PROVEN when nothing failed but a check could not pass.",
+    "1. Tests ran: at least one test executed in a fresh run, none failed, none was skipped without a reason, and every result file is newer than the code. The counts must be read by this script from result files or a saved raw runner log; counts only typed in cannot reach PROVEN.",
+    "2. Rules traced (rewrite and reimagine): every P0 rule the module answers for is backed by a test that ran and passed: its id is in the test or class name of a result this script parsed, or a test file names it on a line not marked skipped or pending and that file's class ran and passed. A rule named only by skipped, pending or failing tests is named, not run; one only the notes name is claimed. Neither is tested.",
+    "3. Same behavior: the development cases, judged again by compare.py, executed at least one case and none differs or is missing (a difference a person approved is allowed and listed); for an uplift, no regression, no new failure, no missing test and no drop in executed tests against BASELINE.md.",
+    "4. Fresh inputs: at least 10 new inputs, none with the same output as a development case, ran on the legacy and the new code with no difference. Needed whenever the legacy could run here; when it could not, the proof is trace-based and the best verdict is PARTLY PROVEN.",
+    "5. Canary: a deliberate one-line break whose own result file or saved runner log shows failing tests. A line in the notes is a claim.",
+    "6. Source untouched: no file under legacy/<system> is newer than the analysis (PREFLIGHT.md), by a plain file walk; no version-control tool is run.",
+    "7. Baseline measured (uplift): the old version's numbers in BASELINE.md come from per-test result files, a per-test results file or a raw runner log that this script parsed (in analysis/<system>/baseline/, or on a Recorded: or Machine-readable: line of BASELINE.md), and the typed table agrees with them. A table typed by hand, or sources that disagree, cannot reach PROVEN.",
+    "8. Tests kept (uplift): no test file of the untouched legacy tree is missing from the working copy, no more than 25% of them changed, and the legacy tree has test files to compare against (walked by file, no process is run). The list is for a person to review; weakened assertions cannot be detected, only that files changed.",
+    "9. Deltas covered (uplift): every Behavioral-silent delta in DELTA_CATALOG.md has its site's file named, as a whole word, by some test file of the working copy. A name is not proof that the test exercises the change.",
+    "Open questions, unticked criteria and the sign-off are for a person. They never change the verdict.",
+    "A folder that holds only test code and the files that build it is test tooling: it is listed, not judged, and not counted."
+  ],
+  "legacy": {
+    "state": "clean",
+    "method": "by modification time, and no version-control tool was run",
+    "detail": "no file changed after the analysis started (409 files compared)",
+    "files": [],
+    "path": "legacy/legacy-shukka",
+    "target": "",
+    "ran": true
+  },
+  "problems": [],
+  "modules": [
+    {
+      "name": "Common",
+      "track": "rewrite",
+      "path": "modernized/legacy-shukka/Common",
+      "verdict": "NOT PROVEN",
+      "reasons": [
+        "Tests ran: 5 test(s) were skipped with no reason given (4826 executed, 0 failed). Note: Sub-modules were run separately; src/server handler tests: junit/src_server.xml.",
+        "Same behavior: 10 of 10 development case(s) executed: 6 same, 4 differ, 0 missing; comparator self-check passed.",
+        "Fresh inputs: 13 fresh comparison(s) differ and 0 are missing (of 16): C-F01: The outputs first differ at line 164, byte 2202.; C-F03: The outputs first differ at line 548, byte 6834.; C-F05: The outputs first differ at line 4, byte 31.; C-F06: The outputs first differ at line 308, byte 4180.; C-F07: The outputs first differ at line 55, byte 805. ... and 8 more (see VERIFICATION.json)",
+        "Canary: No canary is recorded (a deliberate one-line break that makes tests fail), so the tests were never shown able to fail."
+      ],
+      "passed": [
+        "Rules traced: All 17 P0 rule(s) this module answers for are backed by a test that ran and passed.",
+        "Source untouched: legacy/legacy-shukka is untouched: no file changed after the analysis started (409 files compared). Checked by modification time, and no version-control tool was run."
+      ],
+      "checks": [
+        {
+          "id": "tests",
+          "label": "Tests ran",
+          "state": "gap",
+          "detail": "5 test(s) were skipped with no reason given (4826 executed, 0 failed). Note: Sub-modules were run separately; src/server handler tests: junit/src_server.xml."
+        },
+        {
+          "id": "rules",
+          "label": "Rules traced",
+          "state": "pass",
+          "detail": "All 17 P0 rule(s) this module answers for are backed by a test that ran and passed."
+        },
+        {
+          "id": "same",
+          "label": "Same behavior",
+          "state": "fail",
+          "detail": "10 of 10 development case(s) executed: 6 same, 4 differ, 0 missing; comparator self-check passed."
+        },
+        {
+          "id": "fresh",
+          "label": "Fresh inputs",
+          "state": "fail",
+          "detail": "13 fresh comparison(s) differ and 0 are missing (of 16): C-F01: The outputs first differ at line 164, byte 2202.; C-F03: The outputs first differ at line 548, byte 6834.; C-F05: The outputs first differ at line 4, byte 31.; C-F06: The outputs first differ at line 308, byte 4180.; C-F07: The outputs first differ at line 55, byte 805. ... and 8 more (see VERIFICATION.json)"
+        },
+        {
+          "id": "canary",
+          "label": "Canary",
+          "state": "gap",
+          "detail": "No canary is recorded (a deliberate one-line break that makes tests fail), so the tests were never shown able to fail."
+        },
+        {
+          "id": "source",
+          "label": "Source untouched",
+          "state": "pass",
+          "detail": "legacy/legacy-shukka is untouched: no file changed after the analysis started (409 files compared). Checked by modification time, and no version-control tool was run."
+        }
+      ],
+      "evidence": {
+        "tests": {
+          "executed": 4826,
+          "failed": 0,
+          "skipped": 5,
+          "skippedNoReason": 5,
+          "stale": false,
+          "suites": [
+            {
+              "name": "unit tests (vitest, per sub-module)",
+              "command": "npx vitest run modernized/legacy-shukka/<top>/<sub> --reporter=junit (one run per sub-module)",
+              "date": "",
+              "note": "Sub-modules were run separately; src/server handler tests: junit/src_server.xml.",
+              "source": "result files",
+              "files": 11,
+              "written": "2026-12-09 07:37 UTC",
+              "executed": 4826,
+              "failed": 0,
+              "skipped": 5
+            }
+          ]
+        },
+        "legacy": {
+          "ran": true,
+          "how": "\u691c\u8a3c\u30cf\u30fc\u30cd\u30b9(analysis/legacy-shukka/equivalence/harness/<\u540d\u524d>)\u304c legacy \u306e\u30bd\u30fc\u30b9\u3092 Compile Include \u3067\u53c2\u7167\u3057\u3001dotnet run \u3067\u5b9f\u884c(\u30e6\u30fc\u30b6\u30fc\u8a31\u53ef 2026-12-09)\u3002legacy \u306b\u306f\u66f8\u304d\u8fbc\u307e\u306a\u3044\u3002",
+          "why": ""
+        },
+        "rules": {
+          "tied": true,
+          "counted": 149,
+          "outOfScope": 39,
+          "totals": {
+            "P0": {
+              "rules": 17,
+              "tested": 17,
+              "named, not run": 0,
+              "code only": 0,
+              "claimed only": 0,
+              "none": 0
+            },
+            "P1": {
+              "rules": 105,
+              "tested": 105,
+              "named, not run": 0,
+              "code only": 0,
+              "claimed only": 0,
+              "none": 0
+            },
+            "P2": {
+              "rules": 27,
+              "tested": 27,
+              "named, not run": 0,
+              "code only": 0,
+              "claimed only": 0,
+              "none": 0
+            }
+          },
+          "p0NoTests": [],
+          "namedNotRun": [],
+          "perTestResults": true,
+          "p0": [
+            {
+              "id": "RULE-001",
+              "name": "Slip number and cumulative count assignment",
+              "confidence": "Medium",
+              "status": "tested",
+              "main": 1,
+              "tests": 7,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Common/ShukkaKey/src/test/shukkaKey.test.ts:3"
+            },
+            {
+              "id": "RULE-002",
+              "name": "Half-up (away from zero) rounding",
+              "confidence": "High",
+              "status": "tested",
+              "main": 4,
+              "tests": 27,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts:1"
+            },
+            {
+              "id": "RULE-003",
+              "name": "Distribute unit quantity by blend ratio per material class",
+              "confidence": "Medium",
+              "status": "tested",
+              "main": 0,
+              "tests": 0,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts:2"
+            },
+            {
+              "id": "RULE-004",
+              "name": "Cumulative delivery volume (Ruikei)",
+              "confidence": "High",
+              "status": "tested",
+              "main": 0,
+              "tests": 0,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts:2"
+            },
+            {
+              "id": "RULE-005",
+              "name": "Water-cement ratio",
+              "confidence": "High",
+              "status": "tested",
+              "main": 0,
+              "tests": 0,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts:2"
+            },
+            {
+              "id": "RULE-006",
+              "name": "Water-binder ratio",
+              "confidence": "High",
+              "status": "tested",
+              "main": 0,
+              "tests": 0,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts:2"
+            },
+            {
+              "id": "RULE-007",
+              "name": "Forward surface-water correction (aggregate and water)",
+              "confidence": "Medium",
+              "status": "tested",
+              "main": 0,
+              "tests": 0,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanRoundTrip.test.ts:2"
+            },
+            {
+              "id": "RULE-008",
+              "name": "Reverse calculation from measured weights",
+              "confidence": "Medium",
+              "status": "tested",
+              "main": 0,
+              "tests": 0,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts:1"
+            },
+            {
+              "id": "RULE-009",
+              "name": "Reverse mix value as volume-weighted average over batches",
+              "confidence": "High",
+              "status": "tested",
+              "main": 0,
+              "tests": 0,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts:1"
+            },
+            {
+              "id": "RULE-010",
+              "name": "Forward calculation: plan value to setting value",
+              "confidence": "Medium",
+              "status": "tested",
+              "main": 0,
+              "tests": 0,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts:1"
+            },
+            {
+              "id": "RULE-011",
+              "name": "Unit quantity [A]/[B] calculation",
+              "confidence": "High",
+              "status": "tested",
+              "main": 0,
+              "tests": 0,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts:87"
+            },
+            {
+              "id": "RULE-012",
+              "name": "Judgement: average unit quantity B vs A and pass/fail",
+              "confidence": "Medium",
+              "status": "tested",
+              "main": 0,
+              "tests": 0,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts:87"
+            },
+            {
+              "id": "RULE-041",
+              "name": "Plan with shipment results cannot be deleted",
+              "confidence": "High",
+              "status": "tested",
+              "main": 0,
+              "tests": 0,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts:2"
+            },
+            {
+              "id": "RULE-042",
+              "name": "Recipe deletion guard and cascade",
+              "confidence": "High",
+              "status": "tested",
+              "main": 0,
+              "tests": 0,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts:2"
+            },
+            {
+              "id": "RULE-043",
+              "name": "Registration requires a consistent 'reflect to unit quantity' result",
+              "confidence": "Medium",
+              "status": "tested",
+              "main": 0,
+              "tests": 0,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts:3"
+            },
+            {
+              "id": "RULE-044",
+              "name": "Contract deletion blocked when in use",
+              "confidence": "High",
+              "status": "tested",
+              "main": 0,
+              "tests": 0,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts:2"
+            },
+            {
+              "id": "RULE-107",
+              "name": "Mix deletion guard and cascade",
+              "confidence": "High",
+              "status": "tested",
+              "main": 0,
+              "tests": 0,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts:2"
+            }
+          ]
+        },
+        "equivalence": {
+          "cases": 10,
+          "executed": 10,
+          "same": 6,
+          "differs": 4,
+          "missing": 0,
+          "selfCheck": true,
+          "withinTolerance": 0,
+          "tolerances": [],
+          "approved": [],
+          "masks": [],
+          "differing": [
+            {
+              "id": "dbAccess",
+              "reason": "The outputs first differ at line 438, byte 4707."
+            },
+            {
+              "id": "dbHojo",
+              "reason": "The outputs first differ at line 89, byte 918."
+            },
+            {
+              "id": "dbInit",
+              "reason": "The outputs first differ at line 45, byte 759."
+            },
+            {
+              "id": "nyuryokuCheck",
+              "reason": "The outputs first differ at line 3700, byte 44145."
+            }
+          ]
+        },
+        "leftOut": [
+          "Report: 28 \u6841\u8d85\u306e decimal\u30fb\u6841\u3042\u3075\u308c\u30fb'.5' '5.' \u306a\u3069\u306e\u66f8\u5f0f\u30fb\u8ca0\u306e\u30ad\u30fc\u66f8\u5f0f\u306f\u3001\u65b0\u65e7\u3067\u5dee\u304c\u51fa\u308b\u9818\u57df\u3002fresh \u3067\u306f\u907f\u3051\u305f(\u5dee\u306f EQUIVALENCE \u306b\u8a18\u9332\u6e08\u307f\u3067\u672a\u627f\u8a8d)",
+          "Common F16: SUM(CAST AS NUMERIC) \u306e REAL \u30bb\u30eb\u306f legacy \u30cf\u30fc\u30cd\u30b9\u304c\u51fa\u529b\u3067\u304d\u305a\u6bd4\u8f03\u4e0d\u80fd",
+          "Common dbInit: legacy \u306e DbAccess.Query \u304c pragma_table_info('M_BIN') \u3067\u4f8b\u5916(\u539f\u56e0\u672a\u8abf\u67fb)\u3002M_BIN \u306e\u69cb\u9020\u306f\u6bd4\u8f03\u3067\u304d\u3066\u3044\u306a\u3044",
+          "Report \u3068 Common \u306e fresh \u306f\u3001\u5dee\u304c\u51fa\u306a\u3044\u9818\u57df\u306b\u9650\u3063\u305f\u5165\u529b\u3092\u542b\u3080\u3002\u7834\u640d\u30ec\u30b3\u30fc\u30c9(\u66f8\u5f0f\u4e0d\u6b63)\u306e\u7db2\u7f85\u306f\u3057\u3066\u3044\u306a\u3044",
+          "\u30ec\u30a4\u30a2\u30a6\u30c8\u30fbPDF \u306e\u63cf\u753b\u306f\u65b0\u65e7\u6bd4\u8f03\u306e\u5bfe\u8c61\u5916(\u5ea7\u6a19\u30b4\u30fc\u30eb\u30c7\u30f3\u306e\u30c6\u30b9\u30c8\u3067\u78ba\u8a8d)"
+        ],
+        "fresh": {
+          "cases": 16,
+          "executed": 16,
+          "same": 3,
+          "differs": 13,
+          "missing": 0,
+          "selfCheck": true,
+          "withinTolerance": 0,
+          "tolerances": [],
+          "approved": [],
+          "masks": [],
+          "differing": [
+            {
+              "id": "C-F01",
+              "reason": "The outputs first differ at line 164, byte 2202."
+            },
+            {
+              "id": "C-F03",
+              "reason": "The outputs first differ at line 548, byte 6834."
+            },
+            {
+              "id": "C-F05",
+              "reason": "The outputs first differ at line 4, byte 31."
+            },
+            {
+              "id": "C-F06",
+              "reason": "The outputs first differ at line 308, byte 4180."
+            },
+            {
+              "id": "C-F07",
+              "reason": "The outputs first differ at line 55, byte 805."
+            },
+            {
+              "id": "C-F08",
+              "reason": "The outputs first differ at line 4, byte 41."
+            },
+            {
+              "id": "C-F10",
+              "reason": "The outputs first differ at line 4, byte 31."
+            },
+            {
+              "id": "C-F11",
+              "reason": "The outputs first differ at line 7, byte 73."
+            },
+            {
+              "id": "C-F12",
+              "reason": "The outputs first differ at line 7, byte 76."
+            },
+            {
+              "id": "C-F13",
+              "reason": "The outputs first differ at line 5, byte 48."
+            },
+            {
+              "id": "C-F14",
+              "reason": "The outputs first differ at line 5, byte 48."
+            },
+            {
+              "id": "C-F15",
+              "reason": "The outputs first differ at line 18, byte 275."
+            },
+            {
+              "id": "C-F16",
+              "reason": "The outputs first differ at line 55, byte 876."
+            }
+          ],
+          "reused": [],
+          "comparisons": 16,
+          "inputs": 16,
+          "needed": 10,
+          "leftOut": [
+            "Report: 28 \u6841\u8d85\u306e decimal\u30fb\u6841\u3042\u3075\u308c\u30fb'.5' '5.' \u306a\u3069\u306e\u66f8\u5f0f\u30fb\u8ca0\u306e\u30ad\u30fc\u66f8\u5f0f\u306f\u3001\u65b0\u65e7\u3067\u5dee\u304c\u51fa\u308b\u9818\u57df\u3002fresh \u3067\u306f\u907f\u3051\u305f(\u5dee\u306f EQUIVALENCE \u306b\u8a18\u9332\u6e08\u307f\u3067\u672a\u627f\u8a8d)",
+            "Common F16: SUM(CAST AS NUMERIC) \u306e REAL \u30bb\u30eb\u306f legacy \u30cf\u30fc\u30cd\u30b9\u304c\u51fa\u529b\u3067\u304d\u305a\u6bd4\u8f03\u4e0d\u80fd",
+            "Common dbInit: legacy \u306e DbAccess.Query \u304c pragma_table_info('M_BIN') \u3067\u4f8b\u5916(\u539f\u56e0\u672a\u8abf\u67fb)\u3002M_BIN \u306e\u69cb\u9020\u306f\u6bd4\u8f03\u3067\u304d\u3066\u3044\u306a\u3044",
+            "Report \u3068 Common \u306e fresh \u306f\u3001\u5dee\u304c\u51fa\u306a\u3044\u9818\u57df\u306b\u9650\u3063\u305f\u5165\u529b\u3092\u542b\u3080\u3002\u7834\u640d\u30ec\u30b3\u30fc\u30c9(\u66f8\u5f0f\u4e0d\u6b63)\u306e\u7db2\u7f85\u306f\u3057\u3066\u3044\u306a\u3044",
+            "\u30ec\u30a4\u30a2\u30a6\u30c8\u30fbPDF \u306e\u63cf\u753b\u306f\u65b0\u65e7\u6bd4\u8f03\u306e\u5bfe\u8c61\u5916(\u5ea7\u6a19\u30b4\u30fc\u30eb\u30c7\u30f3\u306e\u30c6\u30b9\u30c8\u3067\u78ba\u8a8d)"
+          ]
+        },
+        "canary": []
+      },
+      "caveats": [],
+      "needsPerson": [],
+      "brief": {
+        "found": true,
+        "phase": "",
+        "items": [
+          {
+            "text": "`docs/phase2-notes.md` \u306b\u3001\u78ba\u8a8d\u3067\u304d\u305f\u3053\u3068\u3068\u3001\u78ba\u8a8d\u3067\u304d\u3066\u3044\u306a\u3044\u3053\u3068(PDF \u306e\u898b\u305f\u76ee\u3001\u753b\u9762\u64cd\u4f5c)\u304c\u66f8\u304b\u308c\u3066\u3044\u308b",
+            "where": "Phase 5 exit criterion"
+          }
+        ],
+        "count": 1
+      },
+      "notProven": [
+        "It does not prove behavior on inputs nobody tried: the equivalence cases and the fresh inputs are samples, not the whole input space.",
+        "It does not cover speed, capacity, security, concurrency, or anything the tests and cases do not exercise.",
+        "It traces only the rules that were extracted: behavior nobody wrote down as a rule has no rule to trace.",
+        "A test that names a rule shows the rule is mentioned, not that the test is a good one. The canary shows only that some test can fail.",
+        "It does not replace the review and sign-off of the people who own the system."
+      ],
+      "verifiedAt": "2026-12-09 09:05 UTC"
+    },
+    {
+      "name": "Master",
+      "track": "rewrite",
+      "path": "modernized/legacy-shukka/Master",
+      "verdict": "NOT PROVEN",
+      "reasons": [
+        "Tests ran: 2 test(s) were skipped with no reason given (939 executed, 0 failed). Note: Sub-modules were run separately; src/server handler tests: junit/src_server.xml.",
+        "Fresh inputs: 2 fresh comparison(s) differ and 0 are missing (of 13): M-F01: The outputs first differ at line 4, byte 31.; M-F03: The outputs first differ at line 103, byte 2875.",
+        "Canary: No canary is recorded (a deliberate one-line break that makes tests fail), so the tests were never shown able to fail."
+      ],
+      "passed": [
+        "Rules traced: All 5 P0 rule(s) this module answers for are backed by a test that ran and passed.",
+        "Same behavior: 1 of 1 development case(s) executed: 1 same, 0 differ, 0 missing; comparator self-check passed.",
+        "Source untouched: legacy/legacy-shukka is untouched: no file changed after the analysis started (409 files compared). Checked by modification time, and no version-control tool was run."
+      ],
+      "checks": [
+        {
+          "id": "tests",
+          "label": "Tests ran",
+          "state": "gap",
+          "detail": "2 test(s) were skipped with no reason given (939 executed, 0 failed). Note: Sub-modules were run separately; src/server handler tests: junit/src_server.xml."
+        },
+        {
+          "id": "rules",
+          "label": "Rules traced",
+          "state": "pass",
+          "detail": "All 5 P0 rule(s) this module answers for are backed by a test that ran and passed."
+        },
+        {
+          "id": "same",
+          "label": "Same behavior",
+          "state": "pass",
+          "detail": "1 of 1 development case(s) executed: 1 same, 0 differ, 0 missing; comparator self-check passed."
+        },
+        {
+          "id": "fresh",
+          "label": "Fresh inputs",
+          "state": "fail",
+          "detail": "2 fresh comparison(s) differ and 0 are missing (of 13): M-F01: The outputs first differ at line 4, byte 31.; M-F03: The outputs first differ at line 103, byte 2875."
+        },
+        {
+          "id": "canary",
+          "label": "Canary",
+          "state": "gap",
+          "detail": "No canary is recorded (a deliberate one-line break that makes tests fail), so the tests were never shown able to fail."
+        },
+        {
+          "id": "source",
+          "label": "Source untouched",
+          "state": "pass",
+          "detail": "legacy/legacy-shukka is untouched: no file changed after the analysis started (409 files compared). Checked by modification time, and no version-control tool was run."
+        }
+      ],
+      "evidence": {
+        "tests": {
+          "executed": 939,
+          "failed": 0,
+          "skipped": 2,
+          "skippedNoReason": 2,
+          "stale": false,
+          "suites": [
+            {
+              "name": "unit tests (vitest, per sub-module)",
+              "command": "npx vitest run modernized/legacy-shukka/<top>/<sub> --reporter=junit (one run per sub-module)",
+              "date": "",
+              "note": "Sub-modules were run separately; src/server handler tests: junit/src_server.xml.",
+              "source": "result files",
+              "files": 4,
+              "written": "2026-12-09 07:37 UTC",
+              "executed": 939,
+              "failed": 0,
+              "skipped": 2
+            }
+          ]
+        },
+        "legacy": {
+          "ran": true,
+          "how": "\u691c\u8a3c\u30cf\u30fc\u30cd\u30b9(analysis/legacy-shukka/equivalence/harness/<\u540d\u524d>)\u304c legacy \u306e\u30bd\u30fc\u30b9\u3092 Compile Include \u3067\u53c2\u7167\u3057\u3001dotnet run \u3067\u5b9f\u884c(\u30e6\u30fc\u30b6\u30fc\u8a31\u53ef 2026-12-09)\u3002legacy \u306b\u306f\u66f8\u304d\u8fbc\u307e\u306a\u3044\u3002",
+          "why": ""
+        },
+        "rules": {
+          "tied": true,
+          "counted": 28,
+          "outOfScope": 160,
+          "totals": {
+            "P0": {
+              "rules": 5,
+              "tested": 5,
+              "named, not run": 0,
+              "code only": 0,
+              "claimed only": 0,
+              "none": 0
+            },
+            "P1": {
+              "rules": 22,
+              "tested": 22,
+              "named, not run": 0,
+              "code only": 0,
+              "claimed only": 0,
+              "none": 0
+            },
+            "P2": {
+              "rules": 1,
+              "tested": 1,
+              "named, not run": 0,
+              "code only": 0,
+              "claimed only": 0,
+              "none": 0
+            }
+          },
+          "p0NoTests": [],
+          "namedNotRun": [],
+          "perTestResults": true,
+          "p0": [
+            {
+              "id": "RULE-003",
+              "name": "Distribute unit quantity by blend ratio per material class",
+              "confidence": "Medium",
+              "status": "tested",
+              "main": 3,
+              "tests": 88,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts:2"
+            },
+            {
+              "id": "RULE-042",
+              "name": "Recipe deletion guard and cascade",
+              "confidence": "High",
+              "status": "tested",
+              "main": 1,
+              "tests": 13,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts:2"
+            },
+            {
+              "id": "RULE-043",
+              "name": "Registration requires a consistent 'reflect to unit quantity' result",
+              "confidence": "Medium",
+              "status": "tested",
+              "main": 4,
+              "tests": 23,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Master/FrmHaigo/src/test/hanei.test.ts:3"
+            },
+            {
+              "id": "RULE-044",
+              "name": "Contract deletion blocked when in use",
+              "confidence": "High",
+              "status": "tested",
+              "main": 1,
+              "tests": 29,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Master/FrmKeiyaku/src/test/sakujo.test.ts:2"
+            },
+            {
+              "id": "RULE-107",
+              "name": "Mix deletion guard and cascade",
+              "confidence": "High",
+              "status": "tested",
+              "main": 1,
+              "tests": 14,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Master/FrmHaigo/src/test/sakujo.test.ts:2"
+            }
+          ]
+        },
+        "equivalence": {
+          "cases": 1,
+          "executed": 1,
+          "same": 1,
+          "differs": 0,
+          "missing": 0,
+          "selfCheck": true,
+          "withinTolerance": 0,
+          "tolerances": [],
+          "approved": [],
+          "masks": [],
+          "differing": []
+        },
+        "leftOut": [
+          "Report: 28 \u6841\u8d85\u306e decimal\u30fb\u6841\u3042\u3075\u308c\u30fb'.5' '5.' \u306a\u3069\u306e\u66f8\u5f0f\u30fb\u8ca0\u306e\u30ad\u30fc\u66f8\u5f0f\u306f\u3001\u65b0\u65e7\u3067\u5dee\u304c\u51fa\u308b\u9818\u57df\u3002fresh \u3067\u306f\u907f\u3051\u305f(\u5dee\u306f EQUIVALENCE \u306b\u8a18\u9332\u6e08\u307f\u3067\u672a\u627f\u8a8d)",
+          "Common F16: SUM(CAST AS NUMERIC) \u306e REAL \u30bb\u30eb\u306f legacy \u30cf\u30fc\u30cd\u30b9\u304c\u51fa\u529b\u3067\u304d\u305a\u6bd4\u8f03\u4e0d\u80fd",
+          "Common dbInit: legacy \u306e DbAccess.Query \u304c pragma_table_info('M_BIN') \u3067\u4f8b\u5916(\u539f\u56e0\u672a\u8abf\u67fb)\u3002M_BIN \u306e\u69cb\u9020\u306f\u6bd4\u8f03\u3067\u304d\u3066\u3044\u306a\u3044",
+          "Report \u3068 Common \u306e fresh \u306f\u3001\u5dee\u304c\u51fa\u306a\u3044\u9818\u57df\u306b\u9650\u3063\u305f\u5165\u529b\u3092\u542b\u3080\u3002\u7834\u640d\u30ec\u30b3\u30fc\u30c9(\u66f8\u5f0f\u4e0d\u6b63)\u306e\u7db2\u7f85\u306f\u3057\u3066\u3044\u306a\u3044",
+          "\u30ec\u30a4\u30a2\u30a6\u30c8\u30fbPDF \u306e\u63cf\u753b\u306f\u65b0\u65e7\u6bd4\u8f03\u306e\u5bfe\u8c61\u5916(\u5ea7\u6a19\u30b4\u30fc\u30eb\u30c7\u30f3\u306e\u30c6\u30b9\u30c8\u3067\u78ba\u8a8d)"
+        ],
+        "fresh": {
+          "cases": 13,
+          "executed": 13,
+          "same": 11,
+          "differs": 2,
+          "missing": 0,
+          "selfCheck": true,
+          "withinTolerance": 0,
+          "tolerances": [],
+          "approved": [],
+          "masks": [],
+          "differing": [
+            {
+              "id": "M-F01",
+              "reason": "The outputs first differ at line 4, byte 31."
+            },
+            {
+              "id": "M-F03",
+              "reason": "The outputs first differ at line 103, byte 2875."
+            }
+          ],
+          "reused": [],
+          "comparisons": 13,
+          "inputs": 13,
+          "needed": 10,
+          "leftOut": [
+            "Report: 28 \u6841\u8d85\u306e decimal\u30fb\u6841\u3042\u3075\u308c\u30fb'.5' '5.' \u306a\u3069\u306e\u66f8\u5f0f\u30fb\u8ca0\u306e\u30ad\u30fc\u66f8\u5f0f\u306f\u3001\u65b0\u65e7\u3067\u5dee\u304c\u51fa\u308b\u9818\u57df\u3002fresh \u3067\u306f\u907f\u3051\u305f(\u5dee\u306f EQUIVALENCE \u306b\u8a18\u9332\u6e08\u307f\u3067\u672a\u627f\u8a8d)",
+            "Common F16: SUM(CAST AS NUMERIC) \u306e REAL \u30bb\u30eb\u306f legacy \u30cf\u30fc\u30cd\u30b9\u304c\u51fa\u529b\u3067\u304d\u305a\u6bd4\u8f03\u4e0d\u80fd",
+            "Common dbInit: legacy \u306e DbAccess.Query \u304c pragma_table_info('M_BIN') \u3067\u4f8b\u5916(\u539f\u56e0\u672a\u8abf\u67fb)\u3002M_BIN \u306e\u69cb\u9020\u306f\u6bd4\u8f03\u3067\u304d\u3066\u3044\u306a\u3044",
+            "Report \u3068 Common \u306e fresh \u306f\u3001\u5dee\u304c\u51fa\u306a\u3044\u9818\u57df\u306b\u9650\u3063\u305f\u5165\u529b\u3092\u542b\u3080\u3002\u7834\u640d\u30ec\u30b3\u30fc\u30c9(\u66f8\u5f0f\u4e0d\u6b63)\u306e\u7db2\u7f85\u306f\u3057\u3066\u3044\u306a\u3044",
+            "\u30ec\u30a4\u30a2\u30a6\u30c8\u30fbPDF \u306e\u63cf\u753b\u306f\u65b0\u65e7\u6bd4\u8f03\u306e\u5bfe\u8c61\u5916(\u5ea7\u6a19\u30b4\u30fc\u30eb\u30c7\u30f3\u306e\u30c6\u30b9\u30c8\u3067\u78ba\u8a8d)"
+          ]
+        },
+        "canary": []
+      },
+      "caveats": [],
+      "needsPerson": [],
+      "brief": {
+        "found": true,
+        "phase": "",
+        "items": [
+          {
+            "text": "`docs/phase2-notes.md` \u306b\u3001\u78ba\u8a8d\u3067\u304d\u305f\u3053\u3068\u3068\u3001\u78ba\u8a8d\u3067\u304d\u3066\u3044\u306a\u3044\u3053\u3068(PDF \u306e\u898b\u305f\u76ee\u3001\u753b\u9762\u64cd\u4f5c)\u304c\u66f8\u304b\u308c\u3066\u3044\u308b",
+            "where": "Phase 5 exit criterion"
+          }
+        ],
+        "count": 1
+      },
+      "notProven": [
+        "It does not prove behavior on inputs nobody tried: the equivalence cases and the fresh inputs are samples, not the whole input space.",
+        "It does not cover speed, capacity, security, concurrency, or anything the tests and cases do not exercise.",
+        "It traces only the rules that were extracted: behavior nobody wrote down as a rule has no rule to trace.",
+        "A test that names a rule shows the rule is mentioned, not that the test is a good one. The canary shows only that some test can fail.",
+        "It does not replace the review and sign-off of the people who own the system."
+      ],
+      "verifiedAt": "2026-12-09 09:05 UTC"
+    },
+    {
+      "name": "Report",
+      "track": "rewrite",
+      "path": "modernized/legacy-shukka/Report",
+      "verdict": "NOT PROVEN",
+      "reasons": [
+        "Same behavior: 20 of 20 development case(s) executed: 13 same, 7 differ, 0 missing; comparator self-check passed.",
+        "Fresh inputs: 6 fresh comparison(s) differ and 0 are missing (of 43): tanniryo-keisan-f02-raw: The outputs first differ at line 96, byte 1669.; tanniryo-keisan-f04-raw: The outputs first differ at line 96, byte 1645.; tanniryo-keisan-f08-raw: The outputs first differ at line 96, byte 1654.; tanniryo-keisan-f10-raw: The outputs first differ at line 285, byte 4997.; tanniryo-sakusei-sql-f13-raw: The outputs first differ at line 159, byte 2936. ... and 1 more (see VERIFICATION.json)",
+        "Canary: No canary is recorded (a deliberate one-line break that makes tests fail), so the tests were never shown able to fail."
+      ],
+      "passed": [
+        "Tests ran: 1217 test(s) executed, 0 failed, 0 skipped. Note: Sub-modules were run separately; src/server handler tests: junit/src_server.xml.",
+        "Rules traced: All 10 P0 rule(s) this module answers for are backed by a test that ran and passed.",
+        "Source untouched: legacy/legacy-shukka is untouched: no file changed after the analysis started (409 files compared). Checked by modification time, and no version-control tool was run."
+      ],
+      "checks": [
+        {
+          "id": "tests",
+          "label": "Tests ran",
+          "state": "pass",
+          "detail": "1217 test(s) executed, 0 failed, 0 skipped. Note: Sub-modules were run separately; src/server handler tests: junit/src_server.xml."
+        },
+        {
+          "id": "rules",
+          "label": "Rules traced",
+          "state": "pass",
+          "detail": "All 10 P0 rule(s) this module answers for are backed by a test that ran and passed."
+        },
+        {
+          "id": "same",
+          "label": "Same behavior",
+          "state": "fail",
+          "detail": "20 of 20 development case(s) executed: 13 same, 7 differ, 0 missing; comparator self-check passed."
+        },
+        {
+          "id": "fresh",
+          "label": "Fresh inputs",
+          "state": "fail",
+          "detail": "6 fresh comparison(s) differ and 0 are missing (of 43): tanniryo-keisan-f02-raw: The outputs first differ at line 96, byte 1669.; tanniryo-keisan-f04-raw: The outputs first differ at line 96, byte 1645.; tanniryo-keisan-f08-raw: The outputs first differ at line 96, byte 1654.; tanniryo-keisan-f10-raw: The outputs first differ at line 285, byte 4997.; tanniryo-sakusei-sql-f13-raw: The outputs first differ at line 159, byte 2936. ... and 1 more (see VERIFICATION.json)"
+        },
+        {
+          "id": "canary",
+          "label": "Canary",
+          "state": "gap",
+          "detail": "No canary is recorded (a deliberate one-line break that makes tests fail), so the tests were never shown able to fail."
+        },
+        {
+          "id": "source",
+          "label": "Source untouched",
+          "state": "pass",
+          "detail": "legacy/legacy-shukka is untouched: no file changed after the analysis started (409 files compared). Checked by modification time, and no version-control tool was run."
+        }
+      ],
+      "evidence": {
+        "tests": {
+          "executed": 1217,
+          "failed": 0,
+          "skipped": 0,
+          "skippedNoReason": 0,
+          "stale": false,
+          "suites": [
+            {
+              "name": "unit tests (vitest, per sub-module)",
+              "command": "npx vitest run modernized/legacy-shukka/<top>/<sub> --reporter=junit (one run per sub-module)",
+              "date": "",
+              "note": "Sub-modules were run separately; src/server handler tests: junit/src_server.xml.",
+              "source": "result files",
+              "files": 6,
+              "written": "2026-12-09 07:37 UTC",
+              "executed": 1217,
+              "failed": 0,
+              "skipped": 0
+            }
+          ]
+        },
+        "legacy": {
+          "ran": true,
+          "how": "\u691c\u8a3c\u30cf\u30fc\u30cd\u30b9(analysis/legacy-shukka/equivalence/harness/<\u540d\u524d>)\u304c legacy \u306e\u30bd\u30fc\u30b9\u3092 Compile Include \u3067\u53c2\u7167\u3057\u3001dotnet run \u3067\u5b9f\u884c(\u30e6\u30fc\u30b6\u30fc\u8a31\u53ef 2026-12-09)\u3002legacy \u306b\u306f\u66f8\u304d\u8fbc\u307e\u306a\u3044\u3002",
+          "why": ""
+        },
+        "rules": {
+          "tied": true,
+          "counted": 61,
+          "outOfScope": 127,
+          "totals": {
+            "P0": {
+              "rules": 10,
+              "tested": 10,
+              "named, not run": 0,
+              "code only": 0,
+              "claimed only": 0,
+              "none": 0
+            },
+            "P1": {
+              "rules": 36,
+              "tested": 36,
+              "named, not run": 0,
+              "code only": 0,
+              "claimed only": 0,
+              "none": 0
+            },
+            "P2": {
+              "rules": 15,
+              "tested": 15,
+              "named, not run": 0,
+              "code only": 0,
+              "claimed only": 0,
+              "none": 0
+            }
+          },
+          "p0NoTests": [],
+          "namedNotRun": [],
+          "perTestResults": true,
+          "p0": [
+            {
+              "id": "RULE-003",
+              "name": "Distribute unit quantity by blend ratio per material class",
+              "confidence": "Medium",
+              "status": "tested",
+              "main": 0,
+              "tests": 2,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Report/TanniryoYomikomi/src/test/yomikomiParts.test.ts:4"
+            },
+            {
+              "id": "RULE-004",
+              "name": "Cumulative delivery volume (Ruikei)",
+              "confidence": "High",
+              "status": "tested",
+              "main": 0,
+              "tests": 11,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts:2"
+            },
+            {
+              "id": "RULE-005",
+              "name": "Water-cement ratio",
+              "confidence": "High",
+              "status": "tested",
+              "main": 0,
+              "tests": 10,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts:2"
+            },
+            {
+              "id": "RULE-006",
+              "name": "Water-binder ratio",
+              "confidence": "High",
+              "status": "tested",
+              "main": 0,
+              "tests": 10,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Report/Nonyusho/src/test/nonyushoData.test.ts:2"
+            },
+            {
+              "id": "RULE-007",
+              "name": "Forward surface-water correction (aggregate and water)",
+              "confidence": "Medium",
+              "status": "tested",
+              "main": 3,
+              "tests": 21,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanRoundTrip.test.ts:2"
+            },
+            {
+              "id": "RULE-008",
+              "name": "Reverse calculation from measured weights",
+              "confidence": "Medium",
+              "status": "tested",
+              "main": 1,
+              "tests": 24,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts:1"
+            },
+            {
+              "id": "RULE-009",
+              "name": "Reverse mix value as volume-weighted average over batches",
+              "confidence": "High",
+              "status": "tested",
+              "main": 1,
+              "tests": 13,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts:1"
+            },
+            {
+              "id": "RULE-010",
+              "name": "Forward calculation: plan value to setting value",
+              "confidence": "Medium",
+              "status": "tested",
+              "main": 2,
+              "tests": 43,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts:1"
+            },
+            {
+              "id": "RULE-011",
+              "name": "Unit quantity [A]/[B] calculation",
+              "confidence": "High",
+              "status": "tested",
+              "main": 2,
+              "tests": 38,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts:87"
+            },
+            {
+              "id": "RULE-012",
+              "name": "Judgement: average unit quantity B vs A and pass/fail",
+              "confidence": "Medium",
+              "status": "tested",
+              "main": 1,
+              "tests": 41,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Report/TanniryoCalc/src/test/keisanBatches.test.ts:87"
+            }
+          ]
+        },
+        "equivalence": {
+          "cases": 20,
+          "executed": 20,
+          "same": 13,
+          "differs": 7,
+          "missing": 0,
+          "selfCheck": true,
+          "withinTolerance": 0,
+          "tolerances": [],
+          "approved": [],
+          "masks": [],
+          "differing": [
+            {
+              "id": "nonyusho-db-notfound",
+              "reason": "The outputs first differ at line 67, byte 1695."
+            },
+            {
+              "id": "nonyusho-pure-extreme",
+              "reason": "The outputs first differ at line 5, byte 82."
+            },
+            {
+              "id": "nonyusho-pure-parse",
+              "reason": "The outputs first differ at line 32, byte 438."
+            },
+            {
+              "id": "tanniryo-sakusei-raw",
+              "reason": "The outputs first differ at line 159, byte 2979."
+            },
+            {
+              "id": "tanniryo-sakusei-sql-raw",
+              "reason": "The outputs first differ at line 159, byte 2943."
+            },
+            {
+              "id": "tanniryo-keisan",
+              "reason": "The outputs first differ at line 79672, byte 1663960."
+            },
+            {
+              "id": "tanniryo-keisan-raw",
+              "reason": "The outputs first differ at line 159, byte 2963."
+            }
+          ]
+        },
+        "leftOut": [
+          "Report: 28 \u6841\u8d85\u306e decimal\u30fb\u6841\u3042\u3075\u308c\u30fb'.5' '5.' \u306a\u3069\u306e\u66f8\u5f0f\u30fb\u8ca0\u306e\u30ad\u30fc\u66f8\u5f0f\u306f\u3001\u65b0\u65e7\u3067\u5dee\u304c\u51fa\u308b\u9818\u57df\u3002fresh \u3067\u306f\u907f\u3051\u305f(\u5dee\u306f EQUIVALENCE \u306b\u8a18\u9332\u6e08\u307f\u3067\u672a\u627f\u8a8d)",
+          "Common F16: SUM(CAST AS NUMERIC) \u306e REAL \u30bb\u30eb\u306f legacy \u30cf\u30fc\u30cd\u30b9\u304c\u51fa\u529b\u3067\u304d\u305a\u6bd4\u8f03\u4e0d\u80fd",
+          "Common dbInit: legacy \u306e DbAccess.Query \u304c pragma_table_info('M_BIN') \u3067\u4f8b\u5916(\u539f\u56e0\u672a\u8abf\u67fb)\u3002M_BIN \u306e\u69cb\u9020\u306f\u6bd4\u8f03\u3067\u304d\u3066\u3044\u306a\u3044",
+          "Report \u3068 Common \u306e fresh \u306f\u3001\u5dee\u304c\u51fa\u306a\u3044\u9818\u57df\u306b\u9650\u3063\u305f\u5165\u529b\u3092\u542b\u3080\u3002\u7834\u640d\u30ec\u30b3\u30fc\u30c9(\u66f8\u5f0f\u4e0d\u6b63)\u306e\u7db2\u7f85\u306f\u3057\u3066\u3044\u306a\u3044",
+          "\u30ec\u30a4\u30a2\u30a6\u30c8\u30fbPDF \u306e\u63cf\u753b\u306f\u65b0\u65e7\u6bd4\u8f03\u306e\u5bfe\u8c61\u5916(\u5ea7\u6a19\u30b4\u30fc\u30eb\u30c7\u30f3\u306e\u30c6\u30b9\u30c8\u3067\u78ba\u8a8d)"
+        ],
+        "fresh": {
+          "cases": 43,
+          "executed": 43,
+          "same": 37,
+          "differs": 6,
+          "missing": 0,
+          "selfCheck": true,
+          "withinTolerance": 0,
+          "tolerances": [],
+          "approved": [],
+          "masks": [],
+          "differing": [
+            {
+              "id": "tanniryo-keisan-f02-raw",
+              "reason": "The outputs first differ at line 96, byte 1669."
+            },
+            {
+              "id": "tanniryo-keisan-f04-raw",
+              "reason": "The outputs first differ at line 96, byte 1645."
+            },
+            {
+              "id": "tanniryo-keisan-f08-raw",
+              "reason": "The outputs first differ at line 96, byte 1654."
+            },
+            {
+              "id": "tanniryo-keisan-f10-raw",
+              "reason": "The outputs first differ at line 285, byte 4997."
+            },
+            {
+              "id": "tanniryo-sakusei-sql-f13-raw",
+              "reason": "The outputs first differ at line 159, byte 2936."
+            },
+            {
+              "id": "tanniryo-sakusei-sql-f14-raw",
+              "reason": "The outputs first differ at line 159, byte 2951."
+            }
+          ],
+          "reused": [],
+          "comparisons": 43,
+          "inputs": 30,
+          "needed": 10,
+          "leftOut": [
+            "Report: 28 \u6841\u8d85\u306e decimal\u30fb\u6841\u3042\u3075\u308c\u30fb'.5' '5.' \u306a\u3069\u306e\u66f8\u5f0f\u30fb\u8ca0\u306e\u30ad\u30fc\u66f8\u5f0f\u306f\u3001\u65b0\u65e7\u3067\u5dee\u304c\u51fa\u308b\u9818\u57df\u3002fresh \u3067\u306f\u907f\u3051\u305f(\u5dee\u306f EQUIVALENCE \u306b\u8a18\u9332\u6e08\u307f\u3067\u672a\u627f\u8a8d)",
+            "Common F16: SUM(CAST AS NUMERIC) \u306e REAL \u30bb\u30eb\u306f legacy \u30cf\u30fc\u30cd\u30b9\u304c\u51fa\u529b\u3067\u304d\u305a\u6bd4\u8f03\u4e0d\u80fd",
+            "Common dbInit: legacy \u306e DbAccess.Query \u304c pragma_table_info('M_BIN') \u3067\u4f8b\u5916(\u539f\u56e0\u672a\u8abf\u67fb)\u3002M_BIN \u306e\u69cb\u9020\u306f\u6bd4\u8f03\u3067\u304d\u3066\u3044\u306a\u3044",
+            "Report \u3068 Common \u306e fresh \u306f\u3001\u5dee\u304c\u51fa\u306a\u3044\u9818\u57df\u306b\u9650\u3063\u305f\u5165\u529b\u3092\u542b\u3080\u3002\u7834\u640d\u30ec\u30b3\u30fc\u30c9(\u66f8\u5f0f\u4e0d\u6b63)\u306e\u7db2\u7f85\u306f\u3057\u3066\u3044\u306a\u3044",
+            "\u30ec\u30a4\u30a2\u30a6\u30c8\u30fbPDF \u306e\u63cf\u753b\u306f\u65b0\u65e7\u6bd4\u8f03\u306e\u5bfe\u8c61\u5916(\u5ea7\u6a19\u30b4\u30fc\u30eb\u30c7\u30f3\u306e\u30c6\u30b9\u30c8\u3067\u78ba\u8a8d)"
+          ]
+        },
+        "canary": []
+      },
+      "caveats": [],
+      "needsPerson": [],
+      "brief": {
+        "found": true,
+        "phase": "",
+        "items": [
+          {
+            "text": "`docs/phase2-notes.md` \u306b\u3001\u78ba\u8a8d\u3067\u304d\u305f\u3053\u3068\u3068\u3001\u78ba\u8a8d\u3067\u304d\u3066\u3044\u306a\u3044\u3053\u3068(PDF \u306e\u898b\u305f\u76ee\u3001\u753b\u9762\u64cd\u4f5c)\u304c\u66f8\u304b\u308c\u3066\u3044\u308b",
+            "where": "Phase 5 exit criterion"
+          }
+        ],
+        "count": 1
+      },
+      "notProven": [
+        "It does not prove behavior on inputs nobody tried: the equivalence cases and the fresh inputs are samples, not the whole input space.",
+        "It does not cover speed, capacity, security, concurrency, or anything the tests and cases do not exercise.",
+        "It traces only the rules that were extracted: behavior nobody wrote down as a rule has no rule to trace.",
+        "A test that names a rule shows the rule is mentioned, not that the test is a good one. The canary shows only that some test can fail.",
+        "It does not replace the review and sign-off of the people who own the system."
+      ],
+      "verifiedAt": "2026-12-09 09:05 UTC"
+    },
+    {
+      "name": "Shukka",
+      "track": "rewrite",
+      "path": "modernized/legacy-shukka/Shukka",
+      "verdict": "PARTLY PROVEN",
+      "reasons": [
+        "Tests ran: 3 test(s) were skipped with no reason given (915 executed, 0 failed). Note: Sub-modules were run separately; src/server handler tests: junit/src_server.xml.",
+        "Same behavior: No equivalence cases were recorded: the new code was never compared with the legacy output.",
+        "Fresh inputs: The fresh-input check was not run: no equivalence/fresh-cases.json.",
+        "Canary: No canary is recorded (a deliberate one-line break that makes tests fail), so the tests were never shown able to fail."
+      ],
+      "passed": [
+        "Rules traced: All 2 P0 rule(s) this module answers for are backed by a test that ran and passed.",
+        "Source untouched: legacy/legacy-shukka is untouched: no file changed after the analysis started (409 files compared). Checked by modification time, and no version-control tool was run."
+      ],
+      "checks": [
+        {
+          "id": "tests",
+          "label": "Tests ran",
+          "state": "gap",
+          "detail": "3 test(s) were skipped with no reason given (915 executed, 0 failed). Note: Sub-modules were run separately; src/server handler tests: junit/src_server.xml."
+        },
+        {
+          "id": "rules",
+          "label": "Rules traced",
+          "state": "pass",
+          "detail": "All 2 P0 rule(s) this module answers for are backed by a test that ran and passed."
+        },
+        {
+          "id": "same",
+          "label": "Same behavior",
+          "state": "gap",
+          "detail": "No equivalence cases were recorded: the new code was never compared with the legacy output."
+        },
+        {
+          "id": "fresh",
+          "label": "Fresh inputs",
+          "state": "gap",
+          "detail": "The fresh-input check was not run: no equivalence/fresh-cases.json."
+        },
+        {
+          "id": "canary",
+          "label": "Canary",
+          "state": "gap",
+          "detail": "No canary is recorded (a deliberate one-line break that makes tests fail), so the tests were never shown able to fail."
+        },
+        {
+          "id": "source",
+          "label": "Source untouched",
+          "state": "pass",
+          "detail": "legacy/legacy-shukka is untouched: no file changed after the analysis started (409 files compared). Checked by modification time, and no version-control tool was run."
+        }
+      ],
+      "evidence": {
+        "tests": {
+          "executed": 915,
+          "failed": 0,
+          "skipped": 3,
+          "skippedNoReason": 3,
+          "stale": false,
+          "suites": [
+            {
+              "name": "unit tests (vitest, per sub-module)",
+              "command": "npx vitest run modernized/legacy-shukka/<top>/<sub> --reporter=junit (one run per sub-module)",
+              "date": "",
+              "note": "Sub-modules were run separately; src/server handler tests: junit/src_server.xml.",
+              "source": "result files",
+              "files": 3,
+              "written": "2026-12-09 07:37 UTC",
+              "executed": 915,
+              "failed": 0,
+              "skipped": 3
+            }
+          ]
+        },
+        "legacy": {
+          "ran": true,
+          "how": "\u691c\u8a3c\u30cf\u30fc\u30cd\u30b9(analysis/legacy-shukka/equivalence/harness/<\u540d\u524d>)\u304c legacy \u306e\u30bd\u30fc\u30b9\u3092 Compile Include \u3067\u53c2\u7167\u3057\u3001dotnet run \u3067\u5b9f\u884c(\u30e6\u30fc\u30b6\u30fc\u8a31\u53ef 2026-12-09)\u3002legacy \u306b\u306f\u66f8\u304d\u8fbc\u307e\u306a\u3044\u3002",
+          "why": ""
+        },
+        "rules": {
+          "tied": true,
+          "counted": 32,
+          "outOfScope": 156,
+          "totals": {
+            "P0": {
+              "rules": 2,
+              "tested": 2,
+              "named, not run": 0,
+              "code only": 0,
+              "claimed only": 0,
+              "none": 0
+            },
+            "P1": {
+              "rules": 26,
+              "tested": 26,
+              "named, not run": 0,
+              "code only": 0,
+              "claimed only": 0,
+              "none": 0
+            },
+            "P2": {
+              "rules": 4,
+              "tested": 4,
+              "named, not run": 0,
+              "code only": 0,
+              "claimed only": 0,
+              "none": 0
+            }
+          },
+          "p0NoTests": [],
+          "namedNotRun": [],
+          "perTestResults": true,
+          "p0": [
+            {
+              "id": "RULE-001",
+              "name": "Slip number and cumulative count assignment",
+              "confidence": "Medium",
+              "status": "tested",
+              "main": 5,
+              "tests": 41,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Shukka/FrmJisseki/src/test/ichiran.test.ts:2"
+            },
+            {
+              "id": "RULE-041",
+              "name": "Plan with shipment results cannot be deleted",
+              "confidence": "High",
+              "status": "tested",
+              "main": 3,
+              "tests": 26,
+              "claimed": false,
+              "by": "test name",
+              "where": "modernized/legacy-shukka/Shukka/FrmYotei/src/test/sakujo.test.ts:2"
+            }
+          ]
+        },
+        "leftOut": [
+          "Report: 28 \u6841\u8d85\u306e decimal\u30fb\u6841\u3042\u3075\u308c\u30fb'.5' '5.' \u306a\u3069\u306e\u66f8\u5f0f\u30fb\u8ca0\u306e\u30ad\u30fc\u66f8\u5f0f\u306f\u3001\u65b0\u65e7\u3067\u5dee\u304c\u51fa\u308b\u9818\u57df\u3002fresh \u3067\u306f\u907f\u3051\u305f(\u5dee\u306f EQUIVALENCE \u306b\u8a18\u9332\u6e08\u307f\u3067\u672a\u627f\u8a8d)",
+          "Common F16: SUM(CAST AS NUMERIC) \u306e REAL \u30bb\u30eb\u306f legacy \u30cf\u30fc\u30cd\u30b9\u304c\u51fa\u529b\u3067\u304d\u305a\u6bd4\u8f03\u4e0d\u80fd",
+          "Common dbInit: legacy \u306e DbAccess.Query \u304c pragma_table_info('M_BIN') \u3067\u4f8b\u5916(\u539f\u56e0\u672a\u8abf\u67fb)\u3002M_BIN \u306e\u69cb\u9020\u306f\u6bd4\u8f03\u3067\u304d\u3066\u3044\u306a\u3044",
+          "Report \u3068 Common \u306e fresh \u306f\u3001\u5dee\u304c\u51fa\u306a\u3044\u9818\u57df\u306b\u9650\u3063\u305f\u5165\u529b\u3092\u542b\u3080\u3002\u7834\u640d\u30ec\u30b3\u30fc\u30c9(\u66f8\u5f0f\u4e0d\u6b63)\u306e\u7db2\u7f85\u306f\u3057\u3066\u3044\u306a\u3044",
+          "\u30ec\u30a4\u30a2\u30a6\u30c8\u30fbPDF \u306e\u63cf\u753b\u306f\u65b0\u65e7\u6bd4\u8f03\u306e\u5bfe\u8c61\u5916(\u5ea7\u6a19\u30b4\u30fc\u30eb\u30c7\u30f3\u306e\u30c6\u30b9\u30c8\u3067\u78ba\u8a8d)"
+        ],
+        "canary": []
+      },
+      "caveats": [],
+      "needsPerson": [],
+      "brief": {
+        "found": true,
+        "phase": "",
+        "items": [
+          {
+            "text": "`docs/phase2-notes.md` \u306b\u3001\u78ba\u8a8d\u3067\u304d\u305f\u3053\u3068\u3068\u3001\u78ba\u8a8d\u3067\u304d\u3066\u3044\u306a\u3044\u3053\u3068(PDF \u306e\u898b\u305f\u76ee\u3001\u753b\u9762\u64cd\u4f5c)\u304c\u66f8\u304b\u308c\u3066\u3044\u308b",
+            "where": "Phase 5 exit criterion"
+          }
+        ],
+        "count": 1
+      },
+      "notProven": [
+        "It does not prove behavior on inputs nobody tried: the equivalence cases and the fresh inputs are samples, not the whole input space.",
+        "It does not cover speed, capacity, security, concurrency, or anything the tests and cases do not exercise.",
+        "It traces only the rules that were extracted: behavior nobody wrote down as a rule has no rule to trace.",
+        "A test that names a rule shows the rule is mentioned, not that the test is a good one. The canary shows only that some test can fail.",
+        "It does not replace the review and sign-off of the people who own the system."
+      ],
+      "verifiedAt": "2026-12-09 09:05 UTC"
+    }
+  ],
+  "toolingOnly": [],
+  "signoff": {
+    "name": "",
+    "role": "",
+    "date": "",
+    "decision": ""
+  },
+  "overall": {
+    "verdict": "NOT PROVEN",
+    "counts": {
+      "PROVEN": 0,
+      "PARTLY PROVEN": 1,
+      "NOT PROVEN": 3
+    }
+  }
+}

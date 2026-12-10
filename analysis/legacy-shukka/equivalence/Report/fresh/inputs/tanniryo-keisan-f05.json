@@ -1,0 +1,126 @@
+[
+  {
+    "id": "F05",
+    "header": {
+      "shukkaBi": "2026-12-01",
+      "shukkaNo": "001-01",
+      "sekoshaMei": "架空開発株式会社",
+      "genbaMei": "架空中央倉庫新築工事",
+      "haigoNo": "A04163",
+      "yobikata": "普通 21-15-20 N",
+      "shaBan": "101",
+      "seizoRyo": "2.0",
+      "ruikeiDaisu": 1,
+      "hatsuJikoku": "08:10",
+      "yosekiWarimashi": "1.0"
+    },
+    "bins": [
+      {
+        "binNo": 8,
+        "zairyoKbn": 1,
+        "zairyoMei": "C",
+        "keiryoKeta": 0,
+        "shiyo": true,
+        "binKigo": "C1"
+      },
+      {
+        "binNo": 4,
+        "zairyoKbn": 4,
+        "zairyoMei": "S1",
+        "keiryoKeta": 0,
+        "shiyo": true,
+        "binKigo": "S1"
+      },
+      {
+        "binNo": 5,
+        "zairyoKbn": 4,
+        "zairyoMei": "S2",
+        "keiryoKeta": 0,
+        "shiyo": true,
+        "binKigo": "S2"
+      }
+    ],
+    "haigoTanni": [
+      {
+        "binNo": 8,
+        "tanniRyo": "600",
+        "shijiRyo": null
+      },
+      {
+        "binNo": 4,
+        "tanniRyo": "400",
+        "shijiRyo": null
+      },
+      {
+        "binNo": 5,
+        "tanniRyo": "300",
+        "shijiRyo": null
+      }
+    ],
+    "dokaju": [
+      {
+        "batchNo": 1,
+        "binNo": 8,
+        "neriRyo": "1.0",
+        "setteiChi": "600",
+        "keiryoChi": "603",
+        "hyomensuiRitsu": null,
+        "keiryoJikoku": ""
+      },
+      {
+        "batchNo": 1,
+        "binNo": 4,
+        "neriRyo": "1.0",
+        "setteiChi": "400",
+        "keiryoChi": "397",
+        "hyomensuiRitsu": null,
+        "keiryoJikoku": ""
+      },
+      {
+        "batchNo": 1,
+        "binNo": 5,
+        "neriRyo": "1.0",
+        "setteiChi": "300",
+        "keiryoChi": "305",
+        "hyomensuiRitsu": null,
+        "keiryoJikoku": ""
+      },
+      {
+        "batchNo": 2,
+        "binNo": 8,
+        "neriRyo": "1.0",
+        "setteiChi": "600",
+        "keiryoChi": "597",
+        "hyomensuiRitsu": null,
+        "keiryoJikoku": ""
+      },
+      {
+        "batchNo": 2,
+        "binNo": 4,
+        "neriRyo": "1.0",
+        "setteiChi": "400",
+        "keiryoChi": "404",
+        "hyomensuiRitsu": null,
+        "keiryoJikoku": ""
+      },
+      {
+        "batchNo": 2,
+        "binNo": 5,
+        "neriRyo": "1.0",
+        "setteiChi": "300",
+        "keiryoChi": "296",
+        "hyomensuiRitsu": null,
+        "keiryoJikoku": ""
+      }
+    ],
+    "hanteiKijun": {
+      "1": "1",
+      "2": "1",
+      "3": "1",
+      "4": "1",
+      "5": "1",
+      "6": "1"
+    },
+    "gosaInjiKeta": 2
+  }
+]

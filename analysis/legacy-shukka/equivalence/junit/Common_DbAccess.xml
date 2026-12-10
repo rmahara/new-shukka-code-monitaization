@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="218" failures="0" errors="0" time="0.1709247">
+    <testsuite name="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" timestamp="2026-12-09T05:53:41.131Z" hostname="SD186W102024" tests="218" failures="0" errors="0" skipped="0" time="0.1709247">
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-137 DB_FILE_NAME and resolveDbPath (D3) &gt; RULE-137 DB_FILE_NAME is shukka.db" time="0.0012027">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-137 DB_FILE_NAME and resolveDbPath (D3) &gt; RULE-137 D3 env SHUKKA_DB_PATH set -&gt; that value is returned as is" time="0.000182">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-137 DB_FILE_NAME and resolveDbPath (D3) &gt; RULE-137 D3 env empty string -&gt; &lt;cwd&gt;/data/shukka.db" time="0.000177">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-137 DB_FILE_NAME and resolveDbPath (D3) &gt; RULE-137 D3 env undefined value -&gt; &lt;cwd&gt;/data/shukka.db" time="0.0001342">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-137 DB_FILE_NAME and resolveDbPath (D3) &gt; RULE-137 D3 env key absent -&gt; &lt;cwd&gt;/data/shukka.db" time="0.0001747">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-137 DB_FILE_NAME and resolveDbPath (D3) &gt; RULE-137 D3 cwd defaults to process.cwd()" time="0.0001605">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-137 openDatabase (ForeignKeys=false, ReadWriteCreate) &gt; RULE-137 foreign_keys pragma is 0 (better-sqlite3 default would be 1)" time="0.002979">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-137 openDatabase (ForeignKeys=false, ReadWriteCreate) &gt; RULE-137 an INSERT into a child table whose parent row is missing succeeds" time="0.0012356">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-137 openDatabase (ForeignKeys=false, ReadWriteCreate) &gt; RULE-137 deleting a parent that still has children succeeds" time="0.0004183">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-137 openDatabase (ForeignKeys=false, ReadWriteCreate) &gt; RULE-137 a not-yet-existing file is created (ReadWriteCreate)" time="0.0101602">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-137 openDatabase (ForeignKeys=false, ReadWriteCreate) &gt; RULE-137 data written through one handle is there after close and reopen" time="0.0246435">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-137 openDatabase (ForeignKeys=false, ReadWriteCreate) &gt; RULE-137 two handles on the same file each work (no pooling concept)" time="0.0250287">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-137 openDatabase (ForeignKeys=false, ReadWriteCreate) &gt; RULE-137 a missing parent folder throws (only the file is created, not the folder)" time="0.0042201">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 null passes through as null" time="0.0001557">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 undefined passes through as undefined" time="0.0000438">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 string passes through as abc" time="0.0000322">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 empty string passes through as " time="0.0000263">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 string 3.30 keeps its trailing zero passes through as 3.30" time="0.0000273">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 string with quote passes through as x&apos;; DROP TABLE T; --" time="0.0000256">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 integer 0 passes through as 0" time="0.0000359">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 integer -0 is normalised to 0 passes through as -0" time="0.0000291">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 integer 7 passes through as 7" time="0.0000431">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 integer -5 passes through as -5" time="0.0000312">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 max safe integer passes through as 9007199254740991" time="0.0000294">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 bigint passes through as { big: &apos;9007199254740993&apos; }" time="0.000056">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 H1 an integer number stored into a TEXT column is &quot;5&quot;, not &quot;5.0&quot;" time="0.0010627">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 Dec 3.3 becomes the text &quot;3.3&quot; with &quot;.&quot; as separator" time="0.0002523">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 Dec 0 becomes the text &quot;0&quot; with &quot;.&quot; as separator" time="0.0000567">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 Dec -0.5 becomes the text &quot;-0.5&quot; with &quot;.&quot; as separator" time="0.0000641">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 Dec 100 becomes the text &quot;100&quot; with &quot;.&quot; as separator" time="0.0000492">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 Dec 0.0000001 (never exponent) becomes the text &quot;0.0000001&quot; with &quot;.&quot; as separator" time="0.0000747">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 Dec 1e21 (never exponent) becomes the text &quot;1e21&quot; with &quot;.&quot; as separator" time="0.0000417">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 D2 Dec has no scale: Dec(3.30) becomes &quot;3.3&quot; (C# decimal gives &quot;3.30&quot;)" time="0.0000533">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 D1 non-integer number 3.3 throws TypeError that points to Dec" time="0.0001988">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 D1 non-integer number 0.1 throws TypeError that points to Dec" time="0.0000721">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 D1 non-integer number -2.5 throws TypeError that points to Dec" time="0.0000856">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 D1 non-integer number NaN throws TypeError that points to Dec" time="0.0001386">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 D1 non-integer number Infinity throws TypeError that points to Dec" time="0.0001404">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParam (DbAccess.P value conversion) &gt; RULE-066 D1 non-integer number -Infinity throws TypeError that points to Dec" time="0.0000812">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 D7 Dec that C# decimal cannot hold is refused (added after the Settei review) &gt; RULE-066 D7 toSqlParam(Dec NaN) throws TypeError" time="0.0001077">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 D7 Dec that C# decimal cannot hold is refused (added after the Settei review) &gt; RULE-066 D7 toSqlParam(Dec Infinity) throws TypeError" time="0.0000399">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 D7 Dec that C# decimal cannot hold is refused (added after the Settei review) &gt; RULE-066 D7 toSqlParam(Dec -Infinity) throws TypeError" time="0.0000318">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParams (record of parameters) &gt; RULE-066 maps every value through toSqlParam and keeps the keys" time="0.0002209">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParams (record of parameters) &gt; RULE-066 undefined record gives an empty record" time="0.0000983">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParams (record of parameters) &gt; RULE-066 D1 one non-integer number anywhere throws TypeError" time="0.0001121">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toSqlParams (record of parameters) &gt; RULE-066 does not mutate the input record" time="0.0001289">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-138 query keeps all rows and renames duplicate columns &gt; RULE-138 SELECT of one column of a composite primary key keeps duplicate values" time="0.0003568">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-138 query keeps all rows and renames duplicate columns &gt; RULE-138 SELECT of two of three key columns keeps the row count" time="0.0003856">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-138 query keeps all rows and renames duplicate columns &gt; RULE-138 identical constant rows from UNION ALL are all returned" time="0.0002254">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-138 query keeps all rows and renames duplicate columns &gt; RULE-138 duplicate column names X, X, X become X, X1, X2" time="0.0001968">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-138 query keeps all rows and renames duplicate columns &gt; RULE-138 the rename picks the first free name: A, A, A1 becomes A, A1, A11" time="0.000193">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-138 query keeps all rows and renames duplicate columns &gt; RULE-138 duplicate names are renamed on every row, other columns keep their names and order" time="0.0003417">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-138 query keeps all rows and renames duplicate columns &gt; RULE-138 empty result gives an empty array" time="0.0002388">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-138 query keeps all rows and renames duplicate columns &gt; RULE-138 values keep their SQLite types: TEXT string, INTEGER number, REAL number, NULL null" time="0.0002986">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-138 query keeps all rows and renames duplicate columns &gt; RULE-138 rows come back in the order the SQL gives" time="0.0004119">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-138 query keeps all rows and renames duplicate columns &gt; RULE-066 named params (record keys without @) are bound" time="0.0003534">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-138 query keeps all rows and renames duplicate columns &gt; RULE-066 a Dec param is bound as its text" time="0.0003189">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-138 query keeps all rows and renames duplicate columns &gt; RULE-066 a null param is bound as NULL" time="0.000245">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-138 query keeps all rows and renames duplicate columns &gt; RULE-066 D1 a non-integer number param throws TypeError before the SQL runs" time="0.0001965">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-138 query keeps all rows and renames duplicate columns &gt; RULE-066 a missing named param for an @NAME used in the SQL throws" time="0.0003899">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-138 query keeps all rows and renames duplicate columns &gt; RULE-138 invalid SQL throws" time="0.0002516">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 execute (DbAccess.Execute, rows affected) &gt; RULE-066 INSERT returns 1" time="0.0002045">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 execute (DbAccess.Execute, rows affected) &gt; RULE-066 UPDATE returns the number of rows changed" time="0.0003058">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 execute (DbAccess.Execute, rows affected) &gt; RULE-066 DELETE returns the number of rows removed" time="0.000289">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 execute (DbAccess.Execute, rows affected) &gt; RULE-066 UPDATE / DELETE that match nothing return 0" time="0.0002224">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 execute (DbAccess.Execute, rows affected) &gt; RULE-066 a failing statement (primary key violation) throws" time="0.0002486">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 execute (DbAccess.Execute, rows affected) &gt; RULE-116 statements outside a transaction auto-commit one by one (earlier insert survives a later failure)" time="0.0002869">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 values travel as parameters and decimals are stored as TEXT &gt; RULE-066 a value that looks like SQL injection is stored literally and the table survives" time="0.0002996">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 values travel as parameters and decimals are stored as TEXT &gt; RULE-066 an injection-looking value used in WHERE matches nothing and breaks nothing" time="0.0002337">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 values travel as parameters and decimals are stored as TEXT &gt; RULE-066 null and undefined params are stored as SQL NULL" time="0.0002435">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 values travel as parameters and decimals are stored as TEXT &gt; RULE-066 Dec(3.3) is stored as TEXT &quot;3.3&quot;" time="0.0002602">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 values travel as parameters and decimals are stored as TEXT &gt; RULE-066 D2 the string &quot;3.30&quot; is stored as &quot;3.30&quot; (scale kept by passing the string)" time="0.0002701">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 values travel as parameters and decimals are stored as TEXT &gt; RULE-066 D2 stored &quot;3.30&quot; is read by toDecimal as an equal Dec (round trip)" time="0.0006113">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 values travel as parameters and decimals are stored as TEXT &gt; RULE-066 ordering by CAST(col AS NUMERIC) is numeric: 9 &lt; 10 &lt; 100 (plain text order would be 10, 100, 9)" time="0.0003674">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 values travel as parameters and decimals are stored as TEXT &gt; RULE-066 comparison with CAST on both sides is numeric" time="0.0003783">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 values travel as parameters and decimals are stored as TEXT &gt; RULE-066 SUM over CAST(col AS NUMERIC) adds numerically" time="0.0002964">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 values travel as parameters and decimals are stored as TEXT &gt; RULE-066 CAST of text &quot;3.30&quot; equals the number 3.3" time="0.0002154">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 scalar (DbAccess.Scalar, first row first column) &gt; RULE-066 COUNT(*) is an integer number" time="0.0002665">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 scalar (DbAccess.Scalar, first row first column) &gt; RULE-066 D4 no row gives undefined" time="0.0002696">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 scalar (DbAccess.Scalar, first row first column) &gt; RULE-066 D4 a NULL value gives null (not undefined)" time="0.0001563">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 scalar (DbAccess.Scalar, first row first column) &gt; RULE-066 MAX over an empty table gives null (a row with NULL, not &quot;no row&quot;)" time="0.0002611">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 scalar (DbAccess.Scalar, first row first column) &gt; RULE-066 TEXT value keeps its type" time="0.0001477">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 scalar (DbAccess.Scalar, first row first column) &gt; RULE-066 empty TEXT value keeps its type" time="0.0000908">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 scalar (DbAccess.Scalar, first row first column) &gt; RULE-066 INTEGER value keeps its type" time="0.0000877">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 scalar (DbAccess.Scalar, first row first column) &gt; RULE-066 REAL value keeps its type" time="0.0001072">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 scalar (DbAccess.Scalar, first row first column) &gt; RULE-066 with several rows and columns the first column of the first row is returned" time="0.0002656">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 scalar (DbAccess.Scalar, first row first column) &gt; RULE-066 binds named params" time="0.0001865">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 scalar (DbAccess.Scalar, first row first column) &gt; RULE-066 D1 a non-integer number param throws TypeError" time="0.0002924">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-116 runInTransaction (commit on success, rollback and rethrow on any failure) &gt; RULE-116 success commits all statements and returns the body value" time="0.000604">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-116 runInTransaction (commit on success, rollback and rethrow on any failure) &gt; RULE-116 H3 an async function body is rejected before it starts: nothing is written" time="0.0013083">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-116 runInTransaction (commit on success, rollback and rethrow on any failure) &gt; RULE-116 H3 a non-async body that returns a Promise is rejected and rolled back" time="0.0003595">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-116 runInTransaction (commit on success, rollback and rethrow on any failure) &gt; RULE-116 D6 body receives the same db handle" time="0.0002939">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-116 runInTransaction (commit on success, rollback and rethrow on any failure) &gt; RULE-116 body runs inside a transaction" time="0.0002493">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-116 runInTransaction (commit on success, rollback and rethrow on any failure) &gt; RULE-116 a throw after two inserts rolls both back and rethrows the SAME error object" time="0.0003487">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-116 runInTransaction (commit on success, rollback and rethrow on any failure) &gt; RULE-116 rows that existed before the transaction survive the rollback unchanged" time="0.0006506">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-116 runInTransaction (commit on success, rollback and rethrow on any failure) &gt; RULE-116 a SQL error in the 2nd statement (primary key violation) undoes the 1st and rethrows the SQL error" time="0.0006914">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-116 runInTransaction (commit on success, rollback and rethrow on any failure) &gt; RULE-116 a non-Error throw value is rethrown as is after rollback" time="0.0003792">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-116 runInTransaction (commit on success, rollback and rethrow on any failure) &gt; RULE-116 the db is usable after a rollback (a later transaction commits)" time="0.0006112">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-116 runInTransaction (commit on success, rollback and rethrow on any failure) &gt; RULE-116 a committed transaction is on disk after close and reopen" time="0.0291005">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-116 runInTransaction (commit on success, rollback and rethrow on any failure) &gt; RULE-116 a rolled back transaction leaves nothing on disk after close and reopen" time="0.0254011">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toStr (DbAccess.ToStr) &gt; RULE-066 null gives null" time="0.0003709">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toStr (DbAccess.ToStr) &gt; RULE-066 undefined gives undefined" time="0.0001038">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toStr (DbAccess.ToStr) &gt; RULE-066 empty string gives &quot;&quot;" time="0.0000889">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toStr (DbAccess.ToStr) &gt; RULE-066 string gives &quot;abc&quot;" time="0.0000852">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toStr (DbAccess.ToStr) &gt; RULE-066 string keeps spaces gives &quot; a b &quot;" time="0.0001009">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toStr (DbAccess.ToStr) &gt; RULE-066 string 3.30 untouched gives &quot;3.30&quot;" time="0.0000944">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toStr (DbAccess.ToStr) &gt; RULE-066 integer 5 gives 5" time="0.0000935">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toStr (DbAccess.ToStr) &gt; RULE-066 integer 0 gives 0" time="0.0000873">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toStr (DbAccess.ToStr) &gt; RULE-066 integer -7 gives -7" time="0.0001069">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toStr (DbAccess.ToStr) &gt; RULE-066 bigint 5n gives {&quot;big&quot;:&quot;5&quot;}" time="0.0001052">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toStr (DbAccess.ToStr) &gt; RULE-066 double 3.5 gives 3.5" time="0.0001238">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-066 toStr (DbAccess.ToStr) &gt; RULE-066 double -0.25 gives -0.25" time="0.0000925">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 null gives null" time="0.0001624">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 undefined gives null" time="0.0000816">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 empty string gives null" time="0.0001125">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 spaces gives null" time="0.0001182">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 tab and newline gives null" time="0.0000699">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 text &quot;3.30&quot; parses to 3.3" time="0.0002846">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 text &quot;0&quot; parses to 0" time="0.0002004">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 text &quot;-1.5&quot; parses to -1.5" time="0.0001961">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 text &quot;+1.5&quot; parses to 1.5" time="0.0002072">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 text &quot; 2.25 &quot; parses to 2.25" time="0.0002634">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 text &quot;\t7\n&quot; parses to 7" time="0.0001298">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 text &quot;15&quot; parses to 15" time="0.0001085">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 text &quot;1E2&quot; parses to 100" time="0.0001983">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 text &quot;1e-2&quot; parses to 0.01" time="0.0002084">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 text &quot;1.5E+3&quot; parses to 1500" time="0.0003433">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 unparseable text abc throws (C# FormatException)" time="0.0002129">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 unparseable text 1.2.3 throws (C# FormatException)" time="0.0001211">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 unparseable text --1 throws (C# FormatException)" time="0.0001142">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 unparseable text 1 2 throws (C# FormatException)" time="0.0000885">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 unparseable text 0x10 throws (C# FormatException)" time="0.000095">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 unparseable text NaN throws (C# FormatException)" time="0.0000847">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 unparseable text Infinity throws (C# FormatException)" time="0.0001408">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 unparseable text -Infinity throws (C# FormatException)" time="0.0001491">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 number 3.3 is rounded to 15 significant digits: 3.3" time="0.000415">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 number 0.30000000000000004 is rounded to 15 significant digits: 0.30000000000000004" time="0.0002507">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 number 0.1 + 0.2 is rounded to 15 significant digits: 0.30000000000000004" time="0.0001376">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 number 1234.5 is rounded to 15 significant digits: 1234.5" time="0.0000819">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 number 100 is rounded to 15 significant digits: 100" time="0.0000699">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 number -2.5 is rounded to 15 significant digits: -2.5" time="0.0000561">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 number 2.5 (legacy REAL) is rounded to 15 significant digits: 2.5" time="0.0000472">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 number 0 is rounded to 15 significant digits: 0" time="0.0000507">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 number 7 (legacy INTEGER) is rounded to 15 significant digits: 7" time="0.0000613">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 bigint beyond 2^53 is exact" time="0.0000802">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 NaN and Infinity numbers throw (Convert.ToDecimal(double) OverflowException)" time="0.0001484">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toDecimal (DbAccess.ToDecimal) &gt; RULE-015 reading a real SQLite REAL column: 2.5 -&gt; 2.5 and an INTEGER 7 -&gt; 7" time="0.0005304">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 null gives null" time="0.0000974">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 undefined gives null" time="0.0000293">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 integer 0 gives 0" time="0.000086">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 integer 5 gives 5" time="0.0001373">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 integer -5 gives -5" time="0.000106">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 int32 max gives 2147483647" time="0.000072">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 int32 min gives -2147483648" time="0.0000664">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 bigint 5n gives { big: &apos;5&apos; }" time="0.0000693">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 bigint int32 max gives { big: &apos;2147483647&apos; }" time="0.0000652">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 bigint int32 min gives { big: &apos;-2147483648&apos; }" time="0.0000615">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 string 5 gives 5" time="0.0002575">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 string &quot; 7 &quot; gives  7 " time="0.0001355">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 string -3 gives -3" time="0.0000692">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 string +4 gives +4" time="0.0000917">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 string 007 gives 007" time="0.0000683">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 double 2.4 is rounded half to even: 2" time="0.0001138">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 double 2.5 is rounded half to even: 2" time="0.0000756">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 double 2.6 is rounded half to even: 3" time="0.0000633">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 double 3.5 is rounded half to even: 4" time="0.0000972">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 double 1.5 is rounded half to even: 2" time="0.0001249">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 double -2.5 is rounded half to even: -2" time="0.0000666">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 double -3.5 is rounded half to even: -4" time="0.0000813">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 double -1.5 is rounded half to even: -2" time="0.0000682">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 double -2.4 is rounded half to even: -2" time="0.000105">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 double -2.6 is rounded half to even: -3" time="0.0000697">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 out of int32 range 2147483648 throws (C# OverflowException)" time="0.0002383">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 out of int32 range -2147483649 throws (C# OverflowException)" time="0.0001628">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 out of int32 range bigint 2147483648n throws (C# OverflowException)" time="0.0001971">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 out of int32 range bigint -2147483649n throws (C# OverflowException)" time="0.0001642">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 out of int32 range bigint 2^63 throws (C# OverflowException)" time="0.0001267">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 out of int32 range NaN throws (C# OverflowException)" time="0.000111">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 out of int32 range Infinity throws (C# OverflowException)" time="0.0001001">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 unparseable or out of range string abc throws" time="0.0001597">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 unparseable or out of range string 1.5 throws" time="0.0001066">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 unparseable or out of range string empty throws" time="0.0001356">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 unparseable or out of range string 1 2 throws" time="0.0001317">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 unparseable or out of range string string 2147483648 throws" time="0.0001467">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-015 toInt (DbAccess.ToInt, Convert.ToInt32 Invariant) &gt; RULE-015 unparseable or out of range string string -2147483649 throws" time="0.0001242">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 createSetteiStore (SELECT / upsert on M_SETTEI) &gt; RULE-062 get of an absent key gives null" time="0.0006261">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 createSetteiStore (SELECT / upsert on M_SETTEI) &gt; RULE-062 get of a SQL NULL value gives null" time="0.0004201">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 createSetteiStore (SELECT / upsert on M_SETTEI) &gt; RULE-062 get of TEXT text returns the string unchanged" time="0.0002747">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 createSetteiStore (SELECT / upsert on M_SETTEI) &gt; RULE-062 get of TEXT empty text (not null) returns the string unchanged" time="0.0001776">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 createSetteiStore (SELECT / upsert on M_SETTEI) &gt; RULE-062 get of TEXT text with spaces returns the string unchanged" time="0.0001572">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 createSetteiStore (SELECT / upsert on M_SETTEI) &gt; RULE-062 get of TEXT decimal text returns the string unchanged" time="0.0001459">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 createSetteiStore (SELECT / upsert on M_SETTEI) &gt; RULE-062 get of TEXT Japanese returns the string unchanged" time="0.0001667">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 createSetteiStore (SELECT / upsert on M_SETTEI) &gt; RULE-062 get uses the exact key (case sensitive, no trim)" time="0.0003614">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 createSetteiStore (SELECT / upsert on M_SETTEI) &gt; RULE-062 get returns the value of its own key only" time="0.0003323">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 createSetteiStore (SELECT / upsert on M_SETTEI) &gt; RULE-062 (M2) an INTEGER stored in a column without text affinity is returned as the string &quot;3&quot;" time="0.0002305">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 createSetteiStore (SELECT / upsert on M_SETTEI) &gt; RULE-062 (M2) a REAL 2.5 stored in a column without text affinity is returned as the string &quot;2.5&quot;" time="0.0002039">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 createSetteiStore (SELECT / upsert on M_SETTEI) &gt; RULE-062 (M2) a bigint (safe-integers mode) is returned as the string &quot;3&quot;" time="0.0002321">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 createSetteiStore (SELECT / upsert on M_SETTEI) &gt; RULE-062 set inserts a new row" time="0.0002407">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 createSetteiStore (SELECT / upsert on M_SETTEI) &gt; RULE-062 a second set of the same key overwrites it and leaves exactly one row" time="0.0002533">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 createSetteiStore (SELECT / upsert on M_SETTEI) &gt; RULE-062 the upsert only updates SETTEI_CHI: BIKO of the existing row is kept" time="0.0002611">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 createSetteiStore (SELECT / upsert on M_SETTEI) &gt; RULE-062 set then get round-trips &quot;&quot; literally" time="0.0002738">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 createSetteiStore (SELECT / upsert on M_SETTEI) &gt; RULE-062 set then get round-trips &quot; x &quot; literally" time="0.0002698">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 createSetteiStore (SELECT / upsert on M_SETTEI) &gt; RULE-062 set then get round-trips &quot;it&apos;s&quot; literally" time="0.0005122">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 createSetteiStore (SELECT / upsert on M_SETTEI) &gt; RULE-062 set then get round-trips &quot;x&apos;; DROP TABLE M_SETTEI; --&quot; literally" time="0.0007078">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 createSetteiStore (SELECT / upsert on M_SETTEI) &gt; RULE-062 set then get round-trips &quot;1.50&quot; literally" time="0.0005345">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 createSetteiStore (SELECT / upsert on M_SETTEI) &gt; RULE-062 set of different keys keeps separate rows" time="0.0004307">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 / RULE-133 Settei functions on real SQLite through createSetteiStore &gt; RULE-133 getInt reads GOSA_INJI_KETA = &quot;3&quot; from the table" time="0.0003452">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 / RULE-133 Settei functions on real SQLite through createSetteiStore &gt; RULE-133 getInt gives the default for an absent key, a NULL value and a non-integer text" time="0.0002839">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 / RULE-133 Settei functions on real SQLite through createSetteiStore &gt; RULE-133 getInt works on an INTEGER stored without text affinity (M2: returned as &quot;3&quot;)" time="0.0001945">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 / RULE-133 Settei functions on real SQLite through createSetteiStore &gt; RULE-062 getHanteiKijun reads HANTEI_KIJUN_3 = &quot;1.5&quot; and gives 0 for a category without a row" time="0.0005024">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 / RULE-133 Settei functions on real SQLite through createSetteiStore &gt; RULE-062 setHanteiKijun writes TEXT &quot;1.5&quot; under HANTEI_KIJUN_3 and getHanteiKijun reads it back" time="0.0003823">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 / RULE-133 Settei functions on real SQLite through createSetteiStore &gt; RULE-062 setHanteiKijun twice on the same category overwrites and keeps one row" time="0.0002971">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 / RULE-133 Settei functions on real SQLite through createSetteiStore &gt; RULE-062 round trip of 0 through real SQLite" time="0.0002452">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 / RULE-133 Settei functions on real SQLite through createSetteiStore &gt; RULE-062 round trip of 1.5 through real SQLite" time="0.0002176">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 / RULE-133 Settei functions on real SQLite through createSetteiStore &gt; RULE-062 round trip of -2.5 through real SQLite" time="0.0001893">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 / RULE-133 Settei functions on real SQLite through createSetteiStore &gt; RULE-062 round trip of 100 through real SQLite" time="0.0002202">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 / RULE-133 Settei functions on real SQLite through createSetteiStore &gt; RULE-062 round trip of 0.0000001 through real SQLite" time="0.0002491">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbAccess/src/test/dbAccess.test.ts" name="RULE-062 / RULE-133 Settei functions on real SQLite through createSetteiStore &gt; RULE-062 a category outside 1..6 still throws RangeError and writes no row" time="0.0003049">
+        </testcase>
+    </testsuite>
+</testsuites>

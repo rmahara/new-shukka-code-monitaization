@@ -1,0 +1,154 @@
+[
+  {
+    "id": "MK0001",
+    "error": "RangeError"
+  },
+  {
+    "id": "MK0002",
+    "error": "RangeError"
+  },
+  {
+    "id": "MK0003",
+    "result": {
+      "ok": true,
+      "kekka": [
+        {
+          "binNo": 1,
+          "tanniRyo": "0.625"
+        },
+        {
+          "binNo": 2,
+          "tanniRyo": "0.625"
+        }
+      ]
+    }
+  },
+  {
+    "id": "MK0004",
+    "error": "RangeError"
+  },
+  {
+    "id": "MK0005",
+    "result": {
+      "ok": true,
+      "kekka": [
+        {
+          "binNo": 1,
+          "tanniRyo": "1"
+        },
+        {
+          "binNo": 2,
+          "tanniRyo": "0.25"
+        }
+      ]
+    }
+  },
+  {
+    "id": "MK0006",
+    "result": {
+      "ok": true,
+      "kekka": [
+        {
+          "binNo": 1,
+          "tanniRyo": "2"
+        },
+        {
+          "binNo": 2,
+          "tanniRyo": "2"
+        },
+        {
+          "binNo": 3,
+          "tanniRyo": "-1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "MK0007",
+    "result": {
+      "ok": true,
+      "kekka": [
+        {
+          "binNo": 1,
+          "tanniRyo": "0.1"
+        },
+        {
+          "binNo": 2,
+          "tanniRyo": "0.1"
+        },
+        {
+          "binNo": 3,
+          "tanniRyo": "0.80005"
+        }
+      ]
+    }
+  },
+  {
+    "id": "MK0008",
+    "result": {
+      "ok": true,
+      "kekka": [
+        {
+          "binNo": 1,
+          "tanniRyo": "0"
+        },
+        {
+          "binNo": 2,
+          "tanniRyo": "0"
+        },
+        {
+          "binNo": 3,
+          "tanniRyo": "1.5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "MK0009",
+    "result": {
+      "ok": true,
+      "kekka": [
+        {
+          "binNo": 1,
+          "tanniRyo": "0"
+        },
+        {
+          "binNo": 2,
+          "tanniRyo": "0.5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "MK0010",
+    "result": {
+      "ok": true,
+      "kekka": [
+        {
+          "binNo": 1,
+          "tanniRyo": "1"
+        },
+        {
+          "binNo": 2,
+          "tanniRyo": "1.5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "MK0011",
+    "result": {
+      "ok": true,
+      "kekka": [
+        {
+          "binNo": 1,
+          "tanniRyo": "2"
+        },
+        {
+          "binNo": 2,
+          "tanniRyo": "1"
+        }
+      ]
+    }
+  }
+]

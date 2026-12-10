@@ -1,0 +1,54 @@
+{
+  "system": "legacy-shukka",
+  "version": 1,
+  "reviews": {
+    "RULE-001": {
+      "verdict": "confirmed",
+      "at": "2026-12-08T14:27:22+09:00",
+      "title": "Slip number and cumulative count assignment",
+      "note": "排他されていないが、複数人で登録する想定ではないので許容"
+    },
+    "RULE-003": {
+      "verdict": "confirmed",
+      "at": "2026-12-08T14:27:22+09:00",
+      "title": "Distribute unit quantity by blend ratio per material class"
+    },
+    "RULE-007": {
+      "verdict": "confirmed",
+      "at": "2026-12-08T14:27:22+09:00",
+      "title": "Forward surface-water correction (aggregate and water)"
+    },
+    "RULE-008": {
+      "verdict": "confirmed",
+      "at": "2026-12-08T14:27:22+09:00",
+      "title": "Reverse calculation from measured weights"
+    },
+    "RULE-010": {
+      "verdict": "confirmed",
+      "at": "2026-12-08T14:27:22+09:00",
+      "title": "Forward calculation: plan value to setting value",
+      "note": "丸めは四捨五入(AwayFromZero)をソースで確認済み"
+    },
+    "RULE-012": {
+      "verdict": "confirmed",
+      "at": "2026-12-08T14:27:22+09:00",
+      "title": "Judgement: average unit quantity B vs A and pass/fail",
+      "note": "境界は両端を含む(−k ≦ 差 ≦ k)をソースで確認済み"
+    },
+    "RULE-043": {
+      "verdict": "confirmed",
+      "at": "2026-12-08T14:27:22+09:00",
+      "title": "Registration requires a consistent 'reflect to unit quantity' result"
+    },
+    "RULE-009": {
+      "verdict": "confirmed",
+      "at": "2026-12-08T18:39:20+09:00",
+      "title": "Reverse mix value as volume-weighted average over batches"
+    },
+    "RULE-011": {
+      "verdict": "confirmed",
+      "at": "2026-12-08T18:39:20+09:00",
+      "title": "Unit quantity [A]/[B] calculation"
+    }
+  }
+}

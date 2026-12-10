@@ -1,0 +1,1 @@
+export { insertSampleData } from "./insertSampleData";

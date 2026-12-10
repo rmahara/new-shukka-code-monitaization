@@ -1,0 +1,91 @@
+{
+  "system": "legacy-shukka",
+  "legacy": {
+    "label": "C# .NET 10 (WinForms), Microsoft.Data.Sqlite",
+    "command": "dotnet run --project harness/Common/Common.csproj -- fresh/Master/inputs fresh/Master/legacy"
+  },
+  "new": {
+    "label": "TypeScript, vitest, better-sqlite3",
+    "command": "npx vitest run --config vitest.equiv.config.ts analysis/legacy-shukka/equivalence/runners/common.equiv.test.ts"
+  },
+  "cases": [
+    {
+      "id": "M-F01",
+      "title": "新しい入力 F01-max-digits",
+      "legacy": "fresh/legacy/F01-max-digits.json",
+      "new": "fresh/new/F01-max-digits.json"
+    },
+    {
+      "id": "M-F02",
+      "title": "新しい入力 F02-many-digit-ratios",
+      "legacy": "fresh/legacy/F02-many-digit-ratios.json",
+      "new": "fresh/new/F02-many-digit-ratios.json"
+    },
+    {
+      "id": "M-F03",
+      "title": "新しい入力 F03-ratio-sum-boundaries",
+      "legacy": "fresh/legacy/F03-ratio-sum-boundaries.json",
+      "new": "fresh/new/F03-ratio-sum-boundaries.json"
+    },
+    {
+      "id": "M-F04",
+      "title": "新しい入力 F04-negative-quantities",
+      "legacy": "fresh/legacy/F04-negative-quantities.json",
+      "new": "fresh/new/F04-negative-quantities.json"
+    },
+    {
+      "id": "M-F05",
+      "title": "新しい入力 F05-zeros",
+      "legacy": "fresh/legacy/F05-zeros.json",
+      "new": "fresh/new/F05-zeros.json"
+    },
+    {
+      "id": "M-F06",
+      "title": "新しい入力 F06-bin-order-duplicates",
+      "legacy": "fresh/legacy/F06-bin-order-duplicates.json",
+      "new": "fresh/new/F06-bin-order-duplicates.json"
+    },
+    {
+      "id": "M-F07",
+      "title": "新しい入力 F07-empty-and-single",
+      "legacy": "fresh/legacy/F07-empty-and-single.json",
+      "new": "fresh/new/F07-empty-and-single.json"
+    },
+    {
+      "id": "M-F08",
+      "title": "新しい入力 F08-kbn-mixture",
+      "legacy": "fresh/legacy/F08-kbn-mixture.json",
+      "new": "fresh/new/F08-kbn-mixture.json"
+    },
+    {
+      "id": "M-F09",
+      "title": "新しい入力 F09-kakunin-boundaries",
+      "legacy": "fresh/legacy/F09-kakunin-boundaries.json",
+      "new": "fresh/new/F09-kakunin-boundaries.json"
+    },
+    {
+      "id": "M-F10",
+      "title": "新しい入力 F10-hanei-kakunin-flow",
+      "legacy": "fresh/legacy/F10-hanei-kakunin-flow.json",
+      "new": "fresh/new/F10-hanei-kakunin-flow.json"
+    },
+    {
+      "id": "M-F11",
+      "title": "新しい入力 F11-keta-extremes",
+      "legacy": "fresh/legacy/F11-keta-extremes.json",
+      "new": "fresh/new/F11-keta-extremes.json"
+    },
+    {
+      "id": "M-F12",
+      "title": "新しい入力 F12-last-bin-remainder",
+      "legacy": "fresh/legacy/F12-last-bin-remainder.json",
+      "new": "fresh/new/F12-last-bin-remainder.json"
+    },
+    {
+      "id": "M-F13",
+      "title": "新しい入力 F13-blank-ratio-bins",
+      "legacy": "fresh/legacy/F13-blank-ratio-bins.json",
+      "new": "fresh/new/F13-blank-ratio-bins.json"
+    }
+  ]
+}

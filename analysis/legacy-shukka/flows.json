@@ -1,0 +1,28 @@
+[
+ {"name":"出荷の受付から納入書まで","persona":"出荷係(生コン工場の事務)",
+  "description":"出荷係が出荷予定を登録し、実績(伝票)を入れて、納入書を印刷またはPDFにする。",
+  "steps":[
+   {"label":"アプリを起動してメニューを開く","nodes":["Program","FrmMenu","Common/DbInit"]},
+   {"label":"契約・配合を選んで出荷予定を登録する","nodes":["Shukka/FrmYotei","Common/ComboList","Common/ShukkaKey","ds:T_YOTEI","ds:M_KEIYAKU","ds:M_HAIGO"]},
+   {"label":"出荷実績(伝票)を入力する","nodes":["Shukka/FrmJisseki","Shukka/FrmJisseki.Db","ds:T_JISSEKI"]},
+   {"label":"同荷重(バッチ)を入力する","nodes":["Shukka/FrmDokaju","Shukka/FrmDokaju.Db","ds:T_DOKAJU"]},
+   {"label":"納入書をプレビューして印刷・PDF保存する","nodes":["Report/FrmNonyushoPreview","Report/NonyushoData","Report/NonyushoLayout","Report/NonyushoPrint"]}
+  ]},
+ {"name":"配合を整えて単位量一覧を出す","persona":"品質管理担当",
+  "description":"品質管理担当がビンと配合を整え、配合表の単位量を計算して一覧を印刷する。",
+  "steps":[
+   {"label":"ビン(材料の入れ物)を設定する","nodes":["Master/FrmBin","Master/FrmBin.Db","Common/ZairyoKbn","ds:M_BIN"]},
+   {"label":"配合を登録し、配合表の単位量へ反映する","nodes":["Master/FrmHaigo","Master/FrmHaigo.Db","Master/HaigoHanei","ds:M_HAIGO","ds:M_HAIGO_TANNI"]},
+   {"label":"単位量一覧の条件を指定する","nodes":["Report/FrmTanniryoJoken","Report/TanniryoJokenCheck"]},
+   {"label":"単位量・誤差を計算してプレビューする","nodes":["Report/TanniryoCalc","Common/Marume","Common/Settei","Report/FrmTanniryoPreview"]},
+   {"label":"一覧を印刷する","nodes":["Report/TanniryoPrint","Report/TanniryoLayout","Report/ChohyoHojo"]}
+  ]},
+ {"name":"初回起動で使える状態にする","persona":"導入担当(現場で初めて起動する人)",
+  "description":"初めて起動すると、DBとサンプルデータが自動で作られて、すぐ画面を使える。",
+  "steps":[
+   {"label":"起動するとDBがなければ作られる","nodes":["Program","Common/DbAccess","Common/DbInit"]},
+   {"label":"旧版DBは起動時に移行される","nodes":["Common/DbInitIko","Common/DbInitIkoKey"]},
+   {"label":"サンプルデータが入る","nodes":["Common/DbInitSample","ds:M_KEIYAKU","ds:M_HAIGO","ds:T_YOTEI"]},
+   {"label":"メニューが開く","nodes":["FrmMenu"]}
+  ]}
+]

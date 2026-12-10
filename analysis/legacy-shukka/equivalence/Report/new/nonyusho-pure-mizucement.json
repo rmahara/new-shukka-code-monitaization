@@ -1,0 +1,2004 @@
+[
+  {
+    "id": "grid-wNone-cNone",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-wNone-c0",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-wNone-c0.0",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-wNone-c400",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-wNone-c302",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-wNone-c360",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-wNone-c-302",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-wNone-c-400",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-wNone-c3",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-wNone-c0.5",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w0-cNone",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w0-c0",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w0-c0.0",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w0-c400",
+    "result": {
+      "value": "0",
+      "text": "0.0"
+    }
+  },
+  {
+    "id": "grid-w0-c302",
+    "result": {
+      "value": "0",
+      "text": "0.0"
+    }
+  },
+  {
+    "id": "grid-w0-c360",
+    "result": {
+      "value": "0",
+      "text": "0.0"
+    }
+  },
+  {
+    "id": "grid-w0-c-302",
+    "result": {
+      "value": "0",
+      "text": "0.0"
+    }
+  },
+  {
+    "id": "grid-w0-c-400",
+    "result": {
+      "value": "0",
+      "text": "0.0"
+    }
+  },
+  {
+    "id": "grid-w0-c3",
+    "result": {
+      "value": "0",
+      "text": "0.0"
+    }
+  },
+  {
+    "id": "grid-w0-c0.5",
+    "result": {
+      "value": "0",
+      "text": "0.0"
+    }
+  },
+  {
+    "id": "grid-w172.0-cNone",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w172.0-c0",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w172.0-c0.0",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w172.0-c400",
+    "result": {
+      "value": "43",
+      "text": "43.0"
+    }
+  },
+  {
+    "id": "grid-w172.0-c302",
+    "result": {
+      "value": "57",
+      "text": "57.0"
+    }
+  },
+  {
+    "id": "grid-w172.0-c360",
+    "result": {
+      "value": "47.8",
+      "text": "47.8"
+    }
+  },
+  {
+    "id": "grid-w172.0-c-302",
+    "result": {
+      "value": "-57",
+      "text": "-57.0"
+    }
+  },
+  {
+    "id": "grid-w172.0-c-400",
+    "result": {
+      "value": "-43",
+      "text": "-43.0"
+    }
+  },
+  {
+    "id": "grid-w172.0-c3",
+    "result": {
+      "value": "5733.3",
+      "text": "5733.3"
+    }
+  },
+  {
+    "id": "grid-w172.0-c0.5",
+    "result": {
+      "value": "34400",
+      "text": "34400.0"
+    }
+  },
+  {
+    "id": "grid-w172-cNone",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w172-c0",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w172-c0.0",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w172-c400",
+    "result": {
+      "value": "43",
+      "text": "43.0"
+    }
+  },
+  {
+    "id": "grid-w172-c302",
+    "result": {
+      "value": "57",
+      "text": "57.0"
+    }
+  },
+  {
+    "id": "grid-w172-c360",
+    "result": {
+      "value": "47.8",
+      "text": "47.8"
+    }
+  },
+  {
+    "id": "grid-w172-c-302",
+    "result": {
+      "value": "-57",
+      "text": "-57.0"
+    }
+  },
+  {
+    "id": "grid-w172-c-400",
+    "result": {
+      "value": "-43",
+      "text": "-43.0"
+    }
+  },
+  {
+    "id": "grid-w172-c3",
+    "result": {
+      "value": "5733.3",
+      "text": "5733.3"
+    }
+  },
+  {
+    "id": "grid-w172-c0.5",
+    "result": {
+      "value": "34400",
+      "text": "34400.0"
+    }
+  },
+  {
+    "id": "grid-w165-cNone",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w165-c0",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w165-c0.0",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w165-c400",
+    "result": {
+      "value": "41.3",
+      "text": "41.3"
+    }
+  },
+  {
+    "id": "grid-w165-c302",
+    "result": {
+      "value": "54.6",
+      "text": "54.6"
+    }
+  },
+  {
+    "id": "grid-w165-c360",
+    "result": {
+      "value": "45.8",
+      "text": "45.8"
+    }
+  },
+  {
+    "id": "grid-w165-c-302",
+    "result": {
+      "value": "-54.6",
+      "text": "-54.6"
+    }
+  },
+  {
+    "id": "grid-w165-c-400",
+    "result": {
+      "value": "-41.3",
+      "text": "-41.3"
+    }
+  },
+  {
+    "id": "grid-w165-c3",
+    "result": {
+      "value": "5500",
+      "text": "5500.0"
+    }
+  },
+  {
+    "id": "grid-w165-c0.5",
+    "result": {
+      "value": "33000",
+      "text": "33000.0"
+    }
+  },
+  {
+    "id": "grid-w171.5-cNone",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w171.5-c0",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w171.5-c0.0",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w171.5-c400",
+    "result": {
+      "value": "42.9",
+      "text": "42.9"
+    }
+  },
+  {
+    "id": "grid-w171.5-c302",
+    "result": {
+      "value": "56.8",
+      "text": "56.8"
+    }
+  },
+  {
+    "id": "grid-w171.5-c360",
+    "result": {
+      "value": "47.6",
+      "text": "47.6"
+    }
+  },
+  {
+    "id": "grid-w171.5-c-302",
+    "result": {
+      "value": "-56.8",
+      "text": "-56.8"
+    }
+  },
+  {
+    "id": "grid-w171.5-c-400",
+    "result": {
+      "value": "-42.9",
+      "text": "-42.9"
+    }
+  },
+  {
+    "id": "grid-w171.5-c3",
+    "result": {
+      "value": "5716.7",
+      "text": "5716.7"
+    }
+  },
+  {
+    "id": "grid-w171.5-c0.5",
+    "result": {
+      "value": "34300",
+      "text": "34300.0"
+    }
+  },
+  {
+    "id": "grid-w-5-cNone",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w-5-c0",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w-5-c0.0",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w-5-c400",
+    "result": {
+      "value": "-1.3",
+      "text": "-1.3"
+    }
+  },
+  {
+    "id": "grid-w-5-c302",
+    "result": {
+      "value": "-1.7",
+      "text": "-1.7"
+    }
+  },
+  {
+    "id": "grid-w-5-c360",
+    "result": {
+      "value": "-1.4",
+      "text": "-1.4"
+    }
+  },
+  {
+    "id": "grid-w-5-c-302",
+    "result": {
+      "value": "1.7",
+      "text": "1.7"
+    }
+  },
+  {
+    "id": "grid-w-5-c-400",
+    "result": {
+      "value": "1.3",
+      "text": "1.3"
+    }
+  },
+  {
+    "id": "grid-w-5-c3",
+    "result": {
+      "value": "-166.7",
+      "text": "-166.7"
+    }
+  },
+  {
+    "id": "grid-w-5-c0.5",
+    "result": {
+      "value": "-1000",
+      "text": "-1000.0"
+    }
+  },
+  {
+    "id": "grid-w0.04-cNone",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w0.04-c0",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w0.04-c0.0",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w0.04-c400",
+    "result": {
+      "value": "0",
+      "text": "0.0"
+    }
+  },
+  {
+    "id": "grid-w0.04-c302",
+    "result": {
+      "value": "0",
+      "text": "0.0"
+    }
+  },
+  {
+    "id": "grid-w0.04-c360",
+    "result": {
+      "value": "0",
+      "text": "0.0"
+    }
+  },
+  {
+    "id": "grid-w0.04-c-302",
+    "result": {
+      "value": "0",
+      "text": "0.0"
+    }
+  },
+  {
+    "id": "grid-w0.04-c-400",
+    "result": {
+      "value": "0",
+      "text": "0.0"
+    }
+  },
+  {
+    "id": "grid-w0.04-c3",
+    "result": {
+      "value": "1.3",
+      "text": "1.3"
+    }
+  },
+  {
+    "id": "grid-w0.04-c0.5",
+    "result": {
+      "value": "8",
+      "text": "8.0"
+    }
+  },
+  {
+    "id": "grid-w180.5-cNone",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w180.5-c0",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w180.5-c0.0",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w180.5-c400",
+    "result": {
+      "value": "45.1",
+      "text": "45.1"
+    }
+  },
+  {
+    "id": "grid-w180.5-c302",
+    "result": {
+      "value": "59.8",
+      "text": "59.8"
+    }
+  },
+  {
+    "id": "grid-w180.5-c360",
+    "result": {
+      "value": "50.1",
+      "text": "50.1"
+    }
+  },
+  {
+    "id": "grid-w180.5-c-302",
+    "result": {
+      "value": "-59.8",
+      "text": "-59.8"
+    }
+  },
+  {
+    "id": "grid-w180.5-c-400",
+    "result": {
+      "value": "-45.1",
+      "text": "-45.1"
+    }
+  },
+  {
+    "id": "grid-w180.5-c3",
+    "result": {
+      "value": "6016.7",
+      "text": "6016.7"
+    }
+  },
+  {
+    "id": "grid-w180.5-c0.5",
+    "result": {
+      "value": "36100",
+      "text": "36100.0"
+    }
+  },
+  {
+    "id": "grid-w1-cNone",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w1-c0",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w1-c0.0",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w1-c400",
+    "result": {
+      "value": "0.3",
+      "text": "0.3"
+    }
+  },
+  {
+    "id": "grid-w1-c302",
+    "result": {
+      "value": "0.3",
+      "text": "0.3"
+    }
+  },
+  {
+    "id": "grid-w1-c360",
+    "result": {
+      "value": "0.3",
+      "text": "0.3"
+    }
+  },
+  {
+    "id": "grid-w1-c-302",
+    "result": {
+      "value": "-0.3",
+      "text": "-0.3"
+    }
+  },
+  {
+    "id": "grid-w1-c-400",
+    "result": {
+      "value": "-0.3",
+      "text": "-0.3"
+    }
+  },
+  {
+    "id": "grid-w1-c3",
+    "result": {
+      "value": "33.3",
+      "text": "33.3"
+    }
+  },
+  {
+    "id": "grid-w1-c0.5",
+    "result": {
+      "value": "200",
+      "text": "200.0"
+    }
+  },
+  {
+    "id": "grid-w100-cNone",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w100-c0",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w100-c0.0",
+    "result": {
+      "value": null,
+      "text": ""
+    }
+  },
+  {
+    "id": "grid-w100-c400",
+    "result": {
+      "value": "25",
+      "text": "25.0"
+    }
+  },
+  {
+    "id": "grid-w100-c302",
+    "result": {
+      "value": "33.1",
+      "text": "33.1"
+    }
+  },
+  {
+    "id": "grid-w100-c360",
+    "result": {
+      "value": "27.8",
+      "text": "27.8"
+    }
+  },
+  {
+    "id": "grid-w100-c-302",
+    "result": {
+      "value": "-33.1",
+      "text": "-33.1"
+    }
+  },
+  {
+    "id": "grid-w100-c-400",
+    "result": {
+      "value": "-25",
+      "text": "-25.0"
+    }
+  },
+  {
+    "id": "grid-w100-c3",
+    "result": {
+      "value": "3333.3",
+      "text": "3333.3"
+    }
+  },
+  {
+    "id": "grid-w100-c0.5",
+    "result": {
+      "value": "20000",
+      "text": "20000.0"
+    }
+  },
+  {
+    "id": "bound-pos-0",
+    "result": {
+      "value": "30.1",
+      "text": "30.1"
+    }
+  },
+  {
+    "id": "bound-pos-1",
+    "result": {
+      "value": "31.1",
+      "text": "31.1"
+    }
+  },
+  {
+    "id": "bound-pos-2",
+    "result": {
+      "value": "32.1",
+      "text": "32.1"
+    }
+  },
+  {
+    "id": "bound-pos-3",
+    "result": {
+      "value": "33.1",
+      "text": "33.1"
+    }
+  },
+  {
+    "id": "bound-pos-4",
+    "result": {
+      "value": "34.1",
+      "text": "34.1"
+    }
+  },
+  {
+    "id": "bound-pos-5",
+    "result": {
+      "value": "35.1",
+      "text": "35.1"
+    }
+  },
+  {
+    "id": "bound-pos-6",
+    "result": {
+      "value": "36.1",
+      "text": "36.1"
+    }
+  },
+  {
+    "id": "bound-pos-7",
+    "result": {
+      "value": "37.1",
+      "text": "37.1"
+    }
+  },
+  {
+    "id": "bound-pos-8",
+    "result": {
+      "value": "38.1",
+      "text": "38.1"
+    }
+  },
+  {
+    "id": "bound-pos-9",
+    "result": {
+      "value": "39.1",
+      "text": "39.1"
+    }
+  },
+  {
+    "id": "bound-pos-10",
+    "result": {
+      "value": "40.1",
+      "text": "40.1"
+    }
+  },
+  {
+    "id": "bound-pos-11",
+    "result": {
+      "value": "41.1",
+      "text": "41.1"
+    }
+  },
+  {
+    "id": "bound-pos-12",
+    "result": {
+      "value": "42.1",
+      "text": "42.1"
+    }
+  },
+  {
+    "id": "bound-pos-13",
+    "result": {
+      "value": "43.1",
+      "text": "43.1"
+    }
+  },
+  {
+    "id": "bound-pos-14",
+    "result": {
+      "value": "44.1",
+      "text": "44.1"
+    }
+  },
+  {
+    "id": "bound-pos-15",
+    "result": {
+      "value": "45.1",
+      "text": "45.1"
+    }
+  },
+  {
+    "id": "bound-pos-16",
+    "result": {
+      "value": "46.1",
+      "text": "46.1"
+    }
+  },
+  {
+    "id": "bound-pos-17",
+    "result": {
+      "value": "47.1",
+      "text": "47.1"
+    }
+  },
+  {
+    "id": "bound-pos-18",
+    "result": {
+      "value": "48.1",
+      "text": "48.1"
+    }
+  },
+  {
+    "id": "bound-pos-19",
+    "result": {
+      "value": "49.1",
+      "text": "49.1"
+    }
+  },
+  {
+    "id": "bound-pos-20",
+    "result": {
+      "value": "50.1",
+      "text": "50.1"
+    }
+  },
+  {
+    "id": "bound-pos-21",
+    "result": {
+      "value": "51.1",
+      "text": "51.1"
+    }
+  },
+  {
+    "id": "bound-pos-22",
+    "result": {
+      "value": "52.1",
+      "text": "52.1"
+    }
+  },
+  {
+    "id": "bound-pos-23",
+    "result": {
+      "value": "53.1",
+      "text": "53.1"
+    }
+  },
+  {
+    "id": "bound-pos-24",
+    "result": {
+      "value": "54.1",
+      "text": "54.1"
+    }
+  },
+  {
+    "id": "bound-pos-25",
+    "result": {
+      "value": "55.1",
+      "text": "55.1"
+    }
+  },
+  {
+    "id": "bound-pos-26",
+    "result": {
+      "value": "56.1",
+      "text": "56.1"
+    }
+  },
+  {
+    "id": "bound-pos-27",
+    "result": {
+      "value": "57.1",
+      "text": "57.1"
+    }
+  },
+  {
+    "id": "bound-pos-28",
+    "result": {
+      "value": "58.1",
+      "text": "58.1"
+    }
+  },
+  {
+    "id": "bound-pos-29",
+    "result": {
+      "value": "59.1",
+      "text": "59.1"
+    }
+  },
+  {
+    "id": "bound-pos-30",
+    "result": {
+      "value": "60.1",
+      "text": "60.1"
+    }
+  },
+  {
+    "id": "bound-pos-31",
+    "result": {
+      "value": "61.1",
+      "text": "61.1"
+    }
+  },
+  {
+    "id": "bound-pos-32",
+    "result": {
+      "value": "62.1",
+      "text": "62.1"
+    }
+  },
+  {
+    "id": "bound-pos-33",
+    "result": {
+      "value": "63.1",
+      "text": "63.1"
+    }
+  },
+  {
+    "id": "bound-pos-34",
+    "result": {
+      "value": "64.1",
+      "text": "64.1"
+    }
+  },
+  {
+    "id": "bound-pos-35",
+    "result": {
+      "value": "65.1",
+      "text": "65.1"
+    }
+  },
+  {
+    "id": "bound-pos-36",
+    "result": {
+      "value": "66.1",
+      "text": "66.1"
+    }
+  },
+  {
+    "id": "bound-pos-37",
+    "result": {
+      "value": "67.1",
+      "text": "67.1"
+    }
+  },
+  {
+    "id": "bound-pos-38",
+    "result": {
+      "value": "68.1",
+      "text": "68.1"
+    }
+  },
+  {
+    "id": "bound-pos-39",
+    "result": {
+      "value": "69.1",
+      "text": "69.1"
+    }
+  },
+  {
+    "id": "bound-pos-40",
+    "result": {
+      "value": "70.1",
+      "text": "70.1"
+    }
+  },
+  {
+    "id": "bound-tenth-0",
+    "result": {
+      "value": "40.1",
+      "text": "40.1"
+    }
+  },
+  {
+    "id": "bound-neg-tenth-0",
+    "result": {
+      "value": "-40.1",
+      "text": "-40.1"
+    }
+  },
+  {
+    "id": "bound-tenth-1",
+    "result": {
+      "value": "40.2",
+      "text": "40.2"
+    }
+  },
+  {
+    "id": "bound-neg-tenth-1",
+    "result": {
+      "value": "-40.2",
+      "text": "-40.2"
+    }
+  },
+  {
+    "id": "bound-tenth-2",
+    "result": {
+      "value": "40.3",
+      "text": "40.3"
+    }
+  },
+  {
+    "id": "bound-neg-tenth-2",
+    "result": {
+      "value": "-40.3",
+      "text": "-40.3"
+    }
+  },
+  {
+    "id": "bound-tenth-3",
+    "result": {
+      "value": "40.4",
+      "text": "40.4"
+    }
+  },
+  {
+    "id": "bound-neg-tenth-3",
+    "result": {
+      "value": "-40.4",
+      "text": "-40.4"
+    }
+  },
+  {
+    "id": "bound-tenth-4",
+    "result": {
+      "value": "40.5",
+      "text": "40.5"
+    }
+  },
+  {
+    "id": "bound-neg-tenth-4",
+    "result": {
+      "value": "-40.5",
+      "text": "-40.5"
+    }
+  },
+  {
+    "id": "bound-tenth-5",
+    "result": {
+      "value": "40.6",
+      "text": "40.6"
+    }
+  },
+  {
+    "id": "bound-neg-tenth-5",
+    "result": {
+      "value": "-40.6",
+      "text": "-40.6"
+    }
+  },
+  {
+    "id": "bound-tenth-6",
+    "result": {
+      "value": "40.7",
+      "text": "40.7"
+    }
+  },
+  {
+    "id": "bound-neg-tenth-6",
+    "result": {
+      "value": "-40.7",
+      "text": "-40.7"
+    }
+  },
+  {
+    "id": "bound-tenth-7",
+    "result": {
+      "value": "40.8",
+      "text": "40.8"
+    }
+  },
+  {
+    "id": "bound-neg-tenth-7",
+    "result": {
+      "value": "-40.8",
+      "text": "-40.8"
+    }
+  },
+  {
+    "id": "bound-tenth-8",
+    "result": {
+      "value": "40.9",
+      "text": "40.9"
+    }
+  },
+  {
+    "id": "bound-neg-tenth-8",
+    "result": {
+      "value": "-40.9",
+      "text": "-40.9"
+    }
+  },
+  {
+    "id": "bound-tenth-9",
+    "result": {
+      "value": "41",
+      "text": "41.0"
+    }
+  },
+  {
+    "id": "bound-neg-tenth-9",
+    "result": {
+      "value": "-41",
+      "text": "-41.0"
+    }
+  },
+  {
+    "id": "bound-tenth-10",
+    "result": {
+      "value": "41.1",
+      "text": "41.1"
+    }
+  },
+  {
+    "id": "bound-neg-tenth-10",
+    "result": {
+      "value": "-41.1",
+      "text": "-41.1"
+    }
+  },
+  {
+    "id": "bound-tenth-11",
+    "result": {
+      "value": "41.2",
+      "text": "41.2"
+    }
+  },
+  {
+    "id": "bound-neg-tenth-11",
+    "result": {
+      "value": "-41.2",
+      "text": "-41.2"
+    }
+  },
+  {
+    "id": "bound-tenth-12",
+    "result": {
+      "value": "41.3",
+      "text": "41.3"
+    }
+  },
+  {
+    "id": "bound-neg-tenth-12",
+    "result": {
+      "value": "-41.3",
+      "text": "-41.3"
+    }
+  },
+  {
+    "id": "bound-tenth-13",
+    "result": {
+      "value": "41.4",
+      "text": "41.4"
+    }
+  },
+  {
+    "id": "bound-neg-tenth-13",
+    "result": {
+      "value": "-41.4",
+      "text": "-41.4"
+    }
+  },
+  {
+    "id": "bound-tenth-14",
+    "result": {
+      "value": "41.5",
+      "text": "41.5"
+    }
+  },
+  {
+    "id": "bound-neg-tenth-14",
+    "result": {
+      "value": "-41.5",
+      "text": "-41.5"
+    }
+  },
+  {
+    "id": "bound-tenth-15",
+    "result": {
+      "value": "41.6",
+      "text": "41.6"
+    }
+  },
+  {
+    "id": "bound-neg-tenth-15",
+    "result": {
+      "value": "-41.6",
+      "text": "-41.6"
+    }
+  },
+  {
+    "id": "bound-tenth-16",
+    "result": {
+      "value": "41.7",
+      "text": "41.7"
+    }
+  },
+  {
+    "id": "bound-neg-tenth-16",
+    "result": {
+      "value": "-41.7",
+      "text": "-41.7"
+    }
+  },
+  {
+    "id": "bound-tenth-17",
+    "result": {
+      "value": "41.8",
+      "text": "41.8"
+    }
+  },
+  {
+    "id": "bound-neg-tenth-17",
+    "result": {
+      "value": "-41.8",
+      "text": "-41.8"
+    }
+  },
+  {
+    "id": "bound-tenth-18",
+    "result": {
+      "value": "41.9",
+      "text": "41.9"
+    }
+  },
+  {
+    "id": "bound-neg-tenth-18",
+    "result": {
+      "value": "-41.9",
+      "text": "-41.9"
+    }
+  },
+  {
+    "id": "bound-tenth-19",
+    "result": {
+      "value": "42",
+      "text": "42.0"
+    }
+  },
+  {
+    "id": "bound-neg-tenth-19",
+    "result": {
+      "value": "-42",
+      "text": "-42.0"
+    }
+  },
+  {
+    "id": "bound-tenth-20",
+    "result": {
+      "value": "42.1",
+      "text": "42.1"
+    }
+  },
+  {
+    "id": "bound-neg-tenth-20",
+    "result": {
+      "value": "-42.1",
+      "text": "-42.1"
+    }
+  },
+  {
+    "id": "pt-w165-c400",
+    "result": {
+      "value": "41.3",
+      "text": "41.3"
+    }
+  },
+  {
+    "id": "pt-w-165-c400",
+    "result": {
+      "value": "-41.3",
+      "text": "-41.3"
+    }
+  },
+  {
+    "id": "pt-w165-c-400",
+    "result": {
+      "value": "-41.3",
+      "text": "-41.3"
+    }
+  },
+  {
+    "id": "pt-w-165-c-400",
+    "result": {
+      "value": "41.3",
+      "text": "41.3"
+    }
+  },
+  {
+    "id": "pt-w41.25-c100",
+    "result": {
+      "value": "41.3",
+      "text": "41.3"
+    }
+  },
+  {
+    "id": "pt-w0.4125-c1",
+    "result": {
+      "value": "41.3",
+      "text": "41.3"
+    }
+  },
+  {
+    "id": "pt-w16.5-c40",
+    "result": {
+      "value": "41.3",
+      "text": "41.3"
+    }
+  },
+  {
+    "id": "pt-w1.65-c4",
+    "result": {
+      "value": "41.3",
+      "text": "41.3"
+    }
+  },
+  {
+    "id": "pt-w33-c80",
+    "result": {
+      "value": "41.3",
+      "text": "41.3"
+    }
+  },
+  {
+    "id": "pt-w1-c3",
+    "result": {
+      "value": "33.3",
+      "text": "33.3"
+    }
+  },
+  {
+    "id": "pt-w2-c3",
+    "result": {
+      "value": "66.7",
+      "text": "66.7"
+    }
+  },
+  {
+    "id": "pt-w100-c7",
+    "result": {
+      "value": "1428.6",
+      "text": "1428.6"
+    }
+  },
+  {
+    "id": "pt-w1-c7",
+    "result": {
+      "value": "14.3",
+      "text": "14.3"
+    }
+  },
+  {
+    "id": "pt-w5-c9",
+    "result": {
+      "value": "55.6",
+      "text": "55.6"
+    }
+  },
+  {
+    "id": "pt-w1-c6",
+    "result": {
+      "value": "16.7",
+      "text": "16.7"
+    }
+  },
+  {
+    "id": "pt-w22-c7",
+    "result": {
+      "value": "314.3",
+      "text": "314.3"
+    }
+  },
+  {
+    "id": "pt-w0.1-c3",
+    "result": {
+      "value": "3.3",
+      "text": "3.3"
+    }
+  },
+  {
+    "id": "pt-w99999-c1",
+    "result": {
+      "value": "9999900",
+      "text": "9999900.0"
+    }
+  },
+  {
+    "id": "pt-w1-c99999",
+    "result": {
+      "value": "0",
+      "text": "0.0"
+    }
+  },
+  {
+    "id": "pt-w172.5-c300",
+    "result": {
+      "value": "57.5",
+      "text": "57.5"
+    }
+  },
+  {
+    "id": "pt-w172.45-c300",
+    "result": {
+      "value": "57.5",
+      "text": "57.5"
+    }
+  },
+  {
+    "id": "pt-w172.449999999999-c300",
+    "result": {
+      "value": "57.5",
+      "text": "57.5"
+    }
+  },
+  {
+    "id": "pt-w57.45-c100",
+    "result": {
+      "value": "57.5",
+      "text": "57.5"
+    }
+  },
+  {
+    "id": "pt-w57.449-c100",
+    "result": {
+      "value": "57.4",
+      "text": "57.4"
+    }
+  },
+  {
+    "id": "pt-w57.55-c100",
+    "result": {
+      "value": "57.6",
+      "text": "57.6"
+    }
+  },
+  {
+    "id": "pt-w57.65-c100",
+    "result": {
+      "value": "57.7",
+      "text": "57.7"
+    }
+  },
+  {
+    "id": "pt-w0.05-c100",
+    "result": {
+      "value": "0.1",
+      "text": "0.1"
+    }
+  },
+  {
+    "id": "pt-w0.049999-c100",
+    "result": {
+      "value": "0",
+      "text": "0.0"
+    }
+  },
+  {
+    "id": "pt-w-0.05-c100",
+    "result": {
+      "value": "-0.1",
+      "text": "-0.1"
+    }
+  },
+  {
+    "id": "pt-w-0.04-c100",
+    "result": {
+      "value": "0",
+      "text": "0.0"
+    }
+  },
+  {
+    "id": "pt-w0.04-c100",
+    "result": {
+      "value": "0",
+      "text": "0.0"
+    }
+  },
+  {
+    "id": "pt-w0.0-c5",
+    "result": {
+      "value": "0",
+      "text": "0.0"
+    }
+  },
+  {
+    "id": "pt-w-0.0-c5",
+    "result": {
+      "value": "0",
+      "text": "0.0"
+    }
+  },
+  {
+    "id": "rnd-00",
+    "result": {
+      "value": "69.4",
+      "text": "69.4"
+    }
+  },
+  {
+    "id": "rnd-01",
+    "result": {
+      "value": "41.9",
+      "text": "41.9"
+    }
+  },
+  {
+    "id": "rnd-02",
+    "result": {
+      "value": "57.9",
+      "text": "57.9"
+    }
+  },
+  {
+    "id": "rnd-03",
+    "result": {
+      "value": "64.4",
+      "text": "64.4"
+    }
+  },
+  {
+    "id": "rnd-04",
+    "result": {
+      "value": "56.9",
+      "text": "56.9"
+    }
+  },
+  {
+    "id": "rnd-05",
+    "result": {
+      "value": "55.4",
+      "text": "55.4"
+    }
+  },
+  {
+    "id": "rnd-06",
+    "result": {
+      "value": "67.9",
+      "text": "67.9"
+    }
+  },
+  {
+    "id": "rnd-07",
+    "result": {
+      "value": "30.2",
+      "text": "30.2"
+    }
+  },
+  {
+    "id": "rnd-08",
+    "result": {
+      "value": "52.9",
+      "text": "52.9"
+    }
+  },
+  {
+    "id": "rnd-09",
+    "result": {
+      "value": "48.8",
+      "text": "48.8"
+    }
+  },
+  {
+    "id": "rnd-10",
+    "result": {
+      "value": "50.8",
+      "text": "50.8"
+    }
+  },
+  {
+    "id": "rnd-11",
+    "result": {
+      "value": "46.4",
+      "text": "46.4"
+    }
+  },
+  {
+    "id": "rnd-12",
+    "result": {
+      "value": "66.7",
+      "text": "66.7"
+    }
+  },
+  {
+    "id": "rnd-13",
+    "result": {
+      "value": "56.8",
+      "text": "56.8"
+    }
+  },
+  {
+    "id": "rnd-14",
+    "result": {
+      "value": "63.7",
+      "text": "63.7"
+    }
+  },
+  {
+    "id": "rnd-15",
+    "result": {
+      "value": "34",
+      "text": "34.0"
+    }
+  },
+  {
+    "id": "rnd-16",
+    "result": {
+      "value": "49.6",
+      "text": "49.6"
+    }
+  },
+  {
+    "id": "rnd-17",
+    "result": {
+      "value": "63.7",
+      "text": "63.7"
+    }
+  },
+  {
+    "id": "rnd-18",
+    "result": {
+      "value": "67.6",
+      "text": "67.6"
+    }
+  },
+  {
+    "id": "rnd-19",
+    "result": {
+      "value": "62.1",
+      "text": "62.1"
+    }
+  },
+  {
+    "id": "rnd-20",
+    "result": {
+      "value": "30.8",
+      "text": "30.8"
+    }
+  },
+  {
+    "id": "rnd-21",
+    "result": {
+      "value": "82.5",
+      "text": "82.5"
+    }
+  },
+  {
+    "id": "rnd-22",
+    "result": {
+      "value": "49.1",
+      "text": "49.1"
+    }
+  },
+  {
+    "id": "rnd-23",
+    "result": {
+      "value": "59",
+      "text": "59.0"
+    }
+  },
+  {
+    "id": "rnd-24",
+    "result": {
+      "value": "55.6",
+      "text": "55.6"
+    }
+  },
+  {
+    "id": "rnd-25",
+    "result": {
+      "value": "50.9",
+      "text": "50.9"
+    }
+  },
+  {
+    "id": "rnd-26",
+    "result": {
+      "value": "46.1",
+      "text": "46.1"
+    }
+  },
+  {
+    "id": "rnd-27",
+    "result": {
+      "value": "46.2",
+      "text": "46.2"
+    }
+  },
+  {
+    "id": "rnd-28",
+    "result": {
+      "value": "49.2",
+      "text": "49.2"
+    }
+  },
+  {
+    "id": "rnd-29",
+    "result": {
+      "value": "53.1",
+      "text": "53.1"
+    }
+  },
+  {
+    "id": "rnd-30",
+    "result": {
+      "value": "50.3",
+      "text": "50.3"
+    }
+  },
+  {
+    "id": "rnd-31",
+    "result": {
+      "value": "47.1",
+      "text": "47.1"
+    }
+  },
+  {
+    "id": "rnd-32",
+    "result": {
+      "value": "57.7",
+      "text": "57.7"
+    }
+  },
+  {
+    "id": "rnd-33",
+    "result": {
+      "value": "45.5",
+      "text": "45.5"
+    }
+  },
+  {
+    "id": "rnd-34",
+    "result": {
+      "value": "46.8",
+      "text": "46.8"
+    }
+  },
+  {
+    "id": "rnd-35",
+    "result": {
+      "value": "33.7",
+      "text": "33.7"
+    }
+  },
+  {
+    "id": "rnd-36",
+    "result": {
+      "value": "43.9",
+      "text": "43.9"
+    }
+  },
+  {
+    "id": "rnd-37",
+    "result": {
+      "value": "81.4",
+      "text": "81.4"
+    }
+  },
+  {
+    "id": "rnd-38",
+    "result": {
+      "value": "65.4",
+      "text": "65.4"
+    }
+  },
+  {
+    "id": "rnd-39",
+    "result": {
+      "value": "57.4",
+      "text": "57.4"
+    }
+  },
+  {
+    "id": "rnd-40",
+    "result": {
+      "value": "41.1",
+      "text": "41.1"
+    }
+  },
+  {
+    "id": "rnd-41",
+    "result": {
+      "value": "56.9",
+      "text": "56.9"
+    }
+  },
+  {
+    "id": "rnd-42",
+    "result": {
+      "value": "71.5",
+      "text": "71.5"
+    }
+  },
+  {
+    "id": "rnd-43",
+    "result": {
+      "value": "30.3",
+      "text": "30.3"
+    }
+  },
+  {
+    "id": "rnd-44",
+    "result": {
+      "value": "51.3",
+      "text": "51.3"
+    }
+  },
+  {
+    "id": "rnd-45",
+    "result": {
+      "value": "49.8",
+      "text": "49.8"
+    }
+  },
+  {
+    "id": "rnd-46",
+    "result": {
+      "value": "51.9",
+      "text": "51.9"
+    }
+  },
+  {
+    "id": "rnd-47",
+    "result": {
+      "value": "64.4",
+      "text": "64.4"
+    }
+  },
+  {
+    "id": "rnd-48",
+    "result": {
+      "value": "60.2",
+      "text": "60.2"
+    }
+  },
+  {
+    "id": "rnd-49",
+    "result": {
+      "value": "61.4",
+      "text": "61.4"
+    }
+  },
+  {
+    "id": "rnd-50",
+    "result": {
+      "value": "51.1",
+      "text": "51.1"
+    }
+  },
+  {
+    "id": "rnd-51",
+    "result": {
+      "value": "38.3",
+      "text": "38.3"
+    }
+  },
+  {
+    "id": "rnd-52",
+    "result": {
+      "value": "55.4",
+      "text": "55.4"
+    }
+  },
+  {
+    "id": "rnd-53",
+    "result": {
+      "value": "43.2",
+      "text": "43.2"
+    }
+  },
+  {
+    "id": "rnd-54",
+    "result": {
+      "value": "45.1",
+      "text": "45.1"
+    }
+  },
+  {
+    "id": "rnd-55",
+    "result": {
+      "value": "75.3",
+      "text": "75.3"
+    }
+  },
+  {
+    "id": "rnd-56",
+    "result": {
+      "value": "41.6",
+      "text": "41.6"
+    }
+  },
+  {
+    "id": "rnd-57",
+    "result": {
+      "value": "39",
+      "text": "39.0"
+    }
+  },
+  {
+    "id": "rnd-58",
+    "result": {
+      "value": "38.1",
+      "text": "38.1"
+    }
+  },
+  {
+    "id": "rnd-59",
+    "result": {
+      "value": "46.3",
+      "text": "46.3"
+    }
+  }
+]

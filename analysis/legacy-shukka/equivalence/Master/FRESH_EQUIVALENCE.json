@@ -1,0 +1,326 @@
+{
+  "system": "legacy-shukka",
+  "generated": "2026-12-09T09:04:50Z",
+  "legacy": {
+    "label": "C# .NET 10 (WinForms), Microsoft.Data.Sqlite",
+    "command": "dotnet run --project harness/Common/Common.csproj -- fresh/Master/inputs fresh/Master/legacy"
+  },
+  "new": {
+    "label": "TypeScript, vitest, better-sqlite3",
+    "command": "npx vitest run --config vitest.equiv.config.ts analysis/legacy-shukka/equivalence/runners/common.equiv.test.ts"
+  },
+  "selfCheck": {
+    "passed": true,
+    "detail": "each legacy output was compared with a copy changed by one byte and reported as different"
+  },
+  "totals": {
+    "cases": 13,
+    "executed": 13,
+    "same": 11,
+    "differs": 2,
+    "differsApproved": 0,
+    "missing": 0
+  },
+  "cases": [
+    {
+      "id": "M-F01",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F01-max-digits",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 4, byte 31.",
+      "legacyPath": "fresh/legacy/F01-max-digits.json",
+      "newPath": "fresh/new/F01-max-digits.json",
+      "legacySha256": "afd3fc83cb93bd62a4cb92a6b464edb6f0a9895d4975620209dcc7e10c042ed3",
+      "newSha256": "cc15600ca48725a5f47c20377b4acb26be0893f153f07424efee70837bf06d02",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 1466,
+        "new": 2252
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 31,
+        "line": 4,
+        "legacy": "001\",\\n    \"error\": \"NumberError\"\\n  },\\",
+        "new": "001\",\\n    \"result\": {\\n      \"ok\": true",
+        "at": 12
+      }
+    },
+    {
+      "id": "M-F02",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F02-many-digit-ratios",
+      "verdict": "same",
+      "reason": "Identical, 1607 bytes.",
+      "legacyPath": "fresh/legacy/F02-many-digit-ratios.json",
+      "newPath": "fresh/new/F02-many-digit-ratios.json",
+      "legacySha256": "2c8a8514dd2c85270a28c98d2449ef0f275bf41ea17c8279736a7e3958c7cb60",
+      "newSha256": "2c8a8514dd2c85270a28c98d2449ef0f275bf41ea17c8279736a7e3958c7cb60",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 1607,
+        "new": 1607
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "M-F03",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F03-ratio-sum-boundaries",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 103, byte 2875.",
+      "legacyPath": "fresh/legacy/F03-ratio-sum-boundaries.json",
+      "newPath": "fresh/new/F03-ratio-sum-boundaries.json",
+      "legacySha256": "db47d91aa0c6b79aa801e5515f6812a990be83f471cf49a70af168cfb7f76215",
+      "newSha256": "8c037af36db07b0914edbc2ad04f4f369b2f7e3e385670abf0b27b8741abdba2",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 4063,
+        "new": 4094
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 2875,
+        "line": 103,
+        "legacy": "      \"ok\": false,\\n      \"message\": \"\\x",
+        "new": "      \"ok\": true,\\n      \"kekka\": [\\n   ",
+        "at": 12
+      }
+    },
+    {
+      "id": "M-F04",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F04-negative-quantities",
+      "verdict": "same",
+      "reason": "Identical, 1706 bytes.",
+      "legacyPath": "fresh/legacy/F04-negative-quantities.json",
+      "newPath": "fresh/new/F04-negative-quantities.json",
+      "legacySha256": "8523e5f4d0198fb65b70c4715a9dcf8ecb9c2c4097c87aaa56498a24d4990236",
+      "newSha256": "8523e5f4d0198fb65b70c4715a9dcf8ecb9c2c4097c87aaa56498a24d4990236",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 1706,
+        "new": 1706
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "M-F05",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F05-zeros",
+      "verdict": "same",
+      "reason": "Identical, 1521 bytes.",
+      "legacyPath": "fresh/legacy/F05-zeros.json",
+      "newPath": "fresh/new/F05-zeros.json",
+      "legacySha256": "2e6577d726bff4da03fe9d82170a1c2c73290740024f6fb02b0e697f6f61940c",
+      "newSha256": "2e6577d726bff4da03fe9d82170a1c2c73290740024f6fb02b0e697f6f61940c",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 1521,
+        "new": 1521
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "M-F06",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F06-bin-order-duplicates",
+      "verdict": "same",
+      "reason": "Identical, 2067 bytes.",
+      "legacyPath": "fresh/legacy/F06-bin-order-duplicates.json",
+      "newPath": "fresh/new/F06-bin-order-duplicates.json",
+      "legacySha256": "87d6de53db01cfe016151b0d71ca75247325ba342b710d79f8b22b1b38f57097",
+      "newSha256": "87d6de53db01cfe016151b0d71ca75247325ba342b710d79f8b22b1b38f57097",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 2067,
+        "new": 2067
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "M-F07",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F07-empty-and-single",
+      "verdict": "same",
+      "reason": "Identical, 1630 bytes.",
+      "legacyPath": "fresh/legacy/F07-empty-and-single.json",
+      "newPath": "fresh/new/F07-empty-and-single.json",
+      "legacySha256": "9fde86b1517effde18b1d16c2faf7d0d888f04b3f84bd73f5fbe3f5e2f103bd5",
+      "newSha256": "9fde86b1517effde18b1d16c2faf7d0d888f04b3f84bd73f5fbe3f5e2f103bd5",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 1630,
+        "new": 1630
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "M-F08",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F08-kbn-mixture",
+      "verdict": "same",
+      "reason": "Identical, 2832 bytes.",
+      "legacyPath": "fresh/legacy/F08-kbn-mixture.json",
+      "newPath": "fresh/new/F08-kbn-mixture.json",
+      "legacySha256": "5553b8fd8b62bcf98f5b7627ec2abd0de329994930ea18c5575d32b032f238ac",
+      "newSha256": "5553b8fd8b62bcf98f5b7627ec2abd0de329994930ea18c5575d32b032f238ac",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 2832,
+        "new": 2832
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "M-F09",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F09-kakunin-boundaries",
+      "verdict": "same",
+      "reason": "Identical, 970 bytes.",
+      "legacyPath": "fresh/legacy/F09-kakunin-boundaries.json",
+      "newPath": "fresh/new/F09-kakunin-boundaries.json",
+      "legacySha256": "e90c10e8cd15378a9e04a26220c7d18f06a2f748c3babf8067705dd919c8477e",
+      "newSha256": "e90c10e8cd15378a9e04a26220c7d18f06a2f748c3babf8067705dd919c8477e",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 970,
+        "new": 970
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "M-F10",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F10-hanei-kakunin-flow",
+      "verdict": "same",
+      "reason": "Identical, 2785 bytes.",
+      "legacyPath": "fresh/legacy/F10-hanei-kakunin-flow.json",
+      "newPath": "fresh/new/F10-hanei-kakunin-flow.json",
+      "legacySha256": "381725603699fbef094e5f66a895cd20c7cece8194fa1d97da2374f59fbda83e",
+      "newSha256": "381725603699fbef094e5f66a895cd20c7cece8194fa1d97da2374f59fbda83e",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 2785,
+        "new": 2785
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "M-F11",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F11-keta-extremes",
+      "verdict": "same",
+      "reason": "Identical, 2251 bytes.",
+      "legacyPath": "fresh/legacy/F11-keta-extremes.json",
+      "newPath": "fresh/new/F11-keta-extremes.json",
+      "legacySha256": "de2654a3866827ccf469ee7c36f101ed941852e880b5c6f58f7e867308fd968e",
+      "newSha256": "de2654a3866827ccf469ee7c36f101ed941852e880b5c6f58f7e867308fd968e",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 2251,
+        "new": 2251
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "M-F12",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F12-last-bin-remainder",
+      "verdict": "same",
+      "reason": "Identical, 2563 bytes.",
+      "legacyPath": "fresh/legacy/F12-last-bin-remainder.json",
+      "newPath": "fresh/new/F12-last-bin-remainder.json",
+      "legacySha256": "9092de69e40e2f4230cb79ab137ba83a328a5f298e6b0cad25c6cacd7b09de92",
+      "newSha256": "9092de69e40e2f4230cb79ab137ba83a328a5f298e6b0cad25c6cacd7b09de92",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 2563,
+        "new": 2563
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "M-F13",
+      "title": "\u65b0\u3057\u3044\u5165\u529b F13-blank-ratio-bins",
+      "verdict": "same",
+      "reason": "Identical, 1986 bytes.",
+      "legacyPath": "fresh/legacy/F13-blank-ratio-bins.json",
+      "newPath": "fresh/new/F13-blank-ratio-bins.json",
+      "legacySha256": "1ac51c9c652fe12af04659be723c885383564e1b19600e54ad12c3ea3a0d816d",
+      "newSha256": "1ac51c9c652fe12af04659be723c885383564e1b19600e54ad12c3ea3a0d816d",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 1986,
+        "new": 1986
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    }
+  ]
+}

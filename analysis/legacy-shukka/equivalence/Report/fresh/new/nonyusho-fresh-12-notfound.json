@@ -1,0 +1,38 @@
+[
+  {
+    "id": "m1",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2027-03-05 の出荷No 012-03 の伝票No 4 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "m2",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-03-05 の出荷No 007-01 の伝票No 1 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "e1",
+    "error": "InvalidOperationException"
+  },
+  {
+    "id": "m3",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-07 の出荷No 003-02 の伝票No 1 の出荷実績がありません。"
+    }
+  },
+  {
+    "id": "m4",
+    "result": {
+      "threw": true,
+      "type": "InvalidOperationException",
+      "message": "出荷日 2026-12-04 の出荷No 001-01 の伝票No 4 の出荷実績がありません。"
+    }
+  }
+]

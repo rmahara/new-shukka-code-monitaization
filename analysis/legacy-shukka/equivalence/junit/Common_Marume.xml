@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="128" failures="0" errors="0" time="0.0125408">
+    <testsuite name="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" timestamp="2026-12-09T05:54:03.995Z" hostname="SD186W102024" tests="128" failures="0" errors="0" skipped="0" time="0.0125408">
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - examples from the rule card &gt; RULE-002 round(2.25, 1) = 2.3" time="0.0015491">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - examples from the rule card &gt; RULE-002 round(-0.5, 0) = -1" time="0.0001919">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - examples from the rule card &gt; RULE-002 round(2.25, 1) is not the banker value 2.2" time="0.0004917">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - examples from the rule card &gt; RULE-002 round(0.5, 0) is not the banker value 0" time="0.0001517">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - examples from the rule card &gt; RULE-002 round(2.5, 0) is not the banker value 2" time="0.0001152">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(0.5, 0) = 1" time="0.0003954">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(1.5, 0) = 2" time="0.0002886">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(2.5, 0) = 3" time="0.000277">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(3.5, 0) = 4" time="0.0003794">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(-0.5, 0) = -1" time="0.0005406">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(-1.5, 0) = -2" time="0.0001729">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(-2.5, 0) = -3" time="0.0000662">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(0.05, 1) = 0.1" time="0.0000949">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(-0.05, 1) = -0.1" time="0.0000547">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(0.15, 1) = 0.2" time="0.0000468">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(0.25, 1) = 0.3" time="0.0000349">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(2.25, 1) = 2.3" time="0.0000497">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(-2.25, 1) = -2.3" time="0.0000573">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(0.005, 2) = 0.01" time="0.0000388">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(-0.005, 2) = -0.01" time="0.0000358">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(1.005, 2) = 1.01" time="0.0000333">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(-1.005, 2) = -1.01" time="0.000034">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(2.675, 2) = 2.68" time="0.0000443">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(-2.675, 2) = -2.68" time="0.0000359">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(0.0005, 3) = 0.001" time="0.0000368">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(1.0005, 3) = 1.001" time="0.0000341">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(0.00005, 4) = 0.0001" time="0.0000378">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(-0.00005, 4) = -0.0001" time="0.0000329">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(1.00005, 4) = 1.0001" time="0.0000292">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(2.00015, 4) = 2.0002" time="0.000032">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - midpoints round away from zero (keta 0..4) &gt; RULE-002 midpoint round(-2.00015, 4) = -2.0002" time="0.0006703">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - below / above midpoint &gt; RULE-002 round(2.24, 1) = 2.2" time="0.000109">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - below / above midpoint &gt; RULE-002 round(2.26, 1) = 2.3" time="0.0000414">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - below / above midpoint &gt; RULE-002 round(-2.24, 1) = -2.2" time="0.0000335">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - below / above midpoint &gt; RULE-002 round(-2.26, 1) = -2.3" time="0.0000287">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - below / above midpoint &gt; RULE-002 round(0.49, 0) = 0" time="0.0000308">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - below / above midpoint &gt; RULE-002 round(0.51, 0) = 1" time="0.0000387">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - below / above midpoint &gt; RULE-002 round(-0.51, 0) = -1" time="0.000027">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - below / above midpoint &gt; RULE-002 round(1.4999, 0) = 1" time="0.0000269">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - below / above midpoint &gt; RULE-002 round(1.5001, 0) = 2" time="0.000027">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - below / above midpoint &gt; RULE-002 round(0.0049, 2) = 0" time="0.0000286">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - below / above midpoint &gt; RULE-002 round(0.0051, 2) = 0.01" time="0.0000276">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - below / above midpoint &gt; RULE-002 round(1.00049, 3) = 1" time="0.0000283">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - below / above midpoint &gt; RULE-002 round(1.00051, 3) = 1.001" time="0.0000272">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - below / above midpoint &gt; RULE-002 round(0.00004, 4) = 0" time="0.0000258">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - below / above midpoint &gt; RULE-002 round(0.99999, 4) = 1" time="0.0000285">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - below / above midpoint &gt; RULE-002 round(9.995, 2) = 10" time="0.0000444">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - below / above midpoint &gt; RULE-002 round(9.4999, 0) = 9" time="0.0000472">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - below / above midpoint &gt; RULE-002 round(-9.5, 0) = -10" time="0.0000424">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - value already at (or below) the requested precision is unchanged &gt; RULE-002 round(2.3, 1) = 2.3 (unchanged)" time="0.0000551">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - value already at (or below) the requested precision is unchanged &gt; RULE-002 round(5, 0) = 5 (unchanged)" time="0.0000311">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - value already at (or below) the requested precision is unchanged &gt; RULE-002 round(1.25, 2) = 1.25 (unchanged)" time="0.0000373">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - value already at (or below) the requested precision is unchanged &gt; RULE-002 round(1.25, 4) = 1.25 (unchanged)" time="0.0000286">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - value already at (or below) the requested precision is unchanged &gt; RULE-002 round(-7.5, 1) = -7.5 (unchanged)" time="0.0000381">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - value already at (or below) the requested precision is unchanged &gt; RULE-002 round(0.001, 3) = 0.001 (unchanged)" time="0.0000284">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - value already at (or below) the requested precision is unchanged &gt; RULE-002 round(100, 0) = 100 (unchanged)" time="0.000027">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - value already at (or below) the requested precision is unchanged &gt; RULE-002 round(0.1234, 4) = 0.1234 (unchanged)" time="0.0000352">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - value already at (or below) the requested precision is unchanged &gt; RULE-002 round(-0.1234, 4) = -0.1234 (unchanged)" time="0.0000279">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - value already at (or below) the requested precision is unchanged &gt; RULE-002 round(123.4567, 6) = 123.4567 (unchanged)" time="0.00003">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - zero &gt; RULE-002 round(0, 0) is zero" time="0.0000433">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - zero &gt; RULE-002 round(0, 2) is zero" time="0.0000359">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - zero &gt; RULE-002 round(0.00, 3) is zero" time="0.0000219">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - zero &gt; RULE-002 round(-0.4, 0) is zero" time="0.0000211">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - zero &gt; RULE-002 round(0.4, 0) is zero" time="0.0000196">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - zero &gt; RULE-002 round(-0.004, 2) is zero" time="0.0000432">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - zero &gt; RULE-002 round(0.004, 2) is zero" time="0.0000201">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - large values and keta boundary &gt; RULE-002 round(12345678901234.5, 0) = 12345678901235" time="0.0000498">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - large values and keta boundary &gt; RULE-002 round(-12345678901234.5, 0) = -12345678901235" time="0.0000334">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - large values and keta boundary &gt; RULE-002 round(12345678901234.4, 0) = 12345678901234" time="0.0000371">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - large values and keta boundary &gt; RULE-002 round(12345678901234.55, 1) = 12345678901234.6" time="0.0000332">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - large values and keta boundary &gt; RULE-002 round(1234567890123456789012345.675, 2) = 1234567890123456789012345.68" time="0.0000323">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - large values and keta boundary &gt; RULE-002 round(-1234567890123456789012345.675, 2) = -1234567890123456789012345.68" time="0.0000392">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - large values and keta boundary &gt; RULE-002 round(9999999999999999999999999.995, 2) = 10000000000000000000000000" time="0.0000369">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - large values and keta boundary &gt; RULE-002 round(0.5, 28) = 0.5" time="0.000158">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - large values and keta boundary &gt; RULE-002 round(1, 28) = 1" time="0.0001097">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - large values and keta boundary &gt; RULE-002 round(0.0000000000000000000000000001, 28) = 0.0000000000000000000000000001" time="0.0001066">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - large values and keta boundary &gt; RULE-002 round(-0.0000000000000000000000000001, 28) = -0.0000000000000000000000000001" time="0.0000927">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - large values and keta boundary &gt; RULE-002 round(0.0000000000000000000000000005, 27) = 0.000000000000000000000000001" time="0.0000916">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - large values and keta boundary &gt; RULE-002 round(-0.0000000000000000000000000005, 27) = -0.000000000000000000000000001" time="0.0000865">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - large values and keta boundary &gt; RULE-002 round(0.1234567890123456789012345685, 27) = 0.123456789012345678901234569" time="0.0000859">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - large values and keta boundary &gt; RULE-002 round(-0.1234567890123456789012345685, 27) = -0.123456789012345678901234569" time="0.0000836">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - large values and keta boundary &gt; RULE-002 round(0.1234567890123456789012345685, 28) = 0.1234567890123456789012345685" time="0.0001058">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - result does not depend on trailing zeros of the input &gt; RULE-002 round(2.25, 1) = 2.3 regardless of trailing zeros" time="0.000156">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - result does not depend on trailing zeros of the input &gt; RULE-002 round(2.250, 1) = 2.3 regardless of trailing zeros" time="0.0000799">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - result does not depend on trailing zeros of the input &gt; RULE-002 round(2.2500, 1) = 2.3 regardless of trailing zeros" time="0.0000747">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - result does not depend on trailing zeros of the input &gt; RULE-002 round(2.25000000, 1) = 2.3 regardless of trailing zeros" time="0.0000735">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - result does not depend on trailing zeros of the input &gt; RULE-002 round(-0.5, 0) = -1 regardless of trailing zeros" time="0.0000737">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - result does not depend on trailing zeros of the input &gt; RULE-002 round(-0.50, 0) = -1 regardless of trailing zeros" time="0.000092">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - result does not depend on trailing zeros of the input &gt; RULE-002 round(-0.500, 0) = -1 regardless of trailing zeros" time="0.0000717">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - result does not depend on trailing zeros of the input &gt; RULE-002 round(1.005, 2) = 1.01 regardless of trailing zeros" time="0.0001103">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - result does not depend on trailing zeros of the input &gt; RULE-002 round(1.0050, 2) = 1.01 regardless of trailing zeros" time="0.0000609">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - result does not depend on trailing zeros of the input &gt; RULE-002 round(1.00500, 2) = 1.01 regardless of trailing zeros" time="0.0000318">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - result does not depend on trailing zeros of the input &gt; RULE-002 round(2.2, 1) = 2.2 regardless of trailing zeros" time="0.0000281">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - result does not depend on trailing zeros of the input &gt; RULE-002 round(2.20, 1) = 2.2 regardless of trailing zeros" time="0.0000264">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - result does not depend on trailing zeros of the input &gt; RULE-002 round(2.200, 1) = 2.2 regardless of trailing zeros" time="0.000026">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - result does not depend on trailing zeros of the input &gt; RULE-002 round(2.0, 0) = 2 regardless of trailing zeros" time="0.0000248">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - result does not depend on trailing zeros of the input &gt; RULE-002 round(2.00, 0) = 2 regardless of trailing zeros" time="0.0000244">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - result does not depend on trailing zeros of the input &gt; RULE-002 round(2, 0) = 2 regardless of trailing zeros" time="0.0000245">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - result does not depend on trailing zeros of the input &gt; RULE-002 round(0.4, 0) = 0 regardless of trailing zeros" time="0.0000256">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - result does not depend on trailing zeros of the input &gt; RULE-002 round(0.40, 0) = 0 regardless of trailing zeros" time="0.0000247">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - result does not depend on trailing zeros of the input &gt; RULE-002 round(0.400, 0) = 0 regardless of trailing zeros" time="0.0000249">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - keta outside 0..28 throws (.NET ArgumentOutOfRangeException) &gt; RULE-002 round(2.25, 29) throws RangeError" time="0.0001935">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - keta outside 0..28 throws (.NET ArgumentOutOfRangeException) &gt; RULE-002 round(2.25, -1) throws RangeError" time="0.0000403">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - keta outside 0..28 throws (.NET ArgumentOutOfRangeException) &gt; RULE-002 round(0, 29) throws RangeError" time="0.0000268">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - keta outside 0..28 throws (.NET ArgumentOutOfRangeException) &gt; RULE-002 round(0, -1) throws RangeError" time="0.0000228">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - keta outside 0..28 throws (.NET ArgumentOutOfRangeException) &gt; RULE-002 round(2.25, 1.5) throws RangeError" time="0.0000249">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - keta outside 0..28 throws (.NET ArgumentOutOfRangeException) &gt; RULE-002 round(2.25, NaN) throws RangeError" time="0.000026">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - keta outside 0..28 throws (.NET ArgumentOutOfRangeException) &gt; RULE-002 round(2.25, Infinity) throws RangeError" time="0.0000219">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - keta outside 0..28 throws (.NET ArgumentOutOfRangeException) &gt; RULE-002 round(2.25, -Infinity) throws RangeError" time="0.0000223">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - keta outside 0..28 throws (.NET ArgumentOutOfRangeException) &gt; RULE-002 round(2.25, 100) throws RangeError" time="0.0000261">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - keta outside 0..28 throws (.NET ArgumentOutOfRangeException) &gt; RULE-002 round(-0.5, -28) throws RangeError" time="0.0000346">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round(decimal?) - null handling &gt; RULE-002 roundOrNull(null, 0) = null" time="0.0000647">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round(decimal?) - null handling &gt; RULE-002 roundOrNull(null, 1) = null" time="0.0000236">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round(decimal?) - null handling &gt; RULE-002 roundOrNull(null, 2) = null" time="0.0000184">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round(decimal?) - null handling &gt; RULE-002 roundOrNull(null, 4) = null" time="0.0000182">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round(decimal?) - null handling &gt; RULE-002 roundOrNull(null, 28) = null" time="0.0000223">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round(decimal?) - null handling &gt; RULE-002 roundOrNull(null, 29) = null" time="0.0000337">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round(decimal?) - null handling &gt; RULE-002 roundOrNull(null, -1) = null" time="0.0000256">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round(decimal?) - null handling &gt; RULE-002 roundOrNull(2.25, 1) = 2.3 (non-null delegates to round)" time="0.0000612">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round(decimal?) - null handling &gt; RULE-002 roundOrNull(-0.5, 0) = -1 (non-null delegates to round)" time="0.0000388">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round(decimal?) - null handling &gt; RULE-002 roundOrNull(0.005, 2) = 0.01 (non-null delegates to round)" time="0.0000515">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round(decimal?) - null handling &gt; RULE-002 roundOrNull(2.5, 0) = 3 (non-null delegates to round)" time="0.0000332">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round(decimal?) - null handling &gt; RULE-002 roundOrNull(-2.675, 2) = -2.68 (non-null delegates to round)" time="0.0000312">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round(decimal?) - null handling &gt; RULE-002 roundOrNull(2.25, 29) with non-null value throws RangeError" time="0.0000728">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round(decimal?) - null handling &gt; RULE-002 roundOrNull(2.25, -1) with non-null value throws RangeError" time="0.0000369">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round(decimal?) - null handling &gt; RULE-002 roundOrNull(2.25, 1.5) with non-null value throws RangeError" time="0.0000336">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round(decimal?) - null handling &gt; RULE-002 roundOrNull(2.25, NaN) with non-null value throws RangeError" time="0.0000532">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/Marume/src/test/marume.test.ts" name="RULE-002 Marume.Round - input is not mutated &gt; RULE-002 round(2.25, 1) leaves the input value at 2.25" time="0.0000638">
+        </testcase>
+    </testsuite>
+</testsuites>

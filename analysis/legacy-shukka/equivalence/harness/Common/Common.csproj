@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Common 領域 + Master 領域(HaigoHanei)のハーネス。レガシーのソースは個別に読み取り専用で参照する(画面の Frm* は入れない)。
+       GamenUtil.cs は Form / Control を使う部分を含むが、純粋な関数だけを呼ぶ(WinForms のアセンブリは参照できる)。 -->
+  <PropertyGroup>
+    <RootNamespace>EquivHarness</RootNamespace>
+    <AssemblyName>EquivHarnessCommon</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="*.cs" />
+    <Compile Include="$(LegacySrc)Common\Marume.cs" />
+    <Compile Include="$(LegacySrc)Common\NyuryokuCheck.cs" />
+    <Compile Include="$(LegacySrc)Common\ShukkaKey.cs" />
+    <Compile Include="$(LegacySrc)Common\ZairyoKbn.cs" />
+    <Compile Include="$(LegacySrc)Common\Settei.cs" />
+    <Compile Include="$(LegacySrc)Common\DbInit.cs" />
+    <Compile Include="$(LegacySrc)Common\DbInitIko.cs" />
+    <Compile Include="$(LegacySrc)Common\DbInitIkoKey.cs" />
+    <Compile Include="$(LegacySrc)Common\DbInitSample.cs" />
+    <Compile Include="$(LegacySrc)Common\DbAccess.cs" />
+    <Compile Include="$(LegacySrc)Common\DbHojo.cs" />
+    <Compile Include="$(LegacySrc)Common\GamenUtil.cs" />
+    <Compile Include="$(LegacySrc)Master\HaigoHanei.cs" />
+  </ItemGroup>
+</Project>

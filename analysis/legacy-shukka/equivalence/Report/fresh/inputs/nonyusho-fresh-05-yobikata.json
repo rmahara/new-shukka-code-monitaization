@@ -1,0 +1,106 @@
+[
+  {
+    "id": "yb0",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = '高強度 45-18-20 BB' WHERE HAIGO_NO = 'A05301'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "yb1",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = '舗装 4.5-2.5-40 N' WHERE HAIGO_NO = 'A05301'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "yb2",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = '普通　30-15-20　H' WHERE HAIGO_NO = 'A05301'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "yb3",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = '普通 30-15-20 N 備考' WHERE HAIGO_NO = 'A05301'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "yb4",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = '軽量 24-18-15' WHERE HAIGO_NO = 'A05301'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "yb5",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = '　' WHERE HAIGO_NO = 'A05301'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "yb6",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = 'BB\t45-18-20\tBB' WHERE HAIGO_NO = 'A05301'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  },
+  {
+    "id": "yb7",
+    "type": "denpyo",
+    "sql": [
+      "UPDATE M_HAIGO SET YOBIKATA = '(普通) 21-8-25 N' WHERE HAIGO_NO = 'A05301'"
+    ],
+    "key": {
+      "shukkaBi": "2026-12-02",
+      "shukkaNo": 2,
+      "edaban": 1,
+      "ruikeiDaisu": 1
+    }
+  }
+]

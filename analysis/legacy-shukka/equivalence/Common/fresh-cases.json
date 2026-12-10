@@ -1,0 +1,109 @@
+{
+  "system": "legacy-shukka",
+  "legacy": {
+    "label": "C# .NET 10 (WinForms), Microsoft.Data.Sqlite",
+    "command": "dotnet run --project harness/Common/Common.csproj -- fresh/Common/inputs fresh/Common/legacy"
+  },
+  "new": {
+    "label": "TypeScript, vitest, better-sqlite3",
+    "command": "npx vitest run --config vitest.equiv.config.ts analysis/legacy-shukka/equivalence/runners/common.equiv.test.ts"
+  },
+  "cases": [
+    {
+      "id": "C-F01",
+      "title": "新しい入力 F01-marume-limits",
+      "legacy": "fresh/legacy/F01-marume-limits.json",
+      "new": "fresh/new/F01-marume-limits.json"
+    },
+    {
+      "id": "C-F02",
+      "title": "新しい入力 F02-whitespace-kinds",
+      "legacy": "fresh/legacy/F02-whitespace-kinds.json",
+      "new": "fresh/new/F02-whitespace-kinds.json"
+    },
+    {
+      "id": "C-F03",
+      "title": "新しい入力 F03-suchi-digits",
+      "legacy": "fresh/legacy/F03-suchi-digits.json",
+      "new": "fresh/new/F03-suchi-digits.json"
+    },
+    {
+      "id": "C-F04",
+      "title": "新しい入力 F04-date-boundaries",
+      "legacy": "fresh/legacy/F04-date-boundaries.json",
+      "new": "fresh/new/F04-date-boundaries.json"
+    },
+    {
+      "id": "C-F05",
+      "title": "新しい入力 F05-conversion-edges",
+      "legacy": "fresh/legacy/F05-conversion-edges.json",
+      "new": "fresh/new/F05-conversion-edges.json"
+    },
+    {
+      "id": "C-F06",
+      "title": "新しい入力 F06-display-digits",
+      "legacy": "fresh/legacy/F06-display-digits.json",
+      "new": "fresh/new/F06-display-digits.json"
+    },
+    {
+      "id": "C-F07",
+      "title": "新しい入力 F07-key-parse-edges",
+      "legacy": "fresh/legacy/F07-key-parse-edges.json",
+      "new": "fresh/new/F07-key-parse-edges.json"
+    },
+    {
+      "id": "C-F08",
+      "title": "新しい入力 F08-key-format-edges",
+      "legacy": "fresh/legacy/F08-key-format-edges.json",
+      "new": "fresh/new/F08-key-format-edges.json"
+    },
+    {
+      "id": "C-F09",
+      "title": "新しい入力 F09-zairyokbn-out-of-range",
+      "legacy": "fresh/legacy/F09-zairyokbn-out-of-range.json",
+      "new": "fresh/new/F09-zairyokbn-out-of-range.json"
+    },
+    {
+      "id": "C-F10",
+      "title": "新しい入力 F10-gamenutil-edges",
+      "legacy": "fresh/legacy/F10-gamenutil-edges.json",
+      "new": "fresh/new/F10-gamenutil-edges.json"
+    },
+    {
+      "id": "C-F11",
+      "title": "新しい入力 F11-settei-parse-edges",
+      "legacy": "fresh/legacy/F11-settei-parse-edges.json",
+      "new": "fresh/new/F11-settei-parse-edges.json"
+    },
+    {
+      "id": "C-F12",
+      "title": "新しい入力 F12-settei-kijun-edges",
+      "legacy": "fresh/legacy/F12-settei-kijun-edges.json",
+      "new": "fresh/new/F12-settei-kijun-edges.json"
+    },
+    {
+      "id": "C-F13",
+      "title": "新しい入力 F13-dbaccess-conversion-edges",
+      "legacy": "fresh/legacy/F13-dbaccess-conversion-edges.json",
+      "new": "fresh/new/F13-dbaccess-conversion-edges.json"
+    },
+    {
+      "id": "C-F14",
+      "title": "新しい入力 F14-dbhojo-count-types",
+      "legacy": "fresh/legacy/F14-dbhojo-count-types.json",
+      "new": "fresh/new/F14-dbhojo-count-types.json"
+    },
+    {
+      "id": "C-F15",
+      "title": "新しい入力 F15-dbinit-existing-db",
+      "legacy": "fresh/legacy/F15-dbinit-existing-db.json",
+      "new": "fresh/new/F15-dbinit-existing-db.json"
+    },
+    {
+      "id": "C-F16",
+      "title": "新しい入力 F16-sample-aggregates",
+      "legacy": "fresh/legacy/F16-sample-aggregates.json",
+      "new": "fresh/new/F16-sample-aggregates.json"
+    }
+  ]
+}

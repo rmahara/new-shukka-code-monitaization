@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="62" failures="0" errors="0" time="0.019959">
+    <testsuite name="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" timestamp="2026-12-09T05:53:44.457Z" hostname="SD186W102024" tests="62" failures="0" errors="0" skipped="0" time="0.019959">
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 no row or NULL counts as 0 &gt; RULE-067 count: query returning no row (SELECT 1 WHERE 0) -&gt; 0" time="0.0043138">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 no row or NULL counts as 0 &gt; RULE-067 count: SELECT of a column from an empty table -&gt; 0" time="0.0003856">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 no row or NULL counts as 0 &gt; RULE-067 exists: query returning no row -&gt; false" time="0.0003318">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 no row or NULL counts as 0 &gt; RULE-067 count: NULL in the first column (SELECT NULL) -&gt; 0" time="0.0002705">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 no row or NULL counts as 0 &gt; RULE-067 count: SELECT MAX(X) FROM empty table (NULL) -&gt; 0" time="0.0002924">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 no row or NULL counts as 0 &gt; RULE-067 exists: NULL in the first column -&gt; false" time="0.0002346">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 COUNT(*) values and the exists threshold (count &gt; 0) &gt; RULE-067 COUNT(*) over 0 row(s) -&gt; count 0, exists false" time="0.0003448">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 COUNT(*) values and the exists threshold (count &gt; 0) &gt; RULE-067 COUNT(*) over 1 row(s) -&gt; count 1, exists true" time="0.0003998">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 COUNT(*) values and the exists threshold (count &gt; 0) &gt; RULE-067 COUNT(*) over 3 row(s) -&gt; count 3, exists true" time="0.0003371">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 COUNT(*) values and the exists threshold (count &gt; 0) &gt; RULE-067 count: literal 0 -&gt; 0 and exists false" time="0.0003075">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 COUNT(*) values and the exists threshold (count &gt; 0) &gt; RULE-067 count: literal 1 -&gt; 1 and exists true (boundary of &gt; 0)" time="0.0001997">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 COUNT(*) values and the exists threshold (count &gt; 0) &gt; RULE-067 count: value above int32 (2^31 + 5) is returned as a long, not truncated" time="0.0001649">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 COUNT(*) values and the exists threshold (count &gt; 0) &gt; RULE-067 count: negative value is returned as is (-4) and exists is false" time="0.0001693">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 COUNT(*) values and the exists threshold (count &gt; 0) &gt; RULE-067 count: Number.MAX_SAFE_INTEGER (9007199254740991) is still accepted" time="0.0001414">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 only the first row and first column are used &gt; RULE-067 count: multi-column result uses the first column" time="0.0001776">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 only the first row and first column are used &gt; RULE-067 count: multi-row result uses the first row" time="0.0001556">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 only the first row and first column are used &gt; RULE-067 count: first row, first column of a multi-row multi-column result (NULL first -&gt; 0)" time="0.0001343">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 only the first row and first column are used &gt; RULE-067 exists: first row decides even when later rows are positive" time="0.0001159">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 only the first row and first column are used &gt; RULE-067 count: table rows, first row in rowid order is used" time="0.0002085">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 parameters are bound by name from a plain object &gt; RULE-067 count: @BIN_NO bound from { BIN_NO: &quot;A&quot; } -&gt; 1" time="0.0002073">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 parameters are bound by name from a plain object &gt; RULE-067 exists: parameter that matches no row -&gt; false" time="0.0001784">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 parameters are bound by name from a plain object &gt; RULE-067 exists: parameter that matches a row -&gt; true" time="0.0001677">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 parameters are bound by name from a plain object &gt; RULE-067 count: two parameters in one statement" time="0.0002063">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 parameters are bound by name from a plain object &gt; RULE-067 count: a value containing a quote does not break or inject into the SQL" time="0.0002745">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 parameters are bound by name from a plain object &gt; RULE-067 count: a stored value containing a quote is found by the same value as a parameter" time="0.0002354">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 parameters are bound by name from a plain object &gt; RULE-067 count: params omitted for a parameterless SQL works" time="0.0002274">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 transaction version sees uncommitted rows on the same handle (D6) &gt; RULE-067 exists: inside runInTransaction an inserted row is visible before commit" time="0.0009482">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 transaction version sees uncommitted rows on the same handle (D6) &gt; RULE-067 count: after commit the inserted row is visible outside the transaction too" time="0.0003456">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 transaction version sees uncommitted rows on the same handle (D6) &gt; RULE-067 exists/count: after a throw and rollback the row is gone again (false / 0)" time="0.0009166">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 transaction version sees uncommitted rows on the same handle (D6) &gt; RULE-067 count: no-row and NULL are 0 inside a transaction as well" time="0.0003442">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 return types &gt; RULE-067 count returns a JS number" time="0.0002022">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 return types &gt; RULE-067 count returns a JS number (typeof number) for the 0 cases too" time="0.0001517">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 return types &gt; RULE-067 exists returns a boolean (true and false)" time="0.0002">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 bigint values from a handle in safe-integer mode &gt; RULE-067 bigint 0 from the DB -&gt; number 0" time="0.0002746">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 bigint values from a handle in safe-integer mode &gt; RULE-067 bigint 3 from the DB -&gt; number 3" time="0.0001626">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 bigint values from a handle in safe-integer mode &gt; RULE-067 bigint 2147483653 from the DB -&gt; number 2147483653" time="0.0001097">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 bigint values from a handle in safe-integer mode &gt; RULE-067 bigint 9007199254740991 from the DB -&gt; number 9007199254740991" time="0.0000937">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 D1 text from the query is refused (legacy Convert.ToInt64 parsed it) &gt; RULE-067 D1 count: SELECT &apos;3&apos; throws TypeError (legacy gave 3)" time="0.0002214">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 D1 text from the query is refused (legacy Convert.ToInt64 parsed it) &gt; RULE-067 D1 count: SELECT &apos;0&apos; throws TypeError (legacy gave 0)" time="0.0001469">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 D1 text from the query is refused (legacy Convert.ToInt64 parsed it) &gt; RULE-067 D1 count: SELECT &apos;abc&apos; throws TypeError (legacy gave FormatException)" time="0.0001206">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 D1 text from the query is refused (legacy Convert.ToInt64 parsed it) &gt; RULE-067 D1 count: SELECT &apos;&apos; throws TypeError (legacy gave FormatException)" time="0.0001072">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 D1 text from the query is refused (legacy Convert.ToInt64 parsed it) &gt; RULE-067 D1 exists: SELECT &apos;3&apos; throws TypeError (legacy: true)" time="0.0001401">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 D1 text from the query is refused (legacy Convert.ToInt64 parsed it) &gt; RULE-067 D1 count: a TEXT column holding &quot;3&quot; throws TypeError" time="0.0001896">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 D2 non-integer REAL is refused (legacy rounded half-to-even) &gt; RULE-067 D2 count: SELECT 2.5 throws TypeError (legacy gave 2)" time="0.0001896">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 D2 non-integer REAL is refused (legacy rounded half-to-even) &gt; RULE-067 D2 count: SELECT 3.5 throws TypeError (legacy gave 4)" time="0.0001167">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 D2 non-integer REAL is refused (legacy rounded half-to-even) &gt; RULE-067 D2 count: SELECT 0.4 throws TypeError (legacy gave 0)" time="0.0000991">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 D2 non-integer REAL is refused (legacy rounded half-to-even) &gt; RULE-067 D2 count: SELECT -1.5 throws TypeError (legacy gave -2)" time="0.0001054">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 D2 non-integer REAL is refused (legacy rounded half-to-even) &gt; RULE-067 D2 exists: SELECT 0.4 throws TypeError (legacy: 0 -&gt; false)" time="0.000145">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 D2 values beyond Number.MAX_SAFE_INTEGER are refused (legacy returned full int64) &gt; RULE-067 D2 count: number from SELECT 9223372036854775807 throws RangeError (legacy gave 9223372036854775807)" time="0.0002052">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 D2 values beyond Number.MAX_SAFE_INTEGER are refused (legacy returned full int64) &gt; RULE-067 D2 count: number from SELECT 9007199254740992 throws RangeError (legacy gave 9007199254740992)" time="0.0001447">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 D2 values beyond Number.MAX_SAFE_INTEGER are refused (legacy returned full int64) &gt; RULE-067 D2 count: number from SELECT -9007199254740992 throws RangeError (legacy gave -9007199254740992)" time="0.0001109">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 D2 values beyond Number.MAX_SAFE_INTEGER are refused (legacy returned full int64) &gt; RULE-067 D2 count: number from SELECT -9223372036854775808 throws RangeError (legacy gave -9223372036854775808)" time="0.0001163">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 D2 values beyond Number.MAX_SAFE_INTEGER are refused (legacy returned full int64) &gt; RULE-067 D2 exists: int64 max read as a number throws RangeError (legacy: true)" time="0.0001495">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 D2 values beyond Number.MAX_SAFE_INTEGER are refused (legacy returned full int64) &gt; RULE-067 D2 count: bigint 9007199254740992 beyond the safe range throws RangeError" time="0.0002053">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 D2 values beyond Number.MAX_SAFE_INTEGER are refused (legacy returned full int64) &gt; RULE-067 D2 count: bigint 9223372036854775807 beyond the safe range throws RangeError" time="0.0001345">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 D2 values beyond Number.MAX_SAFE_INTEGER are refused (legacy returned full int64) &gt; RULE-067 D2 count: bigint -9223372036854775808 beyond the safe range throws RangeError" time="0.0001087">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 errors are never swallowed into 0 (delete guards depend on it) &gt; RULE-067 M3 a missing table throws instead of counting 0" time="0.0004924">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 errors are never swallowed into 0 (delete guards depend on it) &gt; RULE-067 M3 COUNT(DISTINCT col) (the real FrmJisseki shape) counts distinct values" time="0.000257">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 errors are never swallowed into 0 (delete guards depend on it) &gt; RULE-067 M1 a type error names the SQL that produced it" time="0.0002391">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 errors are never swallowed into 0 (delete guards depend on it) &gt; RULE-067 M1 a range error names the SQL that produced it" time="0.0001944">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 errors are never swallowed into 0 (delete guards depend on it) &gt; RULE-067 M1 the original error is kept as the cause" time="0.0002422">
+        </testcase>
+        <testcase classname="modernized/legacy-shukka/Common/DbHojo/src/test/dbHojo.test.ts" name="RULE-067 errors are never swallowed into 0 (delete guards depend on it) &gt; RULE-067 L2 a REAL negative zero counts as 0, not -0" time="0.0001497">
+        </testcase>
+    </testsuite>
+</testsuites>

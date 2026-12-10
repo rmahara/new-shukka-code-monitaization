@@ -1,0 +1,252 @@
+{
+  "system": "legacy-shukka",
+  "generated": "2026-12-09T08:02:39Z",
+  "legacy": {
+    "label": "C# .NET 10 (harness/Tanniryo)",
+    "command": ""
+  },
+  "new": {
+    "label": "TypeScript (modernized/legacy-shukka/Report)",
+    "command": ""
+  },
+  "selfCheck": {
+    "passed": true,
+    "detail": "each legacy output was compared with a copy changed by one byte and reported as different"
+  },
+  "totals": {
+    "cases": 9,
+    "executed": 9,
+    "same": 5,
+    "differs": 4,
+    "differsApproved": 0,
+    "missing": 0
+  },
+  "cases": [
+    {
+      "id": "tanniryo-sakusei",
+      "title": "tanniryo-sakusei",
+      "verdict": "same",
+      "reason": "Identical, 958720 bytes.",
+      "legacyPath": "legacy/tanniryo-sakusei.json",
+      "newPath": "new/tanniryo-sakusei.json",
+      "legacySha256": "5fc3c350e9998b79cd2ab124ff3ab782766024599f268cc7bcca4eb79eb0ff96",
+      "newSha256": "5fc3c350e9998b79cd2ab124ff3ab782766024599f268cc7bcca4eb79eb0ff96",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 958720,
+        "new": 958720
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-sakusei-raw",
+      "title": "tanniryo-sakusei-raw",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 159, byte 2979.",
+      "legacyPath": "legacy/tanniryo-sakusei-raw.json",
+      "newPath": "new/tanniryo-sakusei-raw.json",
+      "legacySha256": "67375a104ac1788d2aa8b72694dc3df5354ede428807bb710106e2e36c4a05d0",
+      "newSha256": "9262eef2bcd0b59cf38282a97e8bf23e9ca1cdc3efb72644e13f8da7292be267",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 277942,
+        "new": 276173
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 2979,
+        "line": 159,
+        "legacy": "1822660098522\",\\n            null,\\n    ",
+        "new": "182266009852\",\\n            null,\\n     ",
+        "at": 12
+      }
+    },
+    {
+      "id": "tanniryo-sakusei-sql",
+      "title": "tanniryo-sakusei-sql",
+      "verdict": "same",
+      "reason": "Identical, 3020212 bytes.",
+      "legacyPath": "legacy/tanniryo-sakusei-sql.json",
+      "newPath": "new/tanniryo-sakusei-sql.json",
+      "legacySha256": "a22aecd1048cbbfd64f28ba34c32f5412ecab7299d40d122511123caa85d8b52",
+      "newSha256": "a22aecd1048cbbfd64f28ba34c32f5412ecab7299d40d122511123caa85d8b52",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 3020212,
+        "new": 3020212
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-sakusei-sql-raw",
+      "title": "tanniryo-sakusei-sql-raw",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 159, byte 2943.",
+      "legacyPath": "legacy/tanniryo-sakusei-sql-raw.json",
+      "newPath": "new/tanniryo-sakusei-sql-raw.json",
+      "legacySha256": "fe66d5504856219b42f7cd3169c974f2610718a6a4390d6294f3bc6cd18d0b2b",
+      "newSha256": "fa36bef8bb0ccbe81d95950fd5023233e35554247f31048d261257a25a5188bf",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 872023,
+        "new": 864849
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 2943,
+        "line": 159,
+        "legacy": "1822660098522\",\\n            null,\\n    ",
+        "new": "182266009852\",\\n            null,\\n     ",
+        "at": 12
+      }
+    },
+    {
+      "id": "tanniryo-keisan",
+      "title": "tanniryo-keisan",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 79672, byte 1663960.",
+      "legacyPath": "legacy/tanniryo-keisan.json",
+      "newPath": "new/tanniryo-keisan.json",
+      "legacySha256": "81769424b08fd4def39180dfc4d5a452486fbfbb35d2c5c5433695a4dce5ff69",
+      "newSha256": "356cdfa2f6b428f2ffc09f28be3d1c2537e8156840323745a6f47b3eaaaaf4d6",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 9363708,
+        "new": 9545274
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 1663960,
+        "line": 79672,
+        "legacy": "100\",\\n    \"error\": \"OverflowException\"\\",
+        "new": "100\",\\n    \"result\": {\\n      \"header\": ",
+        "at": 12
+      }
+    },
+    {
+      "id": "tanniryo-keisan-raw",
+      "title": "tanniryo-keisan-raw",
+      "verdict": "differs",
+      "reason": "The outputs first differ at line 159, byte 2963.",
+      "legacyPath": "legacy/tanniryo-keisan-raw.json",
+      "newPath": "new/tanniryo-keisan-raw.json",
+      "legacySha256": "43531256116beddb2447cd2bd6d47d0d9a370aaddf471ae6c5a7c6c6891144bd",
+      "newSha256": "66cea6ecf8c1241f0993af7baa12d1d90e5d1b3b829277e1d1bd0c5fc11fb4c1",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 2633086,
+        "new": 2672129
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false,
+      "firstDiff": {
+        "offset": 2963,
+        "line": 159,
+        "legacy": "1822660098522\",\\n            null,\\n    ",
+        "new": "182266009852\",\\n            null,\\n     ",
+        "at": 12
+      }
+    },
+    {
+      "id": "tanniryo-format",
+      "title": "tanniryo-format",
+      "verdict": "same",
+      "reason": "Identical, 36091 bytes.",
+      "legacyPath": "legacy/tanniryo-format.json",
+      "newPath": "new/tanniryo-format.json",
+      "legacySha256": "7512a9c4e94564b1d342ea5e7b44f173840bbb4767e8a45b4057151616655e03",
+      "newSha256": "7512a9c4e94564b1d342ea5e7b44f173840bbb4767e8a45b4057151616655e03",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 36091,
+        "new": 36091
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-list",
+      "title": "tanniryo-list",
+      "verdict": "same",
+      "reason": "Identical, 217447 bytes.",
+      "legacyPath": "legacy/tanniryo-list.json",
+      "newPath": "new/tanniryo-list.json",
+      "legacySha256": "4c55cf4b0b5afc02dbc119432259917bc7ecad0d8dcb28e124fd6213d47488b8",
+      "newSha256": "4c55cf4b0b5afc02dbc119432259917bc7ecad0d8dcb28e124fd6213d47488b8",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 217447,
+        "new": 217447
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    },
+    {
+      "id": "tanniryo-binretsu",
+      "title": "tanniryo-binretsu",
+      "verdict": "same",
+      "reason": "Identical, 20379 bytes.",
+      "legacyPath": "legacy/tanniryo-binretsu.json",
+      "newPath": "new/tanniryo-binretsu.json",
+      "legacySha256": "d25c8fc3d71c19254a8fec46c789006d9f7fe17c0af4436fd4f18b8f5ece1ecb",
+      "newSha256": "d25c8fc3d71c19254a8fec46c789006d9f7fe17c0af4436fd4f18b8f5ece1ecb",
+      "masked": [],
+      "approvedDifference": "",
+      "note": "",
+      "bytes": {
+        "legacy": 20379,
+        "new": 20379
+      },
+      "maskedBytes": {
+        "legacy": 0,
+        "new": 0
+      },
+      "empty": false
+    }
+  ]
+}

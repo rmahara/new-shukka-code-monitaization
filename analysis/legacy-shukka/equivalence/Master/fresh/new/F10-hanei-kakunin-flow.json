@@ -1,0 +1,168 @@
+[
+  {
+    "id": "MJ0001",
+    "result": {
+      "hanei": {
+        "ok": true,
+        "kekka": [
+          {
+            "binNo": 1,
+            "tanniRyo": "50.2"
+          },
+          {
+            "binNo": 2,
+            "tanniRyo": "50.1"
+          }
+        ]
+      },
+      "kakunin": []
+    }
+  },
+  {
+    "id": "MJ0002",
+    "result": {
+      "hanei": {
+        "ok": true,
+        "kekka": [
+          {
+            "binNo": 1,
+            "tanniRyo": "50.2"
+          },
+          {
+            "binNo": 2,
+            "tanniRyo": "50.1"
+          }
+        ]
+      },
+      "kakunin": [
+        {
+          "binNo": 1,
+          "mae": "50",
+          "ato": "50.2"
+        },
+        {
+          "binNo": 2,
+          "mae": "50",
+          "ato": "50.1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "MJ0003",
+    "result": {
+      "hanei": {
+        "ok": true,
+        "kekka": [
+          {
+            "binNo": 1,
+            "tanniRyo": "50.2"
+          },
+          {
+            "binNo": 2,
+            "tanniRyo": "50.1"
+          }
+        ]
+      },
+      "kakunin": []
+    }
+  },
+  {
+    "id": "MJ0004",
+    "result": {
+      "hanei": {
+        "ok": false,
+        "message": "粗骨材の比率の合計が 100 になっていません（合計 110）。比率を直してください。"
+      },
+      "kakunin": null
+    }
+  },
+  {
+    "id": "MJ0005",
+    "result": {
+      "hanei": {
+        "ok": true,
+        "kekka": [
+          {
+            "binNo": 1,
+            "tanniRyo": null
+          },
+          {
+            "binNo": 2,
+            "tanniRyo": null
+          }
+        ]
+      },
+      "kakunin": []
+    }
+  },
+  {
+    "id": "MJ0006",
+    "error": "RangeError"
+  },
+  {
+    "id": "MJ0007",
+    "result": {
+      "hanei": {
+        "ok": true,
+        "kekka": [
+          {
+            "binNo": 1,
+            "tanniRyo": "33.3"
+          },
+          {
+            "binNo": 2,
+            "tanniRyo": "33.3"
+          },
+          {
+            "binNo": 3,
+            "tanniRyo": "33.4"
+          }
+        ]
+      },
+      "kakunin": []
+    }
+  },
+  {
+    "id": "MJ0008",
+    "result": {
+      "hanei": {
+        "ok": true,
+        "kekka": [
+          {
+            "binNo": 1,
+            "tanniRyo": "33.3"
+          },
+          {
+            "binNo": 2,
+            "tanniRyo": "33.3"
+          },
+          {
+            "binNo": 3,
+            "tanniRyo": "33.4"
+          }
+        ]
+      },
+      "kakunin": []
+    }
+  },
+  {
+    "id": "MJ0009",
+    "result": {
+      "hanei": {
+        "ok": true,
+        "kekka": [
+          {
+            "binNo": 1,
+            "tanniRyo": "320"
+          },
+          {
+            "binNo": 2,
+            "tanniRyo": "10"
+          }
+        ]
+      },
+      "kakunin": []
+    }
+  }
+]

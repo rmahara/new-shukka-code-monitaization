@@ -1,0 +1,740 @@
+[
+  {
+    "id": "2026-01-05",
+    "result": {
+      "toHizuke": "2026-01-05",
+      "isDate": true,
+      "isTime": false,
+      "formatNonyuBi": "2026年1月5日"
+    }
+  },
+  {
+    "id": "2026-1-5",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2026-1-5"
+    }
+  },
+  {
+    "id": "2026-01-5",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2026-01-5"
+    }
+  },
+  {
+    "id": "2026-1-05",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2026-1-05"
+    }
+  },
+  {
+    "id": "2026-02-29",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2026-02-29"
+    }
+  },
+  {
+    "id": "2024-02-29",
+    "result": {
+      "toHizuke": "2024-02-29",
+      "isDate": true,
+      "isTime": false,
+      "formatNonyuBi": "2024年2月29日"
+    }
+  },
+  {
+    "id": "2026-02-28",
+    "result": {
+      "toHizuke": "2026-02-28",
+      "isDate": true,
+      "isTime": false,
+      "formatNonyuBi": "2026年2月28日"
+    }
+  },
+  {
+    "id": "2026-02-30",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2026-02-30"
+    }
+  },
+  {
+    "id": "2026-04-31",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2026-04-31"
+    }
+  },
+  {
+    "id": "2026-13-01",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2026-13-01"
+    }
+  },
+  {
+    "id": "2026-00-10",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2026-00-10"
+    }
+  },
+  {
+    "id": "2026-01-00",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2026-01-00"
+    }
+  },
+  {
+    "id": "2026-01-32",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2026-01-32"
+    }
+  },
+  {
+    "id": "1900-02-29",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "1900-02-29"
+    }
+  },
+  {
+    "id": "2100-02-29",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2100-02-29"
+    }
+  },
+  {
+    "id": "2000-02-29",
+    "result": {
+      "toHizuke": "2000-02-29",
+      "isDate": true,
+      "isTime": false,
+      "formatNonyuBi": "2000年2月29日"
+    }
+  },
+  {
+    "id": "1999-12-31",
+    "result": {
+      "toHizuke": "1999-12-31",
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "1999年12月31日"
+    }
+  },
+  {
+    "id": "2000-01-01",
+    "result": {
+      "toHizuke": "2000-01-01",
+      "isDate": true,
+      "isTime": false,
+      "formatNonyuBi": "2000年1月1日"
+    }
+  },
+  {
+    "id": "2099-12-31",
+    "result": {
+      "toHizuke": "2099-12-31",
+      "isDate": true,
+      "isTime": false,
+      "formatNonyuBi": "2099年12月31日"
+    }
+  },
+  {
+    "id": "2100-01-01",
+    "result": {
+      "toHizuke": "2100-01-01",
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2100年1月1日"
+    }
+  },
+  {
+    "id": "0001-01-01",
+    "result": {
+      "toHizuke": "0001-01-01",
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "0001年1月1日"
+    }
+  },
+  {
+    "id": "0000-01-01",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "0000-01-01"
+    }
+  },
+  {
+    "id": "0001-12-31",
+    "result": {
+      "toHizuke": "0001-12-31",
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "0001年12月31日"
+    }
+  },
+  {
+    "id": "1752-12-31",
+    "result": {
+      "toHizuke": "1752-12-31",
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "1752年12月31日"
+    }
+  },
+  {
+    "id": "1753-01-01",
+    "result": {
+      "toHizuke": "1753-01-01",
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "1753年1月1日"
+    }
+  },
+  {
+    "id": "9998-12-31",
+    "result": {
+      "toHizuke": "9998-12-31",
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "9998年12月31日"
+    }
+  },
+  {
+    "id": "9999-12-31",
+    "result": {
+      "toHizuke": "9999-12-31",
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "9999年12月31日"
+    }
+  },
+  {
+    "id": "10000-01-01",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "10000-01-01"
+    }
+  },
+  {
+    "id": "0999-05-05",
+    "result": {
+      "toHizuke": "0999-05-05",
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "0999年5月5日"
+    }
+  },
+  {
+    "id": "0100-02-29",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "0100-02-29"
+    }
+  },
+  {
+    "id": "0400-02-29",
+    "result": {
+      "toHizuke": "0400-02-29",
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "0400年2月29日"
+    }
+  },
+  {
+    "id": "２０２６-01-05",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "２０２６-01-05"
+    }
+  },
+  {
+    "id": "2026-０１-05",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2026-０１-05"
+    }
+  },
+  {
+    "id": "２０２６－０１－０５",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "２０２６－０１－０５"
+    }
+  },
+  {
+    "id": "٢٠٢٦-٠١-٠٥",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "٢٠٢٦-٠١-٠٥"
+    }
+  },
+  {
+    "id": " 2026-01-05",
+    "result": {
+      "toHizuke": null,
+      "isDate": true,
+      "isTime": false,
+      "formatNonyuBi": " 2026-01-05"
+    }
+  },
+  {
+    "id": "2026-01-05 ",
+    "result": {
+      "toHizuke": null,
+      "isDate": true,
+      "isTime": false,
+      "formatNonyuBi": "2026-01-05 "
+    }
+  },
+  {
+    "id": "\t2026-01-05",
+    "result": {
+      "toHizuke": null,
+      "isDate": true,
+      "isTime": false,
+      "formatNonyuBi": "\t2026-01-05"
+    }
+  },
+  {
+    "id": "2026-01-05\n",
+    "result": {
+      "toHizuke": null,
+      "isDate": true,
+      "isTime": false,
+      "formatNonyuBi": "2026-01-05\n"
+    }
+  },
+  {
+    "id": "2026-01-05\u0000",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2026-01-05\u0000"
+    }
+  },
+  {
+    "id": "\u00002026-01-05",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "\u00002026-01-05"
+    }
+  },
+  {
+    "id": "2026-01-05　",
+    "result": {
+      "toHizuke": null,
+      "isDate": true,
+      "isTime": false,
+      "formatNonyuBi": "2026-01-05　"
+    }
+  },
+  {
+    "id": "2026/01/05",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2026/01/05"
+    }
+  },
+  {
+    "id": "2026.01.05",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2026.01.05"
+    }
+  },
+  {
+    "id": "20260105",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "20260105"
+    }
+  },
+  {
+    "id": "26-01-05",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "26-01-05"
+    }
+  },
+  {
+    "id": "2026-001-05",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2026-001-05"
+    }
+  },
+  {
+    "id": "2026-01-005",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2026-01-005"
+    }
+  },
+  {
+    "id": "+2026-01-05",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "+2026-01-05"
+    }
+  },
+  {
+    "id": "-2026-01-05",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "-2026-01-05"
+    }
+  },
+  {
+    "id": "2026-01-05T00:00",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2026-01-05T00:00"
+    }
+  },
+  {
+    "id": "2026-01-05 00:00",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2026-01-05 00:00"
+    }
+  },
+  {
+    "id": "2026-01",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2026-01"
+    }
+  },
+  {
+    "id": "2026",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2026"
+    }
+  },
+  {
+    "id": "",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": ""
+    }
+  },
+  {
+    "id": " ",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": " "
+    }
+  },
+  {
+    "id": "abc",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "abc"
+    }
+  },
+  {
+    "id": "2026-Jan-05",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2026-Jan-05"
+    }
+  },
+  {
+    "id": "2026-1-5 ",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "2026-1-5 "
+    }
+  },
+  {
+    "id": "00:00",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": true,
+      "formatNonyuBi": "00:00"
+    }
+  },
+  {
+    "id": "23:59",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": true,
+      "formatNonyuBi": "23:59"
+    }
+  },
+  {
+    "id": "24:00",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "24:00"
+    }
+  },
+  {
+    "id": "24:01",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "24:01"
+    }
+  },
+  {
+    "id": "12:60",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "12:60"
+    }
+  },
+  {
+    "id": "9:05",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "9:05"
+    }
+  },
+  {
+    "id": "09:5",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "09:5"
+    }
+  },
+  {
+    "id": "09:05",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": true,
+      "formatNonyuBi": "09:05"
+    }
+  },
+  {
+    "id": "9:5",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "9:5"
+    }
+  },
+  {
+    "id": "12:30 ",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": true,
+      "formatNonyuBi": "12:30 "
+    }
+  },
+  {
+    "id": " 12:30",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": true,
+      "formatNonyuBi": " 12:30"
+    }
+  },
+  {
+    "id": "12:30\n",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": true,
+      "formatNonyuBi": "12:30\n"
+    }
+  },
+  {
+    "id": "\n12:30",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": true,
+      "formatNonyuBi": "\n12:30"
+    }
+  },
+  {
+    "id": "12:30:00",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "12:30:00"
+    }
+  },
+  {
+    "id": "12:30:59",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "12:30:59"
+    }
+  },
+  {
+    "id": "１２:30",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "１２:30"
+    }
+  },
+  {
+    "id": "12：30",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "12：30"
+    }
+  },
+  {
+    "id": "12:3０",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "12:3０"
+    }
+  },
+  {
+    "id": "٠٩:٠٥",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "٠٩:٠٥"
+    }
+  },
+  {
+    "id": "1230",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "1230"
+    }
+  },
+  {
+    "id": "12-30",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "12-30"
+    }
+  },
+  {
+    "id": "ab:cd",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": "ab:cd"
+    }
+  },
+  {
+    "id": "",
+    "result": {
+      "toHizuke": null,
+      "isDate": false,
+      "isTime": false,
+      "formatNonyuBi": ""
+    }
+  }
+]

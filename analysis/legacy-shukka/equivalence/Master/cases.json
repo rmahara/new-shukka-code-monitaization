@@ -1,0 +1,19 @@
+{
+  "system": "legacy-shukka",
+  "legacy": {
+    "label": "C# .NET 10 (WinForms), Microsoft.Data.Sqlite",
+    "command": "dotnet run --project harness/Common/Common.csproj -- Master/inputs Master/legacy"
+  },
+  "new": {
+    "label": "TypeScript, vitest, better-sqlite3",
+    "command": "npx vitest run --config vitest.equiv.config.ts analysis/legacy-shukka/equivalence/runners/common.equiv.test.ts"
+  },
+  "cases": [
+    {
+      "id": "haigoHanei",
+      "title": "HaigoHanei 配合表単位量への反映と確認行",
+      "legacy": "legacy/haigoHanei.json",
+      "new": "new/haigoHanei.json"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{"group": "db", "cases": [
+  {"id": "H0001", "steps": [{"op": "init"}, {"op": "count", "sql": "SELECT COUNT(*) FROM M_BIN"}, {"op": "exists", "sql": "SELECT COUNT(*) FROM M_BIN"}]},
+  {"id": "H0002", "steps": [{"op": "init"}, {"op": "count", "sql": "SELECT COUNT(*) FROM M_KEIYAKU"}, {"op": "exists", "sql": "SELECT COUNT(*) FROM M_KEIYAKU"}]},
+  {"id": "H0003", "steps": [{"op": "init"}, {"op": "count", "sql": "SELECT COUNT(*) FROM M_HAIGO"}, {"op": "exists", "sql": "SELECT COUNT(*) FROM M_HAIGO"}]},
+  {"id": "H0004", "steps": [{"op": "init"}, {"op": "count", "sql": "SELECT COUNT(*) FROM M_HAIGO_TANNI"}, {"op": "exists", "sql": "SELECT COUNT(*) FROM M_HAIGO_TANNI"}]},
+  {"id": "H0005", "steps": [{"op": "init"}, {"op": "count", "sql": "SELECT COUNT(*) FROM T_YOTEI"}, {"op": "exists", "sql": "SELECT COUNT(*) FROM T_YOTEI"}]},
+  {"id": "H0006", "steps": [{"op": "init"}, {"op": "count", "sql": "SELECT COUNT(*) FROM T_JISSEKI"}, {"op": "exists", "sql": "SELECT COUNT(*) FROM T_JISSEKI"}]},
+  {"id": "H0007", "steps": [{"op": "init"}, {"op": "count", "sql": "SELECT COUNT(*) FROM T_DOKAJU"}, {"op": "exists", "sql": "SELECT COUNT(*) FROM T_DOKAJU"}]},
+  {"id": "H0008", "steps": [{"op": "init"}, {"op": "count", "sql": "SELECT COUNT(*) FROM M_SETTEI"}, {"op": "exists", "sql": "SELECT COUNT(*) FROM M_SETTEI"}]},
+  {"id": "H0009", "steps": [{"op": "init"}, {"op": "count", "sql": "SELECT COUNT(*) FROM M_BIN WHERE ZAIRYO_KBN = @K", "params": {"K": 5}}, {"op": "count", "sql": "SELECT COUNT(*) FROM M_BIN WHERE ZAIRYO_KBN = @K", "params": {"K": 99}}, {"op": "exists", "sql": "SELECT COUNT(*) FROM M_BIN WHERE ZAIRYO_KBN = @K", "params": {"K": 5}}, {"op": "exists", "sql": "SELECT COUNT(*) FROM M_BIN WHERE ZAIRYO_KBN = @K", "params": {"K": 99}}]},
+  {"id": "H0010", "steps": [{"op": "init"}, {"op": "count", "sql": "SELECT COUNT(*) FROM M_SETTEI WHERE SETTEI_KEY = @K", "params": {"K": "KOJO_MEI"}}, {"op": "exists", "sql": "SELECT 1 FROM M_SETTEI WHERE SETTEI_KEY = @K", "params": {"K": "KOJO_MEI"}}, {"op": "count", "sql": "SELECT 1 WHERE 0"}, {"op": "exists", "sql": "SELECT 1 WHERE 0"}, {"op": "count", "sql": "SELECT NULL"}, {"op": "count", "sql": "SELECT 0"}, {"op": "count", "sql": "SELECT 7"}, {"op": "count", "sql": "SELECT -3"}, {"op": "exists", "sql": "SELECT -3"}, {"op": "count", "sql": "SELECT 9223372036854775807"}, {"op": "count", "sql": "SELECT MAX(BIN_NO) FROM M_BIN WHERE BIN_NO < 0"}, {"op": "count", "sql": "SELECT SUM(BIN_NO) FROM M_BIN"}]},
+  {"id": "H0011", "steps": [{"op": "count", "sql": "SELECT COUNT(*) FROM M_BIN"}, {"op": "exists", "sql": "SELECT COUNT(*) FROM M_BIN"}]},
+  {"id": "H0012", "steps": [{"op": "init"}, {"op": "count", "sql": "SELEKT"}, {"op": "exists", "sql": "SELECT COUNT(*) FROM NOPE"}]},
+  {"id": "H0013", "steps": [{"op": "init"}, {"op": "tx", "sqls": ["DELETE FROM M_BIN"], "fail": false}, {"op": "count", "sql": "SELECT COUNT(*) FROM M_BIN"}, {"op": "tx", "sqls": ["DELETE FROM M_KEIYAKU"], "fail": true}, {"op": "count", "sql": "SELECT COUNT(*) FROM M_KEIYAKU"}]}
+]}
