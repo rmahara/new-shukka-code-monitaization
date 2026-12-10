@@ -1,6 +1,6 @@
 {
   "system": "legacy-shukka",
-  "generated": "2026-12-09T09:04:49Z",
+  "generated": "2026-12-10T01:08:05Z",
   "legacy": {
     "label": "C# .NET 10 (WinForms), Microsoft.Data.Sqlite",
     "command": "dotnet run --project harness/Common/Common.csproj -- fresh/Common/inputs fresh/Common/legacy"
@@ -16,8 +16,8 @@
   "totals": {
     "cases": 16,
     "executed": 16,
-    "same": 3,
-    "differs": 13,
+    "same": 4,
+    "differs": 12,
     "differsApproved": 0,
     "missing": 0
   },
@@ -128,17 +128,17 @@
       "id": "C-F05",
       "title": "\u65b0\u3057\u3044\u5165\u529b F05-conversion-edges",
       "verdict": "differs",
-      "reason": "The outputs first differ at line 4, byte 31.",
+      "reason": "The outputs first differ at line 92, byte 1215.",
       "legacyPath": "fresh/legacy/F05-conversion-edges.json",
       "newPath": "fresh/new/F05-conversion-edges.json",
       "legacySha256": "8e3c80ea3083eb523a266ed45d2978b8b90b18dfde977091501bd62a1ea9e95a",
-      "newSha256": "a96300358e40bd19d3feed6ac71063537aa2e3a6256fcbb5af322e2c4d9bf309",
+      "newSha256": "ff28f806e68fab7f5ac454731da1ef836b5e3df37b528844afc84ac97ab99243",
       "masked": [],
       "approvedDifference": "",
       "note": "",
       "bytes": {
         "legacy": 4341,
-        "new": 4609
+        "new": 4541
       },
       "maskedBytes": {
         "legacy": 0,
@@ -146,10 +146,10 @@
       },
       "empty": false,
       "firstDiff": {
-        "offset": 31,
-        "line": 4,
-        "legacy": "001\",\\n    \"result\": \"5\"\\n  },\\n  {\\n   ",
-        "new": "001\",\\n    \"error\": \"NumberError\"\\n  },\\",
+        "offset": 1215,
+        "line": 92,
+        "legacy": "023\",\\n    \"error\": \"NumberError\"\\n  },\\",
+        "new": "023\",\\n    \"result\": \"792281625142643375",
         "at": 12
       }
     },
@@ -270,7 +270,7 @@
       "legacyPath": "fresh/legacy/F10-gamenutil-edges.json",
       "newPath": "fresh/new/F10-gamenutil-edges.json",
       "legacySha256": "c2c5937607e5373f8e6971ffaf50dbd414de22557c3ec423262677c6f2b6da9a",
-      "newSha256": "5ddf0e65e6560d20a0cbf62694418131573a41ff524bc914f9390256e217a481",
+      "newSha256": "f419dfc9ba5a2779d6d8dea35c194d1a9017f348d4265f50ca2c2175be139704",
       "masked": [],
       "approvedDifference": "",
       "note": "",
@@ -294,31 +294,24 @@
     {
       "id": "C-F11",
       "title": "\u65b0\u3057\u3044\u5165\u529b F11-settei-parse-edges",
-      "verdict": "differs",
-      "reason": "The outputs first differ at line 7, byte 73.",
+      "verdict": "same",
+      "reason": "Identical, 3054 bytes.",
       "legacyPath": "fresh/legacy/F11-settei-parse-edges.json",
       "newPath": "fresh/new/F11-settei-parse-edges.json",
       "legacySha256": "00b2b90a210cffa80a9d9f1dd9b613e35a04df0c64dc60a5da7fc588be328ecb",
-      "newSha256": "6590486f399f60d580ca1f2019307c27c859a53f05a0173541e332c9ff06739e",
+      "newSha256": "00b2b90a210cffa80a9d9f1dd9b613e35a04df0c64dc60a5da7fc588be328ecb",
       "masked": [],
       "approvedDifference": "",
       "note": "",
       "bytes": {
         "legacy": 3054,
-        "new": 3057
+        "new": 3054
       },
       "maskedBytes": {
         "legacy": 0,
         "new": 0
       },
-      "empty": false,
-      "firstDiff": {
-        "offset": 73,
-        "line": 7,
-        "legacy": "k\",\\n      \"0.5\",\\n      -7\\n    ]\\n  },",
-        "new": "k\",\\n      \"-9.5\",\\n      -7\\n    ]\\n  }",
-        "at": 12
-      }
+      "empty": false
     },
     {
       "id": "C-F12",
@@ -353,17 +346,17 @@
       "id": "C-F13",
       "title": "\u65b0\u3057\u3044\u5165\u529b F13-dbaccess-conversion-edges",
       "verdict": "differs",
-      "reason": "The outputs first differ at line 5, byte 48.",
+      "reason": "The outputs first differ at line 52, byte 582.",
       "legacyPath": "fresh/legacy/F13-dbaccess-conversion-edges.json",
       "newPath": "fresh/new/F13-dbaccess-conversion-edges.json",
       "legacySha256": "c64d9f5c319dfd06ff16483553ffa30caf11d0eeef002027bf7d0cdbb37e8713",
-      "newSha256": "c84697e25f96325bc4d7a187e2cb1ba49c2e52fd55a03f9cd7ba4d4cff579794",
+      "newSha256": "53e74d177d92bb2cf4ffba71b249f9808c35ca5835f0637344c0cb162a68b681",
       "masked": [],
       "approvedDifference": "",
       "note": "",
       "bytes": {
         "legacy": 9319,
-        "new": 9917
+        "new": 9712
       },
       "maskedBytes": {
         "legacy": 0,
@@ -371,10 +364,10 @@
       },
       "empty": false,
       "firstDiff": {
-        "offset": 48,
-        "line": 5,
-        "legacy": "\": [\\n      \"1000\"\\n    ]\\n  },\\n  {\\n  ",
-        "new": "\": [\\n      {\\n        \"error\": \"NumberE",
+        "offset": 582,
+        "line": 52,
+        "legacy": "  \"error\": \"NumberError\"\\n      }\\n    ]",
+        "new": "  \"error\": \"RangeError\"\\n      }\\n    ]\\",
         "at": 12
       }
     },

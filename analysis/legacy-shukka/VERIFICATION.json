@@ -1,7 +1,7 @@
 {
   "v": 1,
   "system": "legacy-shukka",
-  "generated": "2026-12-09 09:05 UTC",
+  "generated": "2026-12-10 01:08 UTC",
   "asked": "",
   "rules": [
     "PROVEN needs every check to pass: the six below, and for an uplift three more (7 to 9). NOT PROVEN when any check fails. PARTLY PROVEN when nothing failed but a check could not pass.",
@@ -36,7 +36,7 @@
       "reasons": [
         "Tests ran: 5 test(s) were skipped with no reason given (4826 executed, 0 failed). Note: Sub-modules were run separately; src/server handler tests: junit/src_server.xml.",
         "Same behavior: 10 of 10 development case(s) executed: 6 same, 4 differ, 0 missing; comparator self-check passed.",
-        "Fresh inputs: 13 fresh comparison(s) differ and 0 are missing (of 16): C-F01: The outputs first differ at line 164, byte 2202.; C-F03: The outputs first differ at line 548, byte 6834.; C-F05: The outputs first differ at line 4, byte 31.; C-F06: The outputs first differ at line 308, byte 4180.; C-F07: The outputs first differ at line 55, byte 805. ... and 8 more (see VERIFICATION.json)",
+        "Fresh inputs: 12 fresh comparison(s) differ and 0 are missing (of 16): C-F01: The outputs first differ at line 164, byte 2202.; C-F03: The outputs first differ at line 548, byte 6834.; C-F05: The outputs first differ at line 92, byte 1215.; C-F06: The outputs first differ at line 308, byte 4180.; C-F07: The outputs first differ at line 55, byte 805. ... and 7 more (see VERIFICATION.json)",
         "Canary: No canary is recorded (a deliberate one-line break that makes tests fail), so the tests were never shown able to fail."
       ],
       "passed": [
@@ -66,7 +66,7 @@
           "id": "fresh",
           "label": "Fresh inputs",
           "state": "fail",
-          "detail": "13 fresh comparison(s) differ and 0 are missing (of 16): C-F01: The outputs first differ at line 164, byte 2202.; C-F03: The outputs first differ at line 548, byte 6834.; C-F05: The outputs first differ at line 4, byte 31.; C-F06: The outputs first differ at line 308, byte 4180.; C-F07: The outputs first differ at line 55, byte 805. ... and 8 more (see VERIFICATION.json)"
+          "detail": "12 fresh comparison(s) differ and 0 are missing (of 16): C-F01: The outputs first differ at line 164, byte 2202.; C-F03: The outputs first differ at line 548, byte 6834.; C-F05: The outputs first differ at line 92, byte 1215.; C-F06: The outputs first differ at line 308, byte 4180.; C-F07: The outputs first differ at line 55, byte 805. ... and 7 more (see VERIFICATION.json)"
         },
         {
           "id": "canary",
@@ -87,7 +87,7 @@
           "failed": 0,
           "skipped": 5,
           "skippedNoReason": 5,
-          "stale": false,
+          "stale": true,
           "suites": [
             {
               "name": "unit tests (vitest, per sub-module)",
@@ -357,7 +357,7 @@
             },
             {
               "id": "nyuryokuCheck",
-              "reason": "The outputs first differ at line 3700, byte 44145."
+              "reason": "The outputs first differ at line 4440, byte 53107."
             }
           ]
         },
@@ -371,8 +371,8 @@
         "fresh": {
           "cases": 16,
           "executed": 16,
-          "same": 3,
-          "differs": 13,
+          "same": 4,
+          "differs": 12,
           "missing": 0,
           "selfCheck": true,
           "withinTolerance": 0,
@@ -390,7 +390,7 @@
             },
             {
               "id": "C-F05",
-              "reason": "The outputs first differ at line 4, byte 31."
+              "reason": "The outputs first differ at line 92, byte 1215."
             },
             {
               "id": "C-F06",
@@ -409,16 +409,12 @@
               "reason": "The outputs first differ at line 4, byte 31."
             },
             {
-              "id": "C-F11",
-              "reason": "The outputs first differ at line 7, byte 73."
-            },
-            {
               "id": "C-F12",
               "reason": "The outputs first differ at line 7, byte 76."
             },
             {
               "id": "C-F13",
-              "reason": "The outputs first differ at line 5, byte 48."
+              "reason": "The outputs first differ at line 52, byte 582."
             },
             {
               "id": "C-F14",
@@ -467,7 +463,7 @@
         "A test that names a rule shows the rule is mentioned, not that the test is a good one. The canary shows only that some test can fail.",
         "It does not replace the review and sign-off of the people who own the system."
       ],
-      "verifiedAt": "2026-12-09 09:05 UTC"
+      "verifiedAt": "2026-12-10 01:08 UTC"
     },
     {
       "name": "Master",
@@ -715,7 +711,7 @@
         "A test that names a rule shows the rule is mentioned, not that the test is a good one. The canary shows only that some test can fail.",
         "It does not replace the review and sign-off of the people who own the system."
       ],
-      "verifiedAt": "2026-12-09 09:05 UTC"
+      "verifiedAt": "2026-12-10 01:08 UTC"
     },
     {
       "name": "Report",
@@ -723,8 +719,8 @@
       "path": "modernized/legacy-shukka/Report",
       "verdict": "NOT PROVEN",
       "reasons": [
-        "Same behavior: 20 of 20 development case(s) executed: 13 same, 7 differ, 0 missing; comparator self-check passed.",
-        "Fresh inputs: 6 fresh comparison(s) differ and 0 are missing (of 43): tanniryo-keisan-f02-raw: The outputs first differ at line 96, byte 1669.; tanniryo-keisan-f04-raw: The outputs first differ at line 96, byte 1645.; tanniryo-keisan-f08-raw: The outputs first differ at line 96, byte 1654.; tanniryo-keisan-f10-raw: The outputs first differ at line 285, byte 4997.; tanniryo-sakusei-sql-f13-raw: The outputs first differ at line 159, byte 2936. ... and 1 more (see VERIFICATION.json)",
+        "Same behavior: 20 of 20 development case(s) executed: 0 same, 20 differ, 0 missing; comparator self-check passed.",
+        "Fresh inputs: 43 fresh comparison(s) differ and 0 are missing (of 43): nonyusho-fresh-01-ruikei-spec: The outputs first differ at line 1, byte 1.; nonyusho-fresh-02-ruikei-order: The outputs first differ at line 1, byte 1.; nonyusho-fresh-03-mizucement: The outputs first differ at line 1, byte 1.; nonyusho-fresh-04-mizuketsugo: The outputs first differ at line 1, byte 1.; nonyusho-fresh-05-yobikata: The outputs first differ at line 1, byte 1. ... and 38 more (see VERIFICATION.json)",
         "Canary: No canary is recorded (a deliberate one-line break that makes tests fail), so the tests were never shown able to fail."
       ],
       "passed": [
@@ -749,13 +745,13 @@
           "id": "same",
           "label": "Same behavior",
           "state": "fail",
-          "detail": "20 of 20 development case(s) executed: 13 same, 7 differ, 0 missing; comparator self-check passed."
+          "detail": "20 of 20 development case(s) executed: 0 same, 20 differ, 0 missing; comparator self-check passed."
         },
         {
           "id": "fresh",
           "label": "Fresh inputs",
           "state": "fail",
-          "detail": "6 fresh comparison(s) differ and 0 are missing (of 43): tanniryo-keisan-f02-raw: The outputs first differ at line 96, byte 1669.; tanniryo-keisan-f04-raw: The outputs first differ at line 96, byte 1645.; tanniryo-keisan-f08-raw: The outputs first differ at line 96, byte 1654.; tanniryo-keisan-f10-raw: The outputs first differ at line 285, byte 4997.; tanniryo-sakusei-sql-f13-raw: The outputs first differ at line 159, byte 2936. ... and 1 more (see VERIFICATION.json)"
+          "detail": "43 fresh comparison(s) differ and 0 are missing (of 43): nonyusho-fresh-01-ruikei-spec: The outputs first differ at line 1, byte 1.; nonyusho-fresh-02-ruikei-order: The outputs first differ at line 1, byte 1.; nonyusho-fresh-03-mizucement: The outputs first differ at line 1, byte 1.; nonyusho-fresh-04-mizuketsugo: The outputs first differ at line 1, byte 1.; nonyusho-fresh-05-yobikata: The outputs first differ at line 1, byte 1. ... and 38 more (see VERIFICATION.json)"
         },
         {
           "id": "canary",
@@ -946,8 +942,8 @@
         "equivalence": {
           "cases": 20,
           "executed": 20,
-          "same": 13,
-          "differs": 7,
+          "same": 0,
+          "differs": 20,
           "missing": 0,
           "selfCheck": true,
           "withinTolerance": 0,
@@ -956,32 +952,84 @@
           "masks": [],
           "differing": [
             {
+              "id": "nonyusho-db-dates",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "nonyusho-db-haigoretsu",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
               "id": "nonyusho-db-notfound",
-              "reason": "The outputs first differ at line 67, byte 1695."
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "nonyusho-db-ruikei",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "nonyusho-db-values",
+              "reason": "The outputs first differ at line 1, byte 1."
             },
             {
               "id": "nonyusho-pure-extreme",
-              "reason": "The outputs first differ at line 5, byte 82."
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "nonyusho-pure-ketsugozai",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "nonyusho-pure-mizucement",
+              "reason": "The outputs first differ at line 1, byte 1."
             },
             {
               "id": "nonyusho-pure-parse",
-              "reason": "The outputs first differ at line 32, byte 438."
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "nonyusho-pure-ruikei",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "nonyusho-sample-all",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-sakusei",
+              "reason": "The outputs first differ at line 1, byte 1."
             },
             {
               "id": "tanniryo-sakusei-raw",
-              "reason": "The outputs first differ at line 159, byte 2979."
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-sakusei-sql",
+              "reason": "The outputs first differ at line 1, byte 1."
             },
             {
               "id": "tanniryo-sakusei-sql-raw",
-              "reason": "The outputs first differ at line 159, byte 2943."
+              "reason": "The outputs first differ at line 1, byte 1."
             },
             {
               "id": "tanniryo-keisan",
-              "reason": "The outputs first differ at line 79672, byte 1663960."
+              "reason": "The outputs first differ at line 1, byte 1."
             },
             {
               "id": "tanniryo-keisan-raw",
-              "reason": "The outputs first differ at line 159, byte 2963."
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-format",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-list",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-binretsu",
+              "reason": "The outputs first differ at line 1, byte 1."
             }
           ]
         },
@@ -995,8 +1043,8 @@
         "fresh": {
           "cases": 43,
           "executed": 43,
-          "same": 37,
-          "differs": 6,
+          "same": 0,
+          "differs": 43,
           "missing": 0,
           "selfCheck": true,
           "withinTolerance": 0,
@@ -1005,28 +1053,164 @@
           "masks": [],
           "differing": [
             {
+              "id": "nonyusho-fresh-01-ruikei-spec",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "nonyusho-fresh-02-ruikei-order",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "nonyusho-fresh-03-mizucement",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "nonyusho-fresh-04-mizuketsugo",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "nonyusho-fresh-05-yobikata",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "nonyusho-fresh-06-packing",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "nonyusho-fresh-07-header",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "nonyusho-fresh-08-pure-ruikei",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "nonyusho-fresh-09-pure-mizucement",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "nonyusho-fresh-10-pure-mizuketsugo",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "nonyusho-fresh-11-all-modified",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "nonyusho-fresh-12-notfound",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "nonyusho-fresh-13-orphans",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "nonyusho-fresh-14-missing-bins",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-binretsu-f12",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-format-f15",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-keisan-f01-raw",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-keisan-f01",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
               "id": "tanniryo-keisan-f02-raw",
-              "reason": "The outputs first differ at line 96, byte 1669."
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-keisan-f02",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-keisan-f03-raw",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-keisan-f03",
+              "reason": "The outputs first differ at line 1, byte 1."
             },
             {
               "id": "tanniryo-keisan-f04-raw",
-              "reason": "The outputs first differ at line 96, byte 1645."
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-keisan-f04",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-keisan-f05-raw",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-keisan-f05",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-keisan-f06-raw",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-keisan-f06",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-keisan-f07-raw",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-keisan-f07",
+              "reason": "The outputs first differ at line 1, byte 1."
             },
             {
               "id": "tanniryo-keisan-f08-raw",
-              "reason": "The outputs first differ at line 96, byte 1654."
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-keisan-f08",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-keisan-f09-raw",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-keisan-f09",
+              "reason": "The outputs first differ at line 1, byte 1."
             },
             {
               "id": "tanniryo-keisan-f10-raw",
-              "reason": "The outputs first differ at line 285, byte 4997."
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-keisan-f10",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-keisan-f11-raw",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-keisan-f11",
+              "reason": "The outputs first differ at line 1, byte 1."
+            },
+            {
+              "id": "tanniryo-list-f16",
+              "reason": "The outputs first differ at line 1, byte 1."
             },
             {
               "id": "tanniryo-sakusei-sql-f13-raw",
-              "reason": "The outputs first differ at line 159, byte 2936."
-            },
-            {
-              "id": "tanniryo-sakusei-sql-f14-raw",
-              "reason": "The outputs first differ at line 159, byte 2951."
+              "reason": "The outputs first differ at line 1, byte 1."
             }
           ],
           "reused": [],
@@ -1063,7 +1247,7 @@
         "A test that names a rule shows the rule is mentioned, not that the test is a good one. The canary shows only that some test can fail.",
         "It does not replace the review and sign-off of the people who own the system."
       ],
-      "verifiedAt": "2026-12-09 09:05 UTC"
+      "verifiedAt": "2026-12-10 01:08 UTC"
     },
     {
       "name": "Shukka",
@@ -1232,7 +1416,7 @@
         "A test that names a rule shows the rule is mentioned, not that the test is a good one. The canary shows only that some test can fail.",
         "It does not replace the review and sign-off of the people who own the system."
       ],
-      "verifiedAt": "2026-12-09 09:05 UTC"
+      "verifiedAt": "2026-12-10 01:08 UTC"
     }
   ],
   "toolingOnly": [],

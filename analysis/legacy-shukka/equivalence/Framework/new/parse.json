@@ -155,8 +155,8 @@
     "id": "1.",
     "result": {
       "nyuryokuToDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "1"
       },
       "nyuryokuToInt": {
         "ok": false,
@@ -171,16 +171,16 @@
         "value": null
       },
       "setteiGetDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "1"
       },
       "setteiGetInt": {
         "ok": false,
         "value": null
       },
       "dbToDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "1"
       },
       "trim": "1.",
       "isHissu": true,
@@ -193,8 +193,8 @@
     "id": ".5",
     "result": {
       "nyuryokuToDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "0.5"
       },
       "nyuryokuToInt": {
         "ok": false,
@@ -209,16 +209,16 @@
         "value": null
       },
       "setteiGetDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "0.5"
       },
       "setteiGetInt": {
         "ok": false,
         "value": null
       },
       "dbToDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "0.5"
       },
       "trim": ".5",
       "isHissu": true,
@@ -285,16 +285,16 @@
         "value": null
       },
       "setteiGetDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "-0.5"
       },
       "setteiGetInt": {
         "ok": false,
         "value": null
       },
       "dbToDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "-0.5"
       },
       "trim": "-.5",
       "isHissu": true,
@@ -475,16 +475,16 @@
         "value": null
       },
       "setteiGetDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "15"
       },
       "setteiGetInt": {
         "ok": false,
         "value": null
       },
       "dbToDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "15"
       },
       "trim": "1,5",
       "isHissu": true,
@@ -513,16 +513,16 @@
         "value": null
       },
       "setteiGetDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "1000"
       },
       "setteiGetInt": {
         "ok": false,
         "value": null
       },
       "dbToDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "1000"
       },
       "trim": "1,000",
       "isHissu": true,
@@ -551,16 +551,16 @@
         "value": null
       },
       "setteiGetDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "1000.5"
       },
       "setteiGetInt": {
         "ok": false,
         "value": null
       },
       "dbToDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "1000.5"
       },
       "trim": "1,000.5",
       "isHissu": true,
@@ -627,16 +627,16 @@
         "value": null
       },
       "setteiGetDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "1"
       },
       "setteiGetInt": {
         "ok": false,
         "value": null
       },
       "dbToDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "1"
       },
       "trim": "1,",
       "isHissu": true,
@@ -1273,16 +1273,16 @@
         "value": null
       },
       "setteiGetDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "-1"
       },
       "setteiGetInt": {
         "ok": false,
         "value": null
       },
       "dbToDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "-1"
       },
       "trim": "1-",
       "isHissu": true,
@@ -1927,8 +1927,8 @@
         "value": null
       },
       "dbToDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "1"
       },
       "trim": "1",
       "isHissu": true,
@@ -1965,8 +1965,8 @@
         "value": null
       },
       "dbToDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "1"
       },
       "trim": "1",
       "isHissu": true,
@@ -2003,8 +2003,8 @@
         "value": null
       },
       "dbToDecimal": {
-        "ok": true,
-        "value": "1"
+        "ok": false,
+        "value": null
       },
       "trim": "﻿1",
       "isHissu": true,
@@ -3439,16 +3439,16 @@
         "value": null
       },
       "setteiGetDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "-1.5"
       },
       "setteiGetInt": {
         "ok": false,
         "value": null
       },
       "dbToDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "-1.5"
       },
       "trim": "1.5-",
       "isHissu": true,
@@ -3477,16 +3477,16 @@
         "value": null
       },
       "setteiGetDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "1.5"
       },
       "setteiGetInt": {
         "ok": false,
         "value": null
       },
       "dbToDecimal": {
-        "ok": false,
-        "value": null
+        "ok": true,
+        "value": "1.5"
       },
       "trim": "1.5+",
       "isHissu": true,

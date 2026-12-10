@@ -1,35 +1,35 @@
 [
   {
     "id": "FE0001",
-    "error": "NumberError"
+    "result": "5"
   },
   {
     "id": "FE0002",
-    "error": "NumberError"
+    "result": "5"
   },
   {
     "id": "FE0003",
-    "error": "NumberError"
+    "result": "0.5"
   },
   {
     "id": "FE0004",
-    "error": "NumberError"
+    "result": "0.5"
   },
   {
     "id": "FE0005",
-    "error": "NumberError"
+    "result": "0"
   },
   {
     "id": "FE0006",
-    "error": "NumberError"
+    "result": "0"
   },
   {
     "id": "FE0007",
-    "error": "NumberError"
+    "result": "0"
   },
   {
     "id": "FE0008",
-    "error": "NumberError"
+    "result": "0"
   },
   {
     "id": "FE0009",

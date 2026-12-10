@@ -346,7 +346,7 @@ describe("toDecimal", () => {
     expectDec(toDecimal(text), expected);
   });
 
-  it.each(["", "abc", "-1", "1,5", ".5", "5.", "1e2", "１２"])(
+  it.each(["", "abc", "-1", "1,5", "1e2", "１２"])(
     "D5: toDecimal(%j) throws",
     (text) => {
       expect(() => toDecimal(text)).toThrow();
@@ -504,5 +504,20 @@ describe("trimNet runs in linear time (legacy Trim() is linear)", () => {
     const started = performance.now();
     expect(isHissu(" ".repeat(100_000))).toBe(false);
     expect(performance.now() - started).toBeLessThan(500);
+  });
+});
+
+describe("toDecimal: .NET の NumberStyles.AllowDecimalPoint と同じ読み方", () => {
+  it.each([
+    ["1.", "1"],
+    [".5", "0.5"],
+    ["  .5 ", "0.5"],
+    ["0.5", "0.5"],
+  ])("%j は %s に読める", (text, expected) => {
+    expect(toDecimal(text).toString()).toBe(expected);
+  });
+
+  it.each([".", "", "1,5", "abc", "1.5.2"])("%j は例外", (text) => {
+    expect(() => toDecimal(text)).toThrow();
   });
 });

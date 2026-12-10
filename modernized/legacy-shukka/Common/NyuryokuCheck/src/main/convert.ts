@@ -1,13 +1,14 @@
 import { Dec } from "@domain/Common/Marume";
 import { isHissu, trimNet } from "./whitespace";
 
-const DECIMAL_PATTERN = /^[0-9]+(\.[0-9]+)?$/;
+/** .NET の NumberStyles.AllowDecimalPoint: 数字だけ、または小数点つき("1."、".5"。"." だけは不可) */
+const DECIMAL_PATTERN = /^(?:[0-9]+\.?[0-9]*|\.[0-9]+)$/;
 const DIGITS_PATTERN = /^[0-9]+$/;
 const INT32_MAX = 2147483647;
 
 /**
  * 入力欄の文字列を Dec にする(チェック済みの値に使う)。レガシー: NyuryokuCheck.cs:85-89 (ToDecimal)
- * 差異 D5: ASCII の ^[0-9]+(\.[0-9]+)?$ だけを受け、それ以外は Error(.NET の AllowDecimalPoint は .5 や 5. も受ける。未検証)。
+ * ASCII の数字と小数点だけを受け("1."、".5" も可。.NET の実測 2026-12-09)、それ以外は Error。
  */
 export function toDecimal(text: string): Dec {
   const trimmed = trimNet(text);

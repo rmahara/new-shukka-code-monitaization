@@ -3697,11 +3697,11 @@
   },
   {
     "id": "N0925",
-    "error": "NumberError"
+    "result": "1"
   },
   {
     "id": "N0926",
-    "error": "NumberError"
+    "result": "1"
   },
   {
     "id": "N0927",

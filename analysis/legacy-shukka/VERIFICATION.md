@@ -1,6 +1,6 @@
 # Verification: legacy-shukka
 
-Written by `scripts/proof_pack.py` on 2026-12-09 09:05 UTC. Each module's verdict is computed from the evidence files by the fixed rules at the end of this page. No model's opinion is part of it.
+Written by `scripts/proof_pack.py` on 2026-12-10 01:08 UTC. Each module's verdict is computed from the evidence files by the fixed rules at the end of this page. No model's opinion is part of it.
 
 **Overall: NOT PROVEN** (1 partly proven, 3 not proven)
 
@@ -16,13 +16,13 @@ Legacy source: `legacy/legacy-shukka`. Could it run here: yes. The source was ch
 
 ## Common: NOT PROVEN
 
-Track: rewrite. Folder: `modernized/legacy-shukka/Common`. Checked 2026-12-09 09:05 UTC.
+Track: rewrite. Folder: `modernized/legacy-shukka/Common`. Checked 2026-12-10 01:08 UTC.
 
 **What is missing or wrong**
 
 - Tests ran: 5 test(s) were skipped with no reason given (4826 executed, 0 failed). Note: Sub-modules were run separately; src/server handler tests: junit/src_server.xml.
 - Same behavior: 10 of 10 development case(s) executed: 6 same, 4 differ, 0 missing; comparator self-check passed.
-- Fresh inputs: 13 fresh comparison(s) differ and 0 are missing (of 16): C-F01: The outputs first differ at line 164, byte 2202.; C-F03: The outputs first differ at line 548, byte 6834.; C-F05: The outputs first differ at line 4, byte 31.; C-F06: The outputs first differ at line 308, byte 4180.; C-F07: The outputs first differ at line 55, byte 805. ... and 8 more (see VERIFICATION.json)
+- Fresh inputs: 12 fresh comparison(s) differ and 0 are missing (of 16): C-F01: The outputs first differ at line 164, byte 2202.; C-F03: The outputs first differ at line 548, byte 6834.; C-F05: The outputs first differ at line 92, byte 1215.; C-F06: The outputs first differ at line 308, byte 4180.; C-F07: The outputs first differ at line 55, byte 805. ... and 7 more (see VERIFICATION.json)
 - Canary: No canary is recorded (a deliberate one-line break that makes tests fail), so the tests were never shown able to fail.
 
 **What passed**
@@ -35,7 +35,7 @@ Track: rewrite. Folder: `modernized/legacy-shukka/Common`. Checked 2026-12-09 09
 | Tests ran | not proven | 5 test(s) were skipped with no reason given (4826 executed, 0 failed). Note: Sub-modules were run separately; src/server handler tests: junit/src_server.xml. |
 | Rules traced | pass | All 17 P0 rule(s) this module answers for are backed by a test that ran and passed. |
 | Same behavior | FAIL | 10 of 10 development case(s) executed: 6 same, 4 differ, 0 missing; comparator self-check passed. |
-| Fresh inputs | FAIL | 13 fresh comparison(s) differ and 0 are missing (of 16): C-F01: The outputs first differ at line 164, byte 2202.; C-F03: The outputs first differ at line 548, byte 6834.; C-F05: The outputs first differ at line 4, byte 31.; C-F06: The outputs first differ at line 308, byte 4180.; C-F07: The outputs first differ at line 55, byte 805. ... and 8 more (see VERIFICATION.json) |
+| Fresh inputs | FAIL | 12 fresh comparison(s) differ and 0 are missing (of 16): C-F01: The outputs first differ at line 164, byte 2202.; C-F03: The outputs first differ at line 548, byte 6834.; C-F05: The outputs first differ at line 92, byte 1215.; C-F06: The outputs first differ at line 308, byte 4180.; C-F07: The outputs first differ at line 55, byte 805. ... and 7 more (see VERIFICATION.json) |
 | Canary | not proven | No canary is recorded (a deliberate one-line break that makes tests fail), so the tests were never shown able to fail. |
 | Source untouched | pass | legacy/legacy-shukka is untouched: no file changed after the analysis started (409 files compared). Checked by modification time, and no version-control tool was run. |
 
@@ -71,13 +71,13 @@ tests executed: 4826, failed 0, skipped 5
 - dbAccess: The outputs first differ at line 438, byte 4707.
 - dbHojo: The outputs first differ at line 89, byte 918.
 - dbInit: The outputs first differ at line 45, byte 759.
-- nyuryokuCheck: The outputs first differ at line 3700, byte 44145.
+- nyuryokuCheck: The outputs first differ at line 4440, byte 53107.
 
 Inputs left out of the fresh check: Report: 28 桁超の decimal・桁あふれ・'.5' '5.' などの書式・負のキー書式は、新旧で差が出る領域。fresh では避けた(差は EQUIVALENCE に記録済みで未承認); Common F16: SUM(CAST AS NUMERIC) の REAL セルは legacy ハーネスが出力できず比較不能; Common dbInit: legacy の DbAccess.Query が pragma_table_info('M_BIN') で例外(原因未調査)。M_BIN の構造は比較できていない; Report と Common の fresh は、差が出ない領域に限った入力を含む。破損レコード(書式不正)の網羅はしていない; レイアウト・PDF の描画は新旧比較の対象外(座標ゴールデンのテストで確認)
 
 ### Fresh inputs
 
-16 new input(s) counted from 16 comparison(s) executed: 3 same, 13 differ, 0 missing.
+16 new input(s) counted from 16 comparison(s) executed: 4 same, 12 differ, 0 missing.
 
 ### Waiting for a person
 
@@ -95,7 +95,7 @@ Claude never ticks these. A person decides them.
 
 ## Master: NOT PROVEN
 
-Track: rewrite. Folder: `modernized/legacy-shukka/Master`. Checked 2026-12-09 09:05 UTC.
+Track: rewrite. Folder: `modernized/legacy-shukka/Master`. Checked 2026-12-10 01:08 UTC.
 
 **What is missing or wrong**
 
@@ -158,12 +158,12 @@ Claude never ticks these. A person decides them.
 
 ## Report: NOT PROVEN
 
-Track: rewrite. Folder: `modernized/legacy-shukka/Report`. Checked 2026-12-09 09:05 UTC.
+Track: rewrite. Folder: `modernized/legacy-shukka/Report`. Checked 2026-12-10 01:08 UTC.
 
 **What is missing or wrong**
 
-- Same behavior: 20 of 20 development case(s) executed: 13 same, 7 differ, 0 missing; comparator self-check passed.
-- Fresh inputs: 6 fresh comparison(s) differ and 0 are missing (of 43): tanniryo-keisan-f02-raw: The outputs first differ at line 96, byte 1669.; tanniryo-keisan-f04-raw: The outputs first differ at line 96, byte 1645.; tanniryo-keisan-f08-raw: The outputs first differ at line 96, byte 1654.; tanniryo-keisan-f10-raw: The outputs first differ at line 285, byte 4997.; tanniryo-sakusei-sql-f13-raw: Th…
+- Same behavior: 20 of 20 development case(s) executed: 0 same, 20 differ, 0 missing; comparator self-check passed.
+- Fresh inputs: 43 fresh comparison(s) differ and 0 are missing (of 43): nonyusho-fresh-01-ruikei-spec: The outputs first differ at line 1, byte 1.; nonyusho-fresh-02-ruikei-order: The outputs first differ at line 1, byte 1.; nonyusho-fresh-03-mizucement: The outputs first differ at line 1, byte 1.; nonyusho-fresh-04-mizuketsugo: The outputs first differ at line 1, byte 1.; nonyusho-fresh-05-yobika…
 - Canary: No canary is recorded (a deliberate one-line break that makes tests fail), so the tests were never shown able to fail.
 
 **What passed**
@@ -176,8 +176,8 @@ Track: rewrite. Folder: `modernized/legacy-shukka/Report`. Checked 2026-12-09 09
 |---|---|---|
 | Tests ran | pass | 1217 test(s) executed, 0 failed, 0 skipped. Note: Sub-modules were run separately; src/server handler tests: junit/src_server.xml. |
 | Rules traced | pass | All 10 P0 rule(s) this module answers for are backed by a test that ran and passed. |
-| Same behavior | FAIL | 20 of 20 development case(s) executed: 13 same, 7 differ, 0 missing; comparator self-check passed. |
-| Fresh inputs | FAIL | 6 fresh comparison(s) differ and 0 are missing (of 43): tanniryo-keisan-f02-raw: The outputs first differ at line 96, byte 1669.; tanniryo-keisan-f04-raw: The outputs first differ at line 96, byte 1645.; tanniryo-keisan-f08-raw: The outputs first differ at line 96, byte 1654.; tanniryo-keisan-f10-raw: The outputs first differ at line 285, byte 4997.; tanniryo-sakusei-sql-f13-raw: The outputs firs… |
+| Same behavior | FAIL | 20 of 20 development case(s) executed: 0 same, 20 differ, 0 missing; comparator self-check passed. |
+| Fresh inputs | FAIL | 43 fresh comparison(s) differ and 0 are missing (of 43): nonyusho-fresh-01-ruikei-spec: The outputs first differ at line 1, byte 1.; nonyusho-fresh-02-ruikei-order: The outputs first differ at line 1, byte 1.; nonyusho-fresh-03-mizucement: The outputs first differ at line 1, byte 1.; nonyusho-fresh-04-mizuketsugo: The outputs first differ at line 1, byte 1.; nonyusho-fresh-05-yobikata: The output… |
 | Canary | not proven | No canary is recorded (a deliberate one-line break that makes tests fail), so the tests were never shown able to fail. |
 | Source untouched | pass | legacy/legacy-shukka is untouched: no file changed after the analysis started (409 files compared). Checked by modification time, and no version-control tool was run. |
 
@@ -202,20 +202,33 @@ tests executed: 1217, failed 0, skipped 0
 
 ### Development cases, judged again
 
-20 of 20 executed: 13 same, 7 differ, 0 missing.
-- nonyusho-db-notfound: The outputs first differ at line 67, byte 1695.
-- nonyusho-pure-extreme: The outputs first differ at line 5, byte 82.
-- nonyusho-pure-parse: The outputs first differ at line 32, byte 438.
-- tanniryo-sakusei-raw: The outputs first differ at line 159, byte 2979.
-- tanniryo-sakusei-sql-raw: The outputs first differ at line 159, byte 2943.
-- tanniryo-keisan: The outputs first differ at line 79672, byte 1663960.
-- tanniryo-keisan-raw: The outputs first differ at line 159, byte 2963.
+20 of 20 executed: 0 same, 20 differ, 0 missing.
+- nonyusho-db-dates: The outputs first differ at line 1, byte 1.
+- nonyusho-db-haigoretsu: The outputs first differ at line 1, byte 1.
+- nonyusho-db-notfound: The outputs first differ at line 1, byte 1.
+- nonyusho-db-ruikei: The outputs first differ at line 1, byte 1.
+- nonyusho-db-values: The outputs first differ at line 1, byte 1.
+- nonyusho-pure-extreme: The outputs first differ at line 1, byte 1.
+- nonyusho-pure-ketsugozai: The outputs first differ at line 1, byte 1.
+- nonyusho-pure-mizucement: The outputs first differ at line 1, byte 1.
+- nonyusho-pure-parse: The outputs first differ at line 1, byte 1.
+- nonyusho-pure-ruikei: The outputs first differ at line 1, byte 1.
+- nonyusho-sample-all: The outputs first differ at line 1, byte 1.
+- tanniryo-sakusei: The outputs first differ at line 1, byte 1.
+- tanniryo-sakusei-raw: The outputs first differ at line 1, byte 1.
+- tanniryo-sakusei-sql: The outputs first differ at line 1, byte 1.
+- tanniryo-sakusei-sql-raw: The outputs first differ at line 1, byte 1.
+- tanniryo-keisan: The outputs first differ at line 1, byte 1.
+- tanniryo-keisan-raw: The outputs first differ at line 1, byte 1.
+- tanniryo-format: The outputs first differ at line 1, byte 1.
+- tanniryo-list: The outputs first differ at line 1, byte 1.
+- tanniryo-binretsu: The outputs first differ at line 1, byte 1.
 
 Inputs left out of the fresh check: Report: 28 桁超の decimal・桁あふれ・'.5' '5.' などの書式・負のキー書式は、新旧で差が出る領域。fresh では避けた(差は EQUIVALENCE に記録済みで未承認); Common F16: SUM(CAST AS NUMERIC) の REAL セルは legacy ハーネスが出力できず比較不能; Common dbInit: legacy の DbAccess.Query が pragma_table_info('M_BIN') で例外(原因未調査)。M_BIN の構造は比較できていない; Report と Common の fresh は、差が出ない領域に限った入力を含む。破損レコード(書式不正)の網羅はしていない; レイアウト・PDF の描画は新旧比較の対象外(座標ゴールデンのテストで確認)
 
 ### Fresh inputs
 
-30 new input(s) counted from 43 comparison(s) executed: 37 same, 6 differ, 0 missing.
+30 new input(s) counted from 43 comparison(s) executed: 0 same, 43 differ, 0 missing.
 
 ### Waiting for a person
 
@@ -233,7 +246,7 @@ Claude never ticks these. A person decides them.
 
 ## Shukka: PARTLY PROVEN
 
-Track: rewrite. Folder: `modernized/legacy-shukka/Shukka`. Checked 2026-12-09 09:05 UTC.
+Track: rewrite. Folder: `modernized/legacy-shukka/Shukka`. Checked 2026-12-10 01:08 UTC.
 
 **What is missing or wrong**
 

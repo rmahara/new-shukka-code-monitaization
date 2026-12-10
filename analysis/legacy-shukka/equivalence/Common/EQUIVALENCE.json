@@ -1,6 +1,6 @@
 {
   "system": "legacy-shukka",
-  "generated": "2026-12-09T09:04:48Z",
+  "generated": "2026-12-10T01:08:04Z",
   "legacy": {
     "label": "C# .NET 10 (WinForms), Microsoft.Data.Sqlite",
     "command": "dotnet run --project harness/Common/Common.csproj -- Common/inputs Common/legacy"
@@ -179,17 +179,17 @@
       "id": "nyuryokuCheck",
       "title": "NyuryokuCheck \u5168\u95a2\u6570(\u7a7a\u767d\u30fb\u5168\u89d2\u30fb\u7b26\u53f7\u30fb\u6841\u5883\u754c\u30fb\u65e5\u4ed8\u30fb\u6642\u523b\u30fb\u30b3\u30fc\u30c9)",
       "verdict": "differs",
-      "reason": "The outputs first differ at line 3700, byte 44145.",
+      "reason": "The outputs first differ at line 4440, byte 53107.",
       "legacyPath": "legacy/nyuryokuCheck.json",
       "newPath": "new/nyuryokuCheck.json",
       "legacySha256": "610e6fd8101f915a501e08e3f1aaa9a6d2917bb1f2708bd119543c76e7f8285b",
-      "newSha256": "3a915242684029bd3a0c675ebdf95d86a7d78cacb078330222427cbba21f18e7",
+      "newSha256": "873e8d466162faa70fce29f4ed8039c7877a995bab4e47ebd953f7a15cdea2a8",
       "masked": [],
       "approvedDifference": "",
       "note": "",
       "bytes": {
         "legacy": 56633,
-        "new": 56657
+        "new": 56639
       },
       "maskedBytes": {
         "legacy": 0,
@@ -197,10 +197,10 @@
       },
       "empty": false,
       "firstDiff": {
-        "offset": 44145,
-        "line": 3700,
-        "legacy": "925\",\\n    \"result\": \"1\"\\n  },\\n  {\\n   ",
-        "new": "925\",\\n    \"error\": \"NumberError\"\\n  },\\",
+        "offset": 53107,
+        "line": 4440,
+        "legacy": " \"result\": \"0\"\\n  },\\n  {\\n    \"id\": \"N1",
+        "new": " \"result\": \"-0\"\\n  },\\n  {\\n    \"id\": \"N",
         "at": 12
       }
     },

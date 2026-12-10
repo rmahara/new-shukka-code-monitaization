@@ -2,276 +2,24 @@
   "group": "parse",
   "cases": 99,
   "comparedValues": 1881,
-  "mismatchCount": 95,
+  "mismatchCount": 45,
   "mismatchesByKey": {
-    "real nyuryokuToDecimal.ok": 5,
-    "real nyuryokuToDecimal.value": 11,
-    "real setteiGetDecimal.ok": 12,
-    "real setteiGetDecimal.value": 17,
-    "real dbToDecimal.ok": 15,
-    "real dbToDecimal.value": 20,
+    "real nyuryokuToDecimal.ok": 3,
+    "real nyuryokuToDecimal.value": 9,
     "real nyuryokuToInt.ok": 1,
     "real nyuryokuToInt.value": 1,
     "real tryParseKijun.ok": 2,
     "real tryParseKijun.value": 7,
     "real tryParseGosaKeta.ok": 1,
     "real tryParseGosaKeta.value": 1,
+    "real setteiGetDecimal.ok": 2,
+    "real setteiGetDecimal.value": 7,
     "real setteiGetInt.ok": 1,
-    "real setteiGetInt.value": 1
+    "real setteiGetInt.value": 1,
+    "real dbToDecimal.ok": 2,
+    "real dbToDecimal.value": 7
   },
   "mismatches": [
-    {
-      "id": "1.",
-      "key": "nyuryokuToDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": "1.",
-      "key": "nyuryokuToDecimal.value",
-      "legacy": "1",
-      "ts": null
-    },
-    {
-      "id": "1.",
-      "key": "setteiGetDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": "1.",
-      "key": "setteiGetDecimal.value",
-      "legacy": "1",
-      "ts": null
-    },
-    {
-      "id": "1.",
-      "key": "dbToDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": "1.",
-      "key": "dbToDecimal.value",
-      "legacy": "1",
-      "ts": null
-    },
-    {
-      "id": ".5",
-      "key": "nyuryokuToDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": ".5",
-      "key": "nyuryokuToDecimal.value",
-      "legacy": "0.5",
-      "ts": null
-    },
-    {
-      "id": ".5",
-      "key": "setteiGetDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": ".5",
-      "key": "setteiGetDecimal.value",
-      "legacy": "0.5",
-      "ts": null
-    },
-    {
-      "id": ".5",
-      "key": "dbToDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": ".5",
-      "key": "dbToDecimal.value",
-      "legacy": "0.5",
-      "ts": null
-    },
-    {
-      "id": "-.5",
-      "key": "setteiGetDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": "-.5",
-      "key": "setteiGetDecimal.value",
-      "legacy": "-0.5",
-      "ts": null
-    },
-    {
-      "id": "-.5",
-      "key": "dbToDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": "-.5",
-      "key": "dbToDecimal.value",
-      "legacy": "-0.5",
-      "ts": null
-    },
-    {
-      "id": "1,5",
-      "key": "setteiGetDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": "1,5",
-      "key": "setteiGetDecimal.value",
-      "legacy": "15",
-      "ts": null
-    },
-    {
-      "id": "1,5",
-      "key": "dbToDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": "1,5",
-      "key": "dbToDecimal.value",
-      "legacy": "15",
-      "ts": null
-    },
-    {
-      "id": "1,000",
-      "key": "setteiGetDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": "1,000",
-      "key": "setteiGetDecimal.value",
-      "legacy": "1000",
-      "ts": null
-    },
-    {
-      "id": "1,000",
-      "key": "dbToDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": "1,000",
-      "key": "dbToDecimal.value",
-      "legacy": "1000",
-      "ts": null
-    },
-    {
-      "id": "1,000.5",
-      "key": "setteiGetDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": "1,000.5",
-      "key": "setteiGetDecimal.value",
-      "legacy": "1000.5",
-      "ts": null
-    },
-    {
-      "id": "1,000.5",
-      "key": "dbToDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": "1,000.5",
-      "key": "dbToDecimal.value",
-      "legacy": "1000.5",
-      "ts": null
-    },
-    {
-      "id": "1,",
-      "key": "setteiGetDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": "1,",
-      "key": "setteiGetDecimal.value",
-      "legacy": "1",
-      "ts": null
-    },
-    {
-      "id": "1,",
-      "key": "dbToDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": "1,",
-      "key": "dbToDecimal.value",
-      "legacy": "1",
-      "ts": null
-    },
-    {
-      "id": "1-",
-      "key": "setteiGetDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": "1-",
-      "key": "setteiGetDecimal.value",
-      "legacy": "-1",
-      "ts": null
-    },
-    {
-      "id": "1-",
-      "key": "dbToDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": "1-",
-      "key": "dbToDecimal.value",
-      "legacy": "-1",
-      "ts": null
-    },
-    {
-      "id": "1",
-      "key": "dbToDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": "1",
-      "key": "dbToDecimal.value",
-      "legacy": "1",
-      "ts": null
-    },
-    {
-      "id": "1",
-      "key": "dbToDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": "1",
-      "key": "dbToDecimal.value",
-      "legacy": "1",
-      "ts": null
-    },
-    {
-      "id": "﻿1",
-      "key": "dbToDecimal.ok",
-      "legacy": false,
-      "ts": true
-    },
-    {
-      "id": "﻿1",
-      "key": "dbToDecimal.value",
-      "legacy": null,
-      "ts": "1"
-    },
     {
       "id": "1\u0000",
       "key": "nyuryokuToDecimal.ok",
@@ -541,54 +289,6 @@
       "key": "dbToDecimal.value",
       "legacy": "1",
       "ts": "1.00000000000000000000000000000000000001"
-    },
-    {
-      "id": "1.5-",
-      "key": "setteiGetDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": "1.5-",
-      "key": "setteiGetDecimal.value",
-      "legacy": "-1.5",
-      "ts": null
-    },
-    {
-      "id": "1.5-",
-      "key": "dbToDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": "1.5-",
-      "key": "dbToDecimal.value",
-      "legacy": "-1.5",
-      "ts": null
-    },
-    {
-      "id": "1.5+",
-      "key": "setteiGetDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": "1.5+",
-      "key": "setteiGetDecimal.value",
-      "legacy": "1.5",
-      "ts": null
-    },
-    {
-      "id": "1.5+",
-      "key": "dbToDecimal.ok",
-      "legacy": true,
-      "ts": false
-    },
-    {
-      "id": "1.5+",
-      "key": "dbToDecimal.value",
-      "legacy": "1.5",
-      "ts": null
     }
   ]
 }

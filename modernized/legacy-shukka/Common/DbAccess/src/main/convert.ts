@@ -1,12 +1,13 @@
 import { DECIMAL_MAX, Dec } from "@domain/Common/Marume";
-import { parseInt32 } from "@domain/Common/Settei";
+import { parseDecimal, parseInt32 } from "@domain/Common/Settei";
+import { trimNet } from "@domain/Common/NyuryokuCheck";
 
 const INT32_MIN = -2147483648;
 const INT32_MAX = 2147483647;
 /** double を decimal にするときの有効桁数(.NET の Convert.ToDecimal(double) の仕様) */
 const DOUBLE_SIGNIFICANT_DIGITS = 15;
-/** 前後の空白と、符号・数字・小数点・指数だけの書き方(.NET の NumberStyles.Number | AllowExponent のうち確実なもの) */
-const DECIMAL_TEXT = /^[+-]?[0-9]+(?:\.[0-9]+)?(?:[eE][+-]?[0-9]+)?$/;
+/** 仮数部と指数部("1.5E-2")。.NET の NumberStyles.Number | AllowExponent。仮数部の読み方は Settei.parseDecimal と同じ */
+const EXPONENT_SPLIT = /^(.*?)(?:[eE]([+-]?[0-9]+))?$/s;
 
 /**
  * DataRow の列を文字列で返す(NULL は空文字)。
@@ -67,14 +68,17 @@ export function toInt(value: unknown): number | null {
 }
 
 function decimalFromText(text: string): Dec | null {
-  const trimmed = text.trim();
+  const trimmed = trimNet(text);
   if (trimmed === "") {
     return null;
   }
-  if (!DECIMAL_TEXT.test(trimmed)) {
+  const [, mantissaText = "", exponentText] = EXPONENT_SPLIT.exec(trimmed) ?? [];
+  const mantissa = parseDecimal(mantissaText);
+  if (mantissa === null) {
     throw new Error(`decimal として読めない文字列です。(${text})`);
   }
-  return assertDecimalRange(new Dec(trimmed));
+  const value = exponentText === undefined ? mantissa : mantissa.times(new Dec(10).pow(Number(exponentText)));
+  return assertDecimalRange(value);
 }
 
 function decimalFromNumber(value: number): Dec {

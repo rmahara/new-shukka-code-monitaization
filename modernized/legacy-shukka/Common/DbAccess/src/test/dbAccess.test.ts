@@ -38,7 +38,7 @@
 //
 // NOT pinned (unconfirmed, user decision: only certain behavior is fixed):
 //   toSqlParam for booleans; toStr for booleans, Buffers, exponent notation of huge/small doubles;
-//   toDecimal of '.5', '5.', '1.5-', '1,000'; toInt of '1e2' and of doubles within 0.5 of the int32 bounds;
+//   toInt of '1e2' and of doubles within 0.5 of the int32 bounds;
 //   SQL error / missing-parameter message texts; blobs; integers beyond 2^53 coming out of query();
 //   extra unused keys in the params record.
 //
@@ -1181,5 +1181,31 @@ describe('RULE-062 / RULE-133 Settei functions on real SQLite through createSett
     const { db, store } = settei();
     expect(() => setHanteiKijun(store, 7, new Dec('1'))).toThrow(RangeError);
     expect(scalar(db, 'SELECT COUNT(*) FROM M_SETTEI')).toBe(0);
+  });
+});
+
+// 期待値は .NET の decimal.Parse(s.Trim(), NumberStyles.Number | AllowExponent) の実測
+// (analysis/legacy-shukka/equivalence/Framework/legacy/parse.json)。
+describe('toDecimal: .NET の NumberStyles.Number | AllowExponent と同じ読み方', () => {
+  it.each([
+    ['1.', '1'],
+    ['.5', '0.5'],
+    ['-.5', '-0.5'],
+    ['1,5', '15'],
+    ['1,000', '1000'],
+    ['1,000.5', '1000.5'],
+    ['1-', '-1'],
+    ['1.5-', '-1.5'],
+    ['1.5+', '1.5'],
+    ['\u00851', '1'],
+    ['1\u0085', '1'],
+    ['1e3', '1000'],
+    ['1.5E-2', '0.015'],
+  ])('%j は %s に読める', (text, expected) => {
+    expect(toDecimal(text)?.toString()).toBe(expected);
+  });
+
+  it.each(['﻿1', '.', ',1', '1.,5', '1.5.2', 'abc'])('%j は例外', (text) => {
+    expect(() => toDecimal(text)).toThrow();
   });
 });

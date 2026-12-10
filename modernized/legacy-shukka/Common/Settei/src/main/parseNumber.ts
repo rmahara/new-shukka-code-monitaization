@@ -2,7 +2,9 @@ import { Dec, DECIMAL_MAX } from "@domain/Common/Marume";
 
 /** 前後の空白は .NET の NumberStyles に合わせて U+0009〜U+000D と U+0020 だけ許す */
 const INTEGER = /^[\t-\r ]*([+-]?[0-9]+)[\t-\r ]*$/;
-const DECIMAL = /^[\t-\r ]*([+-]?[0-9]+(?:\.[0-9]+)?)[\t-\r ]*$/;
+/** NumberStyles.Number: 前後の空白、先頭または末尾の符号、桁区切り(,)、小数点(".5"、"5." も可) */
+const DECIMAL =
+  /^[\t-\r ]*(?:([+-]?)([0-9]+(?:,[0-9]+)*,?(?:\.[0-9]*)?|\.[0-9]+)|([0-9]+(?:,[0-9]+)*,?(?:\.[0-9]*)?|\.[0-9]+)([+-]))[\t-\r ]*$/;
 
 const INT32_MIN = -2147483648;
 const INT32_MAX = 2147483647;
@@ -26,15 +28,16 @@ export function parseInt32(text: string): number | null {
 
 /**
  * decimal.TryParse(s, NumberStyles.Number, InvariantCulture) 相当。読めなければ null。
- * 末尾の符号・桁区切り・小数点だけの書き方(".5"、"5.")は、.NET の挙動が未確認なので受け付けない。
+ * 末尾の符号("1-")、桁区切り("1,000"。"1,5" は 15)、".5"、"5." も .NET の実測どおり読む。
  * レガシー: Common/Settei.cs:46-54 (GetDecimal)
  */
 export function parseDecimal(text: string): Dec | null {
   const match = DECIMAL.exec(text);
-  const body = match?.[1];
-  if (body === undefined) {
+  if (match === null) {
     return null;
   }
-  const value = new Dec(body);
+  const sign = match[1] ?? match[4] ?? "";
+  const body = (match[2] ?? match[3] ?? "").replace(/,/g, "");
+  const value = new Dec(`${sign}${body.endsWith(".") ? body.slice(0, -1) : body}`);
   return value.abs().greaterThan(DECIMAL_MAX) ? null : value;
 }

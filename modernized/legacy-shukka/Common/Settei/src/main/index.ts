@@ -15,4 +15,4 @@ export {
   getHanteiKijunAll,
 } from "./settei";
 export type { SetteiStore } from "./setteiStore";
-export { parseInt32 } from "./parseNumber";
+export { parseInt32, parseDecimal } from "./parseNumber";
